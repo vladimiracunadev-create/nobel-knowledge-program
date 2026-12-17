@@ -14,6 +14,9 @@ CAB = "<!-- generado:nobel-programa -->"
 
 
 def _w(path: Path, texto: str):
+    """Escribe solo si el archivo no existe o fue generado antes (lleva la marca)."""
+    if path.exists() and CAB not in path.read_text(encoding="utf-8"):
+        return
     path.parent.mkdir(parents=True, exist_ok=True)
     texto = texto if texto.endswith("\n") else texto + "\n"
     if not path.exists() or path.read_text(encoding="utf-8") != texto:

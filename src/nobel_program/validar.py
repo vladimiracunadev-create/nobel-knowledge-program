@@ -44,6 +44,27 @@ def validar(catalog, root: Path) -> list[str]:
             ficha = root / prize_dir(p) / sl / "README.md"
             if ficha.is_file() and b["ruta"] not in ficha.read_text(encoding="utf-8").replace("../", ""):
                 err.append(f"El expediente {destino} no enlaza a su biografía {b['ruta']}")
+    # Los expedientes con 20 unidades se auditan como el piloto.
+    for p in catalog["premios"]:
+        for a, sl in assignment_slugs(p):
+            carpeta = root / prize_dir(p) / sl
+            unidades = sorted(carpeta.glob("unidad-??.md"))
+            if not unidades:
+                continue
+            if len(unidades) != 20:
+                err.append(f"Expediente incompleto ({len(unidades)}/20 unidades): {prize_dir(p)}/{sl}")
+                continue
+            for u in unidades:
+                t = u.read_text(encoding="utf-8")
+                n = len(t.split())
+                num = int(u.stem[-2:])
+                if n < 160:
+                    err.append(f"Unidad demasiado corta ({n} palabras): {u.relative_to(root)}")
+                for marca in ("**Actividad:**", "**Evidencia:**"):
+                    if marca not in t:
+                        err.append(f"Falta {marca} en {u.relative_to(root)}")
+                if num not in (19, 20) and "**Pregunta" not in t:
+                    err.append(f"Falta **Pregunta en {u.relative_to(root)}")
     for y in anios:
         if not (root / "programa" / "anios" / f"{y}.md").is_file():
             err.append(f"Falta integración del año {y}")
