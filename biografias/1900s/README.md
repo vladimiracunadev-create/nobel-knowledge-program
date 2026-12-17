@@ -7,12 +7,12 @@
 
 | Galardonado | Premios | Estado | Palabras |
 |---|---|:---:|---:|
-| [Wilhelm Conrad Röntgen](wilhelm-conrad-rontgen.md) | Física 1901 | ⬜ | — |
-| [Jacobus H. van 't Hoff](jacobus-h-van-t-hoff.md) | Química 1901 | ⬜ | — |
-| [Emil von Behring](emil-von-behring.md) | Fisiología o Medicina 1901 | ⬜ | — |
-| [Henry Dunant](henry-dunant.md) | Paz 1901 | ⬜ | — |
-| [Frédéric Passy](frederic-passy.md) | Paz 1901 | ⬜ | — |
-| [Sully Prudhomme](sully-prudhomme.md) | Literatura 1901 | ⬜ | — |
+| [Wilhelm Conrad Röntgen](wilhelm-conrad-rontgen.md) | Física 1901 | ✅ | 3665 |
+| [Jacobus H. van 't Hoff](jacobus-h-van-t-hoff.md) | Química 1901 | ✅ | 4043 |
+| [Emil von Behring](emil-von-behring.md) | Fisiología o Medicina 1901 | ✅ | 3672 |
+| [Henry Dunant](henry-dunant.md) | Paz 1901 | ✅ | 4166 |
+| [Frédéric Passy](frederic-passy.md) | Paz 1901 | ✅ | 3685 |
+| [Sully Prudhomme](sully-prudhomme.md) | Literatura 1901 | ✅ | 4402 |
 | [Hendrik A. Lorentz](hendrik-a-lorentz.md) | Física 1902 | ⬜ | — |
 | [Pieter Zeeman](pieter-zeeman.md) | Física 1902 | ⬜ | — |
 | [Emil Fischer](emil-fischer.md) | Química 1902 | ⬜ | — |

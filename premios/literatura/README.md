@@ -19,7 +19,7 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 <!-- indice:inicio -->
 | Año | Galardonados | Expediente |
 |---:|---|:---:|
-| [1901](1901/README.md) | Sully Prudhomme | ⬜ |
+| [1901](1901/README.md) | Sully Prudhomme | ✅ |
 | [1902](1902/README.md) | Theodor Mommsen | ⬜ |
 | [1903](1903/README.md) | Bjørnstjerne Bjørnson | ⬜ |
 | [1904](1904/README.md) | Frédéric Mistral, José Echegaray | ⬜ |

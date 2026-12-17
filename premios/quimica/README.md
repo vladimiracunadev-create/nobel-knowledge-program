@@ -19,7 +19,7 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 <!-- indice:inicio -->
 | Año | Galardonados | Expediente |
 |---:|---|:---:|
-| [1901](1901/README.md) | Jacobus H. van 't Hoff | ⬜ |
+| [1901](1901/README.md) | Jacobus H. van 't Hoff | ✅ |
 | [1902](1902/README.md) | Emil Fischer | ⬜ |
 | [1903](1903/README.md) | Svante Arrhenius | ⬜ |
 | [1904](1904/README.md) | Sir William Ramsay | ⬜ |

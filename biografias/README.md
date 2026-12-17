@@ -5,11 +5,11 @@
 
 Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de desarrollar su expediente Nobel. Cada expediente enlaza a la biografía y la biografía a sus expedientes.
 
-**1 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
+**7 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
 
 | Década del primer Nobel | Galardonados | Redactadas |
 |---|---:|---:|
-| [1900s](1900s/README.md) | 57 | 0 |
+| [1900s](1900s/README.md) | 57 | 6 |
 | [1910s](1910s/README.md) | 39 | 0 |
 | [1920s](1920s/README.md) | 54 | 1 |
 | [1930s](1930s/README.md) | 56 | 0 |

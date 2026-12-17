@@ -19,7 +19,7 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 <!-- indice:inicio -->
 | Año | Galardonados | Expediente |
 |---:|---|:---:|
-| [1901](1901/README.md) | Henry Dunant, Frédéric Passy | ⬜ |
+| [1901](1901/README.md) | Henry Dunant, Frédéric Passy | ✅ |
 | [1902](1902/README.md) | Élie Ducommun, Albert Gobat | ⬜ |
 | [1903](1903/README.md) | Randal Cremer | ⬜ |
 | [1904](1904/README.md) | Institute of International Law | ⬜ |

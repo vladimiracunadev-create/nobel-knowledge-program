@@ -1,9 +1,9 @@
 anio,categoria,id,estado,expediente,ruta,fuente
-1901,phy,1901-phy,otorgado,andamiaje,premios/fisica/1901/,https://www.nobelprize.org/prizes/physics/1901/summary/
-1901,chem,1901-chem,otorgado,andamiaje,premios/quimica/1901/,https://www.nobelprize.org/prizes/chemistry/1901/summary/
-1901,med,1901-med,otorgado,andamiaje,premios/medicina/1901/,https://www.nobelprize.org/prizes/medicine/1901/summary/
-1901,lit,1901-lit,otorgado,andamiaje,premios/literatura/1901/,https://www.nobelprize.org/prizes/literature/1901/summary/
-1901,pea,1901-pea,otorgado,andamiaje,premios/paz/1901/,https://www.nobelprize.org/prizes/peace/1901/summary/
+1901,phy,1901-phy,otorgado,desarrollado,premios/fisica/1901/,https://www.nobelprize.org/prizes/physics/1901/summary/
+1901,chem,1901-chem,otorgado,desarrollado,premios/quimica/1901/,https://www.nobelprize.org/prizes/chemistry/1901/summary/
+1901,med,1901-med,otorgado,desarrollado,premios/medicina/1901/,https://www.nobelprize.org/prizes/medicine/1901/summary/
+1901,lit,1901-lit,otorgado,desarrollado,premios/literatura/1901/,https://www.nobelprize.org/prizes/literature/1901/summary/
+1901,pea,1901-pea,otorgado,desarrollado,premios/paz/1901/,https://www.nobelprize.org/prizes/peace/1901/summary/
 1902,phy,1902-phy,otorgado,andamiaje,premios/fisica/1902/,https://www.nobelprize.org/prizes/physics/1902/summary/
 1902,chem,1902-chem,otorgado,andamiaje,premios/quimica/1902/,https://www.nobelprize.org/prizes/chemistry/1902/summary/
 1902,med,1902-med,otorgado,andamiaje,premios/medicina/1902/,https://www.nobelprize.org/prizes/medicine/1902/summary/

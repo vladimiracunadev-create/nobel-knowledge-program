@@ -30,6 +30,13 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
+## [Sin publicar] — Año 1901
+
+- 6 biografías redactadas (Röntgen, van 't Hoff, Behring, Sully Prudhomme, Dunant, Passy; 3 600–4 400 palabras cada una).
+- 6 expedientes de 20 unidades desarrollados (todos los premios de 1901), pendientes de revisión externa.
+- Síntesis del año `programa/anios/1901.md`.
+- `nobel check` audita ahora la estructura de cada expediente con unidades; los generadores del programa no sobrescriben páginas escritas a mano.
+
 ## [0.3.0] — 2026-12-17
 
 ### Añadido

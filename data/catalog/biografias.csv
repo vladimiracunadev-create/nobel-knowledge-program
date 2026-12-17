@@ -1,10 +1,10 @@
 id,nombre,tipo,primer_premio,ruta,estado,palabras
-1,Wilhelm Conrad Röntgen,persona,1901,biografias/1900s/wilhelm-conrad-rontgen.md,pendiente,0
-160,Jacobus H. van 't Hoff,persona,1901,biografias/1900s/jacobus-h-van-t-hoff.md,pendiente,0
-293,Emil von Behring,persona,1901,biografias/1900s/emil-von-behring.md,pendiente,0
-462,Henry Dunant,persona,1901,biografias/1900s/henry-dunant.md,pendiente,0
-463,Frédéric Passy,persona,1901,biografias/1900s/frederic-passy.md,pendiente,0
-569,Sully Prudhomme,persona,1901,biografias/1900s/sully-prudhomme.md,pendiente,0
+1,Wilhelm Conrad Röntgen,persona,1901,biografias/1900s/wilhelm-conrad-rontgen.md,redactada,3665
+160,Jacobus H. van 't Hoff,persona,1901,biografias/1900s/jacobus-h-van-t-hoff.md,redactada,4043
+293,Emil von Behring,persona,1901,biografias/1900s/emil-von-behring.md,redactada,3672
+462,Henry Dunant,persona,1901,biografias/1900s/henry-dunant.md,redactada,4166
+463,Frédéric Passy,persona,1901,biografias/1900s/frederic-passy.md,redactada,3685
+569,Sully Prudhomme,persona,1901,biografias/1900s/sully-prudhomme.md,redactada,4402
 2,Hendrik A. Lorentz,persona,1902,biografias/1900s/hendrik-a-lorentz.md,pendiente,0
 3,Pieter Zeeman,persona,1902,biografias/1900s/pieter-zeeman.md,pendiente,0
 161,Emil Fischer,persona,1902,biografias/1900s/emil-fischer.md,pendiente,0

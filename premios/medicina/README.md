@@ -19,7 +19,7 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 <!-- indice:inicio -->
 | Año | Galardonados | Expediente |
 |---:|---|:---:|
-| [1901](1901/README.md) | Emil von Behring | ⬜ |
+| [1901](1901/README.md) | Emil von Behring | ✅ |
 | [1902](1902/README.md) | Ronald Ross | ⬜ |
 | [1903](1903/README.md) | Niels Ryberg Finsen | ⬜ |
 | [1904](1904/README.md) | Ivan Pavlov | ⬜ |

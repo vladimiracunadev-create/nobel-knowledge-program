@@ -3,7 +3,7 @@
 <!-- indice:inicio -->
 | Año | Galardonados | Expediente |
 |---:|---|:---:|
-| [1901](1901/README.md) | Wilhelm Conrad Röntgen | ⬜ |
+| [1901](1901/README.md) | Wilhelm Conrad Röntgen | ✅ |
 | [1902](1902/README.md) | Hendrik A. Lorentz, Pieter Zeeman | ⬜ |
 | [1903](1903/README.md) | Henri Becquerel, Pierre Curie, Marie Curie | ⬜ |
 | [1904](1904/README.md) | Lord Rayleigh | ⬜ |
