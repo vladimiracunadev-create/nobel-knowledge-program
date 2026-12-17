@@ -14,7 +14,7 @@ def get_page(endpoint, limit, offset, tries=3, timeout=25):
     for attempt in range(tries):
         try:
             req = Request(url, headers={"User-Agent": "nobel-knowledge-program/0.1 (educational research)", "Accept": "application/json"})
-            with urlopen(req, timeout=timeout) as f:
+            with urlopen(req, timeout=timeout) as f:  # nosec B310 - BASE es una constante https
                 payload = json.load(f)
             if not isinstance(payload, dict) or not isinstance(payload.get(endpoint), list):
                 raise ValueError(f"Respuesta inesperada de {endpoint}: faltan objetos")

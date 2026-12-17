@@ -139,3 +139,21 @@ class BiografiasTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             w = int(re.search(r'viewBox="0 0 (\d+) ', matriz(cat, Path(d))).group(1))
             self.assertLessEqual(w, 900)
+
+
+class DocsTests(unittest.TestCase):
+    def test_aplicar_docs_es_idempotente(self):
+        from nobel_program import docs_estandar as de
+        cat = catalogo()
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            (root / "docs").mkdir()
+            (root / "docs" / "GLOSARIO.md").write_text("# 📖 Glosario\n\n[a](x.md) · [b](y.md)\n\n## Uno\n\ntexto\n\n## Dos\n\notro\n", encoding="utf-8")
+            de.aplicar_docs(cat, root)
+            primero = (root / "docs" / "GLOSARIO.md").read_text(encoding="utf-8")
+            for _ in range(3):
+                de.aplicar_docs(cat, root)
+            self.assertEqual((root / "docs" / "GLOSARIO.md").read_text(encoding="utf-8"), primero)
+            self.assertEqual(primero.count("cabecera:inicio"), 1)
+            self.assertIn("# 📖 Glosario", primero)
+            self.assertEqual(primero.count("texto"), 1)

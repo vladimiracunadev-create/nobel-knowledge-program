@@ -15,7 +15,7 @@ RAIZ = ["CHANGELOG", "CODE_OF_CONDUCT", "CONTRIBUTING", "DATA_LICENSES", "INICIO
 EXTRA = ["programa/README.md", "programa/METODO-DE-INTEGRACION.md", "programa/FASES.md", "premios/README.md",
          "data/catalog/README.md", "proyectos/README.md", "site/README.md"]
 CAB = re.compile(r"<!-- cabecera:inicio -->.*?<!-- cabecera:fin -->\n*", re.S)
-TIT = re.compile(r"<!-- cabecera:inicio -->.*?^# (.+)$", re.S | re.M)
+TIT = re.compile(r"<!-- cabecera:inicio -->.*?^# ([^\n]+)$", re.S | re.M)
 FIG = re.compile(r"<!-- figura:inicio -->.*?<!-- figura:fin -->\n*", re.S)
 EMOJI_RE = re.compile(r"^[←-⯿\U0001F000-\U0001FAFF️]")
 

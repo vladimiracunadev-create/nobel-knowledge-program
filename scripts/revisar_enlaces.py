@@ -17,7 +17,7 @@ OMITIR = ("shields.io", "github.com/vladimiracunadev-create/nobel-knowledge-prog
 def estado(url):
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "nobel-knowledge-program/link-check"}, method="HEAD")
-        with urllib.request.urlopen(req, timeout=20) as r:
+        with urllib.request.urlopen(req, timeout=20) as r:  # nosec B310 - solo http(s), validado por la expresión regular
             return r.status
     except Exception as e:  # noqa: BLE001
         codigo = getattr(e, "code", None)
