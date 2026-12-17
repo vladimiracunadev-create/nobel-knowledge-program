@@ -1,0 +1,16 @@
+{
+  "nobelPrizes": [
+    {"awardYear": "1901", "category": {"en": "Physics"}, "laureates": [{"id": "1", "knownName": {"en": "Wilhelm Conrad Röntgen"}, "portion": "1/1", "motivation": {"en": "for the discovery of the remarkable rays later named after him"}}]},
+    {"awardYear": "1921", "category": {"en": "Physics"}, "dateAwarded": "1922-11-09", "laureates": [{"id": "26", "knownName": {"en": "Albert Einstein"}, "portion": "1/1", "motivation": {"en": "especially for his discovery of the law of the photoelectric effect"}}]},
+    {"awardYear": "1969", "category": {"en": "Economic Sciences"}, "laureates": [{"id": "700", "portion": "1/2"},{"id": "701", "portion": "1/2"}]},
+    {"awardYear": "2014", "category": {"en": "Peace"}, "laureates": [{"id": "913", "portion": "1/2"},{"id": "914", "portion": "1/2"}]}
+  ],
+  "laureates": [
+    {"id": "1", "knownName": {"en": "Wilhelm Conrad Röntgen"}, "birth": {"date": "1845-03-27"}},
+    {"id": "26", "knownName": {"en": "Albert Einstein"}, "birth": {"date": "1879-03-14"}},
+    {"id": "700", "knownName": {"en": "Ragnar Frisch"}},
+    {"id": "701", "knownName": {"en": "Jan Tinbergen"}},
+    {"id": "913", "knownName": {"en": "Kailash Satyarthi"}},
+    {"id": "914", "knownName": {"en": "Malala Yousafzai"}}
+  ]
+}

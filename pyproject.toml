@@ -1,0 +1,19 @@
+[project]
+name = "nobel-knowledge-program"
+version = "0.1.0"
+description = "Programa educativo abierto y trazable para estudiar cada Premio Nobel"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {file = "LICENSE"}
+authors = [{name = "Comunidad Nobel Knowledge Program"}]
+dependencies = []
+
+[project.scripts]
+nobel = "nobel_program.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

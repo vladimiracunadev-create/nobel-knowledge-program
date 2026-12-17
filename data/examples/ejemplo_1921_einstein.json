@@ -1,0 +1,12 @@
+{
+  "advertencia": "Ficha semilla manual validada con fuentes oficiales; no representa todos los premios ni sustituye sincronizacion API",
+  "premio_id": "1921-phy",
+  "anio_premio": 1921,
+  "anio_anuncio": 1922,
+  "categoria": "phy",
+  "laureados": [{"id": "26", "nombre": "Albert Einstein", "porcion": "1/1"}],
+  "contribucion_reconocida": "Servicios a la física teórica, especialmente la ley del efecto fotoeléctrico",
+  "fuentes": ["https://www.nobelprize.org/prizes/physics/1921/summary/", "https://www.nobelprize.org/prizes/physics/1921/einstein/facts/"],
+  "expediente": "premios/fisica/1921/einstein/README.md",
+  "estado_editorial": "borrador_academico_avanzado"
+}

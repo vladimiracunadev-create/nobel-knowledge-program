@@ -1,0 +1,20 @@
+# Ejemplo editorial; sustituir referencias por fuentes concretas y comprobadas
+premio: "YYYY-codigo"
+estatus: borrador
+ultima_revision: null
+revisor: null
+fuentes:
+  - identificador: F1
+    tipo: primaria
+    titulo: "Título verificable"
+    autores: []
+    anio: null
+    url: null
+    doi: null
+    licencia_redistribucion: desconocida
+    afirmaciones_soportadas: []
+controversias:
+  - pregunta: null
+    evidencias_a_favor: []
+    evidencias_en_contra: []
+    conclusion_provisional: null

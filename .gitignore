@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+data/raw/
+data/catalog/catalogo.json
+site/catalogo.html
+*.sqlite3
+.DS_Store
