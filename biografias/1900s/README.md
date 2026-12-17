@@ -13,13 +13,13 @@
 | [Henry Dunant](henry-dunant.md) | Paz 1901 | ✅ | 4166 |
 | [Frédéric Passy](frederic-passy.md) | Paz 1901 | ✅ | 3685 |
 | [Sully Prudhomme](sully-prudhomme.md) | Literatura 1901 | ✅ | 4402 |
-| [Hendrik A. Lorentz](hendrik-a-lorentz.md) | Física 1902 | ⬜ | — |
-| [Pieter Zeeman](pieter-zeeman.md) | Física 1902 | ⬜ | — |
-| [Emil Fischer](emil-fischer.md) | Química 1902 | ⬜ | — |
-| [Ronald Ross](ronald-ross.md) | Fisiología o Medicina 1902 | ⬜ | — |
-| [Élie Ducommun](elie-ducommun.md) | Paz 1902 | ⬜ | — |
-| [Albert Gobat](albert-gobat.md) | Paz 1902 | ⬜ | — |
-| [Theodor Mommsen](theodor-mommsen.md) | Literatura 1902 | ⬜ | — |
+| [Hendrik A. Lorentz](hendrik-a-lorentz.md) | Física 1902 | ✅ | 4512 |
+| [Pieter Zeeman](pieter-zeeman.md) | Física 1902 | ✅ | 3530 |
+| [Emil Fischer](emil-fischer.md) | Química 1902 | ✅ | 4286 |
+| [Ronald Ross](ronald-ross.md) | Fisiología o Medicina 1902 | ✅ | 4504 |
+| [Élie Ducommun](elie-ducommun.md) | Paz 1902 | ✅ | 4399 |
+| [Albert Gobat](albert-gobat.md) | Paz 1902 | ✅ | 4203 |
+| [Theodor Mommsen](theodor-mommsen.md) | Literatura 1902 | ✅ | 3856 |
 | [Henri Becquerel](henri-becquerel.md) | Física 1903 | ⬜ | — |
 | [Pierre Curie](pierre-curie.md) | Física 1903 | ⬜ | — |
 | [Marie Curie](marie-curie.md) | Física 1903, Química 1911 | ⬜ | — |

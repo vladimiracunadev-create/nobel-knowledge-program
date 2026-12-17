@@ -5,13 +5,13 @@ id,nombre,tipo,primer_premio,ruta,estado,palabras
 462,Henry Dunant,persona,1901,biografias/1900s/henry-dunant.md,redactada,4166
 463,Frédéric Passy,persona,1901,biografias/1900s/frederic-passy.md,redactada,3685
 569,Sully Prudhomme,persona,1901,biografias/1900s/sully-prudhomme.md,redactada,4402
-2,Hendrik A. Lorentz,persona,1902,biografias/1900s/hendrik-a-lorentz.md,pendiente,0
-3,Pieter Zeeman,persona,1902,biografias/1900s/pieter-zeeman.md,pendiente,0
-161,Emil Fischer,persona,1902,biografias/1900s/emil-fischer.md,pendiente,0
-294,Ronald Ross,persona,1902,biografias/1900s/ronald-ross.md,pendiente,0
-464,Élie Ducommun,persona,1902,biografias/1900s/elie-ducommun.md,pendiente,0
-465,Albert Gobat,persona,1902,biografias/1900s/albert-gobat.md,pendiente,0
-571,Theodor Mommsen,persona,1902,biografias/1900s/theodor-mommsen.md,pendiente,0
+2,Hendrik A. Lorentz,persona,1902,biografias/1900s/hendrik-a-lorentz.md,redactada,4512
+3,Pieter Zeeman,persona,1902,biografias/1900s/pieter-zeeman.md,redactada,3530
+161,Emil Fischer,persona,1902,biografias/1900s/emil-fischer.md,redactada,4286
+294,Ronald Ross,persona,1902,biografias/1900s/ronald-ross.md,redactada,4504
+464,Élie Ducommun,persona,1902,biografias/1900s/elie-ducommun.md,redactada,4399
+465,Albert Gobat,persona,1902,biografias/1900s/albert-gobat.md,redactada,4203
+571,Theodor Mommsen,persona,1902,biografias/1900s/theodor-mommsen.md,redactada,3856
 4,Henri Becquerel,persona,1903,biografias/1900s/henri-becquerel.md,pendiente,0
 5,Pierre Curie,persona,1903,biografias/1900s/pierre-curie.md,pendiente,0
 6,Marie Curie,persona,1903,biografias/1900s/marie-curie.md,pendiente,0

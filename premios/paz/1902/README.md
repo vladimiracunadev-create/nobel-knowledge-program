@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../../../README.md) · [📅 Integración del año 1902](../../../programa/anios/1902.md) · [🗂️ Todos los premios de Paz](../README.md) · [← 1901](../1901/README.md) · [1903 →](../1903/README.md)
 
-**Estado del expediente:** ⬜ andamiaje (carpetas listas)
+**Estado del expediente:** ✅ desarrollado
 **Fuente oficial:** <https://www.nobelprize.org/prizes/peace/1902/summary/>
 **Identificador:** `1902-pea`
 

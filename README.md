@@ -48,7 +48,7 @@ No tienes que recorrer 126 años. **[Empieza aquí](docs/EMPIEZA-AQUI.md)**: eli
 
 ## ✅ Qué puedes leer hoy
 
-Hay **7 biografías** (3 600–4 400 palabras) y **7 expedientes de 20 unidades**. El resto de carpetas son andamiaje con la ficha oficial, listo para desarrollarse.
+Hay **14 biografías** (3 500–4 600 palabras) y **14 expedientes de 20 unidades**. El resto de carpetas son andamiaje con la ficha oficial, listo para desarrollarse.
 
 | Año | Premio | Galardonado | Biografía | Expediente (20 unidades) |
 |---:|---|---|---|---|
@@ -58,9 +58,16 @@ Hay **7 biografías** (3 600–4 400 palabras) y **7 expedientes de 20 unidades*
 | 1901 | 📖 Literatura | Sully Prudhomme | [leer](biografias/1900s/sully-prudhomme.md) | [abrir](premios/literatura/1901/sully-prudhomme/README.md) |
 | 1901 | 🕊️ Paz | Henry Dunant | [leer](biografias/1900s/henry-dunant.md) | [abrir](premios/paz/1901/henry-dunant/README.md) |
 | 1901 | 🕊️ Paz | Frédéric Passy | [leer](biografias/1900s/frederic-passy.md) | [abrir](premios/paz/1901/frederic-passy/README.md) |
+| 1902 | ⚛️ Física | Hendrik A. Lorentz | [leer](biografias/1900s/hendrik-a-lorentz.md) | [abrir](premios/fisica/1902/hendrik-a-lorentz/README.md) |
+| 1902 | ⚛️ Física | Pieter Zeeman | [leer](biografias/1900s/pieter-zeeman.md) | [abrir](premios/fisica/1902/pieter-zeeman/README.md) |
+| 1902 | 🧪 Química | Emil Fischer | [leer](biografias/1900s/emil-fischer.md) | [abrir](premios/quimica/1902/emil-fischer/README.md) |
+| 1902 | 🧬 Medicina | Ronald Ross | [leer](biografias/1900s/ronald-ross.md) | [abrir](premios/medicina/1902/ronald-ross/README.md) |
+| 1902 | 📖 Literatura | Theodor Mommsen | [leer](biografias/1900s/theodor-mommsen.md) | [abrir](premios/literatura/1902/theodor-mommsen/README.md) |
+| 1902 | 🕊️ Paz | Élie Ducommun | [leer](biografias/1900s/elie-ducommun.md) | [abrir](premios/paz/1902/elie-ducommun/README.md) |
+| 1902 | 🕊️ Paz | Albert Gobat | [leer](biografias/1900s/albert-gobat.md) | [abrir](premios/paz/1902/albert-gobat/README.md) |
 | 1921 | ⚛️ Física | Albert Einstein | [leer](biografias/1920s/albert-einstein.md) | [abrir](premios/fisica/1921/einstein/README.md) |
 
-Síntesis que une los cinco premios de 1901: [programa/anios/1901.md](programa/anios/1901.md). Todo está pendiente de revisión externa.
+Síntesis de cada año: [1901](programa/anios/1901.md) · [1902](programa/anios/1902.md). Todo está pendiente de revisión externa.
 
 ## 🎯 Objetivo del programa
 
@@ -76,9 +83,9 @@ Para lograrlo, el programa estudia **cada caso a fondo** (un expediente de 20 un
 | Carpeta y ficha oficial por edición | ✅ | 688 (`premios/<disciplina>/<año>/`) |
 | Espacio por galardonado con mapa de 20 unidades | ✅ | 1 036 (`premios/<disciplina>/<año>/<galardonado>/`) |
 | Programa de integración por año, década y conexiones | ✅ | 126 años · 13 décadas · 4 índices de conexiones |
-| Biografía por galardonado (3 000+ palabras), con enlaces de ida y vuelta al expediente | 🟡 | 1 028 fichas con estructura y línea de vida · **7 redactadas** (Einstein y los 6 premiados de 1901, 3 600–4 400 palabras cada una) |
+| Biografía por galardonado (3 000+ palabras), con enlaces de ida y vuelta al expediente | 🟡 | 1 028 fichas con estructura y línea de vida · **14 redactadas** (Einstein, 1901 y 1902; 3 500–4 600 palabras cada una) |
 | Sitio web, diagramas SVG y CI | ✅ | GitHub Pages · 1 215 diagramas (línea de vida, años, décadas, páginas) · validación automática |
-| **Expedientes de 20 unidades desarrollados** | 🟡 | **7 de 1 036** (piloto Einstein, Física 1921 y los 6 expedientes de 1901) |
+| **Expedientes de 20 unidades desarrollados** | 🟡 | **14 de 1 036** (piloto Einstein, Física 1921; y todos los de 1901 y 1902) |
 | Revisión externa por especialistas | ⬜ | 0 |
 
 > **Honestidad editorial.** Que exista una carpeta con su ficha oficial **no** significa que el premio esté explicado en profundidad: eso ocurre cuando se escriben las 20 unidades. La cobertura documental (estructura) y la completitud pedagógica (contenido) se miden por separado.
@@ -123,7 +130,7 @@ Antes de estudiar una obra, se estudia a quien la hizo. Cada galardonado tiene u
 
 **Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y, junto al nombre del premio, la edad con que se recibieron. Aquí se ve que Einstein recibió el Nobel de Física (año 1921) a los 42 años, diecisiete años después de los trabajos de 1905 que lo originaron.
 
-Estado: **7 de 1 028 redactadas**. Reglas y estructura en la [guía de biografías](docs/BIOGRAFIAS.md); avance en [`biografias.csv`](data/catalog/biografias.csv).
+Estado: **14 de 1 028 redactadas**. Reglas y estructura en la [guía de biografías](docs/BIOGRAFIAS.md); avance en [`biografias.csv`](data/catalog/biografias.csv).
 
 ## 1. Propósito y principios
 
