@@ -313,6 +313,636 @@ python scripts/nobel.py build-site
 
 Incluye portada con diagramas, catálogo buscable y una página por año. El flujo `.github/workflows/pages.yml` lo publica en GitHub Pages en cada push a `main`. No usa npm ni JavaScript remoto.
 
+`demo.html` es una página de demostración anterior, conservada solo como referencia.
+
+**Nobel Knowledge Program · 688 ediciones · 1 028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: Portal estático
+
+**Nobel Knowledge Program · 688 ediciones · 1,028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: ](../assets/diagramas/paginas/site--readme.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+El sitio web se genera en `dist/sitio/` (no se versiona) con:
+
+```bash
+python scripts/nobel.py build-site
+```
+
+Incluye portada con diagramas, catálogo buscable y una página por año. El flujo `.github/workflows/pages.yml` lo publica en GitHub Pages en cada push a `main`. No usa npm ni JavaScript remoto.
+
+`demo.html` es una página de demostración anterior, conservada solo como referencia.
+
+**Nobel Knowledge Program · 688 ediciones · 1 028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: Portal estático
+
+**Nobel Knowledge Program · 688 ediciones · 1,028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: ](../assets/diagramas/paginas/site--readme.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+El sitio web se genera en `dist/sitio/` (no se versiona) con:
+
+```bash
+python scripts/nobel.py build-site
+```
+
+Incluye portada con diagramas, catálogo buscable y una página por año. El flujo `.github/workflows/pages.yml` lo publica en GitHub Pages en cada push a `main`. No usa npm ni JavaScript remoto.
+
+`demo.html` es una página de demostración anterior, conservada solo como referencia.](../assets/diagramas/paginas/site--readme.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+El sitio web se genera en `dist/sitio/` (no se versiona) con:
+
+```bash
+python scripts/nobel.py build-site
+```
+
+Incluye portada con diagramas, catálogo buscable y una página por año. El flujo `.github/workflows/pages.yml` lo publica en GitHub Pages en cada push a `main`. No usa npm ni JavaScript remoto.
+
+`demo.html` es una página de demostración anterior, conservada solo como referencia.
+
+**Nobel Knowledge Program · 688 ediciones · 1 028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: Portal estático
+
+**Nobel Knowledge Program · 688 ediciones · 1,028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: ](../assets/diagramas/paginas/site--readme.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+El sitio web se genera en `dist/sitio/` (no se versiona) con:
+
+```bash
+python scripts/nobel.py build-site
+```
+
+Incluye portada con diagramas, catálogo buscable y una página por año. El flujo `.github/workflows/pages.yml` lo publica en GitHub Pages en cada push a `main`. No usa npm ni JavaScript remoto.
+
+`demo.html` es una página de demostración anterior, conservada solo como referencia.
+
+**Nobel Knowledge Program · 688 ediciones · 1 028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: Portal estático
+
+**Nobel Knowledge Program · 688 ediciones · 1,028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: ](../assets/diagramas/paginas/site--readme.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+El sitio web se genera en `dist/sitio/` (no se versiona) con:
+
+```bash
+python scripts/nobel.py build-site
+```
+
+Incluye portada con diagramas, catálogo buscable y una página por año. El flujo `.github/workflows/pages.yml` lo publica en GitHub Pages en cada push a `main`. No usa npm ni JavaScript remoto.
+
+`demo.html` es una página de demostración anterior, conservada solo como referencia.](../assets/diagramas/paginas/site--readme.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+El sitio web se genera en `dist/sitio/` (no se versiona) con:
+
+```bash
+python scripts/nobel.py build-site
+```
+
+Incluye portada con diagramas, catálogo buscable y una página por año. El flujo `.github/workflows/pages.yml` lo publica en GitHub Pages en cada push a `main`. No usa npm ni JavaScript remoto.
+
+`demo.html` es una página de demostración anterior, conservada solo como referencia.](../assets/diagramas/paginas/site--readme.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+El sitio web se genera en `dist/sitio/` (no se versiona) con:
+
+```bash
+python scripts/nobel.py build-site
+```
+
+Incluye portada con diagramas, catálogo buscable y una página por año. El flujo `.github/workflows/pages.yml` lo publica en GitHub Pages en cada push a `main`. No usa npm ni JavaScript remoto.
+
+`demo.html` es una página de demostración anterior, conservada solo como referencia.
+
+**Nobel Knowledge Program · 688 ediciones · 1 028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: Portal estático
+
+**Nobel Knowledge Program · 688 ediciones · 1,028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: ](../assets/diagramas/paginas/site--readme.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+El sitio web se genera en `dist/sitio/` (no se versiona) con:
+
+```bash
+python scripts/nobel.py build-site
+```
+
+Incluye portada con diagramas, catálogo buscable y una página por año. El flujo `.github/workflows/pages.yml` lo publica en GitHub Pages en cada push a `main`. No usa npm ni JavaScript remoto.
+
+`demo.html` es una página de demostración anterior, conservada solo como referencia.](../assets/diagramas/paginas/site--readme.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+El sitio web se genera en `dist/sitio/` (no se versiona) con:
+
+```bash
+python scripts/nobel.py build-site
+```
+
+Incluye portada con diagramas, catálogo buscable y una página por año. El flujo `.github/workflows/pages.yml` lo publica en GitHub Pages en cada push a `main`. No usa npm ni JavaScript remoto.
+
+`demo.html` es una página de demostración anterior, conservada solo como referencia.](../assets/diagramas/paginas/site--readme.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+El sitio web se genera en `dist/sitio/` (no se versiona) con:
+
+```bash
+python scripts/nobel.py build-site
+```
+
+Incluye portada con diagramas, catálogo buscable y una página por año. El flujo `.github/workflows/pages.yml` lo publica en GitHub Pages en cada push a `main`. No usa npm ni JavaScript remoto.
+
+`demo.html` es una página de demostración anterior, conservada solo como referencia.
+
+**Nobel Knowledge Program · 688 ediciones · 1 028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: Portal estático
+
+**Nobel Knowledge Program · 688 ediciones · 1,028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: ](../assets/diagramas/paginas/site--readme.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+El sitio web se genera en `dist/sitio/` (no se versiona) con:
+
+```bash
+python scripts/nobel.py build-site
+```
+
+Incluye portada con diagramas, catálogo buscable y una página por año. El flujo `.github/workflows/pages.yml` lo publica en GitHub Pages en cada push a `main`. No usa npm ni JavaScript remoto.
+
+`demo.html` es una página de demostración anterior, conservada solo como referencia.](../assets/diagramas/paginas/site--readme.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+El sitio web se genera en `dist/sitio/` (no se versiona) con:
+
+```bash
+python scripts/nobel.py build-site
+```
+
+Incluye portada con diagramas, catálogo buscable y una página por año. El flujo `.github/workflows/pages.yml` lo publica en GitHub Pages en cada push a `main`. No usa npm ni JavaScript remoto.
+
+`demo.html` es una página de demostración anterior, conservada solo como referencia.
+
+**Nobel Knowledge Program · 688 ediciones · 1 028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: Portal estático
+
+**Nobel Knowledge Program · 688 ediciones · 1,028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: ](../assets/diagramas/paginas/site--readme.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+El sitio web se genera en `dist/sitio/` (no se versiona) con:
+
+```bash
+python scripts/nobel.py build-site
+```
+
+Incluye portada con diagramas, catálogo buscable y una página por año. El flujo `.github/workflows/pages.yml` lo publica en GitHub Pages en cada push a `main`. No usa npm ni JavaScript remoto.
+
+`demo.html` es una página de demostración anterior, conservada solo como referencia.
+
+**Nobel Knowledge Program · 688 ediciones · 1 028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: Portal estático
+
+**Nobel Knowledge Program · 688 ediciones · 1,028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: ](../assets/diagramas/paginas/site--readme.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+El sitio web se genera en `dist/sitio/` (no se versiona) con:
+
+```bash
+python scripts/nobel.py build-site
+```
+
+Incluye portada con diagramas, catálogo buscable y una página por año. El flujo `.github/workflows/pages.yml` lo publica en GitHub Pages en cada push a `main`. No usa npm ni JavaScript remoto.
+
+`demo.html` es una página de demostración anterior, conservada solo como referencia.](../assets/diagramas/paginas/site--readme.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+El sitio web se genera en `dist/sitio/` (no se versiona) con:
+
+```bash
+python scripts/nobel.py build-site
+```
+
+Incluye portada con diagramas, catálogo buscable y una página por año. El flujo `.github/workflows/pages.yml` lo publica en GitHub Pages en cada push a `main`. No usa npm ni JavaScript remoto.
+
+`demo.html` es una página de demostración anterior, conservada solo como referencia.](../assets/diagramas/paginas/site--readme.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+El sitio web se genera en `dist/sitio/` (no se versiona) con:
+
+```bash
+python scripts/nobel.py build-site
+```
+
+Incluye portada con diagramas, catálogo buscable y una página por año. El flujo `.github/workflows/pages.yml` lo publica en GitHub Pages en cada push a `main`. No usa npm ni JavaScript remoto.
+
+`demo.html` es una página de demostración anterior, conservada solo como referencia.
+
+**Nobel Knowledge Program · 688 ediciones · 1 028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: Portal estático
+
+**Nobel Knowledge Program · 688 ediciones · 1,028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: ](../assets/diagramas/paginas/site--readme.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+El sitio web se genera en `dist/sitio/` (no se versiona) con:
+
+```bash
+python scripts/nobel.py build-site
+```
+
+Incluye portada con diagramas, catálogo buscable y una página por año. El flujo `.github/workflows/pages.yml` lo publica en GitHub Pages en cada push a `main`. No usa npm ni JavaScript remoto.
+
+`demo.html` es una página de demostración anterior, conservada solo como referencia.](../assets/diagramas/paginas/site--readme.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+El sitio web se genera en `dist/sitio/` (no se versiona) con:
+
+```bash
+python scripts/nobel.py build-site
+```
+
+Incluye portada con diagramas, catálogo buscable y una página por año. El flujo `.github/workflows/pages.yml` lo publica en GitHub Pages en cada push a `main`. No usa npm ni JavaScript remoto.
+
 `demo.html` es una página de demostración anterior, conservada solo como referencia.</title><desc id="d">Secciones principales: Contenido de la página</desc><rect width="900" height="182" rx="14" fill="#0f172a"/><text x="30" y="48" fill="#f1f5f9" style="font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:26px;font-weight:800">Portal estático
 
 **Nobel Knowledge Program · 688 edicion</text><text x="30" y="76" fill="#94a3b8" style="font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:16px">Mapa de la página: lo que encontrarás, en orden</text><rect x="30" y="100" width="415" height="50" rx="10" fill="#1e293b" stroke="#4f8cff" stroke-width="2.5"/><text x="44" y="132" fill="#f1f5f9" style="font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:18px"><tspan fill="#4f8cff" font-weight="800">1</tspan>  Contenido de la página</text></svg>

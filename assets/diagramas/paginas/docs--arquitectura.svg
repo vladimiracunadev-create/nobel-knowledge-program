@@ -466,6 +466,942 @@ API oficial ──sync──▶ data/catalog/catalogo.json ──┬─scaffold�
 3. **Slugs estables**: la carpeta de un galardonado se deriva de su nombre; si hay colisión se añade su ID. Excepciones escritas a mano viven en `SLUG_OVERRIDES` (p. ej. `einstein`).
 4. **Estado derivado del disco**: un expediente es «desarrollado» solo si existen sus 20 `unidad-NN.md`.
 5. **Sin dependencias**: el proyecto corre en cualquier máquina con Python 3.11+.
+6. **Sitio reproducible**: `dist/` no se versiona; el CI lo construye desde datos versionados, sin red.
+
+**Nobel Knowledge Program · 688 ediciones · 1 028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: Arquitectura
+
+**Nobel Knowledge Program · 688 ediciones · 1,028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: ](../assets/diagramas/paginas/docs--arquitectura.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+```text
+API oficial ──sync──▶ data/catalog/catalogo.json ──┬─scaffold──▶ premios/&lt;disc&gt;/&lt;año&gt;/&lt;laureado&gt;/
+                                                   ├─build-program──▶ programa/ + assets/diagramas/*.svg
+                                                   ├─build-site────▶ dist/sitio (GitHub Pages)
+                                                   └─check─────────▶ estructura, enlaces y cifras
+```
+
+| Módulo (`src/nobel_program/`) | Responsabilidad |
+|---|---|
+| `api.py` | Cliente de NobelPrize.org API 2.1 con paginación, reintentos y validación |
+| `catalog.py` | Normalización: edición ≠ asignación ≠ galardonado; slugs estables; estados de expediente |
+| `scaffold.py` | Crea carpetas y fichas; **nunca** sobrescribe lo escrito a mano |
+| `programa.py` | Páginas por año, década y conexiones |
+| `visual.py` | Diagramas SVG derivados de los datos |
+| `site.py` | Sitio estático sin JavaScript remoto |
+| `validar.py` | Comprueba carpetas, enlaces internos y codificación |
+| `cli.py` | Comandos `sync`, `scaffold`, `build-*`, `check`, `search`, `stats` |
+
+## Decisiones de diseño
+
+1. **Una fuente de verdad**: el catálogo. Todo lo demás se regenera.
+2. **Marca de generación**: los archivos generados llevan `&lt;!-- generado:... --&gt;`. Sin marca = escrito a mano = intocable.
+3. **Slugs estables**: la carpeta de un galardonado se deriva de su nombre; si hay colisión se añade su ID. Excepciones escritas a mano viven en `SLUG_OVERRIDES` (p. ej. `einstein`).
+4. **Estado derivado del disco**: un expediente es «desarrollado» solo si existen sus 20 `unidad-NN.md`.
+5. **Sin dependencias**: el proyecto corre en cualquier máquina con Python 3.11+.
+6. **Sitio reproducible**: `dist/` no se versiona; el CI lo construye desde datos versionados, sin red.
+
+**Nobel Knowledge Program · 688 ediciones · 1 028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: Arquitectura
+
+**Nobel Knowledge Program · 688 ediciones · 1,028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: ](../assets/diagramas/paginas/docs--arquitectura.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+```text
+API oficial ──sync──▶ data/catalog/catalogo.json ──┬─scaffold──▶ premios/&lt;disc&gt;/&lt;año&gt;/&lt;laureado&gt;/
+                                                   ├─build-program──▶ programa/ + assets/diagramas/*.svg
+                                                   ├─build-site────▶ dist/sitio (GitHub Pages)
+                                                   └─check─────────▶ estructura, enlaces y cifras
+```
+
+| Módulo (`src/nobel_program/`) | Responsabilidad |
+|---|---|
+| `api.py` | Cliente de NobelPrize.org API 2.1 con paginación, reintentos y validación |
+| `catalog.py` | Normalización: edición ≠ asignación ≠ galardonado; slugs estables; estados de expediente |
+| `scaffold.py` | Crea carpetas y fichas; **nunca** sobrescribe lo escrito a mano |
+| `programa.py` | Páginas por año, década y conexiones |
+| `visual.py` | Diagramas SVG derivados de los datos |
+| `site.py` | Sitio estático sin JavaScript remoto |
+| `validar.py` | Comprueba carpetas, enlaces internos y codificación |
+| `cli.py` | Comandos `sync`, `scaffold`, `build-*`, `check`, `search`, `stats` |
+
+## Decisiones de diseño
+
+1. **Una fuente de verdad**: el catálogo. Todo lo demás se regenera.
+2. **Marca de generación**: los archivos generados llevan `&lt;!-- generado:... --&gt;`. Sin marca = escrito a mano = intocable.
+3. **Slugs estables**: la carpeta de un galardonado se deriva de su nombre; si hay colisión se añade su ID. Excepciones escritas a mano viven en `SLUG_OVERRIDES` (p. ej. `einstein`).
+4. **Estado derivado del disco**: un expediente es «desarrollado» solo si existen sus 20 `unidad-NN.md`.
+5. **Sin dependencias**: el proyecto corre en cualquier máquina con Python 3.11+.
+6. **Sitio reproducible**: `dist/` no se versiona; el CI lo construye desde datos versionados, sin red.](../assets/diagramas/paginas/docs--arquitectura.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+```text
+API oficial ──sync──▶ data/catalog/catalogo.json ──┬─scaffold──▶ premios/&lt;disc&gt;/&lt;año&gt;/&lt;laureado&gt;/
+                                                   ├─build-program──▶ programa/ + assets/diagramas/*.svg
+                                                   ├─build-site────▶ dist/sitio (GitHub Pages)
+                                                   └─check─────────▶ estructura, enlaces y cifras
+```
+
+| Módulo (`src/nobel_program/`) | Responsabilidad |
+|---|---|
+| `api.py` | Cliente de NobelPrize.org API 2.1 con paginación, reintentos y validación |
+| `catalog.py` | Normalización: edición ≠ asignación ≠ galardonado; slugs estables; estados de expediente |
+| `scaffold.py` | Crea carpetas y fichas; **nunca** sobrescribe lo escrito a mano |
+| `programa.py` | Páginas por año, década y conexiones |
+| `visual.py` | Diagramas SVG derivados de los datos |
+| `site.py` | Sitio estático sin JavaScript remoto |
+| `validar.py` | Comprueba carpetas, enlaces internos y codificación |
+| `cli.py` | Comandos `sync`, `scaffold`, `build-*`, `check`, `search`, `stats` |
+
+## Decisiones de diseño
+
+1. **Una fuente de verdad**: el catálogo. Todo lo demás se regenera.
+2. **Marca de generación**: los archivos generados llevan `&lt;!-- generado:... --&gt;`. Sin marca = escrito a mano = intocable.
+3. **Slugs estables**: la carpeta de un galardonado se deriva de su nombre; si hay colisión se añade su ID. Excepciones escritas a mano viven en `SLUG_OVERRIDES` (p. ej. `einstein`).
+4. **Estado derivado del disco**: un expediente es «desarrollado» solo si existen sus 20 `unidad-NN.md`.
+5. **Sin dependencias**: el proyecto corre en cualquier máquina con Python 3.11+.
+6. **Sitio reproducible**: `dist/` no se versiona; el CI lo construye desde datos versionados, sin red.
+
+**Nobel Knowledge Program · 688 ediciones · 1 028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: Arquitectura
+
+**Nobel Knowledge Program · 688 ediciones · 1,028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: ](../assets/diagramas/paginas/docs--arquitectura.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+```text
+API oficial ──sync──▶ data/catalog/catalogo.json ──┬─scaffold──▶ premios/&lt;disc&gt;/&lt;año&gt;/&lt;laureado&gt;/
+                                                   ├─build-program──▶ programa/ + assets/diagramas/*.svg
+                                                   ├─build-site────▶ dist/sitio (GitHub Pages)
+                                                   └─check─────────▶ estructura, enlaces y cifras
+```
+
+| Módulo (`src/nobel_program/`) | Responsabilidad |
+|---|---|
+| `api.py` | Cliente de NobelPrize.org API 2.1 con paginación, reintentos y validación |
+| `catalog.py` | Normalización: edición ≠ asignación ≠ galardonado; slugs estables; estados de expediente |
+| `scaffold.py` | Crea carpetas y fichas; **nunca** sobrescribe lo escrito a mano |
+| `programa.py` | Páginas por año, década y conexiones |
+| `visual.py` | Diagramas SVG derivados de los datos |
+| `site.py` | Sitio estático sin JavaScript remoto |
+| `validar.py` | Comprueba carpetas, enlaces internos y codificación |
+| `cli.py` | Comandos `sync`, `scaffold`, `build-*`, `check`, `search`, `stats` |
+
+## Decisiones de diseño
+
+1. **Una fuente de verdad**: el catálogo. Todo lo demás se regenera.
+2. **Marca de generación**: los archivos generados llevan `&lt;!-- generado:... --&gt;`. Sin marca = escrito a mano = intocable.
+3. **Slugs estables**: la carpeta de un galardonado se deriva de su nombre; si hay colisión se añade su ID. Excepciones escritas a mano viven en `SLUG_OVERRIDES` (p. ej. `einstein`).
+4. **Estado derivado del disco**: un expediente es «desarrollado» solo si existen sus 20 `unidad-NN.md`.
+5. **Sin dependencias**: el proyecto corre en cualquier máquina con Python 3.11+.
+6. **Sitio reproducible**: `dist/` no se versiona; el CI lo construye desde datos versionados, sin red.
+
+**Nobel Knowledge Program · 688 ediciones · 1 028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: Arquitectura
+
+**Nobel Knowledge Program · 688 ediciones · 1,028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: ](../assets/diagramas/paginas/docs--arquitectura.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+```text
+API oficial ──sync──▶ data/catalog/catalogo.json ──┬─scaffold──▶ premios/&lt;disc&gt;/&lt;año&gt;/&lt;laureado&gt;/
+                                                   ├─build-program──▶ programa/ + assets/diagramas/*.svg
+                                                   ├─build-site────▶ dist/sitio (GitHub Pages)
+                                                   └─check─────────▶ estructura, enlaces y cifras
+```
+
+| Módulo (`src/nobel_program/`) | Responsabilidad |
+|---|---|
+| `api.py` | Cliente de NobelPrize.org API 2.1 con paginación, reintentos y validación |
+| `catalog.py` | Normalización: edición ≠ asignación ≠ galardonado; slugs estables; estados de expediente |
+| `scaffold.py` | Crea carpetas y fichas; **nunca** sobrescribe lo escrito a mano |
+| `programa.py` | Páginas por año, década y conexiones |
+| `visual.py` | Diagramas SVG derivados de los datos |
+| `site.py` | Sitio estático sin JavaScript remoto |
+| `validar.py` | Comprueba carpetas, enlaces internos y codificación |
+| `cli.py` | Comandos `sync`, `scaffold`, `build-*`, `check`, `search`, `stats` |
+
+## Decisiones de diseño
+
+1. **Una fuente de verdad**: el catálogo. Todo lo demás se regenera.
+2. **Marca de generación**: los archivos generados llevan `&lt;!-- generado:... --&gt;`. Sin marca = escrito a mano = intocable.
+3. **Slugs estables**: la carpeta de un galardonado se deriva de su nombre; si hay colisión se añade su ID. Excepciones escritas a mano viven en `SLUG_OVERRIDES` (p. ej. `einstein`).
+4. **Estado derivado del disco**: un expediente es «desarrollado» solo si existen sus 20 `unidad-NN.md`.
+5. **Sin dependencias**: el proyecto corre en cualquier máquina con Python 3.11+.
+6. **Sitio reproducible**: `dist/` no se versiona; el CI lo construye desde datos versionados, sin red.](../assets/diagramas/paginas/docs--arquitectura.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+```text
+API oficial ──sync──▶ data/catalog/catalogo.json ──┬─scaffold──▶ premios/&lt;disc&gt;/&lt;año&gt;/&lt;laureado&gt;/
+                                                   ├─build-program──▶ programa/ + assets/diagramas/*.svg
+                                                   ├─build-site────▶ dist/sitio (GitHub Pages)
+                                                   └─check─────────▶ estructura, enlaces y cifras
+```
+
+| Módulo (`src/nobel_program/`) | Responsabilidad |
+|---|---|
+| `api.py` | Cliente de NobelPrize.org API 2.1 con paginación, reintentos y validación |
+| `catalog.py` | Normalización: edición ≠ asignación ≠ galardonado; slugs estables; estados de expediente |
+| `scaffold.py` | Crea carpetas y fichas; **nunca** sobrescribe lo escrito a mano |
+| `programa.py` | Páginas por año, década y conexiones |
+| `visual.py` | Diagramas SVG derivados de los datos |
+| `site.py` | Sitio estático sin JavaScript remoto |
+| `validar.py` | Comprueba carpetas, enlaces internos y codificación |
+| `cli.py` | Comandos `sync`, `scaffold`, `build-*`, `check`, `search`, `stats` |
+
+## Decisiones de diseño
+
+1. **Una fuente de verdad**: el catálogo. Todo lo demás se regenera.
+2. **Marca de generación**: los archivos generados llevan `&lt;!-- generado:... --&gt;`. Sin marca = escrito a mano = intocable.
+3. **Slugs estables**: la carpeta de un galardonado se deriva de su nombre; si hay colisión se añade su ID. Excepciones escritas a mano viven en `SLUG_OVERRIDES` (p. ej. `einstein`).
+4. **Estado derivado del disco**: un expediente es «desarrollado» solo si existen sus 20 `unidad-NN.md`.
+5. **Sin dependencias**: el proyecto corre en cualquier máquina con Python 3.11+.
+6. **Sitio reproducible**: `dist/` no se versiona; el CI lo construye desde datos versionados, sin red.](../assets/diagramas/paginas/docs--arquitectura.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+```text
+API oficial ──sync──▶ data/catalog/catalogo.json ──┬─scaffold──▶ premios/&lt;disc&gt;/&lt;año&gt;/&lt;laureado&gt;/
+                                                   ├─build-program──▶ programa/ + assets/diagramas/*.svg
+                                                   ├─build-site────▶ dist/sitio (GitHub Pages)
+                                                   └─check─────────▶ estructura, enlaces y cifras
+```
+
+| Módulo (`src/nobel_program/`) | Responsabilidad |
+|---|---|
+| `api.py` | Cliente de NobelPrize.org API 2.1 con paginación, reintentos y validación |
+| `catalog.py` | Normalización: edición ≠ asignación ≠ galardonado; slugs estables; estados de expediente |
+| `scaffold.py` | Crea carpetas y fichas; **nunca** sobrescribe lo escrito a mano |
+| `programa.py` | Páginas por año, década y conexiones |
+| `visual.py` | Diagramas SVG derivados de los datos |
+| `site.py` | Sitio estático sin JavaScript remoto |
+| `validar.py` | Comprueba carpetas, enlaces internos y codificación |
+| `cli.py` | Comandos `sync`, `scaffold`, `build-*`, `check`, `search`, `stats` |
+
+## Decisiones de diseño
+
+1. **Una fuente de verdad**: el catálogo. Todo lo demás se regenera.
+2. **Marca de generación**: los archivos generados llevan `&lt;!-- generado:... --&gt;`. Sin marca = escrito a mano = intocable.
+3. **Slugs estables**: la carpeta de un galardonado se deriva de su nombre; si hay colisión se añade su ID. Excepciones escritas a mano viven en `SLUG_OVERRIDES` (p. ej. `einstein`).
+4. **Estado derivado del disco**: un expediente es «desarrollado» solo si existen sus 20 `unidad-NN.md`.
+5. **Sin dependencias**: el proyecto corre en cualquier máquina con Python 3.11+.
+6. **Sitio reproducible**: `dist/` no se versiona; el CI lo construye desde datos versionados, sin red.
+
+**Nobel Knowledge Program · 688 ediciones · 1 028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: Arquitectura
+
+**Nobel Knowledge Program · 688 ediciones · 1,028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: ](../assets/diagramas/paginas/docs--arquitectura.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+```text
+API oficial ──sync──▶ data/catalog/catalogo.json ──┬─scaffold──▶ premios/&lt;disc&gt;/&lt;año&gt;/&lt;laureado&gt;/
+                                                   ├─build-program──▶ programa/ + assets/diagramas/*.svg
+                                                   ├─build-site────▶ dist/sitio (GitHub Pages)
+                                                   └─check─────────▶ estructura, enlaces y cifras
+```
+
+| Módulo (`src/nobel_program/`) | Responsabilidad |
+|---|---|
+| `api.py` | Cliente de NobelPrize.org API 2.1 con paginación, reintentos y validación |
+| `catalog.py` | Normalización: edición ≠ asignación ≠ galardonado; slugs estables; estados de expediente |
+| `scaffold.py` | Crea carpetas y fichas; **nunca** sobrescribe lo escrito a mano |
+| `programa.py` | Páginas por año, década y conexiones |
+| `visual.py` | Diagramas SVG derivados de los datos |
+| `site.py` | Sitio estático sin JavaScript remoto |
+| `validar.py` | Comprueba carpetas, enlaces internos y codificación |
+| `cli.py` | Comandos `sync`, `scaffold`, `build-*`, `check`, `search`, `stats` |
+
+## Decisiones de diseño
+
+1. **Una fuente de verdad**: el catálogo. Todo lo demás se regenera.
+2. **Marca de generación**: los archivos generados llevan `&lt;!-- generado:... --&gt;`. Sin marca = escrito a mano = intocable.
+3. **Slugs estables**: la carpeta de un galardonado se deriva de su nombre; si hay colisión se añade su ID. Excepciones escritas a mano viven en `SLUG_OVERRIDES` (p. ej. `einstein`).
+4. **Estado derivado del disco**: un expediente es «desarrollado» solo si existen sus 20 `unidad-NN.md`.
+5. **Sin dependencias**: el proyecto corre en cualquier máquina con Python 3.11+.
+6. **Sitio reproducible**: `dist/` no se versiona; el CI lo construye desde datos versionados, sin red.](../assets/diagramas/paginas/docs--arquitectura.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+```text
+API oficial ──sync──▶ data/catalog/catalogo.json ──┬─scaffold──▶ premios/&lt;disc&gt;/&lt;año&gt;/&lt;laureado&gt;/
+                                                   ├─build-program──▶ programa/ + assets/diagramas/*.svg
+                                                   ├─build-site────▶ dist/sitio (GitHub Pages)
+                                                   └─check─────────▶ estructura, enlaces y cifras
+```
+
+| Módulo (`src/nobel_program/`) | Responsabilidad |
+|---|---|
+| `api.py` | Cliente de NobelPrize.org API 2.1 con paginación, reintentos y validación |
+| `catalog.py` | Normalización: edición ≠ asignación ≠ galardonado; slugs estables; estados de expediente |
+| `scaffold.py` | Crea carpetas y fichas; **nunca** sobrescribe lo escrito a mano |
+| `programa.py` | Páginas por año, década y conexiones |
+| `visual.py` | Diagramas SVG derivados de los datos |
+| `site.py` | Sitio estático sin JavaScript remoto |
+| `validar.py` | Comprueba carpetas, enlaces internos y codificación |
+| `cli.py` | Comandos `sync`, `scaffold`, `build-*`, `check`, `search`, `stats` |
+
+## Decisiones de diseño
+
+1. **Una fuente de verdad**: el catálogo. Todo lo demás se regenera.
+2. **Marca de generación**: los archivos generados llevan `&lt;!-- generado:... --&gt;`. Sin marca = escrito a mano = intocable.
+3. **Slugs estables**: la carpeta de un galardonado se deriva de su nombre; si hay colisión se añade su ID. Excepciones escritas a mano viven en `SLUG_OVERRIDES` (p. ej. `einstein`).
+4. **Estado derivado del disco**: un expediente es «desarrollado» solo si existen sus 20 `unidad-NN.md`.
+5. **Sin dependencias**: el proyecto corre en cualquier máquina con Python 3.11+.
+6. **Sitio reproducible**: `dist/` no se versiona; el CI lo construye desde datos versionados, sin red.](../assets/diagramas/paginas/docs--arquitectura.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+```text
+API oficial ──sync──▶ data/catalog/catalogo.json ──┬─scaffold──▶ premios/&lt;disc&gt;/&lt;año&gt;/&lt;laureado&gt;/
+                                                   ├─build-program──▶ programa/ + assets/diagramas/*.svg
+                                                   ├─build-site────▶ dist/sitio (GitHub Pages)
+                                                   └─check─────────▶ estructura, enlaces y cifras
+```
+
+| Módulo (`src/nobel_program/`) | Responsabilidad |
+|---|---|
+| `api.py` | Cliente de NobelPrize.org API 2.1 con paginación, reintentos y validación |
+| `catalog.py` | Normalización: edición ≠ asignación ≠ galardonado; slugs estables; estados de expediente |
+| `scaffold.py` | Crea carpetas y fichas; **nunca** sobrescribe lo escrito a mano |
+| `programa.py` | Páginas por año, década y conexiones |
+| `visual.py` | Diagramas SVG derivados de los datos |
+| `site.py` | Sitio estático sin JavaScript remoto |
+| `validar.py` | Comprueba carpetas, enlaces internos y codificación |
+| `cli.py` | Comandos `sync`, `scaffold`, `build-*`, `check`, `search`, `stats` |
+
+## Decisiones de diseño
+
+1. **Una fuente de verdad**: el catálogo. Todo lo demás se regenera.
+2. **Marca de generación**: los archivos generados llevan `&lt;!-- generado:... --&gt;`. Sin marca = escrito a mano = intocable.
+3. **Slugs estables**: la carpeta de un galardonado se deriva de su nombre; si hay colisión se añade su ID. Excepciones escritas a mano viven en `SLUG_OVERRIDES` (p. ej. `einstein`).
+4. **Estado derivado del disco**: un expediente es «desarrollado» solo si existen sus 20 `unidad-NN.md`.
+5. **Sin dependencias**: el proyecto corre en cualquier máquina con Python 3.11+.
+6. **Sitio reproducible**: `dist/` no se versiona; el CI lo construye desde datos versionados, sin red.
+
+**Nobel Knowledge Program · 688 ediciones · 1 028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: Arquitectura
+
+**Nobel Knowledge Program · 688 ediciones · 1,028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: ](../assets/diagramas/paginas/docs--arquitectura.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+```text
+API oficial ──sync──▶ data/catalog/catalogo.json ──┬─scaffold──▶ premios/&lt;disc&gt;/&lt;año&gt;/&lt;laureado&gt;/
+                                                   ├─build-program──▶ programa/ + assets/diagramas/*.svg
+                                                   ├─build-site────▶ dist/sitio (GitHub Pages)
+                                                   └─check─────────▶ estructura, enlaces y cifras
+```
+
+| Módulo (`src/nobel_program/`) | Responsabilidad |
+|---|---|
+| `api.py` | Cliente de NobelPrize.org API 2.1 con paginación, reintentos y validación |
+| `catalog.py` | Normalización: edición ≠ asignación ≠ galardonado; slugs estables; estados de expediente |
+| `scaffold.py` | Crea carpetas y fichas; **nunca** sobrescribe lo escrito a mano |
+| `programa.py` | Páginas por año, década y conexiones |
+| `visual.py` | Diagramas SVG derivados de los datos |
+| `site.py` | Sitio estático sin JavaScript remoto |
+| `validar.py` | Comprueba carpetas, enlaces internos y codificación |
+| `cli.py` | Comandos `sync`, `scaffold`, `build-*`, `check`, `search`, `stats` |
+
+## Decisiones de diseño
+
+1. **Una fuente de verdad**: el catálogo. Todo lo demás se regenera.
+2. **Marca de generación**: los archivos generados llevan `&lt;!-- generado:... --&gt;`. Sin marca = escrito a mano = intocable.
+3. **Slugs estables**: la carpeta de un galardonado se deriva de su nombre; si hay colisión se añade su ID. Excepciones escritas a mano viven en `SLUG_OVERRIDES` (p. ej. `einstein`).
+4. **Estado derivado del disco**: un expediente es «desarrollado» solo si existen sus 20 `unidad-NN.md`.
+5. **Sin dependencias**: el proyecto corre en cualquier máquina con Python 3.11+.
+6. **Sitio reproducible**: `dist/` no se versiona; el CI lo construye desde datos versionados, sin red.](../assets/diagramas/paginas/docs--arquitectura.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+```text
+API oficial ──sync──▶ data/catalog/catalogo.json ──┬─scaffold──▶ premios/&lt;disc&gt;/&lt;año&gt;/&lt;laureado&gt;/
+                                                   ├─build-program──▶ programa/ + assets/diagramas/*.svg
+                                                   ├─build-site────▶ dist/sitio (GitHub Pages)
+                                                   └─check─────────▶ estructura, enlaces y cifras
+```
+
+| Módulo (`src/nobel_program/`) | Responsabilidad |
+|---|---|
+| `api.py` | Cliente de NobelPrize.org API 2.1 con paginación, reintentos y validación |
+| `catalog.py` | Normalización: edición ≠ asignación ≠ galardonado; slugs estables; estados de expediente |
+| `scaffold.py` | Crea carpetas y fichas; **nunca** sobrescribe lo escrito a mano |
+| `programa.py` | Páginas por año, década y conexiones |
+| `visual.py` | Diagramas SVG derivados de los datos |
+| `site.py` | Sitio estático sin JavaScript remoto |
+| `validar.py` | Comprueba carpetas, enlaces internos y codificación |
+| `cli.py` | Comandos `sync`, `scaffold`, `build-*`, `check`, `search`, `stats` |
+
+## Decisiones de diseño
+
+1. **Una fuente de verdad**: el catálogo. Todo lo demás se regenera.
+2. **Marca de generación**: los archivos generados llevan `&lt;!-- generado:... --&gt;`. Sin marca = escrito a mano = intocable.
+3. **Slugs estables**: la carpeta de un galardonado se deriva de su nombre; si hay colisión se añade su ID. Excepciones escritas a mano viven en `SLUG_OVERRIDES` (p. ej. `einstein`).
+4. **Estado derivado del disco**: un expediente es «desarrollado» solo si existen sus 20 `unidad-NN.md`.
+5. **Sin dependencias**: el proyecto corre en cualquier máquina con Python 3.11+.
+6. **Sitio reproducible**: `dist/` no se versiona; el CI lo construye desde datos versionados, sin red.
+
+**Nobel Knowledge Program · 688 ediciones · 1 028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: Arquitectura
+
+**Nobel Knowledge Program · 688 ediciones · 1,028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: ](../assets/diagramas/paginas/docs--arquitectura.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+```text
+API oficial ──sync──▶ data/catalog/catalogo.json ──┬─scaffold──▶ premios/&lt;disc&gt;/&lt;año&gt;/&lt;laureado&gt;/
+                                                   ├─build-program──▶ programa/ + assets/diagramas/*.svg
+                                                   ├─build-site────▶ dist/sitio (GitHub Pages)
+                                                   └─check─────────▶ estructura, enlaces y cifras
+```
+
+| Módulo (`src/nobel_program/`) | Responsabilidad |
+|---|---|
+| `api.py` | Cliente de NobelPrize.org API 2.1 con paginación, reintentos y validación |
+| `catalog.py` | Normalización: edición ≠ asignación ≠ galardonado; slugs estables; estados de expediente |
+| `scaffold.py` | Crea carpetas y fichas; **nunca** sobrescribe lo escrito a mano |
+| `programa.py` | Páginas por año, década y conexiones |
+| `visual.py` | Diagramas SVG derivados de los datos |
+| `site.py` | Sitio estático sin JavaScript remoto |
+| `validar.py` | Comprueba carpetas, enlaces internos y codificación |
+| `cli.py` | Comandos `sync`, `scaffold`, `build-*`, `check`, `search`, `stats` |
+
+## Decisiones de diseño
+
+1. **Una fuente de verdad**: el catálogo. Todo lo demás se regenera.
+2. **Marca de generación**: los archivos generados llevan `&lt;!-- generado:... --&gt;`. Sin marca = escrito a mano = intocable.
+3. **Slugs estables**: la carpeta de un galardonado se deriva de su nombre; si hay colisión se añade su ID. Excepciones escritas a mano viven en `SLUG_OVERRIDES` (p. ej. `einstein`).
+4. **Estado derivado del disco**: un expediente es «desarrollado» solo si existen sus 20 `unidad-NN.md`.
+5. **Sin dependencias**: el proyecto corre en cualquier máquina con Python 3.11+.
+6. **Sitio reproducible**: `dist/` no se versiona; el CI lo construye desde datos versionados, sin red.
+
+**Nobel Knowledge Program · 688 ediciones · 1 028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: Arquitectura
+
+**Nobel Knowledge Program · 688 ediciones · 1,028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: ](../assets/diagramas/paginas/docs--arquitectura.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+```text
+API oficial ──sync──▶ data/catalog/catalogo.json ──┬─scaffold──▶ premios/&lt;disc&gt;/&lt;año&gt;/&lt;laureado&gt;/
+                                                   ├─build-program──▶ programa/ + assets/diagramas/*.svg
+                                                   ├─build-site────▶ dist/sitio (GitHub Pages)
+                                                   └─check─────────▶ estructura, enlaces y cifras
+```
+
+| Módulo (`src/nobel_program/`) | Responsabilidad |
+|---|---|
+| `api.py` | Cliente de NobelPrize.org API 2.1 con paginación, reintentos y validación |
+| `catalog.py` | Normalización: edición ≠ asignación ≠ galardonado; slugs estables; estados de expediente |
+| `scaffold.py` | Crea carpetas y fichas; **nunca** sobrescribe lo escrito a mano |
+| `programa.py` | Páginas por año, década y conexiones |
+| `visual.py` | Diagramas SVG derivados de los datos |
+| `site.py` | Sitio estático sin JavaScript remoto |
+| `validar.py` | Comprueba carpetas, enlaces internos y codificación |
+| `cli.py` | Comandos `sync`, `scaffold`, `build-*`, `check`, `search`, `stats` |
+
+## Decisiones de diseño
+
+1. **Una fuente de verdad**: el catálogo. Todo lo demás se regenera.
+2. **Marca de generación**: los archivos generados llevan `&lt;!-- generado:... --&gt;`. Sin marca = escrito a mano = intocable.
+3. **Slugs estables**: la carpeta de un galardonado se deriva de su nombre; si hay colisión se añade su ID. Excepciones escritas a mano viven en `SLUG_OVERRIDES` (p. ej. `einstein`).
+4. **Estado derivado del disco**: un expediente es «desarrollado» solo si existen sus 20 `unidad-NN.md`.
+5. **Sin dependencias**: el proyecto corre en cualquier máquina con Python 3.11+.
+6. **Sitio reproducible**: `dist/` no se versiona; el CI lo construye desde datos versionados, sin red.](../assets/diagramas/paginas/docs--arquitectura.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+```text
+API oficial ──sync──▶ data/catalog/catalogo.json ──┬─scaffold──▶ premios/&lt;disc&gt;/&lt;año&gt;/&lt;laureado&gt;/
+                                                   ├─build-program──▶ programa/ + assets/diagramas/*.svg
+                                                   ├─build-site────▶ dist/sitio (GitHub Pages)
+                                                   └─check─────────▶ estructura, enlaces y cifras
+```
+
+| Módulo (`src/nobel_program/`) | Responsabilidad |
+|---|---|
+| `api.py` | Cliente de NobelPrize.org API 2.1 con paginación, reintentos y validación |
+| `catalog.py` | Normalización: edición ≠ asignación ≠ galardonado; slugs estables; estados de expediente |
+| `scaffold.py` | Crea carpetas y fichas; **nunca** sobrescribe lo escrito a mano |
+| `programa.py` | Páginas por año, década y conexiones |
+| `visual.py` | Diagramas SVG derivados de los datos |
+| `site.py` | Sitio estático sin JavaScript remoto |
+| `validar.py` | Comprueba carpetas, enlaces internos y codificación |
+| `cli.py` | Comandos `sync`, `scaffold`, `build-*`, `check`, `search`, `stats` |
+
+## Decisiones de diseño
+
+1. **Una fuente de verdad**: el catálogo. Todo lo demás se regenera.
+2. **Marca de generación**: los archivos generados llevan `&lt;!-- generado:... --&gt;`. Sin marca = escrito a mano = intocable.
+3. **Slugs estables**: la carpeta de un galardonado se deriva de su nombre; si hay colisión se añade su ID. Excepciones escritas a mano viven en `SLUG_OVERRIDES` (p. ej. `einstein`).
+4. **Estado derivado del disco**: un expediente es «desarrollado» solo si existen sus 20 `unidad-NN.md`.
+5. **Sin dependencias**: el proyecto corre en cualquier máquina con Python 3.11+.
+6. **Sitio reproducible**: `dist/` no se versiona; el CI lo construye desde datos versionados, sin red.](../assets/diagramas/paginas/docs--arquitectura.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+```text
+API oficial ──sync──▶ data/catalog/catalogo.json ──┬─scaffold──▶ premios/&lt;disc&gt;/&lt;año&gt;/&lt;laureado&gt;/
+                                                   ├─build-program──▶ programa/ + assets/diagramas/*.svg
+                                                   ├─build-site────▶ dist/sitio (GitHub Pages)
+                                                   └─check─────────▶ estructura, enlaces y cifras
+```
+
+| Módulo (`src/nobel_program/`) | Responsabilidad |
+|---|---|
+| `api.py` | Cliente de NobelPrize.org API 2.1 con paginación, reintentos y validación |
+| `catalog.py` | Normalización: edición ≠ asignación ≠ galardonado; slugs estables; estados de expediente |
+| `scaffold.py` | Crea carpetas y fichas; **nunca** sobrescribe lo escrito a mano |
+| `programa.py` | Páginas por año, década y conexiones |
+| `visual.py` | Diagramas SVG derivados de los datos |
+| `site.py` | Sitio estático sin JavaScript remoto |
+| `validar.py` | Comprueba carpetas, enlaces internos y codificación |
+| `cli.py` | Comandos `sync`, `scaffold`, `build-*`, `check`, `search`, `stats` |
+
+## Decisiones de diseño
+
+1. **Una fuente de verdad**: el catálogo. Todo lo demás se regenera.
+2. **Marca de generación**: los archivos generados llevan `&lt;!-- generado:... --&gt;`. Sin marca = escrito a mano = intocable.
+3. **Slugs estables**: la carpeta de un galardonado se deriva de su nombre; si hay colisión se añade su ID. Excepciones escritas a mano viven en `SLUG_OVERRIDES` (p. ej. `einstein`).
+4. **Estado derivado del disco**: un expediente es «desarrollado» solo si existen sus 20 `unidad-NN.md`.
+5. **Sin dependencias**: el proyecto corre en cualquier máquina con Python 3.11+.
+6. **Sitio reproducible**: `dist/` no se versiona; el CI lo construye desde datos versionados, sin red.
+
+**Nobel Knowledge Program · 688 ediciones · 1 028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: Arquitectura
+
+**Nobel Knowledge Program · 688 ediciones · 1,028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: ](../assets/diagramas/paginas/docs--arquitectura.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+```text
+API oficial ──sync──▶ data/catalog/catalogo.json ──┬─scaffold──▶ premios/&lt;disc&gt;/&lt;año&gt;/&lt;laureado&gt;/
+                                                   ├─build-program──▶ programa/ + assets/diagramas/*.svg
+                                                   ├─build-site────▶ dist/sitio (GitHub Pages)
+                                                   └─check─────────▶ estructura, enlaces y cifras
+```
+
+| Módulo (`src/nobel_program/`) | Responsabilidad |
+|---|---|
+| `api.py` | Cliente de NobelPrize.org API 2.1 con paginación, reintentos y validación |
+| `catalog.py` | Normalización: edición ≠ asignación ≠ galardonado; slugs estables; estados de expediente |
+| `scaffold.py` | Crea carpetas y fichas; **nunca** sobrescribe lo escrito a mano |
+| `programa.py` | Páginas por año, década y conexiones |
+| `visual.py` | Diagramas SVG derivados de los datos |
+| `site.py` | Sitio estático sin JavaScript remoto |
+| `validar.py` | Comprueba carpetas, enlaces internos y codificación |
+| `cli.py` | Comandos `sync`, `scaffold`, `build-*`, `check`, `search`, `stats` |
+
+## Decisiones de diseño
+
+1. **Una fuente de verdad**: el catálogo. Todo lo demás se regenera.
+2. **Marca de generación**: los archivos generados llevan `&lt;!-- generado:... --&gt;`. Sin marca = escrito a mano = intocable.
+3. **Slugs estables**: la carpeta de un galardonado se deriva de su nombre; si hay colisión se añade su ID. Excepciones escritas a mano viven en `SLUG_OVERRIDES` (p. ej. `einstein`).
+4. **Estado derivado del disco**: un expediente es «desarrollado» solo si existen sus 20 `unidad-NN.md`.
+5. **Sin dependencias**: el proyecto corre en cualquier máquina con Python 3.11+.
+6. **Sitio reproducible**: `dist/` no se versiona; el CI lo construye desde datos versionados, sin red.](../assets/diagramas/paginas/docs--arquitectura.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+```text
+API oficial ──sync──▶ data/catalog/catalogo.json ──┬─scaffold──▶ premios/&lt;disc&gt;/&lt;año&gt;/&lt;laureado&gt;/
+                                                   ├─build-program──▶ programa/ + assets/diagramas/*.svg
+                                                   ├─build-site────▶ dist/sitio (GitHub Pages)
+                                                   └─check─────────▶ estructura, enlaces y cifras
+```
+
+| Módulo (`src/nobel_program/`) | Responsabilidad |
+|---|---|
+| `api.py` | Cliente de NobelPrize.org API 2.1 con paginación, reintentos y validación |
+| `catalog.py` | Normalización: edición ≠ asignación ≠ galardonado; slugs estables; estados de expediente |
+| `scaffold.py` | Crea carpetas y fichas; **nunca** sobrescribe lo escrito a mano |
+| `programa.py` | Páginas por año, década y conexiones |
+| `visual.py` | Diagramas SVG derivados de los datos |
+| `site.py` | Sitio estático sin JavaScript remoto |
+| `validar.py` | Comprueba carpetas, enlaces internos y codificación |
+| `cli.py` | Comandos `sync`, `scaffold`, `build-*`, `check`, `search`, `stats` |
+
+## Decisiones de diseño
+
+1. **Una fuente de verdad**: el catálogo. Todo lo demás se regenera.
+2. **Marca de generación**: los archivos generados llevan `&lt;!-- generado:... --&gt;`. Sin marca = escrito a mano = intocable.
+3. **Slugs estables**: la carpeta de un galardonado se deriva de su nombre; si hay colisión se añade su ID. Excepciones escritas a mano viven en `SLUG_OVERRIDES` (p. ej. `einstein`).
+4. **Estado derivado del disco**: un expediente es «desarrollado» solo si existen sus 20 `unidad-NN.md`.
+5. **Sin dependencias**: el proyecto corre en cualquier máquina con Python 3.11+.
 6. **Sitio reproducible**: `dist/` no se versiona; el CI lo construye desde datos versionados, sin red.</title><desc id="d">Secciones principales: Decisiones de diseño; Decisiones de diseño; Decisiones de diseño; Decisiones de diseño; Decisiones de diseño; Decisiones de diseño; Decisiones de diseño; Decisiones de diseño</desc><rect width="900" height="368" rx="14" fill="#0f172a"/><text x="30" y="48" fill="#f1f5f9" style="font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:26px;font-weight:800">Arquitectura
 
 **Nobel Knowledge Program · 688 ediciones </text><text x="30" y="76" fill="#94a3b8" style="font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:16px">Mapa de la página: lo que encontrarás, en orden</text><rect x="30" y="100" width="415" height="50" rx="10" fill="#1e293b" stroke="#4f8cff" stroke-width="2.5"/><text x="44" y="132" fill="#f1f5f9" style="font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:18px"><tspan fill="#4f8cff" font-weight="800">1</tspan>  Decisiones de diseño</text><rect x="465" y="100" width="415" height="50" rx="10" fill="#1e293b" stroke="#2fbf8f" stroke-width="2.5"/><text x="479" y="132" fill="#f1f5f9" style="font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:18px"><tspan fill="#2fbf8f" font-weight="800">2</tspan>  Decisiones de diseño</text><rect x="30" y="162" width="415" height="50" rx="10" fill="#1e293b" stroke="#ef5b6b" stroke-width="2.5"/><text x="44" y="194" fill="#f1f5f9" style="font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:18px"><tspan fill="#ef5b6b" font-weight="800">3</tspan>  Decisiones de diseño</text><rect x="465" y="162" width="415" height="50" rx="10" fill="#1e293b" stroke="#f2a73b" stroke-width="2.5"/><text x="479" y="194" fill="#f1f5f9" style="font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:18px"><tspan fill="#f2a73b" font-weight="800">4</tspan>  Decisiones de diseño</text><rect x="30" y="224" width="415" height="50" rx="10" fill="#1e293b" stroke="#9a7bff" stroke-width="2.5"/><text x="44" y="256" fill="#f1f5f9" style="font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:18px"><tspan fill="#9a7bff" font-weight="800">5</tspan>  Decisiones de diseño</text><rect x="465" y="224" width="415" height="50" rx="10" fill="#1e293b" stroke="#22b8cf" stroke-width="2.5"/><text x="479" y="256" fill="#f1f5f9" style="font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:18px"><tspan fill="#22b8cf" font-weight="800">6</tspan>  Decisiones de diseño</text><rect x="30" y="286" width="415" height="50" rx="10" fill="#1e293b" stroke="#4f8cff" stroke-width="2.5"/><text x="44" y="318" fill="#f1f5f9" style="font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:18px"><tspan fill="#4f8cff" font-weight="800">7</tspan>  Decisiones de diseño</text><rect x="465" y="286" width="415" height="50" rx="10" fill="#1e293b" stroke="#2fbf8f" stroke-width="2.5"/><text x="479" y="318" fill="#f1f5f9" style="font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:18px"><tspan fill="#2fbf8f" font-weight="800">8</tspan>  Decisiones de diseño</text></svg>

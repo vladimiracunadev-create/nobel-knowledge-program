@@ -201,7 +201,7 @@ Una biografía de **al menos {PALABRAS_MIN:,} palabras** por cada galardonado, *
 Estructura y reglas: ver la sección «Biografías» de [AGENTS.md](../AGENTS.md). Progreso en [`data/catalog/biografias.csv`](../data/catalog/biografias.csv).
 """)
     with (root / "data" / "catalog" / "biografias.csv").open("w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=["id", "nombre", "tipo", "primer_premio", "ruta", "estado", "palabras"])
+        w = csv.DictWriter(f, fieldnames=["id", "nombre", "tipo", "primer_premio", "ruta", "estado", "palabras"], lineterminator="\n")
         w.writeheader()
         w.writerows(filas_csv)
     return {"biografias": total, "redactadas": hechas, **cuenta}

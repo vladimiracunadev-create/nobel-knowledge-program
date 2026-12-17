@@ -200,7 +200,7 @@ def save_catalog(catalog, root: Path, end_year=2026):
     (outdir / "catalogo.json").write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     slots = coverage(catalog, end_year=end_year, root=root)
     with (outdir / "cobertura.csv").open("w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=["anio", "categoria", "id", "estado", "expediente", "ruta", "fuente"])
+        w = csv.DictWriter(f, fieldnames=["anio", "categoria", "id", "estado", "expediente", "ruta", "fuente"], lineterminator="\n")
         w.writeheader(); w.writerows(slots)
     return len(slots)
 
