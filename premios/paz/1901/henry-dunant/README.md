@@ -1,27 +1,32 @@
-<!-- generado:nobel-scaffold -->
 # 🕊️ Paz 1901 — Henry Dunant
 
-> **Estado pedagógico: ⬜ NO INICIADO.** Esta carpeta es un espacio listo para el expediente de 20 unidades. Los datos de abajo son la ficha oficial; **no es una explicación profunda** hasta que las unidades existan y pasen revisión.
+> **Estado: expediente desarrollado (20 unidades), pendiente de revisión externa.** Cubre documentos, actuaciones y resultados comprobables; lo no verificado lleva la marca `⚠️ pendiente de verificación`.
 
 [🏠 Inicio](../../../../README.md) · [📅 Año 1901](../../../../programa/anios/1901.md) · [🏅 Premio 1901](../README.md) · [🗂️ Paz](../../../../premios/paz/README.md)
 
 ## 📖 Biografía y línea de vida
 
-[Lee la biografía completa de Henry Dunant](../../../../biografias/1900s/henry-dunant.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
+[📖 Biografía de Henry Dunant: su vida y su obra](../../../../biografias/1900s/henry-dunant.md). Léela **antes** de empezar las unidades.
 
 ![Línea de vida de Henry Dunant](../../../../assets/diagramas/biografias/henry-dunant.svg)
 
-**Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y la edad con que se recibieron. Sirve para ubicar el premio dentro de la vida y de la época.
+**Cómo leer el diagrama:** el eje es el tiempo; el círculo de color marca el Nobel y la edad (73 años) con que se recibió, casi cuatro décadas después de la obra decisiva.
+
+## Tres fechas que no deben confundirse
+
+| Qué | Cuándo |
+|---|---|
+| Hechos premiados | 1859–1864 (Solferino, libro de 1862, comité de 1863, Convenio de 1864) |
+| Premio | año 1901, primer Nobel de la Paz, mitad del premio |
+| Ceremonia | 10 de diciembre de 1901, Christiania (hoy Oslo) |
 
 ## Ficha oficial
 
 | Dato | Valor |
 |---|---|
 | Galardonado | Henry Dunant |
-| Tipo | persona |
 | Nacimiento / fallecimiento | 1828-05-08 / 1910-10-30 |
-| Premio | Paz 1901 (`1901-pea`) |
-| Porción del premio | 1/2 |
+| Premio | Paz 1901 (`1901-pea`), porción 1/2 |
 | Fuente oficial del premio | <https://www.nobelprize.org/prizes/peace/1901/summary/> |
 | Fuente oficial del laureado | <https://www.nobelprize.org/laureate/462> |
 
@@ -33,43 +38,37 @@
 
 - [Frédéric Passy](../frederic-passy/README.md)
 
-## Mapa de las 20 unidades
+## Las 20 unidades
 
 ![Mapa de las 20 unidades](../../../../assets/diagramas/mapa-20-unidades.svg)
 
-**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
+**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden.
 
-Enfoque de esta disciplina: **documentos históricos, actuaciones y resultados comprobables**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
+| # | Unidad | Estado |
+|---:|---|---|
+| 01 | [Introducción](unidad-01.md) | ✅ desarrollada |
+| 02 | [Contexto](unidad-02.md) | ✅ desarrollada |
+| 03 | [Galardonados y red](unidad-03.md) | ✅ desarrollada |
+| 04 | [Antes del avance](unidad-04.md) | ✅ desarrollada |
+| 05 | [Problema original](unidad-05.md) | ✅ desarrollada |
+| 06 | [Fundamentos](unidad-06.md) | ✅ desarrollada |
+| 07 | [Métodos](unidad-07.md) | ✅ desarrollada |
+| 08 | [Cronología](unidad-08.md) | ✅ desarrollada |
+| 09 | [Contribución](unidad-09.md) | ✅ desarrollada |
+| 10 | [Evidencia primaria](unidad-10.md) | ✅ desarrollada |
+| 11 | [Ejemplos y errores comunes](unidad-11.md) | ✅ desarrollada |
+| 12 | [Recepción](unidad-12.md) | ✅ desarrollada |
+| 13 | [Reconocimiento 1901](unidad-13.md) | ✅ desarrollada |
+| 14 | [Debates](unidad-14.md) | ✅ desarrollada |
+| 15 | [Límites](unidad-15.md) | ✅ desarrollada |
+| 16 | [Aplicaciones: derecho humanitario hoy](unidad-16.md) | ✅ desarrollada |
+| 17 | [Conexiones](unidad-17.md) | ✅ desarrollada |
+| 18 | [Ética e impacto](unidad-18.md) | ✅ desarrollada |
+| 19 | [Práctica e integrador](unidad-19.md) | ✅ desarrollada |
+| 20 | [Síntesis e investigación](unidad-20.md) | ✅ desarrollada |
 
-| # | Unidad | Qué debe resolver | Estado |
-|---:|---|---|---|
-| 01 | Introducción | resultado esperado, diagnóstico y mapa de preguntas | ⬜ pendiente |
-| 02 | Contexto | historia y debates previos, evitando presentismo | ⬜ pendiente |
-| 03 | Galardonados | biografías breves, colaboradores, redes y condiciones institucionales | ⬜ pendiente |
-| 04 | Antes del avance | problemas irresueltos y teorías entonces disponibles | ⬜ pendiente |
-| 05 | Problema original | pregunta precisa y condiciones del momento | ⬜ pendiente |
-| 06 | Fundamentos | conceptos, definiciones y supuestos necesarios | ⬜ pendiente |
-| 07 | Métodos | cómo se obtuvieron y evaluaron los argumentos o datos | ⬜ pendiente |
-| 08 | Cronología | versiones iniciales, dificultades y avances acumulativos | ⬜ pendiente |
-| 09 | Contribución | explicación profunda y articulada del fenómeno, obra o iniciativa | ⬜ pendiente |
-| 10 | Evidencia primaria | experimento, documento, obra o corpus original | ⬜ pendiente |
-| 11 | Ejemplos | problemas graduados, representaciones y errores comunes | ⬜ pendiente |
-| 12 | Recepción | réplicas, crítica, recepción literaria o efectos diplomáticos | ⬜ pendiente |
-| 13 | Reconocimiento | qué reconoció realmente el jurado y cuándo se concedió | ⬜ pendiente |
-| 14 | Debates | controversias sustentadas y diversas interpretaciones | ⬜ pendiente |
-| 15 | Límites | alcance, fallas, resultados corregidos y preguntas abiertas | ⬜ pendiente |
-| 16 | Aplicaciones | usos reales y distinción entre ciencia, tecnología e inferencia | ⬜ pendiente |
-| 17 | Conexiones | influencias antes/después y cruces entre categorías | ⬜ pendiente |
-| 18 | Ética e impacto | beneficios, daños, distribución y responsabilidades | ⬜ pendiente |
-| 19 | Práctica | proyecto, rúbrica, autoevaluación, soluciones diferenciadas | ⬜ pendiente |
-| 20 | Síntesis | explicación integradora, bibliografía y nuevas investigaciones | ⬜ pendiente |
+Metodología: [las 20 unidades](../../../../docs/metodologia/20-unidades.md). Referencia de formato: [expediente Einstein 1921](../../../fisica/1921/einstein/README.md).
 
-## Cómo desarrollar este expediente
-
-1. Copia la [plantilla editorial](../../../../docs/plantillas/expediente.md) y registra fuentes primarias y secundarias reales.
-2. Escribe las unidades en orden, con explicación, ejemplo, actividad y evidencia (referencia: [expediente Einstein 1921](../../../../premios/fisica/1921/einstein/README.md)).
-3. Cada afirmación factual lleva una fuente trazable; lo que no se pueda verificar se marca como pendiente, nunca se inventa.
-4. Al terminar las 20 unidades ejecuta `python scripts/nobel.py check`: el estado pasa a **desarrollado** y las matrices se actualizan solas.
-5. Enlaza el expediente en la [síntesis del año 1901](../../../../programa/anios/1901.md).
+**Fuente textual clave:** el texto del Convenio de 1864 se verificó en el Avalon Project de Yale; la web de la Fundación Nobel no se consultó directamente en esta redacción.
 
 Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
