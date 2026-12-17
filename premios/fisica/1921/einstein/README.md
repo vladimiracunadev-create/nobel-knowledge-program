@@ -4,6 +4,8 @@
 
 **Importante:** premio **correspondiente al año 1921**, comunicado y entregado en **1922**. Fue concedido especialmente por la **ley del efecto fotoeléctrico**, no por la teoría de la relatividad. [Ficha oficial del premio](https://www.nobelprize.org/prizes/physics/1921/summary/).
 
+**📖 Biografía:** [Albert Einstein — su vida y su obra](../../../../biografias/1920s/albert-einstein.md) (léela antes de empezar las unidades).
+
 ## Itinerario completo
 
 | Unidad | Tema | Unidad | Tema |

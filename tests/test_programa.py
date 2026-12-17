@@ -83,3 +83,59 @@ class ProgramaTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class BiografiasTests(unittest.TestCase):
+    def test_palabras_ignora_tablas_enlaces_y_fuentes(self):
+        from nobel_program.biografias import palabras
+        t = "<!-- x -->\n# Título\n\nUno dos [tres](http://a.b/c) cuatro.\n\n| a | b |\n|---|---|\n| cinco | seis |\n\n## Fuentes\n\nsiete ocho"
+        self.assertEqual(palabras(t), 5)
+
+    def test_estados_de_biografia(self):
+        from nobel_program.biografias import build_biografias, estado_bio, PALABRAS_MIN
+        cat = catalogo()
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            (root / "data/catalog").mkdir(parents=True)
+            res = build_biografias(cat, root)
+            self.assertEqual(res["biografias"], res["escrito"])
+            from nobel_program.catalog import bio_map
+            b = next(iter(bio_map(cat).values()))
+            ruta = root / b["ruta"]
+            self.assertEqual(estado_bio(ruta)[0], "pendiente")
+            ruta.write_text("# corta\n\n" + "palabra " * 10, encoding="utf-8")
+            self.assertEqual(estado_bio(ruta)[0], "corta")
+            ruta.write_text("# larga\n\n" + "palabra " * PALABRAS_MIN, encoding="utf-8")
+            self.assertEqual(estado_bio(ruta)[0], "redactada")
+            r2 = build_biografias(cat, root)          # no pisa lo redactado
+            self.assertEqual(r2["conservado"], 1)
+            self.assertIn("palabra palabra", ruta.read_text(encoding="utf-8"))
+
+    def test_validar_exige_enlace_de_vuelta(self):
+        from nobel_program.biografias import build_biografias
+        from nobel_program.visual import build_visual
+        cat = catalogo()
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            (root / "data/catalog").mkdir(parents=True)
+            build_visual(cat, root)
+            scaffold(cat, root)
+            build_biografias(cat, root)
+            build_programa(cat, root)
+            self.assertEqual([e for e in validar(cat, root) if e.startswith(("Falta biograf", "Biografía con")) or "no enlaza" in e], [])
+            ficha = next(p for p in (root / "premios").rglob("README.md") if p.parent.parent.parent.parent.name == "premios")
+            ficha.write_text(ficha.read_text(encoding="utf-8").replace("biografias/", "x/"), encoding="utf-8")
+            self.assertTrue(any("no enlaza a su biografía" in e for e in validar(cat, root)))
+
+    def test_figuras_svg_acotadas_al_ancho(self):
+        import re
+        from nobel_program.catalog import bio_map
+        from nobel_program.visual import fig_bio, mapa_20_unidades, matriz, ruta
+        cat = catalogo()
+        for b in bio_map(cat).values():
+            self.assertIn('viewBox="0 0 900 ', fig_bio(b))
+        self.assertIn('viewBox="0 0 900 ', mapa_20_unidades())
+        self.assertIn('viewBox="0 0 900 ', ruta())
+        with tempfile.TemporaryDirectory() as d:
+            w = int(re.search(r'viewBox="0 0 (\d+) ', matriz(cat, Path(d))).group(1))
+            self.assertLessEqual(w, 900)

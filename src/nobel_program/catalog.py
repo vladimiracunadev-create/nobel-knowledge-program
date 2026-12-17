@@ -6,6 +6,7 @@ la asignación del premio a una persona u organización.
 from __future__ import annotations
 import csv
 import json
+from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -202,3 +203,28 @@ def save_catalog(catalog, root: Path, end_year=2026):
         w = csv.DictWriter(f, fieldnames=["anio", "categoria", "id", "estado", "expediente", "ruta", "fuente"])
         w.writeheader(); w.writerows(slots)
     return len(slots)
+
+
+def bio_map(catalog):
+    """Biografía de cada galardonado: ruta estable biografias/<década>/<slug>.md.
+
+    La década es la del primer premio. Los slugs son únicos en todo el
+    repositorio (si chocan, se añade el ID).
+    """
+    premios = defaultdict(list)
+    for p in catalog["premios"]:
+        for a in p["asignaciones"]:
+            if a.get("laureado_id"):
+                premios[a["laureado_id"]].append(p)
+    out, usados = {}, set()
+    for l in sorted(catalog["laureados"], key=lambda x: int(x["id"])):
+        ps = sorted(premios.get(l["id"], []), key=lambda p: (p["anio"], CATEGORIES.index(p["categoria"])))
+        if not ps:
+            continue
+        slug = slugify(l.get("nombre") or "") or f"laureado-{l['id']}"
+        if slug in usados:
+            slug = f"{slug}-{l['id']}"
+        usados.add(slug)
+        dec = f"{ps[0]['anio'] // 10 * 10}s"
+        out[l["id"]] = {"id": l["id"], "slug": slug, "decada": dec, "ruta": f"biografias/{dec}/{slug}.md", "laureado": l, "premios": ps}
+    return out

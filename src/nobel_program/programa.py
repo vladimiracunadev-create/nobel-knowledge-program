@@ -70,6 +70,10 @@ def pagina_anio(anio, premios, anios):
 
 ## Premios del año
 
+![Premios Nobel de {anio}](../../assets/diagramas/anios/{anio}.svg)
+
+**Cómo leer el diagrama:** cada fila es una disciplina (color) con sus galardonados; gris indica que el registro oficial no lista galardonados.
+
 | Disciplina | Galardonados | Expediente |
 |---|---|:---:|
 {chr(10).join(filas)}
@@ -116,6 +120,10 @@ def pagina_decada(dec, anios_dec, por_anio):
 [🏠 Inicio](../../README.md) · [📅 Programa](../README.md) · [🗂️ Décadas](README.md)
 
 **{total} premios con galardonados · {laur} asignaciones · {sin} ediciones sin galardonados**
+
+![Premios de la década de {dec}](../../assets/diagramas/decadas/{dec}.svg)
+
+**Cómo leer el diagrama:** cada barra cuenta los premios otorgados en esa disciplina durante la década; compara cuáles disciplinas dominan y cuáles aparecen más tarde (Economía, desde 1969).
 
 ## Años
 

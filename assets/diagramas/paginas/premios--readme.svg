@@ -1,0 +1,471 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 182" role="img" aria-labelledby="t d"><title id="t">Mapa de la página: Premios Nobel 1901–2026
+
+**Nobel Knowledge Program · 688 ediciones · 1,028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: ](../assets/diagramas/paginas/premios--readme.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+![Matriz histórica](../assets/diagramas/matriz-cobertura.svg)
+
+Una carpeta por disciplina → una por año → una por galardonado:
+
+```text
+premios/
+└── fisica/
+    └── 1903/
+        ├── README.md          ← ficha oficial del premio
+        ├── marie-curie/       ← espacio del galardonado (mapa de 20 unidades)
+        ├── pierre-curie/
+        └── henri-becquerel/
+```
+
+| Disciplina | Carpeta |
+|---|---|
+| ⚛️ Física | [`fisica/`](fisica/README.md) |
+| 🧪 Química | [`quimica/`](quimica/README.md) |
+| 🧬 Fisiología o Medicina | [`medicina/`](medicina/README.md) |
+| 📖 Literatura | [`literatura/`](literatura/README.md) |
+| 🕊️ Paz | [`paz/`](paz/README.md) |
+| 📈 Ciencias Económicas (desde 1969) | [`economia/`](economia/README.md) |
+
+Estados: ✅ desarrollado (20 unidades) · ⬜ andamiaje listo · ⚪ sin galardonados en el registro oficial.
+
+Las carpetas se generan con `python scripts/nobel.py scaffold` y **nunca** sobrescriben lo escrito a mano.
+
+**Nobel Knowledge Program · 688 ediciones · 1 028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: Premios Nobel 1901–2026
+
+**Nobel Knowledge Program · 688 ediciones · 1,028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: ](../assets/diagramas/paginas/premios--readme.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+![Matriz histórica](../assets/diagramas/matriz-cobertura.svg)
+
+Una carpeta por disciplina → una por año → una por galardonado:
+
+```text
+premios/
+└── fisica/
+    └── 1903/
+        ├── README.md          ← ficha oficial del premio
+        ├── marie-curie/       ← espacio del galardonado (mapa de 20 unidades)
+        ├── pierre-curie/
+        └── henri-becquerel/
+```
+
+| Disciplina | Carpeta |
+|---|---|
+| ⚛️ Física | [`fisica/`](fisica/README.md) |
+| 🧪 Química | [`quimica/`](quimica/README.md) |
+| 🧬 Fisiología o Medicina | [`medicina/`](medicina/README.md) |
+| 📖 Literatura | [`literatura/`](literatura/README.md) |
+| 🕊️ Paz | [`paz/`](paz/README.md) |
+| 📈 Ciencias Económicas (desde 1969) | [`economia/`](economia/README.md) |
+
+Estados: ✅ desarrollado (20 unidades) · ⬜ andamiaje listo · ⚪ sin galardonados en el registro oficial.
+
+Las carpetas se generan con `python scripts/nobel.py scaffold` y **nunca** sobrescriben lo escrito a mano.](../assets/diagramas/paginas/premios--readme.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+![Matriz histórica](../assets/diagramas/matriz-cobertura.svg)
+
+Una carpeta por disciplina → una por año → una por galardonado:
+
+```text
+premios/
+└── fisica/
+    └── 1903/
+        ├── README.md          ← ficha oficial del premio
+        ├── marie-curie/       ← espacio del galardonado (mapa de 20 unidades)
+        ├── pierre-curie/
+        └── henri-becquerel/
+```
+
+| Disciplina | Carpeta |
+|---|---|
+| ⚛️ Física | [`fisica/`](fisica/README.md) |
+| 🧪 Química | [`quimica/`](quimica/README.md) |
+| 🧬 Fisiología o Medicina | [`medicina/`](medicina/README.md) |
+| 📖 Literatura | [`literatura/`](literatura/README.md) |
+| 🕊️ Paz | [`paz/`](paz/README.md) |
+| 📈 Ciencias Económicas (desde 1969) | [`economia/`](economia/README.md) |
+
+Estados: ✅ desarrollado (20 unidades) · ⬜ andamiaje listo · ⚪ sin galardonados en el registro oficial.
+
+Las carpetas se generan con `python scripts/nobel.py scaffold` y **nunca** sobrescriben lo escrito a mano.
+
+**Nobel Knowledge Program · 688 ediciones · 1 028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: Premios Nobel 1901–2026
+
+**Nobel Knowledge Program · 688 ediciones · 1,028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: ](../assets/diagramas/paginas/premios--readme.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+![Matriz histórica](../assets/diagramas/matriz-cobertura.svg)
+
+Una carpeta por disciplina → una por año → una por galardonado:
+
+```text
+premios/
+└── fisica/
+    └── 1903/
+        ├── README.md          ← ficha oficial del premio
+        ├── marie-curie/       ← espacio del galardonado (mapa de 20 unidades)
+        ├── pierre-curie/
+        └── henri-becquerel/
+```
+
+| Disciplina | Carpeta |
+|---|---|
+| ⚛️ Física | [`fisica/`](fisica/README.md) |
+| 🧪 Química | [`quimica/`](quimica/README.md) |
+| 🧬 Fisiología o Medicina | [`medicina/`](medicina/README.md) |
+| 📖 Literatura | [`literatura/`](literatura/README.md) |
+| 🕊️ Paz | [`paz/`](paz/README.md) |
+| 📈 Ciencias Económicas (desde 1969) | [`economia/`](economia/README.md) |
+
+Estados: ✅ desarrollado (20 unidades) · ⬜ andamiaje listo · ⚪ sin galardonados en el registro oficial.
+
+Las carpetas se generan con `python scripts/nobel.py scaffold` y **nunca** sobrescriben lo escrito a mano.
+
+**Nobel Knowledge Program · 688 ediciones · 1 028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: Premios Nobel 1901–2026
+
+**Nobel Knowledge Program · 688 ediciones · 1,028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: ](../assets/diagramas/paginas/premios--readme.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+![Matriz histórica](../assets/diagramas/matriz-cobertura.svg)
+
+Una carpeta por disciplina → una por año → una por galardonado:
+
+```text
+premios/
+└── fisica/
+    └── 1903/
+        ├── README.md          ← ficha oficial del premio
+        ├── marie-curie/       ← espacio del galardonado (mapa de 20 unidades)
+        ├── pierre-curie/
+        └── henri-becquerel/
+```
+
+| Disciplina | Carpeta |
+|---|---|
+| ⚛️ Física | [`fisica/`](fisica/README.md) |
+| 🧪 Química | [`quimica/`](quimica/README.md) |
+| 🧬 Fisiología o Medicina | [`medicina/`](medicina/README.md) |
+| 📖 Literatura | [`literatura/`](literatura/README.md) |
+| 🕊️ Paz | [`paz/`](paz/README.md) |
+| 📈 Ciencias Económicas (desde 1969) | [`economia/`](economia/README.md) |
+
+Estados: ✅ desarrollado (20 unidades) · ⬜ andamiaje listo · ⚪ sin galardonados en el registro oficial.
+
+Las carpetas se generan con `python scripts/nobel.py scaffold` y **nunca** sobrescriben lo escrito a mano.](../assets/diagramas/paginas/premios--readme.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+![Matriz histórica](../assets/diagramas/matriz-cobertura.svg)
+
+Una carpeta por disciplina → una por año → una por galardonado:
+
+```text
+premios/
+└── fisica/
+    └── 1903/
+        ├── README.md          ← ficha oficial del premio
+        ├── marie-curie/       ← espacio del galardonado (mapa de 20 unidades)
+        ├── pierre-curie/
+        └── henri-becquerel/
+```
+
+| Disciplina | Carpeta |
+|---|---|
+| ⚛️ Física | [`fisica/`](fisica/README.md) |
+| 🧪 Química | [`quimica/`](quimica/README.md) |
+| 🧬 Fisiología o Medicina | [`medicina/`](medicina/README.md) |
+| 📖 Literatura | [`literatura/`](literatura/README.md) |
+| 🕊️ Paz | [`paz/`](paz/README.md) |
+| 📈 Ciencias Económicas (desde 1969) | [`economia/`](economia/README.md) |
+
+Estados: ✅ desarrollado (20 unidades) · ⬜ andamiaje listo · ⚪ sin galardonados en el registro oficial.
+
+Las carpetas se generan con `python scripts/nobel.py scaffold` y **nunca** sobrescriben lo escrito a mano.](../assets/diagramas/paginas/premios--readme.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+![Matriz histórica](../assets/diagramas/matriz-cobertura.svg)
+
+Una carpeta por disciplina → una por año → una por galardonado:
+
+```text
+premios/
+└── fisica/
+    └── 1903/
+        ├── README.md          ← ficha oficial del premio
+        ├── marie-curie/       ← espacio del galardonado (mapa de 20 unidades)
+        ├── pierre-curie/
+        └── henri-becquerel/
+```
+
+| Disciplina | Carpeta |
+|---|---|
+| ⚛️ Física | [`fisica/`](fisica/README.md) |
+| 🧪 Química | [`quimica/`](quimica/README.md) |
+| 🧬 Fisiología o Medicina | [`medicina/`](medicina/README.md) |
+| 📖 Literatura | [`literatura/`](literatura/README.md) |
+| 🕊️ Paz | [`paz/`](paz/README.md) |
+| 📈 Ciencias Económicas (desde 1969) | [`economia/`](economia/README.md) |
+
+Estados: ✅ desarrollado (20 unidades) · ⬜ andamiaje listo · ⚪ sin galardonados en el registro oficial.
+
+Las carpetas se generan con `python scripts/nobel.py scaffold` y **nunca** sobrescriben lo escrito a mano.
+
+**Nobel Knowledge Program · 688 ediciones · 1 028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: Premios Nobel 1901–2026
+
+**Nobel Knowledge Program · 688 ediciones · 1,028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: ](../assets/diagramas/paginas/premios--readme.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+![Matriz histórica](../assets/diagramas/matriz-cobertura.svg)
+
+Una carpeta por disciplina → una por año → una por galardonado:
+
+```text
+premios/
+└── fisica/
+    └── 1903/
+        ├── README.md          ← ficha oficial del premio
+        ├── marie-curie/       ← espacio del galardonado (mapa de 20 unidades)
+        ├── pierre-curie/
+        └── henri-becquerel/
+```
+
+| Disciplina | Carpeta |
+|---|---|
+| ⚛️ Física | [`fisica/`](fisica/README.md) |
+| 🧪 Química | [`quimica/`](quimica/README.md) |
+| 🧬 Fisiología o Medicina | [`medicina/`](medicina/README.md) |
+| 📖 Literatura | [`literatura/`](literatura/README.md) |
+| 🕊️ Paz | [`paz/`](paz/README.md) |
+| 📈 Ciencias Económicas (desde 1969) | [`economia/`](economia/README.md) |
+
+Estados: ✅ desarrollado (20 unidades) · ⬜ andamiaje listo · ⚪ sin galardonados en el registro oficial.
+
+Las carpetas se generan con `python scripts/nobel.py scaffold` y **nunca** sobrescriben lo escrito a mano.](../assets/diagramas/paginas/premios--readme.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+![Matriz histórica](../assets/diagramas/matriz-cobertura.svg)
+
+Una carpeta por disciplina → una por año → una por galardonado:
+
+```text
+premios/
+└── fisica/
+    └── 1903/
+        ├── README.md          ← ficha oficial del premio
+        ├── marie-curie/       ← espacio del galardonado (mapa de 20 unidades)
+        ├── pierre-curie/
+        └── henri-becquerel/
+```
+
+| Disciplina | Carpeta |
+|---|---|
+| ⚛️ Física | [`fisica/`](fisica/README.md) |
+| 🧪 Química | [`quimica/`](quimica/README.md) |
+| 🧬 Fisiología o Medicina | [`medicina/`](medicina/README.md) |
+| 📖 Literatura | [`literatura/`](literatura/README.md) |
+| 🕊️ Paz | [`paz/`](paz/README.md) |
+| 📈 Ciencias Económicas (desde 1969) | [`economia/`](economia/README.md) |
+
+Estados: ✅ desarrollado (20 unidades) · ⬜ andamiaje listo · ⚪ sin galardonados en el registro oficial.
+
+Las carpetas se generan con `python scripts/nobel.py scaffold` y **nunca** sobrescriben lo escrito a mano.</title><desc id="d">Secciones principales: Contenido de la página</desc><rect width="900" height="182" rx="14" fill="#0f172a"/><text x="30" y="48" fill="#f1f5f9" style="font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:26px;font-weight:800">Premios Nobel 1901–2026
+
+**Nobel Knowledge Program · 688</text><text x="30" y="76" fill="#94a3b8" style="font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:16px">Mapa de la página: lo que encontrarás, en orden</text><rect x="30" y="100" width="415" height="50" rx="10" fill="#1e293b" stroke="#4f8cff" stroke-width="2.5"/><text x="44" y="132" fill="#f1f5f9" style="font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:18px"><tspan fill="#4f8cff" font-weight="800">1</tspan>  Contenido de la página</text></svg>

@@ -14,7 +14,7 @@
 [![Ediciones](https://img.shields.io/badge/ediciones-688%20·%201901–2026-7c5cff?style=for-the-badge)](premios/README.md)
 [![Disciplinas](https://img.shields.io/badge/disciplinas-6-2e8b57?style=for-the-badge)](docs/disciplinas/README.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=for-the-badge)](README.md)
-[![Versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=for-the-badge)](CHANGELOG.md)
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=for-the-badge)](CHANGELOG.md)
 [![Contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-7c5cff?style=for-the-badge)](LICENSE-CONTENT.md)
 [![Código](https://img.shields.io/badge/código-MIT-3fb950?style=for-the-badge)](LICENSE)
 
@@ -42,13 +42,17 @@
 
 > No basta con memorizar quién ganó: queremos comprender el problema original, los fundamentos, el método, la evidencia, sus límites, los desacuerdos y lo que podemos hacer con ese conocimiento.
 
+## 👋 ¿Primera vez aquí?
+
+No tienes que recorrer 126 años. **[Empieza aquí](docs/EMPIEZA-AQUI.md)**: eliges la frase que más se parece a ti (quiero un ejemplo completo, me interesa un año, una disciplina o una persona) y te lleva directo. Si solo quieres ver cómo se ve un caso terminado, abre la [biografía de Einstein](biografias/1920s/albert-einstein.md) y luego su [expediente de Física 1921](premios/fisica/1921/einstein/README.md).
+
 ## 🎯 Objetivo del programa
 
 **Explorar en profundidad cada Premio Nobel desde sus inicios (1901) hasta hoy**, explicando y describiendo de manera **clara y pedagógica** el trabajo, el problema, el método y el impacto de cada premio y cada laureado, **cubriendo todas las ciencias y disciplinas que el Nobel abarca**: Física, Química, Fisiología o Medicina, Literatura, Paz y Ciencias Económicas.
 
 Para lograrlo, el programa estudia **cada caso a fondo** (un expediente de 20 unidades por galardonado) y luego **integra los casos año por año**, para entender qué une y qué separa a las disciplinas en cada momento de la historia.
 
-## 📌 Estado actual — versión 0.2.0
+## 📌 Estado actual — versión 0.3.0
 
 | Capa | Estado | Cifra |
 |---|:---:|---|
@@ -56,7 +60,8 @@ Para lograrlo, el programa estudia **cada caso a fondo** (un expediente de 20 un
 | Carpeta y ficha oficial por edición | ✅ | 688 (`premios/<disciplina>/<año>/`) |
 | Espacio por galardonado con mapa de 20 unidades | ✅ | 1 036 (`premios/<disciplina>/<año>/<galardonado>/`) |
 | Programa de integración por año, década y conexiones | ✅ | 126 años · 13 décadas · 4 índices de conexiones |
-| Sitio web, diagramas y CI | ✅ | GitHub Pages, 4 diagramas SVG, validación automática |
+| Biografía por galardonado (3 000+ palabras), con enlaces de ida y vuelta al expediente | 🟡 | 1 028 fichas con estructura y línea de vida · **1 redactada** (Einstein, ≈ 4 000 palabras) |
+| Sitio web, diagramas SVG y CI | ✅ | GitHub Pages · 1 215 diagramas (línea de vida, años, décadas, páginas) · validación automática |
 | **Expedientes de 20 unidades desarrollados** | 🟡 | **1 de 1 036** (piloto Einstein, Física 1921) |
 | Revisión externa por especialistas | ⬜ | 0 |
 
@@ -80,13 +85,29 @@ programa/
 
 ![Matriz histórica de premios Nobel](assets/diagramas/matriz-cobertura.svg)
 
+**Cómo leer el diagrama:** cada fila es una década y cada bloque, un año; los seis cuadros de un bloque son las disciplinas (Economía solo desde 1969). Los cuadros grises son ediciones sin galardonados en el registro oficial (la huella de las dos guerras mundiales se ve en las décadas de 1910 y 1940) y el borde blanco marca un expediente desarrollado.
+
 ![Premios por década](assets/diagramas/premios-por-decada.svg)
+
+**Cómo leer el diagrama:** cada barra apila los premios otorgados en una década; el número sobre la barra es el total. La caída de los años 1940 y el escalón que aparece desde los 1970 (Economía) se explican en las [páginas de década](programa/decadas/README.md).
 
 ## 📅 Programa de integración por año
 
 Cada año reúne trabajos de distintas disciplinas en un mismo momento histórico. El [programa](programa/README.md) los estudia en dos niveles —el **caso** (20 unidades) y el **año** (línea de tiempo, mapa de conexiones, síntesis transversal, evaluación integradora)— siguiendo el [método de integración](programa/METODO-DE-INTEGRACION.md) y las [fases de desarrollo](programa/FASES.md).
 
 ![Ruta de desarrollo](assets/diagramas/ruta-del-programa.svg)
+
+**Cómo leer el diagrama:** son seis pasos que se apoyan uno en otro; las biografías (paso 3) preceden a los expedientes (paso 4) para que cada obra se estudie con su autor y su época.
+
+## 📖 Biografías: primero la persona
+
+Antes de estudiar una obra, se estudia a quien la hizo. Cada galardonado tiene una **biografía de 3 000 a 6 000 palabras** en [`biografias/`](biografias/README.md), con su **línea de vida** (nacimiento, premios con la edad y fallecimiento), contexto histórico, controversias y fuentes. La biografía enlaza a cada expediente Nobel y el expediente enlaza de vuelta; `nobel check` lo valida.
+
+![Línea de vida de Albert Einstein](assets/diagramas/biografias/albert-einstein.svg)
+
+**Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y, junto al nombre del premio, la edad con que se recibieron. Aquí se ve que Einstein recibió el Nobel de Física (año 1921) a los 42 años, diecisiete años después de los trabajos de 1905 que lo originaron.
+
+Estado: **1 de 1 028 redactadas**. Reglas y estructura en la [guía de biografías](docs/BIOGRAFIAS.md); avance en [`biografias.csv`](data/catalog/biografias.csv).
 
 ## 1. Propósito y principios
 
@@ -196,13 +217,14 @@ Una pieza creada por IA queda marcada como **borrador pendiente de verificación
 
 ## 8. Estado y hoja de ruta
 
-Ver [ROADMAP.md](ROADMAP.md), [fases del programa](programa/FASES.md) y [CHANGELOG.md](CHANGELOG.md). Resumen: estructura, catálogo, programa por año, sitio y CI están completos; el trabajo editorial pendiente es desarrollar los 1 035 expedientes restantes, década por década, y revisarlos externamente.
+Ver [ROADMAP.md](ROADMAP.md), [fases del programa](programa/FASES.md) y [CHANGELOG.md](CHANGELOG.md). Resumen: estructura, catálogo, programa por año, diagramas, sitio y CI están completos; el trabajo editorial pendiente es redactar las 1 027 biografías restantes y luego desarrollar los 1 035 expedientes restantes, década por década, y revisarlos externamente.
 
 ## 9. Organización del repositorio
 
 | Carpeta | Contenido |
 |---|---|
 | `premios/` | Una carpeta por disciplina, año y galardonado |
+| `biografias/` | Una biografía (3 000+ palabras) por galardonado, por década |
 | `programa/` | Integración por año, década y conexiones, método y fases |
 | `docs/` | Metodología, rutas por rol, disciplinas, criterios, glosario, FAQ, fuentes |
 | `data/` | Catálogo oficial y matriz de cobertura |
@@ -213,9 +235,120 @@ Ver [ROADMAP.md](ROADMAP.md), [fases del programa](programa/FASES.md) y [CHANGEL
 
 Comandos: `nobel sync` (actualizar catálogo) · `nobel build-all` (carpetas + programa + diagramas + sitio) · `nobel check` (estructura, enlaces y cifras) · `nobel search <texto>` · `nobel stats`. Más en [INSTALL.md](INSTALL.md) y [arquitectura](docs/ARQUITECTURA.md).
 
-## 10. Fuentes oficiales, licencias y gobernanza
+## 10. Fuentes oficiales y gobernanza
 
 - [API NobelPrize.org v2.1](https://www.nobelprize.org/about/developer-zone-2/) · [Listado histórico oficial](https://www.nobelprize.org/prizes/list/all-nobel-prizes/) · [Física 1921: Einstein](https://www.nobelprize.org/prizes/physics/1921/summary/)
-- **Código:** MIT ([LICENSE](LICENSE)). **Contenido pedagógico:** CC BY-NC-SA 4.0 ([LICENSE-CONTENT.md](LICENSE-CONTENT.md)). **Datos:** [DATA_LICENSES.md](DATA_LICENSES.md). **Terceros:** [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). **Auditoría:** [LICENSING_AUDIT.md](LICENSING_AUDIT.md).
-- No se relicencian obras literarias, fotografías, discursos, publicaciones ni material de terceros. Este proyecto es independiente y no está avalado ni afiliado a la Fundación Nobel ([marcas y descargos](TRADEMARKS.md)).
-- [Estándar de desarrollo](AGENTS.md) · [Seguridad](SECURITY.md) · [Código de conducta](CODE_OF_CONDUCT.md) · [Ayuda](SUPPORT.md) · [Contribuir](CONTRIBUTING.md)
+- [Estándar de desarrollo](AGENTS.md) · [Seguridad](SECURITY.md) · [Código de conducta](CODE_OF_CONDUCT.md) · [Ayuda](SUPPORT.md) · [Contribuir](CONTRIBUTING.md) · [Marcas y descargos](TRADEMARKS.md)
+
+## 🚀 Cómo usar el programa
+
+1. **Elige un punto de entrada**: un año, una disciplina o una persona (ver [Empieza aquí](docs/EMPIEZA-AQUI.md)).
+2. **Lee primero la biografía** y mira su línea de vida.
+3. **Abre el expediente** y revisa el mapa de las 20 unidades.
+4. **Intenta la pregunta guía antes de leer**; escribe tu respuesta aunque sea mala.
+5. **Rehaz el ejemplo y resuelve la actividad** antes de mirar soluciones.
+6. **Vuelve a los 7 y a los 30 días.** Si no te sale, todavía no está aprendido.
+7. **Integra**: con los casos de un mismo año, responde las preguntas de su [página de integración](programa/anios/README.md).
+
+El método completo está en la [guía del estudiante](docs/GUIA_DEL_ESTUDIANTE.md).
+
+## 👩‍🏫 Para instructores
+
+- 🧑‍🏫 **[Guía del formador](docs/GUIA_DEL_FORMADOR.md)**: sesiones, secuencias de 1, 4 y 8 clases, evaluación y uso de IA.
+- 📐 **[Metodología de 20 unidades](docs/metodologia/20-unidades.md)** y **[niveles](docs/metodologia/niveles.md)**.
+- 🧭 **[Rutas por rol](docs/rutas-por-rol/README.md)**: once perfiles, de público general a investigación.
+- 🧪 **[Plantilla de expediente](docs/plantillas/expediente.md)** y **[guía de biografías](docs/BIOGRAFIAS.md)**.
+
+## 💻 Herramientas opcionales
+
+Un programa pequeño de terminal (Python 3.11+, sin dependencias) para buscar, regenerar y validar. **No hace falta para estudiar.**
+
+```bash
+python scripts/nobel.py search "Curie"   # buscar por persona, año o tema
+python scripts/nobel.py build-all        # diagramas + carpetas + biografías + programa + docs + sitio
+python scripts/nobel.py check            # estructura, enlaces, cifras y mínimo de palabras
+```
+
+Instalación y resto de comandos en [INSTALL.md](INSTALL.md).
+
+## ✅ Calidad y CI
+
+Cada `push` y cada PR pasan por integración continua. Nada llega a `main` en rojo.
+
+| ⚙️ Workflow | Qué cubre |
+|---|---|
+| 🧪 [ci.yml](https://github.com/vladimiracunadev-create/nobel-knowledge-program/blob/main/.github/workflows/ci.yml) | pruebas unitarias, auditoría del piloto, comprobación de que lo generado está al día y `nobel check` (carpetas, enlaces internos, biografías ≥ 3 000 palabras y enlaces de ida y vuelta) |
+| 🔒 [security.yml](https://github.com/vladimiracunadev-create/nobel-knowledge-program/blob/main/.github/workflows/security.yml) | escaneo de secretos (`gitleaks`) y análisis estático (`bandit`), con ejecución semanal |
+| 🚀 [pages.yml](https://github.com/vladimiracunadev-create/nobel-knowledge-program/blob/main/.github/workflows/pages.yml) | genera el sitio y lo despliega en GitHub Pages |
+| 🔗 [enlaces.yml](https://github.com/vladimiracunadev-create/nobel-knowledge-program/blob/main/.github/workflows/enlaces.yml) | revisión mensual de enlaces externos; abre un aviso si hay rotos |
+| 📦 [dependabot.yml](https://github.com/vladimiracunadev-create/nobel-knowledge-program/blob/main/.github/dependabot.yml) | actualiza las acciones de GitHub |
+
+## 🎯 Qué es y qué no es este programa
+
+<table>
+<tr>
+<td valign="top" width="50%">
+
+### ✅ Lo que sí es
+
+- 📚 un programa **secuencial** sobre 688 ediciones y 1 028 galardonados;
+- 📖 una **biografía** por galardonado y un **expediente de 20 unidades** por caso;
+- 📅 una **integración por año y década** entre disciplinas;
+- ✍️ material con **práctica**, fuentes y diagramas interpretados;
+- 🌐 contenido **abierto, en español** y utilizable sin conexión.
+
+</td>
+<td valign="top" width="50%">
+
+### ❌ Lo que no es
+
+- 🚫 un sitio oficial ni avalado por la Fundación Nobel;
+- 🚫 una universidad, un grado ni una certificación;
+- 🚫 un ranking de «los mejores»: el Nobel no premia todo el mérito;
+- 🚫 material con revisión por pares: está en versión 0.3.0, fue elaborado con asistencia de IA y **aún no lo ha revisado una persona experta**.
+
+</td>
+</tr>
+</table>
+
+## 💡 Idea fuerza
+
+> El valor de este programa no está en listar quién ganó, sino en **entender a cada persona y a cada obra en su época**: qué problema enfrentó, cómo lo resolvió, qué evidencia lo respalda y qué límites tiene, para poder explicarlo sin que nadie te sople.
+
+## 🔍 Programas hermanos
+
+- [🎓 Pedagogía y ciencias del aprendizaje](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program), para profundizar en cómo se enseña y se aprende
+- [🧭 Aprendizaje avanzado e investigación aumentada por IA](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program), para aprender a investigar y publicar
+- [🏛️ Cliodinámica y sistemas sociales](https://github.com/vladimiracunadev-create/cliodynamics-and-social-systems-program), para leer la historia con datos
+- [🧠 Evolución de la inteligencia artificial](https://github.com/vladimiracunadev-create/artificial-intelligence-evolution-program), para la historia de una disciplina emergente
+- [🧮 Matemática computacional](https://github.com/vladimiracunadev-create/computational-mathematics-program), para los modelos y la estadística detrás de muchos premios
+- [🛡️ Ciberseguridad moderna](https://github.com/vladimiracunadev-create/modern-cybersecurity-program), el programa de referencia en estructura y estándares
+- [🧭 Ecosistema de aprendizaje permanente](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem), el mapa de todos los programas
+
+## 📄 Licencias y propiedad intelectual
+
+- **Biografías, expedientes, programa, guías y diagramas:** [CC BY-NC-SA 4.0](LICENSE-CONTENT.md), con atribución y sin uso comercial.
+- **Código y plantillas:** [MIT](LICENSE).
+- **Datos y material de terceros:** [DATA_LICENSES.md](DATA_LICENSES.md) y [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Las obras citadas conservan sus derechos; no se relicencian discursos, fotografías ni textos de terceros.
+
+Copyright © 2026 **Vladimir Acuña**. Las primeras revisiones se publicaron bajo MIT y esos permisos se conservan: ver el [historial de licencias](docs/LICENSING_HISTORY.md) y la [auditoría](LICENSING_AUDIT.md). Proyecto independiente, sin afiliación con la Fundación Nobel ([marcas y descargos](TRADEMARKS.md)).
+
+---
+
+<div align="center">
+
+**Hecho para quien quiere entender cada Premio Nobel en serio, desde 1901 hasta hoy.**
+
+[⬆️ Empezar por el índice de premios](premios/README.md) · [👋 ¿No sabes por dónde entrar?](docs/EMPIEZA-AQUI.md)
+
+<br>
+
+**¿Te resulta útil? ⭐ Dale una estrella al repo.**
+
+[![GitHub stars](https://img.shields.io/github/stars/vladimiracunadev-create/nobel-knowledge-program?style=social)](https://github.com/vladimiracunadev-create/nobel-knowledge-program/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/vladimiracunadev-create/nobel-knowledge-program?style=social)](https://github.com/vladimiracunadev-create/nobel-knowledge-program/network/members)
+[![Follow](https://img.shields.io/github/followers/vladimiracunadev-create?style=social&label=Follow)](https://github.com/vladimiracunadev-create)
+
+Hecho con 🏅 y ☕ por [Vladimir Acuña](https://github.com/vladimiracunadev-create)
+
+</div>

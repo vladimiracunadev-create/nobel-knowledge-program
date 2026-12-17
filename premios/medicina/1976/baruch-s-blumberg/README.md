@@ -5,6 +5,14 @@
 
 [🏠 Inicio](../../../../README.md) · [📅 Año 1976](../../../../programa/anios/1976.md) · [🏅 Premio 1976](../README.md) · [🗂️ Fisiología o Medicina](../../../../premios/medicina/README.md)
 
+## 📖 Biografía y línea de vida
+
+[Lee la biografía completa de Baruch S. Blumberg](../../../../biografias/1970s/baruch-s-blumberg.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
+
+![Línea de vida de Baruch S. Blumberg](../../../../assets/diagramas/biografias/baruch-s-blumberg.svg)
+
+**Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y la edad con que se recibieron. Sirve para ubicar el premio dentro de la vida y de la época.
+
 ## Ficha oficial
 
 | Dato | Valor |
@@ -26,6 +34,10 @@
 - [D. Carleton Gajdusek](../d-carleton-gajdusek/README.md)
 
 ## Mapa de las 20 unidades
+
+![Mapa de las 20 unidades](../../../../assets/diagramas/mapa-20-unidades.svg)
+
+**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
 
 Enfoque de esta disciplina: **estudios biológicos, ensayos y evaluación clínica**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
 

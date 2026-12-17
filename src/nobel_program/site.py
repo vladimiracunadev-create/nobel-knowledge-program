@@ -20,7 +20,7 @@ CSS = """:root{--bg:#f8fafc;--fg:#0f172a;--mut:#53657c;--card:#fff;--bd:#d9e2ec;
 a{color:var(--ac)}header.top{position:sticky;top:0;background:var(--card);border-bottom:1px solid var(--bd);z-index:5}
 header.top nav{max-width:1180px;margin:auto;padding:10px 20px;display:flex;gap:18px;flex-wrap:wrap;align-items:center}
 header.top strong{margin-right:auto}main{max-width:1180px;margin:auto;padding:24px 20px 60px}
-.hero img{width:100%;height:auto;border-radius:14px}.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:22px 0}
+.hero img{width:100%;max-width:900px;display:block;margin:auto;height:auto;border-radius:14px}.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:22px 0}
 .kpi{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px}.kpi b{display:block;font-size:1.9rem}
 .card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:16px;margin:16px 0}
 .wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;background:var(--card)}th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--bd);vertical-align:top}
@@ -38,7 +38,7 @@ def _page(title, body, depth=0, js=False):
     r = "../" * depth
     return f"""<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(title)} · Nobel Knowledge Program</title><meta name="description" content="Exploración pedagógica de cada Premio Nobel desde 1901 en todas las disciplinas."><link rel="stylesheet" href="{r}estilo.css"></head><body>
-<header class="top"><nav><strong>🏅 Nobel Knowledge Program</strong><a href="{r}index.html">Inicio</a><a href="{r}catalogo.html">Catálogo</a><a href="{r}anios/index.html">Años</a><a href="{REPO}">GitHub</a></nav></header>
+<header class="top"><nav><strong>🏅 Nobel Knowledge Program</strong><a href="{r}index.html">Inicio</a><a href="{r}catalogo.html">Catálogo</a><a href="{r}anios/index.html">Años</a><a href="{REPO}/tree/main/biografias">Biografías</a><a href="{REPO}">GitHub</a></nav></header>
 <main>{body}</main><footer>Datos: NobelPrize.org API 2.1 (CC0). Proyecto educativo independiente, sin afiliación con la Fundación Nobel. Contenido CC BY-NC-SA 4.0 · código MIT.</footer>{'<script>' + JS + '</script>' if js else ''}</body></html>"""
 
 
@@ -69,9 +69,9 @@ def build_site(catalog, root: Path, out: Path) -> dict:
 <div class="kpis"><div class="kpi"><b>{len(prem)}</b>ediciones 1901–{anios[-1]}</div><div class="kpi"><b>{con}</b>con galardonados</div><div class="kpi"><b>{len(catalog['laureados'])}</b>galardonados</div><div class="kpi"><b>6</b>disciplinas</div><div class="kpi"><b>{ok}</b>expedientes completos</div></div>
 <div class="card"><h2>🎯 Objetivo</h2><p>Explorar en profundidad cada Premio Nobel desde 1901, explicando cada caso de forma clara y pedagógica en todas las ciencias que el Nobel cubre. Cada galardonado tiene su espacio con un mapa de 20 unidades, y cada año tiene una síntesis que integra las disciplinas.</p>
 <p class="note"><strong>Estado honesto:</strong> las carpetas y fichas oficiales existen para todas las ediciones; los expedientes de 20 unidades se desarrollan por lotes. Hoy hay <strong>{ok}</strong> completo(s). Una ficha de catálogo no es una explicación profunda.</p></div>
-<div class="card"><h2>🗺️ Matriz histórica</h2><div class="wrap"><img src="assets/matriz-cobertura.svg" alt="Matriz de ediciones por año y disciplina" style="min-width:1000px;width:100%"></div></div>
-<div class="card"><h2>📊 Premios por década</h2><img src="assets/premios-por-decada.svg" alt="Premios por década" style="max-width:100%"></div>
-<div class="card"><h2>🧭 Ruta de desarrollo</h2><div class="wrap"><img src="assets/ruta-del-programa.svg" alt="Ruta de desarrollo" style="min-width:900px;width:100%"></div></div>
+<div class="card"><h2>🗺️ Matriz histórica</h2><img src="assets/matriz-cobertura.svg" alt="Matriz de ediciones por año y disciplina" style="width:100%;max-width:900px;height:auto;display:block;margin:auto"></div>
+<div class="card"><h2>📊 Premios por década</h2><img src="assets/premios-por-decada.svg" alt="Premios por década" style="width:100%;max-width:900px;height:auto;display:block;margin:auto"></div>
+<div class="card"><h2>🧭 Ruta de desarrollo</h2><img src="assets/ruta-del-programa.svg" alt="Ruta de desarrollo" style="width:100%;max-width:900px;height:auto;display:block;margin:auto"></div>
 <div class="card"><h2>📅 Elige un año</h2><div class="grid">{cuadro}</div></div>"""
     (out / "index.html").write_text(_page("Inicio", body), encoding="utf-8")
     # --- catálogo

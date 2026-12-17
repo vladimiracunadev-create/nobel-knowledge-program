@@ -3,7 +3,7 @@ from __future__ import annotations
 import re
 from pathlib import Path
 from urllib.parse import unquote
-from .catalog import assignment_slugs, prize_dir
+from .catalog import assignment_slugs, prize_dir, bio_map
 
 LINK = re.compile(r"(?<!\!)\[[^\]]*\]\(([^)\s]+)\)")
 OMITIR = {".git", "dist", ".venv", "__pycache__", "node_modules"}
@@ -26,6 +26,24 @@ def validar(catalog, root: Path) -> list[str]:
         for a, s in assignment_slugs(p):
             if not (base / s / "README.md").is_file():
                 err.append(f"Falta carpeta del galardonado {p['id']}/{s}")
+    from .biografias import estado_bio, PALABRAS_MIN
+    for b in bio_map(catalog).values():
+        ruta = root / b["ruta"]
+        est, n = estado_bio(ruta)
+        if est == "falta":
+            err.append(f"Falta biografía de {b['laureado']['nombre']}: {b['ruta']}")
+            continue
+        if est == "corta":
+            err.append(f"Biografía con {n} palabras (mínimo {PALABRAS_MIN}): {b['ruta']}")
+        texto = ruta.read_text(encoding="utf-8")
+        for p in b["premios"]:
+            sl = {a.get("laureado_id"): s for a, s in assignment_slugs(p)}[b["id"]]
+            destino = f"{prize_dir(p)}/{sl}/README.md"
+            if destino not in texto.replace("../", ""):
+                err.append(f"La biografía {b['ruta']} no enlaza a su expediente {destino}")
+            ficha = root / prize_dir(p) / sl / "README.md"
+            if ficha.is_file() and b["ruta"] not in ficha.read_text(encoding="utf-8").replace("../", ""):
+                err.append(f"El expediente {destino} no enlaza a su biografía {b['ruta']}")
     for y in anios:
         if not (root / "programa" / "anios" / f"{y}.md").is_file():
             err.append(f"Falta integración del año {y}")

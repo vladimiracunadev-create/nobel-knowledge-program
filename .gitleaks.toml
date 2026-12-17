@@ -1,0 +1,10 @@
+title = "gitleaks — Nobel Knowledge Program"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Datos públicos del catálogo (identificadores Nobel, URL oficiales)"
+paths = [
+  '''^data/catalog/catalogo\.json$''',
+]

@@ -1,0 +1,48 @@
+<!-- generado:nobel-bio-indice -->
+# 📖 Biografías de la década 1910s
+
+[🏠 Inicio](../../README.md) · [📖 Biografías](../README.md)
+
+39 galardonados cuyo primer Nobel fue en la década de 1910s.
+
+| Galardonado | Premios | Estado | Palabras |
+|---|---|:---:|---:|
+| [Johannes Diderik van der Waals](johannes-diderik-van-der-waals.md) | Física 1910 | ⬜ | — |
+| [Otto Wallach](otto-wallach.md) | Química 1910 | ⬜ | — |
+| [Albrecht Kossel](albrecht-kossel.md) | Fisiología o Medicina 1910 | ⬜ | — |
+| [Permanent International Peace Bureau](permanent-international-peace-bureau.md) | Paz 1910 | ⬜ | — |
+| [Paul Heyse](paul-heyse.md) | Literatura 1910 | ⬜ | — |
+| [Wilhelm Wien](wilhelm-wien.md) | Física 1911 | ⬜ | — |
+| [Allvar Gullstrand](allvar-gullstrand.md) | Fisiología o Medicina 1911 | ⬜ | — |
+| [Tobias Asser](tobias-asser.md) | Paz 1911 | ⬜ | — |
+| [Alfred Fried](alfred-fried.md) | Paz 1911 | ⬜ | — |
+| [Maurice Maeterlinck](maurice-maeterlinck.md) | Literatura 1911 | ⬜ | — |
+| [Gustaf Dalén](gustaf-dalen.md) | Física 1912 | ⬜ | — |
+| [Victor Grignard](victor-grignard.md) | Química 1912 | ⬜ | — |
+| [Paul Sabatier](paul-sabatier.md) | Química 1912 | ⬜ | — |
+| [Alexis Carrel](alexis-carrel.md) | Fisiología o Medicina 1912 | ⬜ | — |
+| [Elihu Root](elihu-root.md) | Paz 1912 | ⬜ | — |
+| [Gerhart Hauptmann](gerhart-hauptmann.md) | Literatura 1912 | ⬜ | — |
+| [Heike Kamerlingh Onnes](heike-kamerlingh-onnes.md) | Física 1913 | ⬜ | — |
+| [Alfred Werner](alfred-werner.md) | Química 1913 | ⬜ | — |
+| [Charles Richet](charles-richet.md) | Fisiología o Medicina 1913 | ⬜ | — |
+| [Henri La Fontaine](henri-la-fontaine.md) | Paz 1913 | ⬜ | — |
+| [Rabindranath Tagore](rabindranath-tagore.md) | Literatura 1913 | ⬜ | — |
+| [Max von Laue](max-von-laue.md) | Física 1914 | ⬜ | — |
+| [Theodore W. Richards](theodore-w-richards.md) | Química 1914 | ⬜ | — |
+| [Robert Bárány](robert-barany.md) | Fisiología o Medicina 1914 | ⬜ | — |
+| [William Bragg](william-bragg.md) | Física 1915 | ⬜ | — |
+| [Lawrence Bragg](lawrence-bragg.md) | Física 1915 | ⬜ | — |
+| [Richard Willstätter](richard-willstatter.md) | Química 1915 | ⬜ | — |
+| [Romain Rolland](romain-rolland.md) | Literatura 1915 | ⬜ | — |
+| [Verner von Heidenstam](verner-von-heidenstam.md) | Literatura 1916 | ⬜ | — |
+| [Charles Glover Barkla](charles-glover-barkla.md) | Física 1917 | ⬜ | — |
+| [International Committee of the Red Cross](international-committee-of-the-red-cross.md) | Paz 1917, Paz 1944, Paz 1963 | ⬜ | — |
+| [Karl Gjellerup](karl-gjellerup.md) | Literatura 1917 | ⬜ | — |
+| [Henrik Pontoppidan](henrik-pontoppidan.md) | Literatura 1917 | ⬜ | — |
+| [Max Planck](max-planck.md) | Física 1918 | ⬜ | — |
+| [Fritz Haber](fritz-haber.md) | Química 1918 | ⬜ | — |
+| [Johannes Stark](johannes-stark.md) | Física 1919 | ⬜ | — |
+| [Jules Bordet](jules-bordet.md) | Fisiología o Medicina 1919 | ⬜ | — |
+| [Woodrow Wilson](woodrow-wilson.md) | Paz 1919 | ⬜ | — |
+| [Carl Spitteler](carl-spitteler.md) | Literatura 1919 | ⬜ | — |

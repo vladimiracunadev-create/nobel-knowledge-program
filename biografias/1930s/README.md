@@ -1,0 +1,65 @@
+<!-- generado:nobel-bio-indice -->
+# 📖 Biografías de la década 1930s
+
+[🏠 Inicio](../../README.md) · [📖 Biografías](../README.md)
+
+56 galardonados cuyo primer Nobel fue en la década de 1930s.
+
+| Galardonado | Premios | Estado | Palabras |
+|---|---|:---:|---:|
+| [Sir Chandrasekhara Venkata Raman](sir-chandrasekhara-venkata-raman.md) | Física 1930 | ⬜ | — |
+| [Hans Fischer](hans-fischer.md) | Química 1930 | ⬜ | — |
+| [Karl Landsteiner](karl-landsteiner.md) | Fisiología o Medicina 1930 | ⬜ | — |
+| [Nathan Söderblom](nathan-soderblom.md) | Paz 1930 | ⬜ | — |
+| [Sinclair Lewis](sinclair-lewis.md) | Literatura 1930 | ⬜ | — |
+| [Carl Bosch](carl-bosch.md) | Química 1931 | ⬜ | — |
+| [Friedrich Bergius](friedrich-bergius.md) | Química 1931 | ⬜ | — |
+| [Otto Warburg](otto-warburg.md) | Fisiología o Medicina 1931 | ⬜ | — |
+| [Jane Addams](jane-addams.md) | Paz 1931 | ⬜ | — |
+| [Nicholas Murray Butler](nicholas-murray-butler.md) | Paz 1931 | ⬜ | — |
+| [Erik Axel Karlfeldt](erik-axel-karlfeldt.md) | Literatura 1931 | ⬜ | — |
+| [Werner Heisenberg](werner-heisenberg.md) | Física 1932 | ⬜ | — |
+| [Irving Langmuir](irving-langmuir.md) | Química 1932 | ⬜ | — |
+| [Sir Charles Sherrington](sir-charles-sherrington.md) | Fisiología o Medicina 1932 | ⬜ | — |
+| [Edgar Adrian](edgar-adrian.md) | Fisiología o Medicina 1932 | ⬜ | — |
+| [John Galsworthy](john-galsworthy.md) | Literatura 1932 | ⬜ | — |
+| [Erwin Schrödinger](erwin-schrodinger.md) | Física 1933 | ⬜ | — |
+| [Paul A.M. Dirac](paul-a-m-dirac.md) | Física 1933 | ⬜ | — |
+| [Thomas H. Morgan](thomas-h-morgan.md) | Fisiología o Medicina 1933 | ⬜ | — |
+| [Sir Norman Angell](sir-norman-angell.md) | Paz 1933 | ⬜ | — |
+| [Ivan Bunin](ivan-bunin.md) | Literatura 1933 | ⬜ | — |
+| [Harold C. Urey](harold-c-urey.md) | Química 1934 | ⬜ | — |
+| [George H. Whipple](george-h-whipple.md) | Fisiología o Medicina 1934 | ⬜ | — |
+| [George R. Minot](george-r-minot.md) | Fisiología o Medicina 1934 | ⬜ | — |
+| [William P. Murphy](william-p-murphy.md) | Fisiología o Medicina 1934 | ⬜ | — |
+| [Arthur Henderson](arthur-henderson.md) | Paz 1934 | ⬜ | — |
+| [Luigi Pirandello](luigi-pirandello.md) | Literatura 1934 | ⬜ | — |
+| [James Chadwick](james-chadwick.md) | Física 1935 | ⬜ | — |
+| [Frédéric Joliot](frederic-joliot.md) | Química 1935 | ⬜ | — |
+| [Irène Joliot-Curie](irene-joliot-curie.md) | Química 1935 | ⬜ | — |
+| [Hans Spemann](hans-spemann.md) | Fisiología o Medicina 1935 | ⬜ | — |
+| [Carl von Ossietzky](carl-von-ossietzky.md) | Paz 1935 | ⬜ | — |
+| [Victor F. Hess](victor-f-hess.md) | Física 1936 | ⬜ | — |
+| [Carl D. Anderson](carl-d-anderson.md) | Física 1936 | ⬜ | — |
+| [Peter Debye](peter-debye.md) | Química 1936 | ⬜ | — |
+| [Sir Henry Dale](sir-henry-dale.md) | Fisiología o Medicina 1936 | ⬜ | — |
+| [Otto Loewi](otto-loewi.md) | Fisiología o Medicina 1936 | ⬜ | — |
+| [Carlos Saavedra Lamas](carlos-saavedra-lamas.md) | Paz 1936 | ⬜ | — |
+| [Eugene O'Neill](eugene-o-neill.md) | Literatura 1936 | ⬜ | — |
+| [Clinton Davisson](clinton-davisson.md) | Física 1937 | ⬜ | — |
+| [George Paget Thomson](george-paget-thomson.md) | Física 1937 | ⬜ | — |
+| [Norman Haworth](norman-haworth.md) | Química 1937 | ⬜ | — |
+| [Paul Karrer](paul-karrer.md) | Química 1937 | ⬜ | — |
+| [Albert Szent-Györgyi](albert-szent-gyorgyi.md) | Fisiología o Medicina 1937 | ⬜ | — |
+| [Robert Cecil, Viscount Cecil of Chelwood](robert-cecil-viscount-cecil-of-chelwood.md) | Paz 1937 | ⬜ | — |
+| [Roger Martin du Gard](roger-martin-du-gard.md) | Literatura 1937 | ⬜ | — |
+| [Enrico Fermi](enrico-fermi.md) | Física 1938 | ⬜ | — |
+| [Richard Kuhn](richard-kuhn.md) | Química 1938 | ⬜ | — |
+| [Corneille Heymans](corneille-heymans.md) | Fisiología o Medicina 1938 | ⬜ | — |
+| [Nansen International Office for Refugees](nansen-international-office-for-refugees.md) | Paz 1938 | ⬜ | — |
+| [Pearl Buck](pearl-buck.md) | Literatura 1938 | ⬜ | — |
+| [Ernest Lawrence](ernest-lawrence.md) | Física 1939 | ⬜ | — |
+| [Adolf Butenandt](adolf-butenandt.md) | Química 1939 | ⬜ | — |
+| [Leopold Ruzicka](leopold-ruzicka.md) | Química 1939 | ⬜ | — |
+| [Gerhard Domagk](gerhard-domagk.md) | Fisiología o Medicina 1939 | ⬜ | — |
+| [Frans Eemil Sillanpää](frans-eemil-sillanpaa.md) | Literatura 1939 | ⬜ | — |

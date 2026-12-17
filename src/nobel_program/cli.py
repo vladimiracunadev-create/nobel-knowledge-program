@@ -11,6 +11,8 @@ from .scaffold import scaffold
 from .programa import build_programa
 from .visual import build_visual
 from .validar import validar
+from .biografias import build_biografias
+from .docs_estandar import aplicar_docs
 
 
 def root_path():
@@ -40,7 +42,9 @@ def main(argv=None):
     bs.add_argument("--out", type=Path, default=None)
     sub.add_parser("scaffold", help="Crea premios/<disciplina>/<año>/<galardonado>/ sin sobrescribir lo escrito a mano")
     sub.add_parser("build-program", help="Genera programa/ (años, décadas, conexiones) y los diagramas SVG")
-    sub.add_parser("build-all", help="scaffold + build-program + build-site")
+    sub.add_parser("build-bios", help="Crea biografias/ (fichas pendientes, índices y CSV de avance)")
+    sub.add_parser("build-docs", help="Aplica cabecera estándar y figura a las páginas de documentación")
+    sub.add_parser("build-all", help="diagramas + carpetas + biografías + programa + docs + sitio")
     sub.add_parser("check", help="Valida estructura, enlaces y cifras contra el catálogo")
     args = parser.parse_args(argv)
     root = args.root.resolve()
@@ -83,12 +87,18 @@ def main(argv=None):
             print(json.dumps(build_site(cat, root, args.out or root / "dist" / "sitio"), ensure_ascii=False))
         elif args.cmd == "build-all":
             cat = load(root)
+            r3 = build_visual(cat, root)
             r1 = scaffold(cat, root)
+            r5 = build_biografias(cat, root)
             save_catalog(cat, root, max(p["anio"] for p in cat["premios"]))
             r2 = build_programa(cat, root)
-            r3 = build_visual(cat, root)
+            r6 = aplicar_docs(cat, root)
             r4 = build_site(cat, root, root / "dist" / "sitio")
-            print(json.dumps({"scaffold": r1, "programa": r2, "diagramas": r3, "sitio": r4}, ensure_ascii=False))
+            print(json.dumps({"scaffold": r1, "biografias": r5, "programa": r2, "diagramas": r3, "docs": r6, "sitio": r4}, ensure_ascii=False))
+        elif args.cmd == "build-bios":
+            print(json.dumps(build_biografias(load(root), root), ensure_ascii=False))
+        elif args.cmd == "build-docs":
+            print(json.dumps(aplicar_docs(load(root), root), ensure_ascii=False))
         elif args.cmd == "check":
             cat = load(root)
             errores = validar(cat, root)

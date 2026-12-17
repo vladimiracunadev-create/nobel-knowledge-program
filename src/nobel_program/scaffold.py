@@ -7,7 +7,7 @@ aparte, con fuentes. Los archivos creados a mano (sin la marca
 """
 from __future__ import annotations
 from pathlib import Path
-from .catalog import CATEGORY_NAMES, UNIDADES, assignment_slugs, prize_dir, expediente_state, DIRS
+from .catalog import CATEGORY_NAMES, UNIDADES, assignment_slugs, prize_dir, expediente_state, DIRS, bio_map
 
 MARCA = "<!-- generado:nobel-scaffold -->"
 REPO = "https://github.com/vladimiracunadev-create/nobel-knowledge-program"
@@ -40,7 +40,7 @@ def _fecha(valor):
     return valor or "—"
 
 
-def ficha_laureado(prize, asign, slug, laureados, root_rel="../../../../"):
+def ficha_laureado(prize, asign, slug, laureados, root_rel="../../../../", bio=None):
     cat = prize["categoria"]
     lid = asign.get("laureado_id")
     info = laureados.get(lid or "", {})
@@ -50,6 +50,17 @@ def ficha_laureado(prize, asign, slug, laureados, root_rel="../../../../"):
     otros = [(a, s) for a, s in assignment_slugs(prize) if s != slug]
     comp = "\n".join(f"- [{a.get('nombre') or s}](../{s}/README.md)" for a, s in otros) or "- Premio no compartido."
     filas = "\n".join(f"| {i:02d} | {t} | {d} | ⬜ pendiente |" for i, (t, d) in enumerate(UNIDADES, 1))
+    bio_md = ""
+    if bio:
+        bio_md = f"""## 📖 Biografía y línea de vida
+
+[Lee la biografía completa de {nombre}]({root_rel}{bio['ruta']}): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
+
+![Línea de vida de {nombre}]({root_rel}assets/diagramas/biografias/{bio['slug']}.svg)
+
+**Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y la edad con que se recibieron. Sirve para ubicar el premio dentro de la vida y de la época.
+
+"""
     return f"""{MARCA}
 # {EMOJI[cat]} {CATEGORY_NAMES[cat]} {prize['anio']} — {nombre}
 
@@ -57,7 +68,7 @@ def ficha_laureado(prize, asign, slug, laureados, root_rel="../../../../"):
 
 [🏠 Inicio]({root_rel}README.md) · [📅 Año {prize['anio']}]({root_rel}programa/anios/{prize['anio']}.md) · [🏅 Premio {prize['anio']}](../README.md) · [🗂️ {CATEGORY_NAMES[cat]}]({root_rel}premios/{DIRS[cat]}/README.md)
 
-## Ficha oficial
+{bio_md}## Ficha oficial
 
 | Dato | Valor |
 |---|---|
@@ -78,6 +89,10 @@ def ficha_laureado(prize, asign, slug, laureados, root_rel="../../../../"):
 {comp}
 
 ## Mapa de las 20 unidades
+
+![Mapa de las 20 unidades]({root_rel}assets/diagramas/mapa-20-unidades.svg)
+
+**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
 
 Enfoque de esta disciplina: **{ENFOQUE[cat]}**. Cada unidad sigue [la metodología de 20 unidades]({root_rel}docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
 
@@ -168,6 +183,7 @@ def scaffold(catalog, root: Path) -> dict:
         p["_estado"] = expediente_state(root, p)
         por_cat.setdefault(p["categoria"], []).append(p)
     anios = {c: {p["anio"] for p in ps} for c, ps in por_cat.items()}
+    bios = bio_map(catalog)
     cuenta = {"escrito": 0, "igual": 0, "conservado": 0}
     carpetas = 0
     for p in catalog["premios"]:
@@ -175,7 +191,7 @@ def scaffold(catalog, root: Path) -> dict:
         cuenta[_escribir(base / "README.md", ficha_premio(p, laureados, anios))] += 1
         carpetas += 1
         for a, slug in assignment_slugs(p):
-            cuenta[_escribir(base / slug / "README.md", ficha_laureado(p, a, slug, laureados))] += 1
+            cuenta[_escribir(base / slug / "README.md", ficha_laureado(p, a, slug, laureados, bio=bios.get(a.get("laureado_id"))))] += 1
             carpetas += 1
     for cat, ps in por_cat.items():
         ps.sort(key=lambda x: x["anio"])

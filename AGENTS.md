@@ -15,6 +15,19 @@ El repositorio es un programa profesional de aprendizaje, no un índice de ganad
 - Adaptar la pedagogía a la disciplina (ver `docs/metodologia/20-unidades.md`); no aplicar la misma plantilla a Física y a Literatura.
 - No considerar terminado un expediente por su extensión: debe cubrir las 20 unidades y superar revisión cualitativa.
 
+## Biografías
+
+- Cada galardonado tiene una biografía en `biografias/<década>/<nombre>.md`, de **3 000 a 6 000 palabras** de prosa propia (el validador no cuenta tablas, enlaces ni bibliografía).
+- La biografía se escribe **antes** del expediente; enlaza a cada expediente Nobel de la persona y cada expediente enlaza de vuelta (lo comprueba `nobel check`).
+- Estructura, estilo y reglas: `docs/BIOGRAFIAS.md`. Sin hagiografía: incluir controversias y límites con fuentes. Prohibido inventar citas, anécdotas o diálogos.
+- Una ficha pendiente lleva las marcas `generado` y `estado`; quien redacta la biografía las borra y el archivo deja de ser regenerado.
+
+## Diagramas
+
+- Todo material pedagógico lleva SVG claros: **ancho de viewBox ≤ 900**, tipografía ≥ 14 px, alto contraste, sin scroll horizontal ni zoom necesarios.
+- Cada diagrama se **interpreta en el texto** («Cómo leer el diagrama») y tiene `<title>` y `<desc>` accesibles.
+- Los diagramas derivados de datos se generan con `nobel build-all`; no se dibujan a mano.
+
 ## Fuentes y veracidad
 
 - **No inventar** datos, citas, fechas, experimentos, estados ni consensos. Lo no verificado se marca como pendiente.

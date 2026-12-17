@@ -1,0 +1,372 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 182" role="img" aria-labelledby="t d"><title id="t">Mapa de la página: Preguntas frecuentes
+
+**Nobel Knowledge Program · 688 ediciones · 1,028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: ](../assets/diagramas/paginas/docs--preguntas_frecuentes.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+**¿Están desarrollados todos los premios?** No. Las 688 ediciones tienen carpeta y ficha oficial; los expedientes de 20 unidades se desarrollan por lotes. Hoy hay uno completo (Einstein, Física 1921). El estado se ve en cada ficha y en la [matriz](../premios/README.md).
+
+**¿Por qué algunas ediciones no tienen galardonados?** El registro oficial no lista galardonados en 49 ediciones (por ejemplo, varias durante las guerras mundiales). Es parte de la historia y [se estudia](../programa/conexiones/sin-galardonados.md).
+
+**¿Incluye Economía?** Sí, desde 1969. Su nombre oficial es *Premio Sveriges Riksbank en Ciencias Económicas en Memoria de Alfred Nobel*; no fue creado en el testamento de Nobel.
+
+**¿Por qué las motivaciones están en inglés?** Se citan tal como las publica la Fundación Nobel. Las traducciones propias se rotulan.
+
+**¿Se puede usar para clases?** Sí, con atribución y sin fines comerciales ([licencia](../LICENSE-CONTENT.md)).
+
+**¿Cómo se actualiza con un nuevo Nobel?** `python scripts/nobel.py sync` y luego `build-all`.
+
+**¿Está afiliado a la Fundación Nobel?** No. Ver [marcas y descargos](../TRADEMARKS.md).
+
+**¿Quién revisa el contenido?** Hoy, nadie externo: los expedientes figuran como *pendientes de revisión*. El proceso de corrección es público vía *issues*.
+
+**Nobel Knowledge Program · 688 ediciones · 1 028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: Preguntas frecuentes
+
+**Nobel Knowledge Program · 688 ediciones · 1,028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: ](../assets/diagramas/paginas/docs--preguntas_frecuentes.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+**¿Están desarrollados todos los premios?** No. Las 688 ediciones tienen carpeta y ficha oficial; los expedientes de 20 unidades se desarrollan por lotes. Hoy hay uno completo (Einstein, Física 1921). El estado se ve en cada ficha y en la [matriz](../premios/README.md).
+
+**¿Por qué algunas ediciones no tienen galardonados?** El registro oficial no lista galardonados en 49 ediciones (por ejemplo, varias durante las guerras mundiales). Es parte de la historia y [se estudia](../programa/conexiones/sin-galardonados.md).
+
+**¿Incluye Economía?** Sí, desde 1969. Su nombre oficial es *Premio Sveriges Riksbank en Ciencias Económicas en Memoria de Alfred Nobel*; no fue creado en el testamento de Nobel.
+
+**¿Por qué las motivaciones están en inglés?** Se citan tal como las publica la Fundación Nobel. Las traducciones propias se rotulan.
+
+**¿Se puede usar para clases?** Sí, con atribución y sin fines comerciales ([licencia](../LICENSE-CONTENT.md)).
+
+**¿Cómo se actualiza con un nuevo Nobel?** `python scripts/nobel.py sync` y luego `build-all`.
+
+**¿Está afiliado a la Fundación Nobel?** No. Ver [marcas y descargos](../TRADEMARKS.md).
+
+**¿Quién revisa el contenido?** Hoy, nadie externo: los expedientes figuran como *pendientes de revisión*. El proceso de corrección es público vía *issues*.](../assets/diagramas/paginas/docs--preguntas_frecuentes.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+**¿Están desarrollados todos los premios?** No. Las 688 ediciones tienen carpeta y ficha oficial; los expedientes de 20 unidades se desarrollan por lotes. Hoy hay uno completo (Einstein, Física 1921). El estado se ve en cada ficha y en la [matriz](../premios/README.md).
+
+**¿Por qué algunas ediciones no tienen galardonados?** El registro oficial no lista galardonados en 49 ediciones (por ejemplo, varias durante las guerras mundiales). Es parte de la historia y [se estudia](../programa/conexiones/sin-galardonados.md).
+
+**¿Incluye Economía?** Sí, desde 1969. Su nombre oficial es *Premio Sveriges Riksbank en Ciencias Económicas en Memoria de Alfred Nobel*; no fue creado en el testamento de Nobel.
+
+**¿Por qué las motivaciones están en inglés?** Se citan tal como las publica la Fundación Nobel. Las traducciones propias se rotulan.
+
+**¿Se puede usar para clases?** Sí, con atribución y sin fines comerciales ([licencia](../LICENSE-CONTENT.md)).
+
+**¿Cómo se actualiza con un nuevo Nobel?** `python scripts/nobel.py sync` y luego `build-all`.
+
+**¿Está afiliado a la Fundación Nobel?** No. Ver [marcas y descargos](../TRADEMARKS.md).
+
+**¿Quién revisa el contenido?** Hoy, nadie externo: los expedientes figuran como *pendientes de revisión*. El proceso de corrección es público vía *issues*.
+
+**Nobel Knowledge Program · 688 ediciones · 1 028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: Preguntas frecuentes
+
+**Nobel Knowledge Program · 688 ediciones · 1,028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: ](../assets/diagramas/paginas/docs--preguntas_frecuentes.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+**¿Están desarrollados todos los premios?** No. Las 688 ediciones tienen carpeta y ficha oficial; los expedientes de 20 unidades se desarrollan por lotes. Hoy hay uno completo (Einstein, Física 1921). El estado se ve en cada ficha y en la [matriz](../premios/README.md).
+
+**¿Por qué algunas ediciones no tienen galardonados?** El registro oficial no lista galardonados en 49 ediciones (por ejemplo, varias durante las guerras mundiales). Es parte de la historia y [se estudia](../programa/conexiones/sin-galardonados.md).
+
+**¿Incluye Economía?** Sí, desde 1969. Su nombre oficial es *Premio Sveriges Riksbank en Ciencias Económicas en Memoria de Alfred Nobel*; no fue creado en el testamento de Nobel.
+
+**¿Por qué las motivaciones están en inglés?** Se citan tal como las publica la Fundación Nobel. Las traducciones propias se rotulan.
+
+**¿Se puede usar para clases?** Sí, con atribución y sin fines comerciales ([licencia](../LICENSE-CONTENT.md)).
+
+**¿Cómo se actualiza con un nuevo Nobel?** `python scripts/nobel.py sync` y luego `build-all`.
+
+**¿Está afiliado a la Fundación Nobel?** No. Ver [marcas y descargos](../TRADEMARKS.md).
+
+**¿Quién revisa el contenido?** Hoy, nadie externo: los expedientes figuran como *pendientes de revisión*. El proceso de corrección es público vía *issues*.
+
+**Nobel Knowledge Program · 688 ediciones · 1 028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: Preguntas frecuentes
+
+**Nobel Knowledge Program · 688 ediciones · 1,028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: ](../assets/diagramas/paginas/docs--preguntas_frecuentes.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+**¿Están desarrollados todos los premios?** No. Las 688 ediciones tienen carpeta y ficha oficial; los expedientes de 20 unidades se desarrollan por lotes. Hoy hay uno completo (Einstein, Física 1921). El estado se ve en cada ficha y en la [matriz](../premios/README.md).
+
+**¿Por qué algunas ediciones no tienen galardonados?** El registro oficial no lista galardonados en 49 ediciones (por ejemplo, varias durante las guerras mundiales). Es parte de la historia y [se estudia](../programa/conexiones/sin-galardonados.md).
+
+**¿Incluye Economía?** Sí, desde 1969. Su nombre oficial es *Premio Sveriges Riksbank en Ciencias Económicas en Memoria de Alfred Nobel*; no fue creado en el testamento de Nobel.
+
+**¿Por qué las motivaciones están en inglés?** Se citan tal como las publica la Fundación Nobel. Las traducciones propias se rotulan.
+
+**¿Se puede usar para clases?** Sí, con atribución y sin fines comerciales ([licencia](../LICENSE-CONTENT.md)).
+
+**¿Cómo se actualiza con un nuevo Nobel?** `python scripts/nobel.py sync` y luego `build-all`.
+
+**¿Está afiliado a la Fundación Nobel?** No. Ver [marcas y descargos](../TRADEMARKS.md).
+
+**¿Quién revisa el contenido?** Hoy, nadie externo: los expedientes figuran como *pendientes de revisión*. El proceso de corrección es público vía *issues*.](../assets/diagramas/paginas/docs--preguntas_frecuentes.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+**¿Están desarrollados todos los premios?** No. Las 688 ediciones tienen carpeta y ficha oficial; los expedientes de 20 unidades se desarrollan por lotes. Hoy hay uno completo (Einstein, Física 1921). El estado se ve en cada ficha y en la [matriz](../premios/README.md).
+
+**¿Por qué algunas ediciones no tienen galardonados?** El registro oficial no lista galardonados en 49 ediciones (por ejemplo, varias durante las guerras mundiales). Es parte de la historia y [se estudia](../programa/conexiones/sin-galardonados.md).
+
+**¿Incluye Economía?** Sí, desde 1969. Su nombre oficial es *Premio Sveriges Riksbank en Ciencias Económicas en Memoria de Alfred Nobel*; no fue creado en el testamento de Nobel.
+
+**¿Por qué las motivaciones están en inglés?** Se citan tal como las publica la Fundación Nobel. Las traducciones propias se rotulan.
+
+**¿Se puede usar para clases?** Sí, con atribución y sin fines comerciales ([licencia](../LICENSE-CONTENT.md)).
+
+**¿Cómo se actualiza con un nuevo Nobel?** `python scripts/nobel.py sync` y luego `build-all`.
+
+**¿Está afiliado a la Fundación Nobel?** No. Ver [marcas y descargos](../TRADEMARKS.md).
+
+**¿Quién revisa el contenido?** Hoy, nadie externo: los expedientes figuran como *pendientes de revisión*. El proceso de corrección es público vía *issues*.](../assets/diagramas/paginas/docs--preguntas_frecuentes.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+**¿Están desarrollados todos los premios?** No. Las 688 ediciones tienen carpeta y ficha oficial; los expedientes de 20 unidades se desarrollan por lotes. Hoy hay uno completo (Einstein, Física 1921). El estado se ve en cada ficha y en la [matriz](../premios/README.md).
+
+**¿Por qué algunas ediciones no tienen galardonados?** El registro oficial no lista galardonados en 49 ediciones (por ejemplo, varias durante las guerras mundiales). Es parte de la historia y [se estudia](../programa/conexiones/sin-galardonados.md).
+
+**¿Incluye Economía?** Sí, desde 1969. Su nombre oficial es *Premio Sveriges Riksbank en Ciencias Económicas en Memoria de Alfred Nobel*; no fue creado en el testamento de Nobel.
+
+**¿Por qué las motivaciones están en inglés?** Se citan tal como las publica la Fundación Nobel. Las traducciones propias se rotulan.
+
+**¿Se puede usar para clases?** Sí, con atribución y sin fines comerciales ([licencia](../LICENSE-CONTENT.md)).
+
+**¿Cómo se actualiza con un nuevo Nobel?** `python scripts/nobel.py sync` y luego `build-all`.
+
+**¿Está afiliado a la Fundación Nobel?** No. Ver [marcas y descargos](../TRADEMARKS.md).
+
+**¿Quién revisa el contenido?** Hoy, nadie externo: los expedientes figuran como *pendientes de revisión*. El proceso de corrección es público vía *issues*.
+
+**Nobel Knowledge Program · 688 ediciones · 1 028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: Preguntas frecuentes
+
+**Nobel Knowledge Program · 688 ediciones · 1,028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) ·
+[🏅 Premios](../premios/README.md) ·
+[📅 Programa](../programa/README.md) ·
+[📖 Biografías](../biografias/README.md) ·
+[👋 Empieza aquí](../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: ](../assets/diagramas/paginas/docs--preguntas_frecuentes.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+**¿Están desarrollados todos los premios?** No. Las 688 ediciones tienen carpeta y ficha oficial; los expedientes de 20 unidades se desarrollan por lotes. Hoy hay uno completo (Einstein, Física 1921). El estado se ve en cada ficha y en la [matriz](../premios/README.md).
+
+**¿Por qué algunas ediciones no tienen galardonados?** El registro oficial no lista galardonados en 49 ediciones (por ejemplo, varias durante las guerras mundiales). Es parte de la historia y [se estudia](../programa/conexiones/sin-galardonados.md).
+
+**¿Incluye Economía?** Sí, desde 1969. Su nombre oficial es *Premio Sveriges Riksbank en Ciencias Económicas en Memoria de Alfred Nobel*; no fue creado en el testamento de Nobel.
+
+**¿Por qué las motivaciones están en inglés?** Se citan tal como las publica la Fundación Nobel. Las traducciones propias se rotulan.
+
+**¿Se puede usar para clases?** Sí, con atribución y sin fines comerciales ([licencia](../LICENSE-CONTENT.md)).
+
+**¿Cómo se actualiza con un nuevo Nobel?** `python scripts/nobel.py sync` y luego `build-all`.
+
+**¿Está afiliado a la Fundación Nobel?** No. Ver [marcas y descargos](../TRADEMARKS.md).
+
+**¿Quién revisa el contenido?** Hoy, nadie externo: los expedientes figuran como *pendientes de revisión*. El proceso de corrección es público vía *issues*.](../assets/diagramas/paginas/docs--preguntas_frecuentes.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+**¿Están desarrollados todos los premios?** No. Las 688 ediciones tienen carpeta y ficha oficial; los expedientes de 20 unidades se desarrollan por lotes. Hoy hay uno completo (Einstein, Física 1921). El estado se ve en cada ficha y en la [matriz](../premios/README.md).
+
+**¿Por qué algunas ediciones no tienen galardonados?** El registro oficial no lista galardonados en 49 ediciones (por ejemplo, varias durante las guerras mundiales). Es parte de la historia y [se estudia](../programa/conexiones/sin-galardonados.md).
+
+**¿Incluye Economía?** Sí, desde 1969. Su nombre oficial es *Premio Sveriges Riksbank en Ciencias Económicas en Memoria de Alfred Nobel*; no fue creado en el testamento de Nobel.
+
+**¿Por qué las motivaciones están en inglés?** Se citan tal como las publica la Fundación Nobel. Las traducciones propias se rotulan.
+
+**¿Se puede usar para clases?** Sí, con atribución y sin fines comerciales ([licencia](../LICENSE-CONTENT.md)).
+
+**¿Cómo se actualiza con un nuevo Nobel?** `python scripts/nobel.py sync` y luego `build-all`.
+
+**¿Está afiliado a la Fundación Nobel?** No. Ver [marcas y descargos](../TRADEMARKS.md).
+
+**¿Quién revisa el contenido?** Hoy, nadie externo: los expedientes figuran como *pendientes de revisión*. El proceso de corrección es público vía *issues*.</title><desc id="d">Secciones principales: Contenido de la página</desc><rect width="900" height="182" rx="14" fill="#0f172a"/><text x="30" y="48" fill="#f1f5f9" style="font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:26px;font-weight:800">Preguntas frecuentes
+
+**Nobel Knowledge Program · 688 ed</text><text x="30" y="76" fill="#94a3b8" style="font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:16px">Mapa de la página: lo que encontrarás, en orden</text><rect x="30" y="100" width="415" height="50" rx="10" fill="#1e293b" stroke="#4f8cff" stroke-width="2.5"/><text x="44" y="132" fill="#f1f5f9" style="font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:18px"><tspan fill="#4f8cff" font-weight="800">1</tspan>  Contenido de la página</text></svg>

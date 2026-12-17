@@ -5,6 +5,14 @@
 
 [🏠 Inicio](../../../../README.md) · [📅 Año 1975](../../../../programa/anios/1975.md) · [🏅 Premio 1975](../README.md) · [🗂️ Física](../../../../premios/fisica/README.md)
 
+## 📖 Biografía y línea de vida
+
+[Lee la biografía completa de James Rainwater](../../../../biografias/1970s/james-rainwater.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
+
+![Línea de vida de James Rainwater](../../../../assets/diagramas/biografias/james-rainwater.svg)
+
+**Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y la edad con que se recibieron. Sirve para ubicar el premio dentro de la vida y de la época.
+
 ## Ficha oficial
 
 | Dato | Valor |
@@ -27,6 +35,10 @@
 - [Ben R. Mottelson](../ben-r-mottelson/README.md)
 
 ## Mapa de las 20 unidades
+
+![Mapa de las 20 unidades](../../../../assets/diagramas/mapa-20-unidades.svg)
+
+**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
 
 Enfoque de esta disciplina: **modelos, ecuaciones, instrumentos y réplica experimental**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
 

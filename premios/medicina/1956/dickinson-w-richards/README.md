@@ -5,6 +5,14 @@
 
 [🏠 Inicio](../../../../README.md) · [📅 Año 1956](../../../../programa/anios/1956.md) · [🏅 Premio 1956](../README.md) · [🗂️ Fisiología o Medicina](../../../../premios/medicina/README.md)
 
+## 📖 Biografía y línea de vida
+
+[Lee la biografía completa de Dickinson W. Richards](../../../../biografias/1950s/dickinson-w-richards.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
+
+![Línea de vida de Dickinson W. Richards](../../../../assets/diagramas/biografias/dickinson-w-richards.svg)
+
+**Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y la edad con que se recibieron. Sirve para ubicar el premio dentro de la vida y de la época.
+
 ## Ficha oficial
 
 | Dato | Valor |
@@ -27,6 +35,10 @@
 - [Werner Forssmann](../werner-forssmann/README.md)
 
 ## Mapa de las 20 unidades
+
+![Mapa de las 20 unidades](../../../../assets/diagramas/mapa-20-unidades.svg)
+
+**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
 
 Enfoque de esta disciplina: **estudios biológicos, ensayos y evaluación clínica**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
 

@@ -1,0 +1,633 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 368" role="img" aria-labelledby="t d"><title id="t">Mapa de la página: Rutas por rol — eje transversal del programa
+
+**Nobel Knowledge Program · 688 ediciones · 1,028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../../README.md) ·
+[🏅 Premios](../../premios/README.md) ·
+[📅 Programa](../../programa/README.md) ·
+[📖 Biografías](../../biografias/README.md) ·
+[👋 Empieza aquí](../../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: ](../../assets/diagramas/paginas/docs--rutas-por-rol--readme.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+El rol cambia la **secuencia, profundidad, tipo de práctica y evaluación**, no altera el hecho histórico. Un mismo premio tiene identidad única y puede pertenecer a múltiples rutas.
+
+## 1. Público general
+**Entrada:** niveles 1–2. **Prioriza:** 01, 02, 05, 09, 16, 18 y 20. **Producto:** explicación rigurosa de cinco minutos con una fuente oficial y una limitación reconocida.
+
+## 2. Estudiante escolar, técnico o universitario
+**Entrada:** diagnóstico previo y nivel alcanzable. **Prioriza:** 04, 06, 07, 09, 10, 11 y 19. **Producto:** resolución justificada, portafolio o exposición comparativa.
+
+## 3. Docente y diseñador instruccional
+**Entrada:** niveles 2–5 y didáctica. **Prioriza:** historia conceptual, errores frecuentes, fuentes, guías por edad y evaluación formativa. **Producto:** planificación inclusiva para tres sesiones con rúbrica y apoyos.
+
+## 4. Investigador
+**Entrada:** niveles 3–6. **Prioriza:** trabajos originales, métodos, epistemología, réplicas y críticas actuales. **Producto:** revisión bibliográfica, pregunta refutable y protocolo reproducible.
+
+## 5. Ingeniero, informático y desarrollador
+**Entrada:** matemáticas/modelos suficientes. **Prioriza:** 06–11, 15–17, 19. **Producto:** simulación, implementación medida o prototipo con límites y pruebas.
+
+## 6. Profesional de la salud
+**Entrada:** fundamentos biomédicos. **Prioriza:** 06, 07, 10, 12, 15, 16 y 18. **Producto:** análisis de diseño, riesgos, calidad de evidencia y transferibilidad; nunca indicación de tratamiento individual.
+
+## 7. Economista, administrador y gestor público
+**Entrada:** teoría micro/macro pertinente. **Prioriza:** 05–07, 10–12, 15–18. **Producto:** nota de política con supuestos, contrafactual, costos, beneficios y limitaciones.
+
+## 8. Escritor, traductor y humanista
+**Entrada:** lectura y contextualización. **Prioriza:** 02–04, 08–10, 12, 14, 18, 20. **Producto:** lectura comparada, ensayo textual y reflexión ética; respetar derechos de autor.
+
+## 9. Historiador, politólogo y especialista en relaciones internacionales
+**Entrada:** crítica de fuentes. **Prioriza:** 02–05, 08, 10, 12–15 y 18. **Producto:** dossier de fuentes primarias, cronología de actores y análisis de interpretación rival.
+
+## 10. Emprendedor e innovador
+**Entrada:** fundamentos y análisis de uso. **Prioriza:** 05, 09, 15–19. **Producto:** mapa de oportunidad, límites de patentes/licencias, factibilidad y riesgos sociales.
+
+## 11. Especialista en IA y datos
+**Entrada:** estadística y evaluación de modelos según caso. **Prioriza:** 06, 07, 10, 11, 14–19. **Producto:** dataset y experimento auditado, sin entrenar sobre datos obtenidos ilegalmente ni inventar validaciones.
+
+## Cómo usar y ampliar rutas
+
+1. Elige tu rol y evalúa los prerequisitos reales.
+2. Selecciona un premio o una conexión temática entre premios.
+3. Entra a la unidad recomendada y completa las anteriores solo si hacen falta.
+4. Entrega el producto del rol, autoevalúate con `docs/metodologia/niveles.md`.
+5. Comparte tu trabajo con citas, incertidumbres y licencia respetada.
+
+**Multirrol:** un docente que además programa puede combinar la planificación didáctica con el laboratorio reproducible. No se duplican archivos de premios ni se confunden perspectivas con hechos.
+
+**Nobel Knowledge Program · 688 ediciones · 1 028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../../README.md) ·
+[🏅 Premios](../../premios/README.md) ·
+[📅 Programa](../../programa/README.md) ·
+[📖 Biografías](../../biografias/README.md) ·
+[👋 Empieza aquí](../../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: Rutas por rol — eje transversal del programa
+
+**Nobel Knowledge Program · 688 ediciones · 1,028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../../README.md) ·
+[🏅 Premios](../../premios/README.md) ·
+[📅 Programa](../../programa/README.md) ·
+[📖 Biografías](../../biografias/README.md) ·
+[👋 Empieza aquí](../../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: ](../../assets/diagramas/paginas/docs--rutas-por-rol--readme.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+El rol cambia la **secuencia, profundidad, tipo de práctica y evaluación**, no altera el hecho histórico. Un mismo premio tiene identidad única y puede pertenecer a múltiples rutas.
+
+## 1. Público general
+**Entrada:** niveles 1–2. **Prioriza:** 01, 02, 05, 09, 16, 18 y 20. **Producto:** explicación rigurosa de cinco minutos con una fuente oficial y una limitación reconocida.
+
+## 2. Estudiante escolar, técnico o universitario
+**Entrada:** diagnóstico previo y nivel alcanzable. **Prioriza:** 04, 06, 07, 09, 10, 11 y 19. **Producto:** resolución justificada, portafolio o exposición comparativa.
+
+## 3. Docente y diseñador instruccional
+**Entrada:** niveles 2–5 y didáctica. **Prioriza:** historia conceptual, errores frecuentes, fuentes, guías por edad y evaluación formativa. **Producto:** planificación inclusiva para tres sesiones con rúbrica y apoyos.
+
+## 4. Investigador
+**Entrada:** niveles 3–6. **Prioriza:** trabajos originales, métodos, epistemología, réplicas y críticas actuales. **Producto:** revisión bibliográfica, pregunta refutable y protocolo reproducible.
+
+## 5. Ingeniero, informático y desarrollador
+**Entrada:** matemáticas/modelos suficientes. **Prioriza:** 06–11, 15–17, 19. **Producto:** simulación, implementación medida o prototipo con límites y pruebas.
+
+## 6. Profesional de la salud
+**Entrada:** fundamentos biomédicos. **Prioriza:** 06, 07, 10, 12, 15, 16 y 18. **Producto:** análisis de diseño, riesgos, calidad de evidencia y transferibilidad; nunca indicación de tratamiento individual.
+
+## 7. Economista, administrador y gestor público
+**Entrada:** teoría micro/macro pertinente. **Prioriza:** 05–07, 10–12, 15–18. **Producto:** nota de política con supuestos, contrafactual, costos, beneficios y limitaciones.
+
+## 8. Escritor, traductor y humanista
+**Entrada:** lectura y contextualización. **Prioriza:** 02–04, 08–10, 12, 14, 18, 20. **Producto:** lectura comparada, ensayo textual y reflexión ética; respetar derechos de autor.
+
+## 9. Historiador, politólogo y especialista en relaciones internacionales
+**Entrada:** crítica de fuentes. **Prioriza:** 02–05, 08, 10, 12–15 y 18. **Producto:** dossier de fuentes primarias, cronología de actores y análisis de interpretación rival.
+
+## 10. Emprendedor e innovador
+**Entrada:** fundamentos y análisis de uso. **Prioriza:** 05, 09, 15–19. **Producto:** mapa de oportunidad, límites de patentes/licencias, factibilidad y riesgos sociales.
+
+## 11. Especialista en IA y datos
+**Entrada:** estadística y evaluación de modelos según caso. **Prioriza:** 06, 07, 10, 11, 14–19. **Producto:** dataset y experimento auditado, sin entrenar sobre datos obtenidos ilegalmente ni inventar validaciones.
+
+## Cómo usar y ampliar rutas
+
+1. Elige tu rol y evalúa los prerequisitos reales.
+2. Selecciona un premio o una conexión temática entre premios.
+3. Entra a la unidad recomendada y completa las anteriores solo si hacen falta.
+4. Entrega el producto del rol, autoevalúate con `docs/metodologia/niveles.md`.
+5. Comparte tu trabajo con citas, incertidumbres y licencia respetada.
+
+**Multirrol:** un docente que además programa puede combinar la planificación didáctica con el laboratorio reproducible. No se duplican archivos de premios ni se confunden perspectivas con hechos.](../../assets/diagramas/paginas/docs--rutas-por-rol--readme.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+El rol cambia la **secuencia, profundidad, tipo de práctica y evaluación**, no altera el hecho histórico. Un mismo premio tiene identidad única y puede pertenecer a múltiples rutas.
+
+## 1. Público general
+**Entrada:** niveles 1–2. **Prioriza:** 01, 02, 05, 09, 16, 18 y 20. **Producto:** explicación rigurosa de cinco minutos con una fuente oficial y una limitación reconocida.
+
+## 2. Estudiante escolar, técnico o universitario
+**Entrada:** diagnóstico previo y nivel alcanzable. **Prioriza:** 04, 06, 07, 09, 10, 11 y 19. **Producto:** resolución justificada, portafolio o exposición comparativa.
+
+## 3. Docente y diseñador instruccional
+**Entrada:** niveles 2–5 y didáctica. **Prioriza:** historia conceptual, errores frecuentes, fuentes, guías por edad y evaluación formativa. **Producto:** planificación inclusiva para tres sesiones con rúbrica y apoyos.
+
+## 4. Investigador
+**Entrada:** niveles 3–6. **Prioriza:** trabajos originales, métodos, epistemología, réplicas y críticas actuales. **Producto:** revisión bibliográfica, pregunta refutable y protocolo reproducible.
+
+## 5. Ingeniero, informático y desarrollador
+**Entrada:** matemáticas/modelos suficientes. **Prioriza:** 06–11, 15–17, 19. **Producto:** simulación, implementación medida o prototipo con límites y pruebas.
+
+## 6. Profesional de la salud
+**Entrada:** fundamentos biomédicos. **Prioriza:** 06, 07, 10, 12, 15, 16 y 18. **Producto:** análisis de diseño, riesgos, calidad de evidencia y transferibilidad; nunca indicación de tratamiento individual.
+
+## 7. Economista, administrador y gestor público
+**Entrada:** teoría micro/macro pertinente. **Prioriza:** 05–07, 10–12, 15–18. **Producto:** nota de política con supuestos, contrafactual, costos, beneficios y limitaciones.
+
+## 8. Escritor, traductor y humanista
+**Entrada:** lectura y contextualización. **Prioriza:** 02–04, 08–10, 12, 14, 18, 20. **Producto:** lectura comparada, ensayo textual y reflexión ética; respetar derechos de autor.
+
+## 9. Historiador, politólogo y especialista en relaciones internacionales
+**Entrada:** crítica de fuentes. **Prioriza:** 02–05, 08, 10, 12–15 y 18. **Producto:** dossier de fuentes primarias, cronología de actores y análisis de interpretación rival.
+
+## 10. Emprendedor e innovador
+**Entrada:** fundamentos y análisis de uso. **Prioriza:** 05, 09, 15–19. **Producto:** mapa de oportunidad, límites de patentes/licencias, factibilidad y riesgos sociales.
+
+## 11. Especialista en IA y datos
+**Entrada:** estadística y evaluación de modelos según caso. **Prioriza:** 06, 07, 10, 11, 14–19. **Producto:** dataset y experimento auditado, sin entrenar sobre datos obtenidos ilegalmente ni inventar validaciones.
+
+## Cómo usar y ampliar rutas
+
+1. Elige tu rol y evalúa los prerequisitos reales.
+2. Selecciona un premio o una conexión temática entre premios.
+3. Entra a la unidad recomendada y completa las anteriores solo si hacen falta.
+4. Entrega el producto del rol, autoevalúate con `docs/metodologia/niveles.md`.
+5. Comparte tu trabajo con citas, incertidumbres y licencia respetada.
+
+**Multirrol:** un docente que además programa puede combinar la planificación didáctica con el laboratorio reproducible. No se duplican archivos de premios ni se confunden perspectivas con hechos.
+
+**Nobel Knowledge Program · 688 ediciones · 1 028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../../README.md) ·
+[🏅 Premios](../../premios/README.md) ·
+[📅 Programa](../../programa/README.md) ·
+[📖 Biografías](../../biografias/README.md) ·
+[👋 Empieza aquí](../../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: Rutas por rol — eje transversal del programa
+
+**Nobel Knowledge Program · 688 ediciones · 1,028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../../README.md) ·
+[🏅 Premios](../../premios/README.md) ·
+[📅 Programa](../../programa/README.md) ·
+[📖 Biografías](../../biografias/README.md) ·
+[👋 Empieza aquí](../../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: ](../../assets/diagramas/paginas/docs--rutas-por-rol--readme.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+El rol cambia la **secuencia, profundidad, tipo de práctica y evaluación**, no altera el hecho histórico. Un mismo premio tiene identidad única y puede pertenecer a múltiples rutas.
+
+## 1. Público general
+**Entrada:** niveles 1–2. **Prioriza:** 01, 02, 05, 09, 16, 18 y 20. **Producto:** explicación rigurosa de cinco minutos con una fuente oficial y una limitación reconocida.
+
+## 2. Estudiante escolar, técnico o universitario
+**Entrada:** diagnóstico previo y nivel alcanzable. **Prioriza:** 04, 06, 07, 09, 10, 11 y 19. **Producto:** resolución justificada, portafolio o exposición comparativa.
+
+## 3. Docente y diseñador instruccional
+**Entrada:** niveles 2–5 y didáctica. **Prioriza:** historia conceptual, errores frecuentes, fuentes, guías por edad y evaluación formativa. **Producto:** planificación inclusiva para tres sesiones con rúbrica y apoyos.
+
+## 4. Investigador
+**Entrada:** niveles 3–6. **Prioriza:** trabajos originales, métodos, epistemología, réplicas y críticas actuales. **Producto:** revisión bibliográfica, pregunta refutable y protocolo reproducible.
+
+## 5. Ingeniero, informático y desarrollador
+**Entrada:** matemáticas/modelos suficientes. **Prioriza:** 06–11, 15–17, 19. **Producto:** simulación, implementación medida o prototipo con límites y pruebas.
+
+## 6. Profesional de la salud
+**Entrada:** fundamentos biomédicos. **Prioriza:** 06, 07, 10, 12, 15, 16 y 18. **Producto:** análisis de diseño, riesgos, calidad de evidencia y transferibilidad; nunca indicación de tratamiento individual.
+
+## 7. Economista, administrador y gestor público
+**Entrada:** teoría micro/macro pertinente. **Prioriza:** 05–07, 10–12, 15–18. **Producto:** nota de política con supuestos, contrafactual, costos, beneficios y limitaciones.
+
+## 8. Escritor, traductor y humanista
+**Entrada:** lectura y contextualización. **Prioriza:** 02–04, 08–10, 12, 14, 18, 20. **Producto:** lectura comparada, ensayo textual y reflexión ética; respetar derechos de autor.
+
+## 9. Historiador, politólogo y especialista en relaciones internacionales
+**Entrada:** crítica de fuentes. **Prioriza:** 02–05, 08, 10, 12–15 y 18. **Producto:** dossier de fuentes primarias, cronología de actores y análisis de interpretación rival.
+
+## 10. Emprendedor e innovador
+**Entrada:** fundamentos y análisis de uso. **Prioriza:** 05, 09, 15–19. **Producto:** mapa de oportunidad, límites de patentes/licencias, factibilidad y riesgos sociales.
+
+## 11. Especialista en IA y datos
+**Entrada:** estadística y evaluación de modelos según caso. **Prioriza:** 06, 07, 10, 11, 14–19. **Producto:** dataset y experimento auditado, sin entrenar sobre datos obtenidos ilegalmente ni inventar validaciones.
+
+## Cómo usar y ampliar rutas
+
+1. Elige tu rol y evalúa los prerequisitos reales.
+2. Selecciona un premio o una conexión temática entre premios.
+3. Entra a la unidad recomendada y completa las anteriores solo si hacen falta.
+4. Entrega el producto del rol, autoevalúate con `docs/metodologia/niveles.md`.
+5. Comparte tu trabajo con citas, incertidumbres y licencia respetada.
+
+**Multirrol:** un docente que además programa puede combinar la planificación didáctica con el laboratorio reproducible. No se duplican archivos de premios ni se confunden perspectivas con hechos.
+
+**Nobel Knowledge Program · 688 ediciones · 1 028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../../README.md) ·
+[🏅 Premios](../../premios/README.md) ·
+[📅 Programa](../../programa/README.md) ·
+[📖 Biografías](../../biografias/README.md) ·
+[👋 Empieza aquí](../../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: Rutas por rol — eje transversal del programa
+
+**Nobel Knowledge Program · 688 ediciones · 1,028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../../README.md) ·
+[🏅 Premios](../../premios/README.md) ·
+[📅 Programa](../../programa/README.md) ·
+[📖 Biografías](../../biografias/README.md) ·
+[👋 Empieza aquí](../../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: ](../../assets/diagramas/paginas/docs--rutas-por-rol--readme.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+El rol cambia la **secuencia, profundidad, tipo de práctica y evaluación**, no altera el hecho histórico. Un mismo premio tiene identidad única y puede pertenecer a múltiples rutas.
+
+## 1. Público general
+**Entrada:** niveles 1–2. **Prioriza:** 01, 02, 05, 09, 16, 18 y 20. **Producto:** explicación rigurosa de cinco minutos con una fuente oficial y una limitación reconocida.
+
+## 2. Estudiante escolar, técnico o universitario
+**Entrada:** diagnóstico previo y nivel alcanzable. **Prioriza:** 04, 06, 07, 09, 10, 11 y 19. **Producto:** resolución justificada, portafolio o exposición comparativa.
+
+## 3. Docente y diseñador instruccional
+**Entrada:** niveles 2–5 y didáctica. **Prioriza:** historia conceptual, errores frecuentes, fuentes, guías por edad y evaluación formativa. **Producto:** planificación inclusiva para tres sesiones con rúbrica y apoyos.
+
+## 4. Investigador
+**Entrada:** niveles 3–6. **Prioriza:** trabajos originales, métodos, epistemología, réplicas y críticas actuales. **Producto:** revisión bibliográfica, pregunta refutable y protocolo reproducible.
+
+## 5. Ingeniero, informático y desarrollador
+**Entrada:** matemáticas/modelos suficientes. **Prioriza:** 06–11, 15–17, 19. **Producto:** simulación, implementación medida o prototipo con límites y pruebas.
+
+## 6. Profesional de la salud
+**Entrada:** fundamentos biomédicos. **Prioriza:** 06, 07, 10, 12, 15, 16 y 18. **Producto:** análisis de diseño, riesgos, calidad de evidencia y transferibilidad; nunca indicación de tratamiento individual.
+
+## 7. Economista, administrador y gestor público
+**Entrada:** teoría micro/macro pertinente. **Prioriza:** 05–07, 10–12, 15–18. **Producto:** nota de política con supuestos, contrafactual, costos, beneficios y limitaciones.
+
+## 8. Escritor, traductor y humanista
+**Entrada:** lectura y contextualización. **Prioriza:** 02–04, 08–10, 12, 14, 18, 20. **Producto:** lectura comparada, ensayo textual y reflexión ética; respetar derechos de autor.
+
+## 9. Historiador, politólogo y especialista en relaciones internacionales
+**Entrada:** crítica de fuentes. **Prioriza:** 02–05, 08, 10, 12–15 y 18. **Producto:** dossier de fuentes primarias, cronología de actores y análisis de interpretación rival.
+
+## 10. Emprendedor e innovador
+**Entrada:** fundamentos y análisis de uso. **Prioriza:** 05, 09, 15–19. **Producto:** mapa de oportunidad, límites de patentes/licencias, factibilidad y riesgos sociales.
+
+## 11. Especialista en IA y datos
+**Entrada:** estadística y evaluación de modelos según caso. **Prioriza:** 06, 07, 10, 11, 14–19. **Producto:** dataset y experimento auditado, sin entrenar sobre datos obtenidos ilegalmente ni inventar validaciones.
+
+## Cómo usar y ampliar rutas
+
+1. Elige tu rol y evalúa los prerequisitos reales.
+2. Selecciona un premio o una conexión temática entre premios.
+3. Entra a la unidad recomendada y completa las anteriores solo si hacen falta.
+4. Entrega el producto del rol, autoevalúate con `docs/metodologia/niveles.md`.
+5. Comparte tu trabajo con citas, incertidumbres y licencia respetada.
+
+**Multirrol:** un docente que además programa puede combinar la planificación didáctica con el laboratorio reproducible. No se duplican archivos de premios ni se confunden perspectivas con hechos.](../../assets/diagramas/paginas/docs--rutas-por-rol--readme.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+El rol cambia la **secuencia, profundidad, tipo de práctica y evaluación**, no altera el hecho histórico. Un mismo premio tiene identidad única y puede pertenecer a múltiples rutas.
+
+## 1. Público general
+**Entrada:** niveles 1–2. **Prioriza:** 01, 02, 05, 09, 16, 18 y 20. **Producto:** explicación rigurosa de cinco minutos con una fuente oficial y una limitación reconocida.
+
+## 2. Estudiante escolar, técnico o universitario
+**Entrada:** diagnóstico previo y nivel alcanzable. **Prioriza:** 04, 06, 07, 09, 10, 11 y 19. **Producto:** resolución justificada, portafolio o exposición comparativa.
+
+## 3. Docente y diseñador instruccional
+**Entrada:** niveles 2–5 y didáctica. **Prioriza:** historia conceptual, errores frecuentes, fuentes, guías por edad y evaluación formativa. **Producto:** planificación inclusiva para tres sesiones con rúbrica y apoyos.
+
+## 4. Investigador
+**Entrada:** niveles 3–6. **Prioriza:** trabajos originales, métodos, epistemología, réplicas y críticas actuales. **Producto:** revisión bibliográfica, pregunta refutable y protocolo reproducible.
+
+## 5. Ingeniero, informático y desarrollador
+**Entrada:** matemáticas/modelos suficientes. **Prioriza:** 06–11, 15–17, 19. **Producto:** simulación, implementación medida o prototipo con límites y pruebas.
+
+## 6. Profesional de la salud
+**Entrada:** fundamentos biomédicos. **Prioriza:** 06, 07, 10, 12, 15, 16 y 18. **Producto:** análisis de diseño, riesgos, calidad de evidencia y transferibilidad; nunca indicación de tratamiento individual.
+
+## 7. Economista, administrador y gestor público
+**Entrada:** teoría micro/macro pertinente. **Prioriza:** 05–07, 10–12, 15–18. **Producto:** nota de política con supuestos, contrafactual, costos, beneficios y limitaciones.
+
+## 8. Escritor, traductor y humanista
+**Entrada:** lectura y contextualización. **Prioriza:** 02–04, 08–10, 12, 14, 18, 20. **Producto:** lectura comparada, ensayo textual y reflexión ética; respetar derechos de autor.
+
+## 9. Historiador, politólogo y especialista en relaciones internacionales
+**Entrada:** crítica de fuentes. **Prioriza:** 02–05, 08, 10, 12–15 y 18. **Producto:** dossier de fuentes primarias, cronología de actores y análisis de interpretación rival.
+
+## 10. Emprendedor e innovador
+**Entrada:** fundamentos y análisis de uso. **Prioriza:** 05, 09, 15–19. **Producto:** mapa de oportunidad, límites de patentes/licencias, factibilidad y riesgos sociales.
+
+## 11. Especialista en IA y datos
+**Entrada:** estadística y evaluación de modelos según caso. **Prioriza:** 06, 07, 10, 11, 14–19. **Producto:** dataset y experimento auditado, sin entrenar sobre datos obtenidos ilegalmente ni inventar validaciones.
+
+## Cómo usar y ampliar rutas
+
+1. Elige tu rol y evalúa los prerequisitos reales.
+2. Selecciona un premio o una conexión temática entre premios.
+3. Entra a la unidad recomendada y completa las anteriores solo si hacen falta.
+4. Entrega el producto del rol, autoevalúate con `docs/metodologia/niveles.md`.
+5. Comparte tu trabajo con citas, incertidumbres y licencia respetada.
+
+**Multirrol:** un docente que además programa puede combinar la planificación didáctica con el laboratorio reproducible. No se duplican archivos de premios ni se confunden perspectivas con hechos.](../../assets/diagramas/paginas/docs--rutas-por-rol--readme.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+El rol cambia la **secuencia, profundidad, tipo de práctica y evaluación**, no altera el hecho histórico. Un mismo premio tiene identidad única y puede pertenecer a múltiples rutas.
+
+## 1. Público general
+**Entrada:** niveles 1–2. **Prioriza:** 01, 02, 05, 09, 16, 18 y 20. **Producto:** explicación rigurosa de cinco minutos con una fuente oficial y una limitación reconocida.
+
+## 2. Estudiante escolar, técnico o universitario
+**Entrada:** diagnóstico previo y nivel alcanzable. **Prioriza:** 04, 06, 07, 09, 10, 11 y 19. **Producto:** resolución justificada, portafolio o exposición comparativa.
+
+## 3. Docente y diseñador instruccional
+**Entrada:** niveles 2–5 y didáctica. **Prioriza:** historia conceptual, errores frecuentes, fuentes, guías por edad y evaluación formativa. **Producto:** planificación inclusiva para tres sesiones con rúbrica y apoyos.
+
+## 4. Investigador
+**Entrada:** niveles 3–6. **Prioriza:** trabajos originales, métodos, epistemología, réplicas y críticas actuales. **Producto:** revisión bibliográfica, pregunta refutable y protocolo reproducible.
+
+## 5. Ingeniero, informático y desarrollador
+**Entrada:** matemáticas/modelos suficientes. **Prioriza:** 06–11, 15–17, 19. **Producto:** simulación, implementación medida o prototipo con límites y pruebas.
+
+## 6. Profesional de la salud
+**Entrada:** fundamentos biomédicos. **Prioriza:** 06, 07, 10, 12, 15, 16 y 18. **Producto:** análisis de diseño, riesgos, calidad de evidencia y transferibilidad; nunca indicación de tratamiento individual.
+
+## 7. Economista, administrador y gestor público
+**Entrada:** teoría micro/macro pertinente. **Prioriza:** 05–07, 10–12, 15–18. **Producto:** nota de política con supuestos, contrafactual, costos, beneficios y limitaciones.
+
+## 8. Escritor, traductor y humanista
+**Entrada:** lectura y contextualización. **Prioriza:** 02–04, 08–10, 12, 14, 18, 20. **Producto:** lectura comparada, ensayo textual y reflexión ética; respetar derechos de autor.
+
+## 9. Historiador, politólogo y especialista en relaciones internacionales
+**Entrada:** crítica de fuentes. **Prioriza:** 02–05, 08, 10, 12–15 y 18. **Producto:** dossier de fuentes primarias, cronología de actores y análisis de interpretación rival.
+
+## 10. Emprendedor e innovador
+**Entrada:** fundamentos y análisis de uso. **Prioriza:** 05, 09, 15–19. **Producto:** mapa de oportunidad, límites de patentes/licencias, factibilidad y riesgos sociales.
+
+## 11. Especialista en IA y datos
+**Entrada:** estadística y evaluación de modelos según caso. **Prioriza:** 06, 07, 10, 11, 14–19. **Producto:** dataset y experimento auditado, sin entrenar sobre datos obtenidos ilegalmente ni inventar validaciones.
+
+## Cómo usar y ampliar rutas
+
+1. Elige tu rol y evalúa los prerequisitos reales.
+2. Selecciona un premio o una conexión temática entre premios.
+3. Entra a la unidad recomendada y completa las anteriores solo si hacen falta.
+4. Entrega el producto del rol, autoevalúate con `docs/metodologia/niveles.md`.
+5. Comparte tu trabajo con citas, incertidumbres y licencia respetada.
+
+**Multirrol:** un docente que además programa puede combinar la planificación didáctica con el laboratorio reproducible. No se duplican archivos de premios ni se confunden perspectivas con hechos.
+
+**Nobel Knowledge Program · 688 ediciones · 1 028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../../README.md) ·
+[🏅 Premios](../../premios/README.md) ·
+[📅 Programa](../../programa/README.md) ·
+[📖 Biografías](../../biografias/README.md) ·
+[👋 Empieza aquí](../../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: Rutas por rol — eje transversal del programa
+
+**Nobel Knowledge Program · 688 ediciones · 1,028 galardonados · 6 disciplinas**
+
+[![Versión](https://img.shields.io/badge/versión-0.3.0-e67e22?style=flat-square)](../../CHANGELOG.md)
+[![Ediciones](https://img.shields.io/badge/ediciones-688-7c5cff?style=flat-square)](../../premios/README.md)
+[![Idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../../README.md) ·
+[🏅 Premios](../../premios/README.md) ·
+[📅 Programa](../../programa/README.md) ·
+[📖 Biografías](../../biografias/README.md) ·
+[👋 Empieza aquí](../../docs/EMPIEZA-AQUI.md) ·
+[❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+&lt;/div&gt;
+
+---
+&lt;!-- cabecera:fin --&gt;
+
+&lt;!-- figura:inicio --&gt;
+![Mapa de la página: ](../../assets/diagramas/paginas/docs--rutas-por-rol--readme.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+El rol cambia la **secuencia, profundidad, tipo de práctica y evaluación**, no altera el hecho histórico. Un mismo premio tiene identidad única y puede pertenecer a múltiples rutas.
+
+## 1. Público general
+**Entrada:** niveles 1–2. **Prioriza:** 01, 02, 05, 09, 16, 18 y 20. **Producto:** explicación rigurosa de cinco minutos con una fuente oficial y una limitación reconocida.
+
+## 2. Estudiante escolar, técnico o universitario
+**Entrada:** diagnóstico previo y nivel alcanzable. **Prioriza:** 04, 06, 07, 09, 10, 11 y 19. **Producto:** resolución justificada, portafolio o exposición comparativa.
+
+## 3. Docente y diseñador instruccional
+**Entrada:** niveles 2–5 y didáctica. **Prioriza:** historia conceptual, errores frecuentes, fuentes, guías por edad y evaluación formativa. **Producto:** planificación inclusiva para tres sesiones con rúbrica y apoyos.
+
+## 4. Investigador
+**Entrada:** niveles 3–6. **Prioriza:** trabajos originales, métodos, epistemología, réplicas y críticas actuales. **Producto:** revisión bibliográfica, pregunta refutable y protocolo reproducible.
+
+## 5. Ingeniero, informático y desarrollador
+**Entrada:** matemáticas/modelos suficientes. **Prioriza:** 06–11, 15–17, 19. **Producto:** simulación, implementación medida o prototipo con límites y pruebas.
+
+## 6. Profesional de la salud
+**Entrada:** fundamentos biomédicos. **Prioriza:** 06, 07, 10, 12, 15, 16 y 18. **Producto:** análisis de diseño, riesgos, calidad de evidencia y transferibilidad; nunca indicación de tratamiento individual.
+
+## 7. Economista, administrador y gestor público
+**Entrada:** teoría micro/macro pertinente. **Prioriza:** 05–07, 10–12, 15–18. **Producto:** nota de política con supuestos, contrafactual, costos, beneficios y limitaciones.
+
+## 8. Escritor, traductor y humanista
+**Entrada:** lectura y contextualización. **Prioriza:** 02–04, 08–10, 12, 14, 18, 20. **Producto:** lectura comparada, ensayo textual y reflexión ética; respetar derechos de autor.
+
+## 9. Historiador, politólogo y especialista en relaciones internacionales
+**Entrada:** crítica de fuentes. **Prioriza:** 02–05, 08, 10, 12–15 y 18. **Producto:** dossier de fuentes primarias, cronología de actores y análisis de interpretación rival.
+
+## 10. Emprendedor e innovador
+**Entrada:** fundamentos y análisis de uso. **Prioriza:** 05, 09, 15–19. **Producto:** mapa de oportunidad, límites de patentes/licencias, factibilidad y riesgos sociales.
+
+## 11. Especialista en IA y datos
+**Entrada:** estadística y evaluación de modelos según caso. **Prioriza:** 06, 07, 10, 11, 14–19. **Producto:** dataset y experimento auditado, sin entrenar sobre datos obtenidos ilegalmente ni inventar validaciones.
+
+## Cómo usar y ampliar rutas
+
+1. Elige tu rol y evalúa los prerequisitos reales.
+2. Selecciona un premio o una conexión temática entre premios.
+3. Entra a la unidad recomendada y completa las anteriores solo si hacen falta.
+4. Entrega el producto del rol, autoevalúate con `docs/metodologia/niveles.md`.
+5. Comparte tu trabajo con citas, incertidumbres y licencia respetada.
+
+**Multirrol:** un docente que además programa puede combinar la planificación didáctica con el laboratorio reproducible. No se duplican archivos de premios ni se confunden perspectivas con hechos.](../../assets/diagramas/paginas/docs--rutas-por-rol--readme.svg)
+
+**Cómo leer el diagrama:** muestra, en orden, las secciones de esta página; sirve para decidir por dónde empezar.
+&lt;!-- figura:fin --&gt;
+
+El rol cambia la **secuencia, profundidad, tipo de práctica y evaluación**, no altera el hecho histórico. Un mismo premio tiene identidad única y puede pertenecer a múltiples rutas.
+
+## 1. Público general
+**Entrada:** niveles 1–2. **Prioriza:** 01, 02, 05, 09, 16, 18 y 20. **Producto:** explicación rigurosa de cinco minutos con una fuente oficial y una limitación reconocida.
+
+## 2. Estudiante escolar, técnico o universitario
+**Entrada:** diagnóstico previo y nivel alcanzable. **Prioriza:** 04, 06, 07, 09, 10, 11 y 19. **Producto:** resolución justificada, portafolio o exposición comparativa.
+
+## 3. Docente y diseñador instruccional
+**Entrada:** niveles 2–5 y didáctica. **Prioriza:** historia conceptual, errores frecuentes, fuentes, guías por edad y evaluación formativa. **Producto:** planificación inclusiva para tres sesiones con rúbrica y apoyos.
+
+## 4. Investigador
+**Entrada:** niveles 3–6. **Prioriza:** trabajos originales, métodos, epistemología, réplicas y críticas actuales. **Producto:** revisión bibliográfica, pregunta refutable y protocolo reproducible.
+
+## 5. Ingeniero, informático y desarrollador
+**Entrada:** matemáticas/modelos suficientes. **Prioriza:** 06–11, 15–17, 19. **Producto:** simulación, implementación medida o prototipo con límites y pruebas.
+
+## 6. Profesional de la salud
+**Entrada:** fundamentos biomédicos. **Prioriza:** 06, 07, 10, 12, 15, 16 y 18. **Producto:** análisis de diseño, riesgos, calidad de evidencia y transferibilidad; nunca indicación de tratamiento individual.
+
+## 7. Economista, administrador y gestor público
+**Entrada:** teoría micro/macro pertinente. **Prioriza:** 05–07, 10–12, 15–18. **Producto:** nota de política con supuestos, contrafactual, costos, beneficios y limitaciones.
+
+## 8. Escritor, traductor y humanista
+**Entrada:** lectura y contextualización. **Prioriza:** 02–04, 08–10, 12, 14, 18, 20. **Producto:** lectura comparada, ensayo textual y reflexión ética; respetar derechos de autor.
+
+## 9. Historiador, politólogo y especialista en relaciones internacionales
+**Entrada:** crítica de fuentes. **Prioriza:** 02–05, 08, 10, 12–15 y 18. **Producto:** dossier de fuentes primarias, cronología de actores y análisis de interpretación rival.
+
+## 10. Emprendedor e innovador
+**Entrada:** fundamentos y análisis de uso. **Prioriza:** 05, 09, 15–19. **Producto:** mapa de oportunidad, límites de patentes/licencias, factibilidad y riesgos sociales.
+
+## 11. Especialista en IA y datos
+**Entrada:** estadística y evaluación de modelos según caso. **Prioriza:** 06, 07, 10, 11, 14–19. **Producto:** dataset y experimento auditado, sin entrenar sobre datos obtenidos ilegalmente ni inventar validaciones.
+
+## Cómo usar y ampliar rutas
+
+1. Elige tu rol y evalúa los prerequisitos reales.
+2. Selecciona un premio o una conexión temática entre premios.
+3. Entra a la unidad recomendada y completa las anteriores solo si hacen falta.
+4. Entrega el producto del rol, autoevalúate con `docs/metodologia/niveles.md`.
+5. Comparte tu trabajo con citas, incertidumbres y licencia respetada.
+
+**Multirrol:** un docente que además programa puede combinar la planificación didáctica con el laboratorio reproducible. No se duplican archivos de premios ni se confunden perspectivas con hechos.</title><desc id="d">Secciones principales: Público general; Estudiante escolar, técnico o universitario; Docente y diseñador instruccional; Investigador; Ingeniero, informático y desarrollador; Profesional de la salud; Economista, administrador y gestor público; Escritor, traductor y humanista</desc><rect width="900" height="368" rx="14" fill="#0f172a"/><text x="30" y="48" fill="#f1f5f9" style="font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:26px;font-weight:800">Rutas por rol — eje transversal del programa
+
+**Nobel Kn</text><text x="30" y="76" fill="#94a3b8" style="font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:16px">Mapa de la página: lo que encontrarás, en orden</text><rect x="30" y="100" width="415" height="50" rx="10" fill="#1e293b" stroke="#4f8cff" stroke-width="2.5"/><text x="44" y="132" fill="#f1f5f9" style="font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:18px"><tspan fill="#4f8cff" font-weight="800">1</tspan>  Público general</text><rect x="465" y="100" width="415" height="50" rx="10" fill="#1e293b" stroke="#2fbf8f" stroke-width="2.5"/><text x="479" y="132" fill="#f1f5f9" style="font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:18px"><tspan fill="#2fbf8f" font-weight="800">2</tspan>  Estudiante escolar, técnico o universi</text><rect x="30" y="162" width="415" height="50" rx="10" fill="#1e293b" stroke="#ef5b6b" stroke-width="2.5"/><text x="44" y="194" fill="#f1f5f9" style="font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:18px"><tspan fill="#ef5b6b" font-weight="800">3</tspan>  Docente y diseñador instruccional</text><rect x="465" y="162" width="415" height="50" rx="10" fill="#1e293b" stroke="#f2a73b" stroke-width="2.5"/><text x="479" y="194" fill="#f1f5f9" style="font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:18px"><tspan fill="#f2a73b" font-weight="800">4</tspan>  Investigador</text><rect x="30" y="224" width="415" height="50" rx="10" fill="#1e293b" stroke="#9a7bff" stroke-width="2.5"/><text x="44" y="256" fill="#f1f5f9" style="font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:18px"><tspan fill="#9a7bff" font-weight="800">5</tspan>  Ingeniero, informático y desarrollador</text><rect x="465" y="224" width="415" height="50" rx="10" fill="#1e293b" stroke="#22b8cf" stroke-width="2.5"/><text x="479" y="256" fill="#f1f5f9" style="font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:18px"><tspan fill="#22b8cf" font-weight="800">6</tspan>  Profesional de la salud</text><rect x="30" y="286" width="415" height="50" rx="10" fill="#1e293b" stroke="#4f8cff" stroke-width="2.5"/><text x="44" y="318" fill="#f1f5f9" style="font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:18px"><tspan fill="#4f8cff" font-weight="800">7</tspan>  Economista, administrador y gestor púb</text><rect x="465" y="286" width="415" height="50" rx="10" fill="#1e293b" stroke="#2fbf8f" stroke-width="2.5"/><text x="479" y="318" fill="#f1f5f9" style="font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:18px"><tspan fill="#2fbf8f" font-weight="800">8</tspan>  Escritor, traductor y humanista</text></svg>

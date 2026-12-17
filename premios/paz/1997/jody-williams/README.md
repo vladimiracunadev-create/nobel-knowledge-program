@@ -5,6 +5,14 @@
 
 [🏠 Inicio](../../../../README.md) · [📅 Año 1997](../../../../programa/anios/1997.md) · [🏅 Premio 1997](../README.md) · [🗂️ Paz](../../../../premios/paz/README.md)
 
+## 📖 Biografía y línea de vida
+
+[Lee la biografía completa de Jody Williams](../../../../biografias/1990s/jody-williams.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
+
+![Línea de vida de Jody Williams](../../../../assets/diagramas/biografias/jody-williams.svg)
+
+**Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y la edad con que se recibieron. Sirve para ubicar el premio dentro de la vida y de la época.
+
 ## Ficha oficial
 
 | Dato | Valor |
@@ -26,6 +34,10 @@
 - [International Campaign to Ban Landmines](../international-campaign-to-ban-landmines/README.md)
 
 ## Mapa de las 20 unidades
+
+![Mapa de las 20 unidades](../../../../assets/diagramas/mapa-20-unidades.svg)
+
+**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
 
 Enfoque de esta disciplina: **documentos históricos, actuaciones y resultados comprobables**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
 

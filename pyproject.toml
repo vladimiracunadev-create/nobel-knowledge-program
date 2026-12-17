@@ -1,6 +1,6 @@
 [project]
 name = "nobel-knowledge-program"
-version = "0.2.0"
+version = "0.3.0"
 description = "Programa educativo abierto y trazable para estudiar cada Premio Nobel"
 readme = "README.md"
 requires-python = ">=3.11"

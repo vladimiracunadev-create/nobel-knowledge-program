@@ -1,0 +1,86 @@
+<!-- generado:nobel-bio-indice -->
+# 📖 Biografías de la década 1960s
+
+[🏠 Inicio](../../README.md) · [📖 Biografías](../README.md)
+
+77 galardonados cuyo primer Nobel fue en la década de 1960s.
+
+| Galardonado | Premios | Estado | Palabras |
+|---|---|:---:|---:|
+| [Donald A. Glaser](donald-a-glaser.md) | Física 1960 | ⬜ | — |
+| [Willard F. Libby](willard-f-libby.md) | Química 1960 | ⬜ | — |
+| [Sir Frank Macfarlane Burnet](sir-frank-macfarlane-burnet.md) | Fisiología o Medicina 1960 | ⬜ | — |
+| [Peter Medawar](peter-medawar.md) | Fisiología o Medicina 1960 | ⬜ | — |
+| [Albert Lutuli](albert-lutuli.md) | Paz 1960 | ⬜ | — |
+| [Saint-John Perse](saint-john-perse.md) | Literatura 1960 | ⬜ | — |
+| [Robert Hofstadter](robert-hofstadter.md) | Física 1961 | ⬜ | — |
+| [Rudolf Mössbauer](rudolf-mossbauer.md) | Física 1961 | ⬜ | — |
+| [Melvin Calvin](melvin-calvin.md) | Química 1961 | ⬜ | — |
+| [Georg von Békésy](georg-von-bekesy.md) | Fisiología o Medicina 1961 | ⬜ | — |
+| [Dag Hammarskjöld](dag-hammarskjold.md) | Paz 1961 | ⬜ | — |
+| [Ivo Andrić](ivo-andric.md) | Literatura 1961 | ⬜ | — |
+| [Lev Landau](lev-landau.md) | Física 1962 | ⬜ | — |
+| [Max F. Perutz](max-f-perutz.md) | Química 1962 | ⬜ | — |
+| [John C. Kendrew](john-c-kendrew.md) | Química 1962 | ⬜ | — |
+| [Francis Crick](francis-crick.md) | Fisiología o Medicina 1962 | ⬜ | — |
+| [James Watson](james-watson.md) | Fisiología o Medicina 1962 | ⬜ | — |
+| [Maurice Wilkins](maurice-wilkins.md) | Fisiología o Medicina 1962 | ⬜ | — |
+| [John Steinbeck](john-steinbeck.md) | Literatura 1962 | ⬜ | — |
+| [Eugene Wigner](eugene-wigner.md) | Física 1963 | ⬜ | — |
+| [Maria Goeppert Mayer](maria-goeppert-mayer.md) | Física 1963 | ⬜ | — |
+| [J. Hans D. Jensen](j-hans-d-jensen.md) | Física 1963 | ⬜ | — |
+| [Karl Ziegler](karl-ziegler.md) | Química 1963 | ⬜ | — |
+| [Giulio Natta](giulio-natta.md) | Química 1963 | ⬜ | — |
+| [Sir John Eccles](sir-john-eccles.md) | Fisiología o Medicina 1963 | ⬜ | — |
+| [Alan Hodgkin](alan-hodgkin.md) | Fisiología o Medicina 1963 | ⬜ | — |
+| [Andrew Huxley](andrew-huxley.md) | Fisiología o Medicina 1963 | ⬜ | — |
+| [League of Red Cross Societies](league-of-red-cross-societies.md) | Paz 1963 | ⬜ | — |
+| [Giorgos Seferis](giorgos-seferis.md) | Literatura 1963 | ⬜ | — |
+| [Charles H. Townes](charles-h-townes.md) | Física 1964 | ⬜ | — |
+| [Nicolay G. Basov](nicolay-g-basov.md) | Física 1964 | ⬜ | — |
+| [Aleksandr M. Prokhorov](aleksandr-m-prokhorov.md) | Física 1964 | ⬜ | — |
+| [Dorothy Crowfoot Hodgkin](dorothy-crowfoot-hodgkin.md) | Química 1964 | ⬜ | — |
+| [Konrad Bloch](konrad-bloch.md) | Fisiología o Medicina 1964 | ⬜ | — |
+| [Feodor Lynen](feodor-lynen.md) | Fisiología o Medicina 1964 | ⬜ | — |
+| [Martin Luther King Jr.](martin-luther-king-jr.md) | Paz 1964 | ⬜ | — |
+| [Jean-Paul Sartre](jean-paul-sartre.md) | Literatura 1964 | ⬜ | — |
+| [Sin-Itiro Tomonaga](sin-itiro-tomonaga.md) | Física 1965 | ⬜ | — |
+| [Julian Schwinger](julian-schwinger.md) | Física 1965 | ⬜ | — |
+| [Richard P. Feynman](richard-p-feynman.md) | Física 1965 | ⬜ | — |
+| [Robert B. Woodward](robert-b-woodward.md) | Química 1965 | ⬜ | — |
+| [François Jacob](francois-jacob.md) | Fisiología o Medicina 1965 | ⬜ | — |
+| [André Lwoff](andre-lwoff.md) | Fisiología o Medicina 1965 | ⬜ | — |
+| [Jacques Monod](jacques-monod.md) | Fisiología o Medicina 1965 | ⬜ | — |
+| [United Nations Children's Fund](united-nations-children-s-fund.md) | Paz 1965 | ⬜ | — |
+| [Mikhail Sholokhov](mikhail-sholokhov.md) | Literatura 1965 | ⬜ | — |
+| [Alfred Kastler](alfred-kastler.md) | Física 1966 | ⬜ | — |
+| [Robert S. Mulliken](robert-s-mulliken.md) | Química 1966 | ⬜ | — |
+| [Peyton Rous](peyton-rous.md) | Fisiología o Medicina 1966 | ⬜ | — |
+| [Charles B. Huggins](charles-b-huggins.md) | Fisiología o Medicina 1966 | ⬜ | — |
+| [Shmuel Agnon](shmuel-agnon.md) | Literatura 1966 | ⬜ | — |
+| [Nelly Sachs](nelly-sachs.md) | Literatura 1966 | ⬜ | — |
+| [Hans Bethe](hans-bethe.md) | Física 1967 | ⬜ | — |
+| [Manfred Eigen](manfred-eigen.md) | Química 1967 | ⬜ | — |
+| [Ronald G.W. Norrish](ronald-g-w-norrish.md) | Química 1967 | ⬜ | — |
+| [George Porter](george-porter.md) | Química 1967 | ⬜ | — |
+| [Ragnar Granit](ragnar-granit.md) | Fisiología o Medicina 1967 | ⬜ | — |
+| [Keffer Hartline](keffer-hartline.md) | Fisiología o Medicina 1967 | ⬜ | — |
+| [George Wald](george-wald.md) | Fisiología o Medicina 1967 | ⬜ | — |
+| [Miguel Angel Asturias](miguel-angel-asturias.md) | Literatura 1967 | ⬜ | — |
+| [Luis Alvarez](luis-alvarez.md) | Física 1968 | ⬜ | — |
+| [Lars Onsager](lars-onsager.md) | Química 1968 | ⬜ | — |
+| [Robert W. Holley](robert-w-holley.md) | Fisiología o Medicina 1968 | ⬜ | — |
+| [H. Gobind Khorana](h-gobind-khorana.md) | Fisiología o Medicina 1968 | ⬜ | — |
+| [Marshall W. Nirenberg](marshall-w-nirenberg.md) | Fisiología o Medicina 1968 | ⬜ | — |
+| [René Cassin](rene-cassin.md) | Paz 1968 | ⬜ | — |
+| [Yasunari Kawabata](yasunari-kawabata.md) | Literatura 1968 | ⬜ | — |
+| [Murray Gell-Mann](murray-gell-mann.md) | Física 1969 | ⬜ | — |
+| [Derek Barton](derek-barton.md) | Química 1969 | ⬜ | — |
+| [Odd Hassel](odd-hassel.md) | Química 1969 | ⬜ | — |
+| [Max Delbrück](max-delbruck.md) | Fisiología o Medicina 1969 | ⬜ | — |
+| [Alfred D. Hershey](alfred-d-hershey.md) | Fisiología o Medicina 1969 | ⬜ | — |
+| [Salvador E. Luria](salvador-e-luria.md) | Fisiología o Medicina 1969 | ⬜ | — |
+| [International Labour Organization](international-labour-organization.md) | Paz 1969 | ⬜ | — |
+| [Samuel Beckett](samuel-beckett.md) | Literatura 1969 | ⬜ | — |
+| [Ragnar Frisch](ragnar-frisch.md) | Ciencias Económicas 1969 | ⬜ | — |
+| [Jan Tinbergen](jan-tinbergen.md) | Ciencias Económicas 1969 | ⬜ | — |
