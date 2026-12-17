@@ -1,13 +1,14 @@
-<!-- generado:nobel-scaffold -->
-# ⚛️ Física 1902 — Hendrik A. Lorentz
+# ⚛️ Física 1902 — Hendrik A. Lorentz · Cargas, campos y el efecto Zeeman
 
-> **Estado pedagógico: ⬜ NO INICIADO.** Esta carpeta es un espacio listo para el expediente de 20 unidades. Los datos de abajo son la ficha oficial; **no es una explicación profunda** hasta que las unidades existan y pasen revisión.
+**Estado:** expediente desarrollado, pendiente de revisión externa. **Tipo de contenido:** guía didáctica de 20 unidades basada en análisis de fuentes, razonamiento y cálculo verificado; sin actividades que requieran aparatos de laboratorio.
+
+**Importante — tres fechas:** el **trabajo** reconocido se sitúa entre **1892 y 1897** (teoría de los electrones; explicación del efecto Zeeman en noviembre de 1896); el **premio** corresponde a la edición de **1902**; la **ceremonia** se celebró el **10 de diciembre de 1902**. [Ficha oficial del premio](https://www.nobelprize.org/prizes/physics/1902/summary/) (no abrió en la verificación: error 403).
 
 [🏠 Inicio](../../../../README.md) · [📅 Año 1902](../../../../programa/anios/1902.md) · [🏅 Premio 1902](../README.md) · [🗂️ Física](../../../../premios/fisica/README.md)
 
 ## 📖 Biografía y línea de vida
 
-[Lee la biografía completa de Hendrik A. Lorentz](../../../../biografias/1900s/hendrik-a-lorentz.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
+[📖 Biografía completa de Hendrik A. Lorentz](../../../../biografias/1900s/hendrik-a-lorentz.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
 
 ![Línea de vida de Hendrik A. Lorentz](../../../../assets/diagramas/biografias/hendrik-a-lorentz.svg)
 
@@ -33,43 +34,21 @@
 
 - [Pieter Zeeman](../pieter-zeeman/README.md)
 
-## Mapa de las 20 unidades
+## Itinerario completo
 
-![Mapa de las 20 unidades](../../../../assets/diagramas/mapa-20-unidades.svg)
+| Unidad | Tema | Unidad | Tema |
+|---|---|---|---|
+| [01](unidad-01.md) | Una luz que cambia con un imán | [11](unidad-11.md) | Ejemplos: problemas graduados con datos comprobados |
+| [02](unidad-02.md) | Contexto: Leiden, Maxwell y el electrón por nacer | [12](unidad-12.md) | Recepción: réplica, acogida y aceptación |
+| [03](unidad-03.md) | Galardonados y red: Lorentz, Zeeman y Leiden | [13](unidad-13.md) | Reconocimiento: qué premió el comité en 1902 |
+| [04](unidad-04.md) | Antes de 1896: lo que la física sabía de la luz y los imanes | [14](unidad-14.md) | Debates: ¿de quién es la relatividad especial? |
+| [05](unidad-05.md) | El problema original: ¿cómo interactúan la luz y la materia? | [15](unidad-15.md) | Límites: lo que la teoría de Lorentz no podía explicar |
+| [06](unidad-06.md) | Fundamentos: oscilador cargado, fuerza de Lorentz y polarización | [16](unidad-16.md) | Aplicaciones: ciencia, tecnología e inferencia |
+| [07](unidad-07.md) | Métodos: red de difracción, campo intenso y modelo matemático | [17](unidad-17.md) | Conexiones: antes y después de Lorentz |
+| [08](unidad-08.md) | Cronología: de la tesis de 1875 a la ceremonia de 1902 | [18](unidad-18.md) | Ética e impacto: ciencia, diques y cooperación internacional |
+| [09](unidad-09.md) | Contribución: electrones, campos y la explicación del efecto Zeeman | [19](unidad-19.md) | Práctica: proyecto integrador y evaluación |
+| [10](unidad-10.md) | Evidencia primaria: Zeeman (1897) y Lorentz (1895) | [20](unidad-20.md) | Síntesis y bibliografía: de un imán a la estructura del átomo |
 
-**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
-
-Enfoque de esta disciplina: **modelos, ecuaciones, instrumentos y réplica experimental**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
-
-| # | Unidad | Qué debe resolver | Estado |
-|---:|---|---|---|
-| 01 | Introducción | resultado esperado, diagnóstico y mapa de preguntas | ⬜ pendiente |
-| 02 | Contexto | historia y debates previos, evitando presentismo | ⬜ pendiente |
-| 03 | Galardonados | biografías breves, colaboradores, redes y condiciones institucionales | ⬜ pendiente |
-| 04 | Antes del avance | problemas irresueltos y teorías entonces disponibles | ⬜ pendiente |
-| 05 | Problema original | pregunta precisa y condiciones del momento | ⬜ pendiente |
-| 06 | Fundamentos | conceptos, definiciones y supuestos necesarios | ⬜ pendiente |
-| 07 | Métodos | cómo se obtuvieron y evaluaron los argumentos o datos | ⬜ pendiente |
-| 08 | Cronología | versiones iniciales, dificultades y avances acumulativos | ⬜ pendiente |
-| 09 | Contribución | explicación profunda y articulada del fenómeno, obra o iniciativa | ⬜ pendiente |
-| 10 | Evidencia primaria | experimento, documento, obra o corpus original | ⬜ pendiente |
-| 11 | Ejemplos | problemas graduados, representaciones y errores comunes | ⬜ pendiente |
-| 12 | Recepción | réplicas, crítica, recepción literaria o efectos diplomáticos | ⬜ pendiente |
-| 13 | Reconocimiento | qué reconoció realmente el jurado y cuándo se concedió | ⬜ pendiente |
-| 14 | Debates | controversias sustentadas y diversas interpretaciones | ⬜ pendiente |
-| 15 | Límites | alcance, fallas, resultados corregidos y preguntas abiertas | ⬜ pendiente |
-| 16 | Aplicaciones | usos reales y distinción entre ciencia, tecnología e inferencia | ⬜ pendiente |
-| 17 | Conexiones | influencias antes/después y cruces entre categorías | ⬜ pendiente |
-| 18 | Ética e impacto | beneficios, daños, distribución y responsabilidades | ⬜ pendiente |
-| 19 | Práctica | proyecto, rúbrica, autoevaluación, soluciones diferenciadas | ⬜ pendiente |
-| 20 | Síntesis | explicación integradora, bibliografía y nuevas investigaciones | ⬜ pendiente |
-
-## Cómo desarrollar este expediente
-
-1. Copia la [plantilla editorial](../../../../docs/plantillas/expediente.md) y registra fuentes primarias y secundarias reales.
-2. Escribe las unidades en orden, con explicación, ejemplo, actividad y evidencia (referencia: [expediente Einstein 1921](../../../../premios/fisica/1921/einstein/README.md)).
-3. Cada afirmación factual lleva una fuente trazable; lo que no se pueda verificar se marca como pendiente, nunca se inventa.
-4. Al terminar las 20 unidades ejecuta `python scripts/nobel.py check`: el estado pasa a **desarrollado** y las matrices se actualizan solas.
-5. Enlaza el expediente en la [síntesis del año 1902](../../../../programa/anios/1902.md).
+Cada unidad incluye pregunta, actividad, evidencia y fuentes; lo no verificable está marcado `⚠️ pendiente de verificación`. Los cálculos numéricos se comprobaron con Python. Sin montajes de laboratorio.
 
 Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
