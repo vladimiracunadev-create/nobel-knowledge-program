@@ -1,13 +1,12 @@
-<!-- generado:nobel-scaffold -->
-# ⚛️ Física 1902 — Pieter Zeeman
+# ⚛️ Física 1902 — Pieter Zeeman · El efecto Zeeman
 
-> **Estado pedagógico: ⬜ NO INICIADO.** Esta carpeta es un espacio listo para el expediente de 20 unidades. Los datos de abajo son la ficha oficial; **no es una explicación profunda** hasta que las unidades existan y pasen revisión.
+**Estado:** expediente desarrollado, pendiente de revisión externa. **Tipo de contenido:** guía didáctica de 20 unidades basada en análisis de fuentes, razonamiento y cálculo; sin actividades que requieran imanes potentes, llamas ni alta tensión.
+
+**Importante — tres fechas:** el **trabajo** se realizó en **1896-1897** (primera anotación del 2 de septiembre de 1896; comunicación a la Academia el 31 de octubre de 1896); el **premio** corresponde a la edición de **1902**; la **ceremonia** se celebró el **10 de diciembre de 1902**. [Ficha oficial del premio](https://www.nobelprize.org/prizes/physics/1902/summary/) (no abrió en la verificación: error 403).
 
 [🏠 Inicio](../../../../README.md) · [📅 Año 1902](../../../../programa/anios/1902.md) · [🏅 Premio 1902](../README.md) · [🗂️ Física](../../../../premios/fisica/README.md)
 
-## 📖 Biografía y línea de vida
-
-[Lee la biografía completa de Pieter Zeeman](../../../../biografias/1900s/pieter-zeeman.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
+[📖 Biografía de Pieter Zeeman](../../../../biografias/1900s/pieter-zeeman.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
 
 ![Línea de vida de Pieter Zeeman](../../../../assets/diagramas/biografias/pieter-zeeman.svg)
 
@@ -33,43 +32,33 @@
 
 - [Hendrik A. Lorentz](../hendrik-a-lorentz/README.md)
 
-## Mapa de las 20 unidades
+## Itinerario completo
 
-![Mapa de las 20 unidades](../../../../assets/diagramas/mapa-20-unidades.svg)
+| Unidad | Tema |
+|---:|---|
+| 01 | [Introducción: ¿puede el magnetismo cambiar el color de la luz?](unidad-01.md) |
+| 02 | [Contexto: la física de 1896 y la luz como fenómeno electromagnético](unidad-02.md) |
+| 03 | [Galardonados: dos generaciones, dos estilos de trabajo](unidad-03.md) |
+| 04 | [Antes del avance: qué se sabía sobre la luz y la materia](unidad-04.md) |
+| 05 | [Problema original: ¿se modifica la emisión de una llama bajo un imán?](unidad-05.md) |
+| 06 | [Fundamentos: líneas espectrales, polarización y carga en un campo](unidad-06.md) |
+| 07 | [Métodos: llama, electroimán, red de difracción y control](unidad-07.md) |
+| 08 | [Cronología: del cuaderno de laboratorio al Nobel](unidad-08.md) |
+| 09 | [Contribución: qué observó Zeeman y qué explicó Lorentz](unidad-09.md) |
+| 10 | [Evidencia primaria: leer el artículo de 1897 y el libro de 1913](unidad-10.md) |
+| 11 | [Ejemplos: problemas graduados con la fórmula de Lorentz](unidad-11.md) |
+| 12 | [Recepción: cómo se recibió el efecto en 1896-1900](unidad-12.md) |
+| 13 | [Reconocimiento: qué premió el comité en 1902 y cuándo](unidad-13.md) |
+| 14 | [Debates: ¿descubrimiento o teoría? ¿ensanchamiento o separación?](unidad-14.md) |
+| 15 | [Límites: el efecto anómalo, la primera aproximación y la teoría clásica](unidad-15.md) |
+| 16 | [Aplicaciones: del Sol a la resonancia magnética](unidad-16.md) |
+| 17 | [Conexiones: Faraday, Thomson, Bohr y el espín](unidad-17.md) |
+| 18 | [Ética e impacto: ciencia abierta, dependencia de instrumentos y memoria](unidad-18.md) |
+| 19 | [Práctica: proyecto integrador y evaluación](unidad-19.md) |
+| 20 | [Síntesis: explicación integradora, bibliografía y nuevas preguntas](unidad-20.md) |
 
-**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
+## Cómo estudiarlo
 
-Enfoque de esta disciplina: **modelos, ecuaciones, instrumentos y réplica experimental**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
-
-| # | Unidad | Qué debe resolver | Estado |
-|---:|---|---|---|
-| 01 | Introducción | resultado esperado, diagnóstico y mapa de preguntas | ⬜ pendiente |
-| 02 | Contexto | historia y debates previos, evitando presentismo | ⬜ pendiente |
-| 03 | Galardonados | biografías breves, colaboradores, redes y condiciones institucionales | ⬜ pendiente |
-| 04 | Antes del avance | problemas irresueltos y teorías entonces disponibles | ⬜ pendiente |
-| 05 | Problema original | pregunta precisa y condiciones del momento | ⬜ pendiente |
-| 06 | Fundamentos | conceptos, definiciones y supuestos necesarios | ⬜ pendiente |
-| 07 | Métodos | cómo se obtuvieron y evaluaron los argumentos o datos | ⬜ pendiente |
-| 08 | Cronología | versiones iniciales, dificultades y avances acumulativos | ⬜ pendiente |
-| 09 | Contribución | explicación profunda y articulada del fenómeno, obra o iniciativa | ⬜ pendiente |
-| 10 | Evidencia primaria | experimento, documento, obra o corpus original | ⬜ pendiente |
-| 11 | Ejemplos | problemas graduados, representaciones y errores comunes | ⬜ pendiente |
-| 12 | Recepción | réplicas, crítica, recepción literaria o efectos diplomáticos | ⬜ pendiente |
-| 13 | Reconocimiento | qué reconoció realmente el jurado y cuándo se concedió | ⬜ pendiente |
-| 14 | Debates | controversias sustentadas y diversas interpretaciones | ⬜ pendiente |
-| 15 | Límites | alcance, fallas, resultados corregidos y preguntas abiertas | ⬜ pendiente |
-| 16 | Aplicaciones | usos reales y distinción entre ciencia, tecnología e inferencia | ⬜ pendiente |
-| 17 | Conexiones | influencias antes/después y cruces entre categorías | ⬜ pendiente |
-| 18 | Ética e impacto | beneficios, daños, distribución y responsabilidades | ⬜ pendiente |
-| 19 | Práctica | proyecto, rúbrica, autoevaluación, soluciones diferenciadas | ⬜ pendiente |
-| 20 | Síntesis | explicación integradora, bibliografía y nuevas investigaciones | ⬜ pendiente |
-
-## Cómo desarrollar este expediente
-
-1. Copia la [plantilla editorial](../../../../docs/plantillas/expediente.md) y registra fuentes primarias y secundarias reales.
-2. Escribe las unidades en orden, con explicación, ejemplo, actividad y evidencia (referencia: [expediente Einstein 1921](../../../../premios/fisica/1921/einstein/README.md)).
-3. Cada afirmación factual lleva una fuente trazable; lo que no se pueda verificar se marca como pendiente, nunca se inventa.
-4. Al terminar las 20 unidades ejecuta `python scripts/nobel.py check`: el estado pasa a **desarrollado** y las matrices se actualizan solas.
-5. Enlaza el expediente en la [síntesis del año 1902](../../../../programa/anios/1902.md).
+Las unidades se leen en orden. Cada una termina con una pregunta que obliga a razonar (salvo las dos últimas, que son de práctica y síntesis), una actividad y una evidencia. Los cálculos de las unidades 11, 15 y 19 se comprobaron con Python. Lo no verificable está marcado `⚠️ pendiente de verificación`. Metodología: [las 20 unidades](../../../../docs/metodologia/20-unidades.md).
 
 Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
