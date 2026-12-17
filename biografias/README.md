@@ -7,6 +7,20 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 
 **7 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
 
+## ✅ Lo que ya puedes leer
+
+| Año | Disciplina | Biografía | Palabras | Expediente |
+|---:|---|---|---:|---|
+| 1901 | Física | [Wilhelm Conrad Röntgen](1900s/wilhelm-conrad-rontgen.md) | 3,665 | [Expediente de 20 unidades](../premios/fisica/1901/wilhelm-conrad-rontgen/README.md) |
+| 1901 | Química | [Jacobus H. van 't Hoff](1900s/jacobus-h-van-t-hoff.md) | 4,043 | [Expediente de 20 unidades](../premios/quimica/1901/jacobus-h-van-t-hoff/README.md) |
+| 1901 | Fisiología o Medicina | [Emil von Behring](1900s/emil-von-behring.md) | 3,672 | [Expediente de 20 unidades](../premios/medicina/1901/emil-von-behring/README.md) |
+| 1901 | Paz | [Henry Dunant](1900s/henry-dunant.md) | 4,166 | [Expediente de 20 unidades](../premios/paz/1901/henry-dunant/README.md) |
+| 1901 | Paz | [Frédéric Passy](1900s/frederic-passy.md) | 3,685 | [Expediente de 20 unidades](../premios/paz/1901/frederic-passy/README.md) |
+| 1901 | Literatura | [Sully Prudhomme](1900s/sully-prudhomme.md) | 4,402 | [Expediente de 20 unidades](../premios/literatura/1901/sully-prudhomme/README.md) |
+| 1921 | Física | [Albert Einstein](1920s/albert-einstein.md) | 3,973 | [Expediente de 20 unidades](../premios/fisica/1921/einstein/README.md) |
+
+## Todas las décadas
+
 | Década del primer Nobel | Galardonados | Redactadas |
 |---|---:|---:|
 | [1900s](1900s/README.md) | 57 | 6 |

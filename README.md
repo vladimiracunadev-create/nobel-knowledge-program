@@ -46,6 +46,22 @@
 
 No tienes que recorrer 126 años. **[Empieza aquí](docs/EMPIEZA-AQUI.md)**: eliges la frase que más se parece a ti (quiero un ejemplo completo, me interesa un año, una disciplina o una persona) y te lleva directo. Si solo quieres ver cómo se ve un caso terminado, abre la [biografía de Einstein](biografias/1920s/albert-einstein.md) y luego su [expediente de Física 1921](premios/fisica/1921/einstein/README.md).
 
+## ✅ Qué puedes leer hoy
+
+Hay **7 biografías** (3 600–4 400 palabras) y **7 expedientes de 20 unidades**. El resto de carpetas son andamiaje con la ficha oficial, listo para desarrollarse.
+
+| Año | Premio | Galardonado | Biografía | Expediente (20 unidades) |
+|---:|---|---|---|---|
+| 1901 | ⚛️ Física | Wilhelm Conrad Röntgen | [leer](biografias/1900s/wilhelm-conrad-rontgen.md) | [abrir](premios/fisica/1901/wilhelm-conrad-rontgen/README.md) |
+| 1901 | 🧪 Química | Jacobus H. van 't Hoff | [leer](biografias/1900s/jacobus-h-van-t-hoff.md) | [abrir](premios/quimica/1901/jacobus-h-van-t-hoff/README.md) |
+| 1901 | 🧬 Medicina | Emil von Behring | [leer](biografias/1900s/emil-von-behring.md) | [abrir](premios/medicina/1901/emil-von-behring/README.md) |
+| 1901 | 📖 Literatura | Sully Prudhomme | [leer](biografias/1900s/sully-prudhomme.md) | [abrir](premios/literatura/1901/sully-prudhomme/README.md) |
+| 1901 | 🕊️ Paz | Henry Dunant | [leer](biografias/1900s/henry-dunant.md) | [abrir](premios/paz/1901/henry-dunant/README.md) |
+| 1901 | 🕊️ Paz | Frédéric Passy | [leer](biografias/1900s/frederic-passy.md) | [abrir](premios/paz/1901/frederic-passy/README.md) |
+| 1921 | ⚛️ Física | Albert Einstein | [leer](biografias/1920s/albert-einstein.md) | [abrir](premios/fisica/1921/einstein/README.md) |
+
+Síntesis que une los cinco premios de 1901: [programa/anios/1901.md](programa/anios/1901.md). Todo está pendiente de revisión externa.
+
 ## 🎯 Objetivo del programa
 
 **Explorar en profundidad cada Premio Nobel desde sus inicios (1901) hasta hoy**, explicando y describiendo de manera **clara y pedagógica** el trabajo, el problema, el método y el impacto de cada premio y cada laureado, **cubriendo todas las ciencias y disciplinas que el Nobel abarca**: Física, Química, Fisiología o Medicina, Literatura, Paz y Ciencias Económicas.

@@ -185,6 +185,16 @@ def build_biografias(catalog, root: Path) -> dict:
     total = len(filas_csv)
     hechas = sum(1 for f in filas_csv if f["estado"] == "redactada")
     tabla = "\n".join(f"| [{d}]({d}/README.md) | {len(i)} | {sum(1 for _, e, _ in i if e == 'redactada')} |" for d, i in sorted(por_dec.items()))
+    leer = []
+    for b in sorted(bios.values(), key=lambda b: (b["premios"][0]["anio"], int(b["id"]))):
+        est, n = estado_bio(root / b["ruta"])
+        if est != "redactada":
+            continue
+        p0 = b["premios"][0]
+        sl = {a["laureado_id"]: s_ for a, s_ in assignment_slugs(p0)}[b["id"]]
+        dev = len(list((root / prize_dir(p0) / sl).glob("unidad-??.md"))) == 20
+        leer.append(f"| {p0['anio']} | {p0['categoria_es']} | [{b['laureado']['nombre']}]({b['ruta'].split('/', 1)[1]}) | {n:,} | " + (f"[Expediente de 20 unidades](../{prize_dir(p0)}/{sl}/README.md)" if dev else "—") + " |")
+    lista = "\n".join(leer)
     _w(root / "biografias" / "README.md", f"""<!-- generado:nobel-bio-indice -->
 # 📖 Biografías de los galardonados
 
@@ -193,6 +203,14 @@ def build_biografias(catalog, root: Path) -> dict:
 Una biografía de **al menos {PALABRAS_MIN:,} palabras** por cada galardonado, **antes** de desarrollar su expediente Nobel. Cada expediente enlaza a la biografía y la biografía a sus expedientes.
 
 **{hechas} de {total} redactadas** · ⬜ pendiente · ✅ redactada (≥ {PALABRAS_MIN:,} palabras) · 🟡 en curso, aún corta
+
+## ✅ Lo que ya puedes leer
+
+| Año | Disciplina | Biografía | Palabras | Expediente |
+|---:|---|---|---:|---|
+{lista}
+
+## Todas las décadas
 
 | Década del primer Nobel | Galardonados | Redactadas |
 |---|---:|---:|
