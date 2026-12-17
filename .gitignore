@@ -6,7 +6,5 @@ __pycache__/
 dist/
 build/
 data/raw/
-data/catalog/catalogo.json
-site/catalogo.html
 *.sqlite3
 .DS_Store

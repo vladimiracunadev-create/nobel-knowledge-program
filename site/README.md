@@ -1,7 +1,11 @@
 # Portal estático
 
-Este directorio se utiliza para generar la página `catalogo.html` con `uv run nobel sync` o `uv run nobel build-site` después de contar con `data/catalog/catalogo.json`.
+El sitio web se genera en `dist/sitio/` (no se versiona) con:
 
-**No requiere npm, pnpm ni servidor.** Abre el HTML directamente en un navegador. Usa búsqueda client-side por año, galardonados y motivos. No incluye código externo. La página se genera desde los datos del catálogo, no desde fichas biográficas creadas con IA.
+```bash
+python scripts/nobel.py build-site
+```
 
-Para una demostración de las herramientas sin conectividad utiliza `uv run nobel import-fixture`. La salida de ese comando no corresponde al catálogo histórico completo.
+Incluye portada con diagramas, catálogo buscable y una página por año. El flujo `.github/workflows/pages.yml` lo publica en GitHub Pages en cada push a `main`. No usa npm ni JavaScript remoto.
+
+`demo.html` es una página de demostración anterior, conservada solo como referencia.

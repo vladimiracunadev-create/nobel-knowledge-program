@@ -20,7 +20,8 @@ Las contribuciones no consisten en añadir 20 titulares vacíos: cada unidad deb
 - [ ] Correcciones históricas y éticas expresadas con fuentes.
 - [ ] Ejercicios y rúbricas, sin respuestas inadvertidas enunciadas como preguntas.
 - [ ] Sin atribución falsa ni citas generadas por IA.
-- [ ] `python -m unittest discover -s tests -v` pasa.
+- [ ] `PYTHONPATH=src python -m unittest discover -s tests -v` y `python scripts/nobel.py check` pasan.
+- [ ] No se sobrescribió contenido escrito a mano (los generadores respetan lo que no tiene marca `generado:`).
 
 ### Protocolo de IA
 La IA puede ayudar a buscar preguntas, explicar y revisar consistencia. Un revisor humano debe comprobar cada referencia. Nunca usar una cita textual inventada ni proporcionar evidencia sintética como si fuera histórica.

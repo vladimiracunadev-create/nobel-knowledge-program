@@ -1,15 +1,26 @@
-name: Tests and curriculum audit
+name: CI
 on:
   push:
   pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
 jobs:
-  test:
+  validar:
+    name: Pruebas, estructura y enlaces
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m pip install -e .
-      - run: python -m unittest discover -s tests -v
-      - run: python scripts/auditar_curriculo.py
+      - name: Pruebas unitarias
+        run: PYTHONPATH=src python -m unittest discover -s tests -v
+      - name: Auditoría del expediente piloto
+        run: python scripts/auditar_curriculo.py
+      - name: Regenerar y comprobar que no hay cambios sin commitear
+        run: |
+          python scripts/nobel.py build-all
+          git diff --exit-code -- premios programa assets data || (echo "Hay archivos generados desactualizados: ejecuta 'python scripts/nobel.py build-all' y haz commit." && exit 1)
+      - name: Validar estructura, enlaces y cifras
+        run: python scripts/nobel.py check

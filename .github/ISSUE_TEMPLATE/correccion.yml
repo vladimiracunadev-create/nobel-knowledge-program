@@ -1,0 +1,16 @@
+name: Corrección de contenido
+description: Un dato, fecha, cita o interpretación es incorrecto
+labels: [correccion]
+body:
+  - type: input
+    id: ruta
+    attributes: {label: Archivo o página, placeholder: premios/fisica/1903/marie-curie/README.md}
+    validations: {required: true}
+  - type: textarea
+    id: error
+    attributes: {label: Qué es incorrecto}
+    validations: {required: true}
+  - type: textarea
+    id: fuente
+    attributes: {label: Fuente que lo demuestra, description: URL, DOI o referencia}
+    validations: {required: true}

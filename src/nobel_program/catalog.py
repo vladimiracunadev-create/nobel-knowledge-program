@@ -18,6 +18,68 @@ CATEGORY_PATHS = {
     "lit": "literature", "pea": "peace", "eco": "economic-sciences",
 }
 CATEGORIES = tuple(CATEGORY_NAMES)
+# Carpeta de cada disciplina bajo premios/
+DIRS = {"phy": "fisica", "chem": "quimica", "med": "medicina", "lit": "literatura", "pea": "paz", "eco": "economia"}
+# Carpetas de expedientes escritas a mano antes de existir el generador.
+SLUG_OVERRIDES = {"1921-phy:26": "einstein"}
+UNIDADES = (
+    ("Introducción", "resultado esperado, diagnóstico y mapa de preguntas"),
+    ("Contexto", "historia y debates previos, evitando presentismo"),
+    ("Galardonados", "biografías breves, colaboradores, redes y condiciones institucionales"),
+    ("Antes del avance", "problemas irresueltos y teorías entonces disponibles"),
+    ("Problema original", "pregunta precisa y condiciones del momento"),
+    ("Fundamentos", "conceptos, definiciones y supuestos necesarios"),
+    ("Métodos", "cómo se obtuvieron y evaluaron los argumentos o datos"),
+    ("Cronología", "versiones iniciales, dificultades y avances acumulativos"),
+    ("Contribución", "explicación profunda y articulada del fenómeno, obra o iniciativa"),
+    ("Evidencia primaria", "experimento, documento, obra o corpus original"),
+    ("Ejemplos", "problemas graduados, representaciones y errores comunes"),
+    ("Recepción", "réplicas, crítica, recepción literaria o efectos diplomáticos"),
+    ("Reconocimiento", "qué reconoció realmente el jurado y cuándo se concedió"),
+    ("Debates", "controversias sustentadas y diversas interpretaciones"),
+    ("Límites", "alcance, fallas, resultados corregidos y preguntas abiertas"),
+    ("Aplicaciones", "usos reales y distinción entre ciencia, tecnología e inferencia"),
+    ("Conexiones", "influencias antes/después y cruces entre categorías"),
+    ("Ética e impacto", "beneficios, daños, distribución y responsabilidades"),
+    ("Práctica", "proyecto, rúbrica, autoevaluación, soluciones diferenciadas"),
+    ("Síntesis", "explicación integradora, bibliografía y nuevas investigaciones"),
+)
+
+
+def slugify(text, limit=60):
+    import re
+    import unicodedata
+    tabla = str.maketrans({"ł": "l", "Ł": "L", "ø": "o", "Ø": "O", "đ": "d", "Đ": "D", "ð": "d", "Ð": "D", "ı": "i", "ß": "ss", "æ": "ae", "Æ": "AE", "œ": "oe", "Œ": "OE", "þ": "th", "Þ": "Th"})
+    text = unicodedata.normalize("NFKD", (text or "").translate(tabla)).encode("ascii", "ignore").decode("ascii").lower()
+    return re.sub(r"[^a-z0-9]+", "-", text).strip("-")[:limit].strip("-")
+
+
+def assignment_slugs(prize):
+    """Pares (asignación, carpeta) únicos y estables dentro de un premio."""
+    used, out = set(), []
+    for a in prize["asignaciones"]:
+        lid = a.get("laureado_id") or "x"
+        slug = SLUG_OVERRIDES.get(f"{prize['id']}:{lid}") or slugify(a.get("nombre") or "") or f"laureado-{lid}"
+        if slug in used:
+            slug = f"{slug}-{lid}"
+        used.add(slug)
+        out.append((a, slug))
+    return out
+
+
+def prize_dir(prize):
+    return f"premios/{DIRS[prize['categoria']]}/{prize['anio']}"
+
+
+def expediente_state(root, prize):
+    """'desarrollado' si alguna carpeta de laureado tiene sus 20 unidades."""
+    if not prize["asignaciones"]:
+        return "sin_laureados"
+    base = Path(root) / prize_dir(prize)
+    for _, slug in assignment_slugs(prize):
+        if len(list((base / slug).glob("unidad-??.md"))) == 20:
+            return "desarrollado"
+    return "andamiaje"
 
 
 def localized(value):
@@ -113,7 +175,7 @@ def normalize(prizes, laureates, collected_at=None):
     return {"meta": {"fuente": "NobelPrize.org API 2.1", "consultado_utc": collected_at, "premios": len(result), "laureados_identificados": len(ls), "politica_vacios": "ausente no equivale a sin premio"}, "premios": result, "laureados": sorted(ls.values(), key=lambda x: x["id"])}
 
 
-def coverage(catalog, end_year=2026):
+def coverage(catalog, end_year=2026, root=None):
     """Crea años/categorías como casillas; 'sin registro' NO significa ausencia de premio.
 
     El estado 'sin_premio_confirmado' exige corroboración del histórico oficial
@@ -127,7 +189,7 @@ def coverage(catalog, end_year=2026):
                 continue
             uid = f"{year}-{cat}"
             prize = indexed.get(uid)
-            out.append({"anio": year, "categoria": cat, "id": uid, "estado": prize["estado"] if prize else "sin_registro_verificado", "expediente": "desarrollado" if uid == "1921-phy" else "pendiente", "fuente": _prize_url(cat, year)})
+            out.append({"anio": year, "categoria": cat, "id": uid, "estado": prize["estado"] if prize else "sin_registro_verificado", "expediente": (expediente_state(root, prize) if (prize and root) else ("andamiaje" if prize else "pendiente")), "ruta": (prize_dir(prize) + "/" if prize else ""), "fuente": _prize_url(cat, year)})
     return out
 
 
@@ -135,8 +197,8 @@ def save_catalog(catalog, root: Path, end_year=2026):
     outdir = root / "data" / "catalog"
     outdir.mkdir(parents=True, exist_ok=True)
     (outdir / "catalogo.json").write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    slots = coverage(catalog, end_year=end_year)
+    slots = coverage(catalog, end_year=end_year, root=root)
     with (outdir / "cobertura.csv").open("w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=["anio", "categoria", "id", "estado", "expediente", "fuente"])
+        w = csv.DictWriter(f, fieldnames=["anio", "categoria", "id", "estado", "expediente", "ruta", "fuente"])
         w.writeheader(); w.writerows(slots)
     return len(slots)

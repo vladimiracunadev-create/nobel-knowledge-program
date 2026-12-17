@@ -6,8 +6,11 @@ import sys
 from pathlib import Path
 from .api import fetch_all
 from .catalog import normalize, save_catalog
-from .site import write_site
+from .site import build_site
 from .scaffold import scaffold
+from .programa import build_programa
+from .visual import build_visual
+from .validar import validar
 
 
 def root_path():
@@ -29,11 +32,16 @@ def main(argv=None):
     sy.add_argument("--until", type=int, default=2026)
     imp = sub.add_parser("import-fixture", help="Importación de archivo de prueba local; NO catálogo oficial")
     imp.add_argument("--until", type=int, default=2026)
+    imp.add_argument("--force", action="store_true", help="Sobrescribir un catálogo completo con la muestra")
     sub.add_parser("stats", help="Estadísticas del catálogo local")
     se = sub.add_parser("search", help="Buscar nombre o año en el catálogo")
     se.add_argument("texto")
-    sub.add_parser("build-site", help="Generar HTML offline del catálogo sincronizado")
-    sub.add_parser("scaffold", help="Genera índices (no lecciones) para cada premio registrado, sin sobrescribir")
+    bs = sub.add_parser("build-site", help="Generar el sitio estático (GitHub Pages) en dist/sitio")
+    bs.add_argument("--out", type=Path, default=None)
+    sub.add_parser("scaffold", help="Crea premios/<disciplina>/<año>/<galardonado>/ sin sobrescribir lo escrito a mano")
+    sub.add_parser("build-program", help="Genera programa/ (años, décadas, conexiones) y los diagramas SVG")
+    sub.add_parser("build-all", help="scaffold + build-program + build-site")
+    sub.add_parser("check", help="Valida estructura, enlaces y cifras contra el catálogo")
     args = parser.parse_args(argv)
     root = args.root.resolve()
     try:
@@ -41,11 +49,13 @@ def main(argv=None):
             if args.cmd == "sync":
                 prizes, laureates = fetch_all("nobelPrizes"), fetch_all("laureates")
             else:
+                actual = root / "data/catalog/catalogo.json"
+                if not args.force and actual.exists() and len(json.loads(actual.read_text(encoding="utf-8"))["premios"]) > 100:
+                    raise ValueError("Ya hay un catálogo oficial completo; import-fixture lo sobrescribiría con 4 premios. Usa --force si de verdad lo quieres.")
                 payload = json.loads((root / "tests/fixtures/api_sample.json").read_text(encoding="utf-8"))
                 prizes, laureates = payload["nobelPrizes"], payload["laureates"]
             cat = normalize(prizes, laureates)
-            slots = save_catalog(cat, root, args.until)
-            write_site(cat, root / "site/catalogo.html")
+            slots = save_catalog(cat, root, max(args.until, max(p["anio"] for p in cat["premios"])))
             mode = "MUESTRA DE PRUEBA" if args.cmd == "import-fixture" else "SINCRONIZADO DESDE FUENTE OFICIAL"
             print(f"{mode}: {len(cat['premios'])} premios, {len(cat['laureados'])} laureados, {slots} casillas históricas.")
         elif args.cmd == "stats":
@@ -62,11 +72,30 @@ def main(argv=None):
                     print(f"{prize['anio']} · {prize['categoria_es']} · {', '.join(a.get('nombre') or '?' for a in prize['asignaciones'])} · {prize['fuente']}")
         elif args.cmd == "scaffold":
             cat = load(root)
-            print(json.dumps(scaffold(cat, root), ensure_ascii=False))
+            res = scaffold(cat, root)
+            save_catalog(cat, root, max(p["anio"] for p in cat["premios"]))
+            print(json.dumps(res, ensure_ascii=False))
+        elif args.cmd == "build-program":
+            cat = load(root)
+            print(json.dumps({**build_programa(cat, root), "diagramas": build_visual(cat, root)}, ensure_ascii=False))
         elif args.cmd == "build-site":
             cat = load(root)
-            write_site(cat, root / "site/catalogo.html")
-            print("Portal regenerado: site/catalogo.html")
+            print(json.dumps(build_site(cat, root, args.out or root / "dist" / "sitio"), ensure_ascii=False))
+        elif args.cmd == "build-all":
+            cat = load(root)
+            r1 = scaffold(cat, root)
+            save_catalog(cat, root, max(p["anio"] for p in cat["premios"]))
+            r2 = build_programa(cat, root)
+            r3 = build_visual(cat, root)
+            r4 = build_site(cat, root, root / "dist" / "sitio")
+            print(json.dumps({"scaffold": r1, "programa": r2, "diagramas": r3, "sitio": r4}, ensure_ascii=False))
+        elif args.cmd == "check":
+            cat = load(root)
+            errores = validar(cat, root)
+            for e in errores[:60]:
+                print("✗", e)
+            print(f"{len(errores)} problema(s)." if errores else "✓ Estructura, enlaces y cifras consistentes.")
+            return 1 if errores else 0
         return 0
     except (RuntimeError, FileNotFoundError, ValueError) as exc:
         print(f"Error: {exc}", file=sys.stderr)

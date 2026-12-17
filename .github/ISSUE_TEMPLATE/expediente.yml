@@ -1,0 +1,14 @@
+name: Proponer o reclamar un expediente
+description: Quiero desarrollar las 20 unidades de un galardonado
+labels: [expediente]
+body:
+  - type: input
+    id: premio
+    attributes: {label: Edición y galardonado, placeholder: "1903 Física — Marie Curie"}
+    validations: {required: true}
+  - type: textarea
+    id: fuentes
+    attributes: {label: Fuentes primarias disponibles}
+  - type: dropdown
+    id: nivel
+    attributes: {label: Experiencia en la disciplina, options: [Estudiante, Docente, Investigador, Autodidacta]}
