@@ -1,75 +1,49 @@
-<!-- generado:nobel-scaffold -->
-# 📖 Literatura 1902 — Theodor Mommsen
+# Literatura 1902 — Theodor Mommsen · La *Historia de Roma* y el arte de escribir historia
 
-> **Estado pedagógico: ⬜ NO INICIADO.** Esta carpeta es un espacio listo para el expediente de 20 unidades. Los datos de abajo son la ficha oficial; **no es una explicación profunda** hasta que las unidades existan y pasen revisión.
+**Estado:** expediente desarrollado (20 unidades), pendiente de revisión externa. **Tipo de contenido:** guía de lectura crítica de historiografía, epigrafía y derecho romano, con actividades de análisis de fuentes; adaptada a humanidades (sin ecuaciones ni laboratorio).
 
-[🏠 Inicio](../../../../README.md) · [📅 Año 1902](../../../../programa/anios/1902.md) · [🏅 Premio 1902](../README.md) · [🗂️ Literatura](../../../../premios/literatura/README.md)
+**Tres fechas que no se mezclan:** obra principal, 1854 a 1856 (*Römische Geschichte*, tres volúmenes; el volumen de las provincias es de 1885) · premio del **año 1902**, anunciado según Wikipedia el 13 de noviembre de 1902 `⚠️ pendiente de verificación en NobelPrize.org` · ceremonia el **10 de diciembre de 1902** en Estocolmo.
 
-## 📖 Biografía y línea de vida
+[📖 Biografía de Theodor Mommsen — su vida y su obra](../../../../biografias/1900s/theodor-mommsen.md) (léela antes de empezar las unidades).
 
-[Lee la biografía completa de Theodor Mommsen](../../../../biografias/1900s/theodor-mommsen.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
-
-![Línea de vida de Theodor Mommsen](../../../../assets/diagramas/biografias/theodor-mommsen.svg)
-
-**Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y la edad con que se recibieron. Sirve para ubicar el premio dentro de la vida y de la época.
-
-## Ficha oficial
-
-| Dato | Valor |
-|---|---|
-| Galardonado | Theodor Mommsen |
-| Tipo | persona |
-| Nacimiento / fallecimiento | 1817-11-30 / 1903-11-01 |
-| Premio | Literatura 1902 (`1902-lit`) |
-| Porción del premio | 1 |
-| Fuente oficial del premio | <https://www.nobelprize.org/prizes/literature/1902/summary/> |
-| Fuente oficial del laureado | <https://www.nobelprize.org/laureate/571> |
-
-**Motivación oficial** (texto original en inglés, tal como lo publica la Fundación Nobel):
+**Motivación oficial** (texto original en inglés, Fundación Nobel):
 
 > the greatest living master of the art of historical writing, with special reference to his monumental work, <I>A history of Rome</I>
 
-## Con quién compartió el premio
+Ficha oficial: [premio](https://www.nobelprize.org/prizes/literature/1902/summary/) · [laureado](https://www.nobelprize.org/laureate/571). Premio no compartido.
 
-- Premio no compartido.
+[🏠 Inicio](../../../../README.md) · [🏅 Premio 1902](../README.md) · [📅 Año 1902](../../../../programa/anios/1902.md)
 
-## Mapa de las 20 unidades
+## Itinerario completo
 
-![Mapa de las 20 unidades](../../../../assets/diagramas/mapa-20-unidades.svg)
+| Unidad | Tema |
+|---|---|
+| [01](unidad-01.md) | Introducción: qué se aprende al leer a un historiador premiado |
+| [02](unidad-02.md) | Contexto: la Alemania de 1817 a 1903 y la erudición sobre Roma |
+| [03](unidad-03.md) | El galardonado y su red: de Garding a la Academia de Berlín |
+| [04](unidad-04.md) | Antes de Mommsen: Niebuhr, Livio y la crisis de la historia antigua de Roma |
+| [05](unidad-05.md) | El problema original: reconstruir Roma desde las piedras y los textos |
+| [06](unidad-06.md) | Fundamentos: conceptos para leer historia antigua |
+| [07](unidad-07.md) | Métodos: cómo se argumenta en historiografía y epigrafía |
+| [08](unidad-08.md) | Cronología de la obra y de la recepción inicial |
+| [09](unidad-09.md) | Contribución: la *Römische Geschichte* como relato y como método |
+| [10](unidad-10.md) | Evidencia primaria: inscripciones, monedas y el corpus |
+| [11](unidad-11.md) | Ejemplos graduados y errores comunes |
+| [12](unidad-12.md) | Recepción: del éxito de público a la crítica del anacronismo |
+| [13](unidad-13.md) | Reconocimiento: qué premió realmente el jurado en 1902 |
+| [14](unidad-14.md) | Debates: Treitschke, Bismarck y la Historia como Literatura |
+| [15](unidad-15.md) | Límites de la obra y del premio |
+| [16](unidad-16.md) | Aplicaciones: usos del corpus y de la crítica de fuentes hoy |
+| [17](unidad-17.md) | Conexiones: Niebuhr, Gibbon, Wilamowitz y el resto de 1902 |
+| [18](unidad-18.md) | Ética e impacto: memoria, nación y responsabilidad del historiador |
+| [19](unidad-19.md) | Proyecto integrador: un ensayo crítico con rúbrica |
+| [20](unidad-20.md) | Síntesis e investigación: qué queda y qué falta |
 
-**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
+## Notas de método
 
-Enfoque de esta disciplina: **lectura crítica en lengua original, análisis textual y recepción**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
+- Cada unidad lleva pregunta, actividad, evidencia y fuentes. Las unidades 19 y 20 son de integración.
+- Las fuentes son sobre todo secundarias de acceso abierto (Wikipedia, LeMO del Museo de Historia Alemana, una reproducción del discurso de Wirsén); nobelprize.org no pudo consultarse directamente, así que datos de ese sitio llegan de segunda mano o están marcados `⚠️ pendiente de verificación`.
+- El expediente no cita pasajes de la obra de Mommsen: se remite a la traducción en dominio público para que el lector los verifique.
+- No es una acreditación formal.
 
-| # | Unidad | Qué debe resolver | Estado |
-|---:|---|---|---|
-| 01 | Introducción | resultado esperado, diagnóstico y mapa de preguntas | ⬜ pendiente |
-| 02 | Contexto | historia y debates previos, evitando presentismo | ⬜ pendiente |
-| 03 | Galardonados | biografías breves, colaboradores, redes y condiciones institucionales | ⬜ pendiente |
-| 04 | Antes del avance | problemas irresueltos y teorías entonces disponibles | ⬜ pendiente |
-| 05 | Problema original | pregunta precisa y condiciones del momento | ⬜ pendiente |
-| 06 | Fundamentos | conceptos, definiciones y supuestos necesarios | ⬜ pendiente |
-| 07 | Métodos | cómo se obtuvieron y evaluaron los argumentos o datos | ⬜ pendiente |
-| 08 | Cronología | versiones iniciales, dificultades y avances acumulativos | ⬜ pendiente |
-| 09 | Contribución | explicación profunda y articulada del fenómeno, obra o iniciativa | ⬜ pendiente |
-| 10 | Evidencia primaria | experimento, documento, obra o corpus original | ⬜ pendiente |
-| 11 | Ejemplos | problemas graduados, representaciones y errores comunes | ⬜ pendiente |
-| 12 | Recepción | réplicas, crítica, recepción literaria o efectos diplomáticos | ⬜ pendiente |
-| 13 | Reconocimiento | qué reconoció realmente el jurado y cuándo se concedió | ⬜ pendiente |
-| 14 | Debates | controversias sustentadas y diversas interpretaciones | ⬜ pendiente |
-| 15 | Límites | alcance, fallas, resultados corregidos y preguntas abiertas | ⬜ pendiente |
-| 16 | Aplicaciones | usos reales y distinción entre ciencia, tecnología e inferencia | ⬜ pendiente |
-| 17 | Conexiones | influencias antes/después y cruces entre categorías | ⬜ pendiente |
-| 18 | Ética e impacto | beneficios, daños, distribución y responsabilidades | ⬜ pendiente |
-| 19 | Práctica | proyecto, rúbrica, autoevaluación, soluciones diferenciadas | ⬜ pendiente |
-| 20 | Síntesis | explicación integradora, bibliografía y nuevas investigaciones | ⬜ pendiente |
-
-## Cómo desarrollar este expediente
-
-1. Copia la [plantilla editorial](../../../../docs/plantillas/expediente.md) y registra fuentes primarias y secundarias reales.
-2. Escribe las unidades en orden, con explicación, ejemplo, actividad y evidencia (referencia: [expediente Einstein 1921](../../../../premios/fisica/1921/einstein/README.md)).
-3. Cada afirmación factual lleva una fuente trazable; lo que no se pueda verificar se marca como pendiente, nunca se inventa.
-4. Al terminar las 20 unidades ejecuta `python scripts/nobel.py check`: el estado pasa a **desarrollado** y las matrices se actualizan solas.
-5. Enlaza el expediente en la [síntesis del año 1902](../../../../programa/anios/1902.md).
-
-Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
+Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel.
