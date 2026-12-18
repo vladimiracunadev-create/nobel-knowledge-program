@@ -61,3 +61,10 @@ Las unidades 6, 7, 11, 16 y 19 contienen cálculos (conteo de estereoisómeros 2
 **Prerrequisitos:** álgebra básica y potencias de 2; nociones de química orgánica (grupos funcionales) ayudan. La página de la Fundación Nobel rechazó la consulta automática (HTTP 403), por lo que su texto (incluida la conferencia Nobel) no se usó; tampoco se consultó el texto completo de los artículos originales.
 
 Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
+
+<!-- recursos:inicio -->
+## 📦 Recursos del expediente
+
+- [Material integral](material_integral.md): las 20 unidades en un solo archivo, con fuentes y puntos pendientes.
+- [Guía de evaluación y rúbrica](evaluaciones/guia_y_rubrica.md): diagnóstico, criterios de evidencia y autoevaluación.
+<!-- recursos:fin -->

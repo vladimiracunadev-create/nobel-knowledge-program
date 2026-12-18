@@ -21,9 +21,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 |---:|---|:---:|
 | [1901](1901/README.md) | Jacobus H. van 't Hoff | ✅ |
 | [1902](1902/README.md) | Emil Fischer | ✅ |
-| [1903](1903/README.md) | Svante Arrhenius | ⬜ |
-| [1904](1904/README.md) | Sir William Ramsay | ⬜ |
-| [1905](1905/README.md) | Adolf von Baeyer | ⬜ |
+| [1903](1903/README.md) | Svante Arrhenius | ✅ |
+| [1904](1904/README.md) | Sir William Ramsay | ✅ |
+| [1905](1905/README.md) | Adolf von Baeyer | ✅ |
 | [1906](1906/README.md) | Henri Moissan | ⬜ |
 | [1907](1907/README.md) | Eduard Buchner | ⬜ |
 | [1908](1908/README.md) | Ernest Rutherford | ⬜ |

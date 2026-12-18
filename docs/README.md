@@ -49,6 +49,8 @@
 | [Niveles](metodologia/niveles.md) | Los seis niveles de competencia |
 | [Biografías](BIOGRAFIAS.md) | Cómo se escribe una biografía de 3 000+ palabras |
 | [Estándares de evidencia](ESTANDARES_DE_EVIDENCIA.md) | Qué cuenta como evidencia y cómo se marca |
+| [Revisión externa](REVISION_EXTERNA.md) | Qué significa «pendiente de revisión externa» y cómo pedirla |
+| [Cartera de verificación](PENDIENTES.md) | Marcas ⚠️ por biografía y expediente (generada) |
 | [Criterios editoriales](investigacion/criterios-editoriales.md) | Cuándo un expediente es «revisado» |
 | [Lo que el Nobel no cuenta](investigacion/lo-que-el-nobel-no-cuenta.md) | Límites del reconocimiento |
 

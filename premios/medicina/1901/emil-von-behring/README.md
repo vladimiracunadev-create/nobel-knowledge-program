@@ -38,3 +38,10 @@ Fuente: [ficha del premio en NobelPrize.org](https://www.nobelprize.org/prizes/m
 **Prerrequisitos:** ninguno; basta curiosidad y lectura cuidadosa. Las cifras de letalidad se usan solo para practicar razonamiento sobre sesgos.
 
 Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
+
+<!-- recursos:inicio -->
+## 📦 Recursos del expediente
+
+- [Material integral](material_integral.md): las 20 unidades en un solo archivo, con fuentes y puntos pendientes.
+- [Guía de evaluación y rúbrica](evaluaciones/guia_y_rubrica.md): diagnóstico, criterios de evidencia y autoevaluación.
+<!-- recursos:fin -->

@@ -58,3 +58,10 @@ Las unidades 6, 9, 11 y 19 contienen cálculos (π = cRT, ecuación de van 't Ho
 **Prerrequisitos:** para los niveles básicos basta álgebra y logaritmos; la ecuación de van 't Hoff usa un cociente y una exponencial, y se resuelve con calculadora. La página de la Fundación Nobel rechazó la consulta automática, por lo que su texto (incluida la conferencia Nobel) no se usó.
 
 Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
+
+<!-- recursos:inicio -->
+## 📦 Recursos del expediente
+
+- [Material integral](material_integral.md): las 20 unidades en un solo archivo, con fuentes y puntos pendientes.
+- [Guía de evaluación y rúbrica](evaluaciones/guia_y_rubrica.md): diagnóstico, criterios de evidencia y autoevaluación.
+<!-- recursos:fin -->

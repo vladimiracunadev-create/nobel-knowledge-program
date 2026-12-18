@@ -20,24 +20,24 @@
 | [Élie Ducommun](elie-ducommun.md) | Paz 1902 | ✅ | 4399 |
 | [Albert Gobat](albert-gobat.md) | Paz 1902 | ✅ | 4203 |
 | [Theodor Mommsen](theodor-mommsen.md) | Literatura 1902 | ✅ | 3856 |
-| [Henri Becquerel](henri-becquerel.md) | Física 1903 | ⬜ | — |
-| [Pierre Curie](pierre-curie.md) | Física 1903 | ⬜ | — |
-| [Marie Curie](marie-curie.md) | Física 1903, Química 1911 | ⬜ | — |
-| [Svante Arrhenius](svante-arrhenius.md) | Química 1903 | ⬜ | — |
-| [Niels Ryberg Finsen](niels-ryberg-finsen.md) | Fisiología o Medicina 1903 | ⬜ | — |
-| [Randal Cremer](randal-cremer.md) | Paz 1903 | ⬜ | — |
-| [Bjørnstjerne Bjørnson](bjornstjerne-bjornson.md) | Literatura 1903 | ⬜ | — |
-| [Lord Rayleigh](lord-rayleigh.md) | Física 1904 | ⬜ | — |
-| [Sir William Ramsay](sir-william-ramsay.md) | Química 1904 | ⬜ | — |
-| [Ivan Pavlov](ivan-pavlov.md) | Fisiología o Medicina 1904 | ⬜ | — |
-| [Institute of International Law](institute-of-international-law.md) | Paz 1904 | ⬜ | — |
-| [Frédéric Mistral](frederic-mistral.md) | Literatura 1904 | ⬜ | — |
-| [José Echegaray](jose-echegaray.md) | Literatura 1904 | ⬜ | — |
-| [Philipp Lenard](philipp-lenard.md) | Física 1905 | ⬜ | — |
-| [Adolf von Baeyer](adolf-von-baeyer.md) | Química 1905 | ⬜ | — |
-| [Robert Koch](robert-koch.md) | Fisiología o Medicina 1905 | ⬜ | — |
-| [Bertha von Suttner](bertha-von-suttner.md) | Paz 1905 | ⬜ | — |
-| [Henryk Sienkiewicz](henryk-sienkiewicz.md) | Literatura 1905 | ⬜ | — |
+| [Henri Becquerel](henri-becquerel.md) | Física 1903 | ✅ | 3683 |
+| [Pierre Curie](pierre-curie.md) | Física 1903 | ✅ | 4061 |
+| [Marie Curie](marie-curie.md) | Física 1903, Química 1911 | ✅ | 4855 |
+| [Svante Arrhenius](svante-arrhenius.md) | Química 1903 | ✅ | 4373 |
+| [Niels Ryberg Finsen](niels-ryberg-finsen.md) | Fisiología o Medicina 1903 | ✅ | 3645 |
+| [Randal Cremer](randal-cremer.md) | Paz 1903 | ✅ | 4974 |
+| [Bjørnstjerne Bjørnson](bjornstjerne-bjornson.md) | Literatura 1903 | ✅ | 4920 |
+| [Lord Rayleigh](lord-rayleigh.md) | Física 1904 | ✅ | 3393 |
+| [Sir William Ramsay](sir-william-ramsay.md) | Química 1904 | ✅ | 3662 |
+| [Ivan Pavlov](ivan-pavlov.md) | Fisiología o Medicina 1904 | ✅ | 4012 |
+| [Institute of International Law](institute-of-international-law.md) | Paz 1904 | ✅ | 5265 |
+| [Frédéric Mistral](frederic-mistral.md) | Literatura 1904 | ✅ | 4569 |
+| [José Echegaray](jose-echegaray.md) | Literatura 1904 | ✅ | 4307 |
+| [Philipp Lenard](philipp-lenard.md) | Física 1905 | ✅ | 4123 |
+| [Adolf von Baeyer](adolf-von-baeyer.md) | Química 1905 | ✅ | 4159 |
+| [Robert Koch](robert-koch.md) | Fisiología o Medicina 1905 | ✅ | 5038 |
+| [Bertha von Suttner](bertha-von-suttner.md) | Paz 1905 | ✅ | 4377 |
+| [Henryk Sienkiewicz](henryk-sienkiewicz.md) | Literatura 1905 | ✅ | 4655 |
 | [J.J. Thomson](j-j-thomson.md) | Física 1906 | ⬜ | — |
 | [Henri Moissan](henri-moissan.md) | Química 1906 | ⬜ | — |
 | [Camillo Golgi](camillo-golgi.md) | Fisiología o Medicina 1906 | ⬜ | — |

@@ -48,7 +48,7 @@ No tienes que recorrer 126 años. **[Empieza aquí](docs/EMPIEZA-AQUI.md)**: eli
 
 ## ✅ Qué puedes leer hoy
 
-Hay **14 biografías** (3 500–4 600 palabras) y **14 expedientes de 20 unidades**. El resto de carpetas son andamiaje con la ficha oficial, listo para desarrollarse.
+Hay **32 biografías** (3 400–5 300 palabras) y **32 expedientes de 20 unidades**. El resto de carpetas son andamiaje con la ficha oficial, listo para desarrollarse.
 
 | Año | Premio | Galardonado | Biografía | Expediente (20 unidades) |
 |---:|---|---|---|---|
@@ -65,9 +65,27 @@ Hay **14 biografías** (3 500–4 600 palabras) y **14 expedientes de 20 unidade
 | 1902 | 📖 Literatura | Theodor Mommsen | [leer](biografias/1900s/theodor-mommsen.md) | [abrir](premios/literatura/1902/theodor-mommsen/README.md) |
 | 1902 | 🕊️ Paz | Élie Ducommun | [leer](biografias/1900s/elie-ducommun.md) | [abrir](premios/paz/1902/elie-ducommun/README.md) |
 | 1902 | 🕊️ Paz | Albert Gobat | [leer](biografias/1900s/albert-gobat.md) | [abrir](premios/paz/1902/albert-gobat/README.md) |
+| 1903 | ⚛️ Física | Henri Becquerel | [leer](biografias/1900s/henri-becquerel.md) | [abrir](premios/fisica/1903/henri-becquerel/README.md) |
+| 1903 | ⚛️ Física | Pierre Curie | [leer](biografias/1900s/pierre-curie.md) | [abrir](premios/fisica/1903/pierre-curie/README.md) |
+| 1903 | ⚛️ Física | Marie Curie | [leer](biografias/1900s/marie-curie.md) | [abrir](premios/fisica/1903/marie-curie/README.md) |
+| 1903 | 🧪 Química | Svante Arrhenius | [leer](biografias/1900s/svante-arrhenius.md) | [abrir](premios/quimica/1903/svante-arrhenius/README.md) |
+| 1903 | 🧬 Medicina | Niels Ryberg Finsen | [leer](biografias/1900s/niels-ryberg-finsen.md) | [abrir](premios/medicina/1903/niels-ryberg-finsen/README.md) |
+| 1903 | 📖 Literatura | Bjørnstjerne Bjørnson | [leer](biografias/1900s/bjornstjerne-bjornson.md) | [abrir](premios/literatura/1903/bjornstjerne-bjornson/README.md) |
+| 1903 | 🕊️ Paz | Randal Cremer | [leer](biografias/1900s/randal-cremer.md) | [abrir](premios/paz/1903/randal-cremer/README.md) |
+| 1904 | ⚛️ Física | Lord Rayleigh | [leer](biografias/1900s/lord-rayleigh.md) | [abrir](premios/fisica/1904/lord-rayleigh/README.md) |
+| 1904 | 🧪 Química | Sir William Ramsay | [leer](biografias/1900s/sir-william-ramsay.md) | [abrir](premios/quimica/1904/sir-william-ramsay/README.md) |
+| 1904 | 🧬 Medicina | Ivan Pavlov | [leer](biografias/1900s/ivan-pavlov.md) | [abrir](premios/medicina/1904/ivan-pavlov/README.md) |
+| 1904 | 📖 Literatura | Frédéric Mistral | [leer](biografias/1900s/frederic-mistral.md) | [abrir](premios/literatura/1904/frederic-mistral/README.md) |
+| 1904 | 📖 Literatura | José Echegaray | [leer](biografias/1900s/jose-echegaray.md) | [abrir](premios/literatura/1904/jose-echegaray/README.md) |
+| 1904 | 🕊️ Paz | Institut de Droit International | [leer](biografias/1900s/institute-of-international-law.md) | [abrir](premios/paz/1904/institute-of-international-law/README.md) |
+| 1905 | ⚛️ Física | Philipp Lenard | [leer](biografias/1900s/philipp-lenard.md) | [abrir](premios/fisica/1905/philipp-lenard/README.md) |
+| 1905 | 🧪 Química | Adolf von Baeyer | [leer](biografias/1900s/adolf-von-baeyer.md) | [abrir](premios/quimica/1905/adolf-von-baeyer/README.md) |
+| 1905 | 🧬 Medicina | Robert Koch | [leer](biografias/1900s/robert-koch.md) | [abrir](premios/medicina/1905/robert-koch/README.md) |
+| 1905 | 📖 Literatura | Henryk Sienkiewicz | [leer](biografias/1900s/henryk-sienkiewicz.md) | [abrir](premios/literatura/1905/henryk-sienkiewicz/README.md) |
+| 1905 | 🕊️ Paz | Bertha von Suttner | [leer](biografias/1900s/bertha-von-suttner.md) | [abrir](premios/paz/1905/bertha-von-suttner/README.md) |
 | 1921 | ⚛️ Física | Albert Einstein | [leer](biografias/1920s/albert-einstein.md) | [abrir](premios/fisica/1921/einstein/README.md) |
 
-Síntesis de cada año: [1901](programa/anios/1901.md) · [1902](programa/anios/1902.md). Todo está pendiente de revisión externa.
+Síntesis de cada año: [1901](programa/anios/1901.md) · [1902](programa/anios/1902.md) · [1903](programa/anios/1903.md) · [1904](programa/anios/1904.md) · [1905](programa/anios/1905.md). Todo está pendiente de revisión externa.
 
 ## 🎯 Objetivo del programa
 
@@ -83,9 +101,9 @@ Para lograrlo, el programa estudia **cada caso a fondo** (un expediente de 20 un
 | Carpeta y ficha oficial por edición | ✅ | 688 (`premios/<disciplina>/<año>/`) |
 | Espacio por galardonado con mapa de 20 unidades | ✅ | 1 036 (`premios/<disciplina>/<año>/<galardonado>/`) |
 | Programa de integración por año, década y conexiones | ✅ | 126 años · 13 décadas · 4 índices de conexiones |
-| Biografía por galardonado (3 000+ palabras), con enlaces de ida y vuelta al expediente | 🟡 | 1 028 fichas con estructura y línea de vida · **14 redactadas** (Einstein, 1901 y 1902; 3 500–4 600 palabras cada una) |
+| Biografía por galardonado (3 000+ palabras), con enlaces de ida y vuelta al expediente | 🟡 | 1 028 fichas con estructura y línea de vida · **32 redactadas** (Einstein y 1901–1905; 3 400–5 300 palabras cada una) |
 | Sitio web, diagramas SVG y CI | ✅ | GitHub Pages · 1 215 diagramas (línea de vida, años, décadas, páginas) · validación automática |
-| **Expedientes de 20 unidades desarrollados** | 🟡 | **14 de 1 036** (piloto Einstein, Física 1921; y todos los de 1901 y 1902) |
+| **Expedientes de 20 unidades desarrollados** | 🟡 | **32 de 1 036** (piloto Einstein, Física 1921; y todos los de 1901 a 1905) |
 | Revisión externa por especialistas | ⬜ | 0 |
 
 > **Honestidad editorial.** Que exista una carpeta con su ficha oficial **no** significa que el premio esté explicado en profundidad: eso ocurre cuando se escriben las 20 unidades. La cobertura documental (estructura) y la completitud pedagógica (contenido) se miden por separado.
@@ -130,7 +148,7 @@ Antes de estudiar una obra, se estudia a quien la hizo. Cada galardonado tiene u
 
 **Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y, junto al nombre del premio, la edad con que se recibieron. Aquí se ve que Einstein recibió el Nobel de Física (año 1921) a los 42 años, diecisiete años después de los trabajos de 1905 que lo originaron.
 
-Estado: **14 de 1 028 redactadas**. Reglas y estructura en la [guía de biografías](docs/BIOGRAFIAS.md); avance en [`biografias.csv`](data/catalog/biografias.csv).
+Estado: **32 de 1 028 redactadas**. Reglas y estructura en la [guía de biografías](docs/BIOGRAFIAS.md); avance en [`biografias.csv`](data/catalog/biografias.csv).
 
 ## 1. Propósito y principios
 

@@ -12,24 +12,24 @@ id,nombre,tipo,primer_premio,ruta,estado,palabras
 464,Élie Ducommun,persona,1902,biografias/1900s/elie-ducommun.md,redactada,4399
 465,Albert Gobat,persona,1902,biografias/1900s/albert-gobat.md,redactada,4203
 571,Theodor Mommsen,persona,1902,biografias/1900s/theodor-mommsen.md,redactada,3856
-4,Henri Becquerel,persona,1903,biografias/1900s/henri-becquerel.md,pendiente,0
-5,Pierre Curie,persona,1903,biografias/1900s/pierre-curie.md,pendiente,0
-6,Marie Curie,persona,1903,biografias/1900s/marie-curie.md,pendiente,0
-162,Svante Arrhenius,persona,1903,biografias/1900s/svante-arrhenius.md,pendiente,0
-295,Niels Ryberg Finsen,persona,1903,biografias/1900s/niels-ryberg-finsen.md,pendiente,0
-466,Randal Cremer,persona,1903,biografias/1900s/randal-cremer.md,pendiente,0
-572,Bjørnstjerne Bjørnson,persona,1903,biografias/1900s/bjornstjerne-bjornson.md,pendiente,0
-8,Lord Rayleigh,persona,1904,biografias/1900s/lord-rayleigh.md,pendiente,0
-163,Sir William Ramsay,persona,1904,biografias/1900s/sir-william-ramsay.md,pendiente,0
-296,Ivan Pavlov,persona,1904,biografias/1900s/ivan-pavlov.md,pendiente,0
-467,Institute of International Law,organizacion,1904,biografias/1900s/institute-of-international-law.md,pendiente,0
-573,Frédéric Mistral,persona,1904,biografias/1900s/frederic-mistral.md,pendiente,0
-574,José Echegaray,persona,1904,biografias/1900s/jose-echegaray.md,pendiente,0
-9,Philipp Lenard,persona,1905,biografias/1900s/philipp-lenard.md,pendiente,0
-164,Adolf von Baeyer,persona,1905,biografias/1900s/adolf-von-baeyer.md,pendiente,0
-297,Robert Koch,persona,1905,biografias/1900s/robert-koch.md,pendiente,0
-468,Bertha von Suttner,persona,1905,biografias/1900s/bertha-von-suttner.md,pendiente,0
-575,Henryk Sienkiewicz,persona,1905,biografias/1900s/henryk-sienkiewicz.md,pendiente,0
+4,Henri Becquerel,persona,1903,biografias/1900s/henri-becquerel.md,redactada,3683
+5,Pierre Curie,persona,1903,biografias/1900s/pierre-curie.md,redactada,4061
+6,Marie Curie,persona,1903,biografias/1900s/marie-curie.md,redactada,4855
+162,Svante Arrhenius,persona,1903,biografias/1900s/svante-arrhenius.md,redactada,4373
+295,Niels Ryberg Finsen,persona,1903,biografias/1900s/niels-ryberg-finsen.md,redactada,3645
+466,Randal Cremer,persona,1903,biografias/1900s/randal-cremer.md,redactada,4974
+572,Bjørnstjerne Bjørnson,persona,1903,biografias/1900s/bjornstjerne-bjornson.md,redactada,4920
+8,Lord Rayleigh,persona,1904,biografias/1900s/lord-rayleigh.md,redactada,3393
+163,Sir William Ramsay,persona,1904,biografias/1900s/sir-william-ramsay.md,redactada,3662
+296,Ivan Pavlov,persona,1904,biografias/1900s/ivan-pavlov.md,redactada,4012
+467,Institute of International Law,organizacion,1904,biografias/1900s/institute-of-international-law.md,redactada,5265
+573,Frédéric Mistral,persona,1904,biografias/1900s/frederic-mistral.md,redactada,4569
+574,José Echegaray,persona,1904,biografias/1900s/jose-echegaray.md,redactada,4307
+9,Philipp Lenard,persona,1905,biografias/1900s/philipp-lenard.md,redactada,4123
+164,Adolf von Baeyer,persona,1905,biografias/1900s/adolf-von-baeyer.md,redactada,4159
+297,Robert Koch,persona,1905,biografias/1900s/robert-koch.md,redactada,5038
+468,Bertha von Suttner,persona,1905,biografias/1900s/bertha-von-suttner.md,redactada,4377
+575,Henryk Sienkiewicz,persona,1905,biografias/1900s/henryk-sienkiewicz.md,redactada,4655
 10,J.J. Thomson,persona,1906,biografias/1900s/j-j-thomson.md,pendiente,0
 165,Henri Moissan,persona,1906,biografias/1900s/henri-moissan.md,pendiente,0
 298,Camillo Golgi,persona,1906,biografias/1900s/camillo-golgi.md,pendiente,0

@@ -21,9 +21,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 |---:|---|:---:|
 | [1901](1901/README.md) | Emil von Behring | ✅ |
 | [1902](1902/README.md) | Ronald Ross | ✅ |
-| [1903](1903/README.md) | Niels Ryberg Finsen | ⬜ |
-| [1904](1904/README.md) | Ivan Pavlov | ⬜ |
-| [1905](1905/README.md) | Robert Koch | ⬜ |
+| [1903](1903/README.md) | Niels Ryberg Finsen | ✅ |
+| [1904](1904/README.md) | Ivan Pavlov | ✅ |
+| [1905](1905/README.md) | Robert Koch | ✅ |
 | [1906](1906/README.md) | Camillo Golgi, Santiago Ramón y Cajal | ⬜ |
 | [1907](1907/README.md) | Alphonse Laveran | ⬜ |
 | [1908](1908/README.md) | Ilya Mechnikov, Paul Ehrlich | ⬜ |

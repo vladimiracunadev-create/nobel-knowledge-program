@@ -50,3 +50,10 @@ La conferencia Nobel de Gobat es posterior: 18 de julio de 1906 (según Wikipedi
 No hay ecuaciones: se trabaja con documentos, tratados, resoluciones y cronologías. Cada unidad trae una pregunta, una actividad, la evidencia esperada y sus fuentes. Las unidades 19 y 20 integran todo el trabajo. No se requiere formación previa.
 
 Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
+
+<!-- recursos:inicio -->
+## 📦 Recursos del expediente
+
+- [Material integral](material_integral.md): las 20 unidades en un solo archivo, con fuentes y puntos pendientes.
+- [Guía de evaluación y rúbrica](evaluaciones/guia_y_rubrica.md): diagnóstico, criterios de evidencia y autoevaluación.
+<!-- recursos:fin -->

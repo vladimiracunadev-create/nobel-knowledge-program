@@ -1,0 +1,41 @@
+<!-- generado:nobel-recursos -->
+# Cartera de verificación
+
+[🏠 Inicio](../README.md) · [Revisión externa](REVISION_EXTERNA.md) · [Estándares de evidencia](ESTANDARES_DE_EVIDENCIA.md)
+
+Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **928** marcas en 32 galardonados.
+
+| Año | Galardonado | Biografía | Marcas | Expediente | Marcas |
+|---:|---|---|---:|---|---:|
+| 1901 | Wilhelm Conrad Röntgen | [biografía](../biografias/1900s/wilhelm-conrad-rontgen.md) | 8 | [expediente](../premios/fisica/1901/wilhelm-conrad-rontgen/README.md) | 28 |
+| 1901 | Jacobus H. van 't Hoff | [biografía](../biografias/1900s/jacobus-h-van-t-hoff.md) | 7 | [expediente](../premios/quimica/1901/jacobus-h-van-t-hoff/README.md) | 19 |
+| 1901 | Emil von Behring | [biografía](../biografias/1900s/emil-von-behring.md) | 5 | [expediente](../premios/medicina/1901/emil-von-behring/README.md) | 18 |
+| 1901 | Henry Dunant | [biografía](../biografias/1900s/henry-dunant.md) | 5 | [expediente](../premios/paz/1901/henry-dunant/README.md) | 10 |
+| 1901 | Frédéric Passy | [biografía](../biografias/1900s/frederic-passy.md) | 11 | [expediente](../premios/paz/1901/frederic-passy/README.md) | 27 |
+| 1901 | Sully Prudhomme | [biografía](../biografias/1900s/sully-prudhomme.md) | 15 | [expediente](../premios/literatura/1901/sully-prudhomme/README.md) | 16 |
+| 1902 | Hendrik A. Lorentz | [biografía](../biografias/1900s/hendrik-a-lorentz.md) | 8 | [expediente](../premios/fisica/1902/hendrik-a-lorentz/README.md) | 13 |
+| 1902 | Pieter Zeeman | [biografía](../biografias/1900s/pieter-zeeman.md) | 9 | [expediente](../premios/fisica/1902/pieter-zeeman/README.md) | 19 |
+| 1902 | Emil Fischer | [biografía](../biografias/1900s/emil-fischer.md) | 13 | [expediente](../premios/quimica/1902/emil-fischer/README.md) | 17 |
+| 1902 | Ronald Ross | [biografía](../biografias/1900s/ronald-ross.md) | 7 | [expediente](../premios/medicina/1902/ronald-ross/README.md) | 10 |
+| 1902 | Élie Ducommun | [biografía](../biografias/1900s/elie-ducommun.md) | 16 | [expediente](../premios/paz/1902/elie-ducommun/README.md) | 13 |
+| 1902 | Albert Gobat | [biografía](../biografias/1900s/albert-gobat.md) | 12 | [expediente](../premios/paz/1902/albert-gobat/README.md) | 13 |
+| 1902 | Theodor Mommsen | [biografía](../biografias/1900s/theodor-mommsen.md) | 11 | [expediente](../premios/literatura/1902/theodor-mommsen/README.md) | 11 |
+| 1903 | Henri Becquerel | [biografía](../biografias/1900s/henri-becquerel.md) | 7 | [expediente](../premios/fisica/1903/henri-becquerel/README.md) | 15 |
+| 1903 | Pierre Curie | [biografía](../biografias/1900s/pierre-curie.md) | 7 | [expediente](../premios/fisica/1903/pierre-curie/README.md) | 24 |
+| 1903 | Marie Curie | [biografía](../biografias/1900s/marie-curie.md) | 16 | [expediente](../premios/fisica/1903/marie-curie/README.md) | 22 |
+| 1903 | Svante Arrhenius | [biografía](../biografias/1900s/svante-arrhenius.md) | 24 | [expediente](../premios/quimica/1903/svante-arrhenius/README.md) | 37 |
+| 1903 | Niels Ryberg Finsen | [biografía](../biografias/1900s/niels-ryberg-finsen.md) | 10 | [expediente](../premios/medicina/1903/niels-ryberg-finsen/README.md) | 7 |
+| 1903 | Randal Cremer | [biografía](../biografias/1900s/randal-cremer.md) | 9 | [expediente](../premios/paz/1903/randal-cremer/README.md) | 21 |
+| 1903 | Bjørnstjerne Bjørnson | [biografía](../biografias/1900s/bjornstjerne-bjornson.md) | 13 | [expediente](../premios/literatura/1903/bjornstjerne-bjornson/README.md) | 16 |
+| 1904 | Lord Rayleigh | [biografía](../biografias/1900s/lord-rayleigh.md) | 10 | [expediente](../premios/fisica/1904/lord-rayleigh/README.md) | 25 |
+| 1904 | Sir William Ramsay | [biografía](../biografias/1900s/sir-william-ramsay.md) | 14 | [expediente](../premios/quimica/1904/sir-william-ramsay/README.md) | 20 |
+| 1904 | Ivan Pavlov | [biografía](../biografias/1900s/ivan-pavlov.md) | 13 | [expediente](../premios/medicina/1904/ivan-pavlov/README.md) | 12 |
+| 1904 | Institute of International Law | [biografía](../biografias/1900s/institute-of-international-law.md) | 10 | [expediente](../premios/paz/1904/institute-of-international-law/README.md) | 17 |
+| 1904 | Frédéric Mistral | [biografía](../biografias/1900s/frederic-mistral.md) | 12 | [expediente](../premios/literatura/1904/frederic-mistral/README.md) | 14 |
+| 1904 | José Echegaray | [biografía](../biografias/1900s/jose-echegaray.md) | 13 | [expediente](../premios/literatura/1904/jose-echegaray/README.md) | 13 |
+| 1905 | Philipp Lenard | [biografía](../biografias/1900s/philipp-lenard.md) | 13 | [expediente](../premios/fisica/1905/philipp-lenard/README.md) | 12 |
+| 1905 | Adolf von Baeyer | [biografía](../biografias/1900s/adolf-von-baeyer.md) | 13 | [expediente](../premios/quimica/1905/adolf-von-baeyer/README.md) | 23 |
+| 1905 | Robert Koch | [biografía](../biografias/1900s/robert-koch.md) | 23 | [expediente](../premios/medicina/1905/robert-koch/README.md) | 55 |
+| 1905 | Bertha von Suttner | [biografía](../biografias/1900s/bertha-von-suttner.md) | 7 | [expediente](../premios/paz/1905/bertha-von-suttner/README.md) | 16 |
+| 1905 | Henryk Sienkiewicz | [biografía](../biografias/1900s/henryk-sienkiewicz.md) | 12 | [expediente](../premios/literatura/1905/henryk-sienkiewicz/README.md) | 12 |
+| 1921 | Albert Einstein | [biografía](../biografias/1920s/albert-einstein.md) | 0 | [expediente](../premios/fisica/1921/einstein/README.md) | 0 |

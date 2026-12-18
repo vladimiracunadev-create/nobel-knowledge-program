@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../../../README.md) · [📅 Integración del año 1905](../../../programa/anios/1905.md) · [🗂️ Todos los premios de Química](../README.md) · [← 1904](../1904/README.md) · [1906 →](../1906/README.md)
 
-**Estado del expediente:** ⬜ andamiaje (carpetas listas)
+**Estado del expediente:** ✅ desarrollado
 **Fuente oficial:** <https://www.nobelprize.org/prizes/chemistry/1905/summary/>
 **Identificador:** `1905-chem`
 

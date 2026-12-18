@@ -5,9 +5,9 @@
 |---:|---|:---:|
 | [1901](1901/README.md) | Wilhelm Conrad Röntgen | ✅ |
 | [1902](1902/README.md) | Hendrik A. Lorentz, Pieter Zeeman | ✅ |
-| [1903](1903/README.md) | Henri Becquerel, Pierre Curie, Marie Curie | ⬜ |
-| [1904](1904/README.md) | Lord Rayleigh | ⬜ |
-| [1905](1905/README.md) | Philipp Lenard | ⬜ |
+| [1903](1903/README.md) | Henri Becquerel, Pierre Curie, Marie Curie | ✅ |
+| [1904](1904/README.md) | Lord Rayleigh | ✅ |
+| [1905](1905/README.md) | Philipp Lenard | ✅ |
 | [1906](1906/README.md) | J.J. Thomson | ⬜ |
 | [1907](1907/README.md) | Albert A. Michelson | ⬜ |
 | [1908](1908/README.md) | Gabriel Lippmann | ⬜ |

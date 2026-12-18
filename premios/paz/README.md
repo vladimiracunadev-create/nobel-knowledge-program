@@ -21,9 +21,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 |---:|---|:---:|
 | [1901](1901/README.md) | Henry Dunant, Frédéric Passy | ✅ |
 | [1902](1902/README.md) | Élie Ducommun, Albert Gobat | ✅ |
-| [1903](1903/README.md) | Randal Cremer | ⬜ |
-| [1904](1904/README.md) | Institute of International Law | ⬜ |
-| [1905](1905/README.md) | Bertha von Suttner | ⬜ |
+| [1903](1903/README.md) | Randal Cremer | ✅ |
+| [1904](1904/README.md) | Institute of International Law | ✅ |
+| [1905](1905/README.md) | Bertha von Suttner | ✅ |
 | [1906](1906/README.md) | Theodore Roosevelt | ⬜ |
 | [1907](1907/README.md) | Ernesto Teodoro Moneta, Louis Renault | ⬜ |
 | [1908](1908/README.md) | Klas Pontus Arnoldson, Fredrik Bajer | ⬜ |

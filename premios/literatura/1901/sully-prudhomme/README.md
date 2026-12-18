@@ -45,3 +45,10 @@ Ficha oficial: [premio](https://www.nobelprize.org/prizes/literature/1901/summar
 - Las fuentes son sobre todo secundarias de acceso abierto (Wikipedia, Wikisource, un blog divulgativo) y la ficha oficial; nobelprize.org devolvió error 403 para varias páginas al consultarse directamente, así que citas y datos de ese sitio llegan de segunda mano o están marcados `⚠️ pendiente de verificación`.
 - Los poemas se leen en dominio público (Wikisource, Gallica); el expediente solo cita dos versos verificados de «Le Vase brisé».
 - No es una acreditación formal.
+
+<!-- recursos:inicio -->
+## 📦 Recursos del expediente
+
+- [Material integral](material_integral.md): las 20 unidades en un solo archivo, con fuentes y puntos pendientes.
+- [Guía de evaluación y rúbrica](evaluaciones/guia_y_rubrica.md): diagnóstico, criterios de evidencia y autoevaluación.
+<!-- recursos:fin -->

@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../../../README.md) · [📅 Integración del año 1904](../../../programa/anios/1904.md) · [🗂️ Todos los premios de Fisiología o Medicina](../README.md) · [← 1903](../1903/README.md) · [1905 →](../1905/README.md)
 
-**Estado del expediente:** ⬜ andamiaje (carpetas listas)
+**Estado del expediente:** ✅ desarrollado
 **Fuente oficial:** <https://www.nobelprize.org/prizes/medicine/1904/summary/>
 **Identificador:** `1904-med`
 
