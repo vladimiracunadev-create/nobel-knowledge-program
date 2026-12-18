@@ -1,75 +1,56 @@
-<!-- generado:nobel-scaffold -->
-# 📖 Literatura 1903 — Bjørnstjerne Bjørnson
+# Literatura 1903 — Bjørnstjerne Bjørnson · Poesía, teatro y nación en la Noruega de la unión
 
-> **Estado pedagógico: ⬜ NO INICIADO.** Esta carpeta es un espacio listo para el expediente de 20 unidades. Los datos de abajo son la ficha oficial; **no es una explicación profunda** hasta que las unidades existan y pasen revisión.
+**Estado:** expediente desarrollado (20 unidades), pendiente de revisión externa. **Tipo de contenido:** guía de lectura crítica de narrativa campesina, drama histórico y social, lírica cívica y recepción, con actividades de análisis de textos y de fuentes; adaptada a humanidades (sin ecuaciones ni laboratorio).
 
-[🏠 Inicio](../../../../README.md) · [📅 Año 1903](../../../../programa/anios/1903.md) · [🏅 Premio 1903](../README.md) · [🗂️ Literatura](../../../../premios/literatura/README.md)
+**Tres fechas que no se mezclan:** obra, de 1857 (*Synnøve Solbakken*) a 1909 (*Når den ny vin blomstrer*), con *Over Ævne I* en 1883 y *Ja, vi elsker dette landet* cantada por primera vez el 17 de mayo de 1864 · premio del **año 1903** (fecha del anuncio con discrepancias entre fuentes: 8 de octubre o 19 de noviembre, `⚠️ pendiente de verificación en NobelPrize.org`) · ceremonia el **10 de diciembre de 1903** en Estocolmo.
 
-## 📖 Biografía y línea de vida
+[📖 Biografía de Bjørnstjerne Bjørnson — su vida y su obra](../../../../biografias/1900s/bjornstjerne-bjornson.md) (léela antes de empezar las unidades).
 
-[Lee la biografía completa de Bjørnstjerne Bjørnson](../../../../biografias/1900s/bjornstjerne-bjornson.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
-
-![Línea de vida de Bjørnstjerne Bjørnson](../../../../assets/diagramas/biografias/bjornstjerne-bjornson.svg)
-
-**Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y la edad con que se recibieron. Sirve para ubicar el premio dentro de la vida y de la época.
-
-## Ficha oficial
-
-| Dato | Valor |
-|---|---|
-| Galardonado | Bjørnstjerne Bjørnson |
-| Tipo | persona |
-| Nacimiento / fallecimiento | 1832-12-08 / 1910-04-26 |
-| Premio | Literatura 1903 (`1903-lit`) |
-| Porción del premio | 1 |
-| Fuente oficial del premio | <https://www.nobelprize.org/prizes/literature/1903/summary/> |
-| Fuente oficial del laureado | <https://www.nobelprize.org/laureate/572> |
-
-**Motivación oficial** (texto original en inglés, tal como lo publica la Fundación Nobel):
+**Motivación oficial** (texto original en inglés, Fundación Nobel):
 
 > as a tribute to his noble, magnificent and versatile poetry, which has always been distinguished by both the freshness of its inspiration and the rare purity of its spirit
 
-## Con quién compartió el premio
+Ficha oficial: [premio](https://www.nobelprize.org/prizes/literature/1903/summary/) · [laureado](https://www.nobelprize.org/laureate/572). Premio no compartido.
 
-- Premio no compartido.
+[🏠 Inicio](../../../../README.md) · [🏅 Premio 1903](../README.md) · [📅 Año 1903](../../../../programa/anios/1903.md)
 
-## Mapa de las 20 unidades
+## Itinerario completo
 
-![Mapa de las 20 unidades](../../../../assets/diagramas/mapa-20-unidades.svg)
+| Unidad | Tema |
+|---|---|
+| [01](unidad-01.md) | Introducción: qué se aprende al leer a un poeta que fue también un tribuno |
+| [02](unidad-02.md) | Contexto: Noruega entre la unión con Suecia, la lengua y la nación |
+| [03](unidad-03.md) | El galardonado y su red: Kvikne, Molde, Christiania, Aulestad |
+| [04](unidad-04.md) | Antes del avance: sagas, cuentos populares y la literatura danesa-noruega |
+| [05](unidad-05.md) | El problema original: contar a un país a sí mismo |
+| [06](unidad-06.md) | Fundamentos: conceptos para leer a Bjørnson |
+| [07](unidad-07.md) | Métodos: cómo se argumenta en crítica literaria e historia cultural |
+| [08](unidad-08.md) | Cronología de la obra y de la recepción inicial |
+| [09](unidad-09.md) | Contribución: cuatro formas para un mismo proyecto moral |
+| [10](unidad-10.md) | Evidencia primaria: qué textos puedes leer y cuáles no se verificaron |
+| [11](unidad-11.md) | Ejemplos graduados: de una canción a un debate teatral |
+| [12](unidad-12.md) | Recepción: del himno popular al declive en los escenarios |
+| [13](unidad-13.md) | Reconocimiento: qué premió realmente el jurado en 1903 |
+| [14](unidad-14.md) | Debates: Bjørnson e Ibsen, y la moral frente al realismo |
+| [15](unidad-15.md) | Límites de la obra, de la persona y del premio |
+| [16](unidad-16.md) | Aplicaciones: usos civiles y educativos de su obra |
+| [17](unidad-17.md) | Conexiones: Ibsen, Grieg, Brandes, Zola y el resto de la Europa literaria |
+| [18](unidad-18.md) | Ética e impacto: nación, minorías y responsabilidad del escritor |
+| [19](unidad-19.md) | Proyecto integrador: un dossier de lectura crítica con rúbrica |
+| [20](unidad-20.md) | Síntesis e investigación: qué queda y qué falta |
 
-**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
+## Notas de método
 
-Enfoque de esta disciplina: **lectura crítica en lengua original, análisis textual y recepción**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
+- Cada unidad lleva pregunta, actividad, evidencia y fuentes. Las unidades 19 y 20 son de integración.
+- Las fuentes son sobre todo secundarias de acceso abierto (*Norsk biografisk leksikon*, Wikipedia, encyclopedia.com con el discurso de presentación de Wirsén, Proyecto Gutenberg para textos de dominio público); nobelprize.org devolvió error de acceso, así que los datos de ese sitio llegan de segunda mano o están marcados `⚠️ pendiente de verificación`.
+- El expediente no reproduce pasajes de la obra: remite a ediciones de dominio público (Bjørnson murió en 1910) para que el lector las verifique, y no se leyeron los originales noruego-daneses.
+- No es una acreditación formal.
 
-| # | Unidad | Qué debe resolver | Estado |
-|---:|---|---|---|
-| 01 | Introducción | resultado esperado, diagnóstico y mapa de preguntas | ⬜ pendiente |
-| 02 | Contexto | historia y debates previos, evitando presentismo | ⬜ pendiente |
-| 03 | Galardonados | biografías breves, colaboradores, redes y condiciones institucionales | ⬜ pendiente |
-| 04 | Antes del avance | problemas irresueltos y teorías entonces disponibles | ⬜ pendiente |
-| 05 | Problema original | pregunta precisa y condiciones del momento | ⬜ pendiente |
-| 06 | Fundamentos | conceptos, definiciones y supuestos necesarios | ⬜ pendiente |
-| 07 | Métodos | cómo se obtuvieron y evaluaron los argumentos o datos | ⬜ pendiente |
-| 08 | Cronología | versiones iniciales, dificultades y avances acumulativos | ⬜ pendiente |
-| 09 | Contribución | explicación profunda y articulada del fenómeno, obra o iniciativa | ⬜ pendiente |
-| 10 | Evidencia primaria | experimento, documento, obra o corpus original | ⬜ pendiente |
-| 11 | Ejemplos | problemas graduados, representaciones y errores comunes | ⬜ pendiente |
-| 12 | Recepción | réplicas, crítica, recepción literaria o efectos diplomáticos | ⬜ pendiente |
-| 13 | Reconocimiento | qué reconoció realmente el jurado y cuándo se concedió | ⬜ pendiente |
-| 14 | Debates | controversias sustentadas y diversas interpretaciones | ⬜ pendiente |
-| 15 | Límites | alcance, fallas, resultados corregidos y preguntas abiertas | ⬜ pendiente |
-| 16 | Aplicaciones | usos reales y distinción entre ciencia, tecnología e inferencia | ⬜ pendiente |
-| 17 | Conexiones | influencias antes/después y cruces entre categorías | ⬜ pendiente |
-| 18 | Ética e impacto | beneficios, daños, distribución y responsabilidades | ⬜ pendiente |
-| 19 | Práctica | proyecto, rúbrica, autoevaluación, soluciones diferenciadas | ⬜ pendiente |
-| 20 | Síntesis | explicación integradora, bibliografía y nuevas investigaciones | ⬜ pendiente |
+Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel.
 
-## Cómo desarrollar este expediente
+<!-- recursos:inicio -->
+## 📦 Recursos del expediente
 
-1. Copia la [plantilla editorial](../../../../docs/plantillas/expediente.md) y registra fuentes primarias y secundarias reales.
-2. Escribe las unidades en orden, con explicación, ejemplo, actividad y evidencia (referencia: [expediente Einstein 1921](../../../../premios/fisica/1921/einstein/README.md)).
-3. Cada afirmación factual lleva una fuente trazable; lo que no se pueda verificar se marca como pendiente, nunca se inventa.
-4. Al terminar las 20 unidades ejecuta `python scripts/nobel.py check`: el estado pasa a **desarrollado** y las matrices se actualizan solas.
-5. Enlaza el expediente en la [síntesis del año 1903](../../../../programa/anios/1903.md).
-
-Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
+- [Material integral](material_integral.md): las 20 unidades en un solo archivo, con fuentes y puntos pendientes.
+- [Guía de evaluación y rúbrica](evaluaciones/guia_y_rubrica.md): diagnóstico, criterios de evidencia y autoevaluación.
+<!-- recursos:fin -->
