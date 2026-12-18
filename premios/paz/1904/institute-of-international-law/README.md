@@ -1,75 +1,61 @@
-<!-- generado:nobel-scaffold -->
 # 🕊️ Paz 1904 — Institute of International Law
 
-> **Estado pedagógico: ⬜ NO INICIADO.** Esta carpeta es un espacio listo para el expediente de 20 unidades. Los datos de abajo son la ficha oficial; **no es una explicación profunda** hasta que las unidades existan y pasen revisión.
+> **Estado: ✅ expediente desarrollado (20 unidades), pendiente de revisión externa.** Lo que no pudo verificarse se marca `⚠️ pendiente de verificación`. NobelPrize.org no estuvo accesible (error 403) durante la redacción; los datos se contrastaron con los textos primarios del propio Instituto (reglamento de 1875 y Manual de Oxford de 1880), el sitio oficial, Wikipedia y otras fuentes citadas en cada unidad.
 
-[🏠 Inicio](../../../../README.md) · [📅 Año 1904](../../../../programa/anios/1904.md) · [🏅 Premio 1904](../README.md) · [🗂️ Paz](../../../../premios/paz/README.md)
+[🏠 Inicio](../../../../README.md) · [📅 Año 1904](../../../../programa/anios/1904.md) · [🏅 Premio 1904](../README.md) · [🗂️ Paz](../../README.md)
 
-## 📖 Biografía y línea de vida
-
-[Lee la biografía completa de Institute of International Law](../../../../biografias/1900s/institute-of-international-law.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
+[📖 Biografía del Institute of International Law](../../../../biografias/1900s/institute-of-international-law.md): su historia institucional, su obra y el contexto del premio. Léela antes de empezar las unidades.
 
 ![Línea de vida de Institute of International Law](../../../../assets/diagramas/biografias/institute-of-international-law.svg)
 
-**Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y la edad con que se recibieron. Sirve para ubicar el premio dentro de la vida y de la época.
+**Cómo leer el diagrama:** el eje es el tiempo; el círculo marca el Nobel de la Paz de 1904. Sirve para ubicar el premio dentro de la historia de la organización, que existía desde 1873.
 
-## Ficha oficial
+## Tres fechas que no deben confundirse
 
-| Dato | Valor |
+| Qué | Cuándo |
 |---|---|
-| Galardonado | Institute of International Law |
-| Tipo | organizacion |
-| Nacimiento / fallecimiento | — / — |
-| Premio | Paz 1904 (`1904-pea`) |
-| Porción del premio | 1 |
-| Fuente oficial del premio | <https://www.nobelprize.org/prizes/peace/1904/summary/> |
-| Fuente oficial del laureado | <https://www.nobelprize.org/laureate/467> |
+| **Trabajo premiado** (reglamento de arbitraje 1875, Manual de Oxford 1880 y labor posterior) | 1873-1904 |
+| **Premio** | Paz **1904** (premio completo, no compartido) |
+| **Ceremonia** | **10 de diciembre de 1904** (⚠️ pendiente de verificación en fuente primaria; no hubo discurso de presentación) |
 
-**Motivación oficial** (texto original en inglés, tal como lo publica la Fundación Nobel):
+**Motivación oficial** (original en inglés): *for its striving in public law to develop peaceful ties between nations and to make the laws of war more humane*. Fuente: [NobelPrize.org](https://www.nobelprize.org/prizes/peace/1904/summary/).
 
-> for its striving in public law to develop peaceful ties between nations and to make the laws of war more humane
+**Copremiados:** ninguno (premio no compartido).
 
-## Con quién compartió el premio
+## Itinerario de las 20 unidades
 
-- Premio no compartido.
+| Unidad | Tema |
+|---|---|
+| [01](unidad-01.md) | Introducción: una academia premiada por la paz |
+| [02](unidad-02.md) | Contexto: Europa entre 1870 y 1904, guerra y optimismo jurídico |
+| [03](unidad-03.md) | La galardonada y su red: once fundadores y una secretaría itinerante |
+| [04](unidad-04.md) | Antes del avance: sin parlamento ni tribunal mundial |
+| [05](unidad-05.md) | El problema original: ofrecer reglas listas cuando los Estados no las tienen |
+| [06](unidad-06.md) | Fundamentos: compromis, arbitraje, lex lata y de lege ferenda |
+| [07](unidad-07.md) | Métodos: sesión, comisión, relator y resolución |
+| [08](unidad-08.md) | Cronología, 1868-1913: de la revista al manual naval |
+| [09](unidad-09.md) | Contribución: el reglamento de arbitraje de 1875 leído por dentro |
+| [10](unidad-10.md) | Evidencia primaria: lectura crítica del Avant-propos de 1880 |
+| [11](unidad-11.md) | Ejemplos: casos graduados con los textos de 1875 y 1880 |
+| [12](unidad-12.md) | Recepción: de Bruselas a La Haya y a los elogios noruegos |
+| [13](unidad-13.md) | Reconocimiento: qué premió el Comité en 1904 |
+| [14](unidad-14.md) | Debates: ¿academia pacifista, club liberal o profesión? |
+| [15](unidad-15.md) | Límites: lo que una academia no puede hacer |
+| [16](unidad-16.md) | Aplicaciones: del compromiso arbitral al derecho humanitario |
+| [17](unidad-17.md) | Conexiones: Moynier, Asser y otros premios de la Paz |
+| [18](unidad-18.md) | Ética e impacto: élites, «civilización» y humanizar la guerra |
+| [19](unidad-19.md) | Proyecto integrador: redactar un reglamento modelo y evaluarlo |
+| [20](unidad-20.md) | Síntesis, bibliografía y nuevas investigaciones |
 
-## Mapa de las 20 unidades
+## Cómo estudiar este expediente
 
-![Mapa de las 20 unidades](../../../../assets/diagramas/mapa-20-unidades.svg)
+No hay ecuaciones: se trabaja con documentos primarios, textos de reglamentos y manuales, cronologías y lectura crítica. Cada unidad trae una pregunta, una actividad, la evidencia esperada y sus fuentes (las unidades 19 y 20 integran todo el trabajo). No se requiere formación jurídica previa. Es un caso institucional: el galardonado es una organización, no una persona.
 
-**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
+Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
 
-Enfoque de esta disciplina: **documentos históricos, actuaciones y resultados comprobables**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
+<!-- recursos:inicio -->
+## 📦 Recursos del expediente
 
-| # | Unidad | Qué debe resolver | Estado |
-|---:|---|---|---|
-| 01 | Introducción | resultado esperado, diagnóstico y mapa de preguntas | ⬜ pendiente |
-| 02 | Contexto | historia y debates previos, evitando presentismo | ⬜ pendiente |
-| 03 | Galardonados | biografías breves, colaboradores, redes y condiciones institucionales | ⬜ pendiente |
-| 04 | Antes del avance | problemas irresueltos y teorías entonces disponibles | ⬜ pendiente |
-| 05 | Problema original | pregunta precisa y condiciones del momento | ⬜ pendiente |
-| 06 | Fundamentos | conceptos, definiciones y supuestos necesarios | ⬜ pendiente |
-| 07 | Métodos | cómo se obtuvieron y evaluaron los argumentos o datos | ⬜ pendiente |
-| 08 | Cronología | versiones iniciales, dificultades y avances acumulativos | ⬜ pendiente |
-| 09 | Contribución | explicación profunda y articulada del fenómeno, obra o iniciativa | ⬜ pendiente |
-| 10 | Evidencia primaria | experimento, documento, obra o corpus original | ⬜ pendiente |
-| 11 | Ejemplos | problemas graduados, representaciones y errores comunes | ⬜ pendiente |
-| 12 | Recepción | réplicas, crítica, recepción literaria o efectos diplomáticos | ⬜ pendiente |
-| 13 | Reconocimiento | qué reconoció realmente el jurado y cuándo se concedió | ⬜ pendiente |
-| 14 | Debates | controversias sustentadas y diversas interpretaciones | ⬜ pendiente |
-| 15 | Límites | alcance, fallas, resultados corregidos y preguntas abiertas | ⬜ pendiente |
-| 16 | Aplicaciones | usos reales y distinción entre ciencia, tecnología e inferencia | ⬜ pendiente |
-| 17 | Conexiones | influencias antes/después y cruces entre categorías | ⬜ pendiente |
-| 18 | Ética e impacto | beneficios, daños, distribución y responsabilidades | ⬜ pendiente |
-| 19 | Práctica | proyecto, rúbrica, autoevaluación, soluciones diferenciadas | ⬜ pendiente |
-| 20 | Síntesis | explicación integradora, bibliografía y nuevas investigaciones | ⬜ pendiente |
-
-## Cómo desarrollar este expediente
-
-1. Copia la [plantilla editorial](../../../../docs/plantillas/expediente.md) y registra fuentes primarias y secundarias reales.
-2. Escribe las unidades en orden, con explicación, ejemplo, actividad y evidencia (referencia: [expediente Einstein 1921](../../../../premios/fisica/1921/einstein/README.md)).
-3. Cada afirmación factual lleva una fuente trazable; lo que no se pueda verificar se marca como pendiente, nunca se inventa.
-4. Al terminar las 20 unidades ejecuta `python scripts/nobel.py check`: el estado pasa a **desarrollado** y las matrices se actualizan solas.
-5. Enlaza el expediente en la [síntesis del año 1904](../../../../programa/anios/1904.md).
-
-Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
+- [Material integral](material_integral.md): las 20 unidades en un solo archivo, con fuentes y puntos pendientes.
+- [Guía de evaluación y rúbrica](evaluaciones/guia_y_rubrica.md): diagnóstico, criterios de evidencia y autoevaluación.
+<!-- recursos:fin -->
