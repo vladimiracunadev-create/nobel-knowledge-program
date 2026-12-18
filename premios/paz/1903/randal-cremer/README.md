@@ -1,75 +1,55 @@
-<!-- generado:nobel-scaffold -->
 # 🕊️ Paz 1903 — Randal Cremer
 
-> **Estado pedagógico: ⬜ NO INICIADO.** Esta carpeta es un espacio listo para el expediente de 20 unidades. Los datos de abajo son la ficha oficial; **no es una explicación profunda** hasta que las unidades existan y pasen revisión.
+> **Estado: ✅ expediente desarrollado (20 unidades), pendiente de revisión externa.** Lo que no pudo verificarse se marca `⚠️ pendiente de verificación`. NobelPrize.org devolvió error 403 durante la redacción; los datos se contrastaron con la biografía de Howard Evans (1909), el *Dictionary of National Biography* (1912), Wikipedia y los documentos citados en cada unidad.
 
-[🏠 Inicio](../../../../README.md) · [📅 Año 1903](../../../../programa/anios/1903.md) · [🏅 Premio 1903](../README.md) · [🗂️ Paz](../../../../premios/paz/README.md)
+[🏠 Inicio](../../../../README.md) · [📅 Año 1903](../../../../programa/anios/1903.md) · [🏅 Premio 1903](../README.md) · [🗂️ Paz](../../README.md)
 
-## 📖 Biografía y línea de vida
+[📖 Biografía de Randal Cremer](../../../../biografias/1900s/randal-cremer.md): su vida, su obra y el contexto del premio. Léela antes de empezar las unidades.
 
-[Lee la biografía completa de Randal Cremer](../../../../biografias/1900s/randal-cremer.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
+## Tres fechas que no deben confundirse
 
-![Línea de vida de Randal Cremer](../../../../assets/diagramas/biografias/randal-cremer.svg)
-
-**Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y la edad con que se recibieron. Sirve para ubicar el premio dentro de la vida y de la época.
-
-## Ficha oficial
-
-| Dato | Valor |
+| Qué | Cuándo |
 |---|---|
-| Galardonado | Randal Cremer |
-| Tipo | persona |
-| Nacimiento / fallecimiento | 1828-03-18 / 1908-07-22 |
-| Premio | Paz 1903 (`1903-pea`) |
-| Porción del premio | 1 |
-| Fuente oficial del premio | <https://www.nobelprize.org/prizes/peace/1903/summary/> |
-| Fuente oficial del laureado | <https://www.nobelprize.org/laureate/466> |
+| **Trabajo reconocido** (Workmen's Peace Association, memoriales, Unión Interparlamentaria) | 1871-1903 |
+| **Premio** | Paz **1903** (anunciado en diciembre según Evans) |
+| **Ceremonia** | 10 de diciembre de 1903 ⚠️ pendiente de verificación; la conferencia Nobel fue el 15 de enero de 1905 en Cristianía, según un resumen del sitio oficial |
 
-**Motivación oficial** (texto original en inglés, tal como lo publica la Fundación Nobel):
+**Motivación oficial** (original en inglés): *for his longstanding and devoted effort in favour of the ideas of peace and arbitration*. Fuente: [NobelPrize.org](https://www.nobelprize.org/prizes/peace/1903/summary/). Premio no compartido.
 
-> for his longstanding and devoted effort in favour of the ideas of peace and arbitration
+## Itinerario de las 20 unidades
 
-## Con quién compartió el premio
+| Unidad | Tema |
+|---|---|
+| [01](unidad-01.md) | Introducción y mapa de preguntas |
+| [02](unidad-02.md) | Contexto: la Gran Bretaña de Cremer, de Fareham a Haggerston |
+| [03](unidad-03.md) | El galardonado y su red: Cremer, Passy, Carnegie, Burt y la Liga |
+| [04](unidad-04.md) | Antes de Cremer: la Peace Society, el *Alabama* y el escepticismo de Salisbury |
+| [05](unidad-05.md) | El problema original: arbitrar de antemano entre dos potencias |
+| [06](unidad-06.md) | Fundamentos: arbitraje, tratado general, ratificación y exclusiones |
+| [07](unidad-07.md) | Métodos: memoriales, delegaciones, reuniones y secretaría |
+| [08](unidad-08.md) | Cronología 1828-1911 |
+| [09](unidad-09.md) | Contribución: la cadena memorial, tratado, Unión y La Haya |
+| [10](unidad-10.md) | Evidencia primaria: cuatro documentos citados por Evans |
+| [11](unidad-11.md) | Ejemplos: elecciones, votos y dinero con aritmética verificada |
+| [12](unidad-12.md) | Recepción: presidentes, adversarios y amigos |
+| [13](unidad-13.md) | Reconocimiento: qué premió el Comité noruego |
+| [14](unidad-14.md) | Debates: arbitraje o desarme, el zar, Sudáfrica |
+| [15](unidad-15.md) | Límites: lo que no pudieron el arbitraje ni Cremer |
+| [16](unidad-16.md) | Aplicaciones: la Corte de La Haya y la diplomacia parlamentaria |
+| [17](unidad-17.md) | Conexiones: Passy, Gobat, Ducommun, Suttner y el *Alabama* |
+| [18](unidad-18.md) | Ética e impacto: el dinero del premio, el imperio y las voces excluidas |
+| [19](unidad-19.md) | Proyecto integrador: redactar y evaluar un memorial |
+| [20](unidad-20.md) | Síntesis, bibliografía y nuevas investigaciones |
 
-- Premio no compartido.
+## Cómo estudiar este expediente
 
-## Mapa de las 20 unidades
+No hay ecuaciones: se trabaja con memoriales, tratados, discursos, votaciones y cronologías, con aritmética sencilla verificada. Cada unidad trae pregunta, actividad, evidencia y fuentes. Las unidades 19 y 20 integran todo. No se requiere formación previa.
 
-![Mapa de las 20 unidades](../../../../assets/diagramas/mapa-20-unidades.svg)
+Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
 
-**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
+<!-- recursos:inicio -->
+## 📦 Recursos del expediente
 
-Enfoque de esta disciplina: **documentos históricos, actuaciones y resultados comprobables**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
-
-| # | Unidad | Qué debe resolver | Estado |
-|---:|---|---|---|
-| 01 | Introducción | resultado esperado, diagnóstico y mapa de preguntas | ⬜ pendiente |
-| 02 | Contexto | historia y debates previos, evitando presentismo | ⬜ pendiente |
-| 03 | Galardonados | biografías breves, colaboradores, redes y condiciones institucionales | ⬜ pendiente |
-| 04 | Antes del avance | problemas irresueltos y teorías entonces disponibles | ⬜ pendiente |
-| 05 | Problema original | pregunta precisa y condiciones del momento | ⬜ pendiente |
-| 06 | Fundamentos | conceptos, definiciones y supuestos necesarios | ⬜ pendiente |
-| 07 | Métodos | cómo se obtuvieron y evaluaron los argumentos o datos | ⬜ pendiente |
-| 08 | Cronología | versiones iniciales, dificultades y avances acumulativos | ⬜ pendiente |
-| 09 | Contribución | explicación profunda y articulada del fenómeno, obra o iniciativa | ⬜ pendiente |
-| 10 | Evidencia primaria | experimento, documento, obra o corpus original | ⬜ pendiente |
-| 11 | Ejemplos | problemas graduados, representaciones y errores comunes | ⬜ pendiente |
-| 12 | Recepción | réplicas, crítica, recepción literaria o efectos diplomáticos | ⬜ pendiente |
-| 13 | Reconocimiento | qué reconoció realmente el jurado y cuándo se concedió | ⬜ pendiente |
-| 14 | Debates | controversias sustentadas y diversas interpretaciones | ⬜ pendiente |
-| 15 | Límites | alcance, fallas, resultados corregidos y preguntas abiertas | ⬜ pendiente |
-| 16 | Aplicaciones | usos reales y distinción entre ciencia, tecnología e inferencia | ⬜ pendiente |
-| 17 | Conexiones | influencias antes/después y cruces entre categorías | ⬜ pendiente |
-| 18 | Ética e impacto | beneficios, daños, distribución y responsabilidades | ⬜ pendiente |
-| 19 | Práctica | proyecto, rúbrica, autoevaluación, soluciones diferenciadas | ⬜ pendiente |
-| 20 | Síntesis | explicación integradora, bibliografía y nuevas investigaciones | ⬜ pendiente |
-
-## Cómo desarrollar este expediente
-
-1. Copia la [plantilla editorial](../../../../docs/plantillas/expediente.md) y registra fuentes primarias y secundarias reales.
-2. Escribe las unidades en orden, con explicación, ejemplo, actividad y evidencia (referencia: [expediente Einstein 1921](../../../../premios/fisica/1921/einstein/README.md)).
-3. Cada afirmación factual lleva una fuente trazable; lo que no se pueda verificar se marca como pendiente, nunca se inventa.
-4. Al terminar las 20 unidades ejecuta `python scripts/nobel.py check`: el estado pasa a **desarrollado** y las matrices se actualizan solas.
-5. Enlaza el expediente en la [síntesis del año 1903](../../../../programa/anios/1903.md).
-
-Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
+- [Material integral](material_integral.md): las 20 unidades en un solo archivo, con fuentes y puntos pendientes.
+- [Guía de evaluación y rúbrica](evaluaciones/guia_y_rubrica.md): diagnóstico, criterios de evidencia y autoevaluación.
+<!-- recursos:fin -->
