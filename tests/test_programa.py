@@ -157,3 +157,27 @@ class DocsTests(unittest.TestCase):
             self.assertEqual(primero.count("cabecera:inicio"), 1)
             self.assertIn("# 📖 Glosario", primero)
             self.assertEqual(primero.count("texto"), 1)
+
+
+class TestRecursos(unittest.TestCase):
+    def test_recursos_generados_son_idempotentes_y_respetan_lo_manual(self):
+        import json, tempfile, shutil
+        from pathlib import Path
+        from nobel_program.recursos import build_recursos, MARCA
+        raiz = Path(__file__).resolve().parents[1]
+        cat = json.loads((raiz / "data/catalog/catalogo.json").read_text(encoding="utf-8"))
+        with tempfile.TemporaryDirectory() as d:
+            d = Path(d)
+            exp = d / "premios/fisica/1901/wilhelm-conrad-rontgen"
+            shutil.copytree(raiz / "premios/fisica/1901/wilhelm-conrad-rontgen", exp)
+            for f in list(exp.glob("material_integral.md")) + list(exp.glob("evaluaciones/*")):
+                f.unlink()
+            r1 = build_recursos(cat, d)
+            self.assertGreaterEqual(r1["escritos"], 2)
+            texto = (exp / "material_integral.md").read_text(encoding="utf-8")
+            self.assertIn(MARCA, texto)
+            self.assertIn("## Bibliografía y claves de cita", texto)
+            self.assertEqual(build_recursos(cat, d)["escritos"], 0)
+            (exp / "material_integral.md").write_text("# a mano\n", encoding="utf-8")
+            build_recursos(cat, d)
+            self.assertEqual((exp / "material_integral.md").read_text(encoding="utf-8"), "# a mano\n")
