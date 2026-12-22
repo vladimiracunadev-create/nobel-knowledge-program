@@ -1,13 +1,12 @@
-<!-- generado:nobel-scaffold -->
 # ⚛️ Física 1925 — James Franck
 
-> **Estado pedagógico: ⬜ NO INICIADO.** Esta carpeta es un espacio listo para el expediente de 20 unidades. Los datos de abajo son la ficha oficial; **no es una explicación profunda** hasta que las unidades existan y pasen revisión.
+> **Estado pedagógico: expediente desarrollado, pendiente de revisión externa.** Trabajo principal: **1914** · Año del premio: **1925** · Ceremonia: **10 de diciembre de 1926** (premio reservado un año).
 
 [🏠 Inicio](../../../../README.md) · [📅 Año 1925](../../../../programa/anios/1925.md) · [🏅 Premio 1925](../README.md) · [🗂️ Física](../../../../premios/fisica/README.md)
 
 ## 📖 Biografía y línea de vida
 
-[Lee la biografía completa de James Franck](../../../../biografias/1920s/james-franck.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
+[📖 Biografía de James Franck](../../../../biografias/1920s/james-franck.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
 
 ![Línea de vida de James Franck](../../../../assets/diagramas/biografias/james-franck.svg)
 
@@ -39,37 +38,40 @@
 
 **Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
 
-Enfoque de esta disciplina: **modelos, ecuaciones, instrumentos y réplica experimental**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
+Enfoque de esta disciplina: **modelos, ecuaciones, instrumentos y réplica experimental**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md).
 
-| # | Unidad | Qué debe resolver | Estado |
-|---:|---|---|---|
-| 01 | Introducción | resultado esperado, diagnóstico y mapa de preguntas | ⬜ pendiente |
-| 02 | Contexto | historia y debates previos, evitando presentismo | ⬜ pendiente |
-| 03 | Galardonados | biografías breves, colaboradores, redes y condiciones institucionales | ⬜ pendiente |
-| 04 | Antes del avance | problemas irresueltos y teorías entonces disponibles | ⬜ pendiente |
-| 05 | Problema original | pregunta precisa y condiciones del momento | ⬜ pendiente |
-| 06 | Fundamentos | conceptos, definiciones y supuestos necesarios | ⬜ pendiente |
-| 07 | Métodos | cómo se obtuvieron y evaluaron los argumentos o datos | ⬜ pendiente |
-| 08 | Cronología | versiones iniciales, dificultades y avances acumulativos | ⬜ pendiente |
-| 09 | Contribución | explicación profunda y articulada del fenómeno, obra o iniciativa | ⬜ pendiente |
-| 10 | Evidencia primaria | experimento, documento, obra o corpus original | ⬜ pendiente |
-| 11 | Ejemplos | problemas graduados, representaciones y errores comunes | ⬜ pendiente |
-| 12 | Recepción | réplicas, crítica, recepción literaria o efectos diplomáticos | ⬜ pendiente |
-| 13 | Reconocimiento | qué reconoció realmente el jurado y cuándo se concedió | ⬜ pendiente |
-| 14 | Debates | controversias sustentadas y diversas interpretaciones | ⬜ pendiente |
-| 15 | Límites | alcance, fallas, resultados corregidos y preguntas abiertas | ⬜ pendiente |
-| 16 | Aplicaciones | usos reales y distinción entre ciencia, tecnología e inferencia | ⬜ pendiente |
-| 17 | Conexiones | influencias antes/después y cruces entre categorías | ⬜ pendiente |
-| 18 | Ética e impacto | beneficios, daños, distribución y responsabilidades | ⬜ pendiente |
-| 19 | Práctica | proyecto, rúbrica, autoevaluación, soluciones diferenciadas | ⬜ pendiente |
-| 20 | Síntesis | explicación integradora, bibliografía y nuevas investigaciones | ⬜ pendiente |
+| # | Unidad | Archivo |
+|---:|---|---|
+| 01 | Introducción: un precio fijo para excitar un átomo | [unidad-01.md](unidad-01.md) |
+| 02 | Contexto: una física que aún no conocía el átomo por dentro | [unidad-02.md](unidad-02.md) |
+| 03 | Galardonados: dos hamburgueses en Berlín | [unidad-03.md](unidad-03.md) |
+| 04 | Antes del avance: espectros, ionización y choques elásticos | [unidad-04.md](unidad-04.md) |
+| 05 | El problema original: ¿qué hace un electrón cuando golpea un átomo? | [unidad-05.md](unidad-05.md) |
+| 06 | Fundamentos: choques elásticos, inelásticos y cuantos | [unidad-06.md](unidad-06.md) |
+| 07 | Métodos: acelerar, frenar y contar | [unidad-07.md](unidad-07.md) |
+| 08 | Cronología: de las primeras medidas al principio de Franck-Condon | [unidad-08.md](unidad-08.md) |
+| 09 | La contribución: leyes del impacto de electrones sobre átomos | [unidad-09.md](unidad-09.md) |
+| 10 | Evidencia primaria: la curva y la línea ultravioleta | [unidad-10.md](unidad-10.md) |
+| 11 | Ejemplos: tres problemas graduados | [unidad-11.md](unidad-11.md) |
+| 12 | Recepción: Bohr, Norteamérica y una corrección | [unidad-12.md](unidad-12.md) |
+| 13 | Reconocimiento: el premio de 1925, entregado en 1926 | [unidad-13.md](unidad-13.md) |
+| 14 | Debates: qué probó el experimento y para quién | [unidad-14.md](unidad-14.md) |
+| 15 | Límites: dónde deja de valer el relato | [unidad-15.md](unidad-15.md) |
+| 16 | Aplicaciones: del tubo didáctico a los espectros moleculares | [unidad-16.md](unidad-16.md) |
+| 17 | Conexiones: antes, después y entre categorías | [unidad-17.md](unidad-17.md) |
+| 18 | Ética e impacto: renunciar, advertir y haber participado | [unidad-18.md](unidad-18.md) |
+| 19 | Práctica: proyecto integrador con datos de ejercicio | [unidad-19.md](unidad-19.md) |
+| 20 | Síntesis: un dato que sobrevivió a su primera explicación | [unidad-20.md](unidad-20.md) |
 
-## Cómo desarrollar este expediente
+## Navegación
 
-1. Copia la [plantilla editorial](../../../../docs/plantillas/expediente.md) y registra fuentes primarias y secundarias reales.
-2. Escribe las unidades en orden, con explicación, ejemplo, actividad y evidencia (referencia: [expediente Einstein 1921](../../../../premios/fisica/1921/einstein/README.md)).
-3. Cada afirmación factual lleva una fuente trazable; lo que no se pueda verificar se marca como pendiente, nunca se inventa.
-4. Al terminar las 20 unidades ejecuta `python scripts/nobel.py check`: el estado pasa a **desarrollado** y las matrices se actualizan solas.
-5. Enlaza el expediente en la [síntesis del año 1925](../../../../programa/anios/1925.md).
+[🏠 Inicio](../../../../README.md) · [🏅 Premio 1925](../README.md) · [Gustav Hertz](../gustav-hertz/README.md) · [📅 Síntesis de 1925](../../../../programa/anios/1925.md)
 
 Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
+
+<!-- recursos:inicio -->
+## 📦 Recursos del expediente
+
+- [Material integral](material_integral.md): las 20 unidades en un solo archivo, con fuentes y puntos pendientes.
+- [Guía de evaluación y rúbrica](evaluaciones/guia_y_rubrica.md): diagnóstico, criterios de evidencia y autoevaluación.
+<!-- recursos:fin -->
