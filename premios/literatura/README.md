@@ -37,8 +37,8 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1916](1916/README.md) | Verner von Heidenstam | ✅ |
 | [1917](1917/README.md) | Karl Gjellerup, Henrik Pontoppidan | ✅ |
 | [1918](1918/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
-| [1919](1919/README.md) | Carl Spitteler | ⬜ |
-| [1920](1920/README.md) | Knut Hamsun | ⬜ |
+| [1919](1919/README.md) | Carl Spitteler | ✅ |
+| [1920](1920/README.md) | Knut Hamsun | ✅ |
 | [1921](1921/README.md) | Anatole France | ⬜ |
 | [1922](1922/README.md) | Jacinto Benavente | ⬜ |
 | [1923](1923/README.md) | William Butler Yeats | ⬜ |

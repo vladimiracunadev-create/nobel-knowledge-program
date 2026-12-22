@@ -40,9 +40,9 @@
 | [International Committee of the Red Cross](international-committee-of-the-red-cross.md) | Paz 1917, Paz 1944, Paz 1963 | ✅ | 3832 |
 | [Karl Gjellerup](karl-gjellerup.md) | Literatura 1917 | ✅ | 3538 |
 | [Henrik Pontoppidan](henrik-pontoppidan.md) | Literatura 1917 | ✅ | 3378 |
-| [Max Planck](max-planck.md) | Física 1918 | ⬜ | — |
-| [Fritz Haber](fritz-haber.md) | Química 1918 | ⬜ | — |
-| [Johannes Stark](johannes-stark.md) | Física 1919 | ⬜ | — |
-| [Jules Bordet](jules-bordet.md) | Fisiología o Medicina 1919 | ⬜ | — |
-| [Woodrow Wilson](woodrow-wilson.md) | Paz 1919 | ⬜ | — |
-| [Carl Spitteler](carl-spitteler.md) | Literatura 1919 | ⬜ | — |
+| [Max Planck](max-planck.md) | Física 1918 | ✅ | 4185 |
+| [Fritz Haber](fritz-haber.md) | Química 1918 | ✅ | 3282 |
+| [Johannes Stark](johannes-stark.md) | Física 1919 | ✅ | 3721 |
+| [Jules Bordet](jules-bordet.md) | Fisiología o Medicina 1919 | ✅ | 3962 |
+| [Woodrow Wilson](woodrow-wilson.md) | Paz 1919 | ✅ | 3504 |
+| [Carl Spitteler](carl-spitteler.md) | Literatura 1919 | ✅ | 3285 |

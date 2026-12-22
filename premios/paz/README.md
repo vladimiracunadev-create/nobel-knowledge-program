@@ -37,8 +37,8 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1916](1916/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1917](1917/README.md) | International Committee of the Red Cross | ✅ |
 | [1918](1918/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
-| [1919](1919/README.md) | Woodrow Wilson | ⬜ |
-| [1920](1920/README.md) | Léon Bourgeois | ⬜ |
+| [1919](1919/README.md) | Woodrow Wilson | ✅ |
+| [1920](1920/README.md) | Léon Bourgeois | ✅ |
 | [1921](1921/README.md) | Hjalmar Branting, Christian Lange | ⬜ |
 | [1922](1922/README.md) | Fridtjof Nansen | ⬜ |
 | [1923](1923/README.md) | _sin galardonados en el registro oficial_ | ⚪ |

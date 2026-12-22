@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../README.md) · [Revisión externa](REVISION_EXTERNA.md) · [Estándares de evidencia](ESTANDARES_DE_EVIDENCIA.md)
 
-Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **1607** marcas en 91 galardonados.
+Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **1705** marcas en 102 galardonados.
 
 | Año | Galardonado | Biografía | Marcas | Expediente | Marcas |
 |---:|---|---|---:|---|---:|
@@ -97,4 +97,15 @@ Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **n
 | 1917 | International Committee of the Red Cross | [biografía](../biografias/1910s/international-committee-of-the-red-cross.md) | 4 | [expediente](../premios/paz/1917/international-committee-of-the-red-cross/README.md) | 5 |
 | 1917 | Karl Gjellerup | [biografía](../biografias/1910s/karl-gjellerup.md) | 4 | [expediente](../premios/literatura/1917/karl-gjellerup/README.md) | 5 |
 | 1917 | Henrik Pontoppidan | [biografía](../biografias/1910s/henrik-pontoppidan.md) | 4 | [expediente](../premios/literatura/1917/henrik-pontoppidan/README.md) | 2 |
+| 1918 | Max Planck | [biografía](../biografias/1910s/max-planck.md) | 3 | [expediente](../premios/fisica/1918/max-planck/README.md) | 3 |
+| 1918 | Fritz Haber | [biografía](../biografias/1910s/fritz-haber.md) | 1 | [expediente](../premios/quimica/1918/fritz-haber/README.md) | 2 |
+| 1919 | Johannes Stark | [biografía](../biografias/1910s/johannes-stark.md) | 1 | [expediente](../premios/fisica/1919/johannes-stark/README.md) | 1 |
+| 1919 | Jules Bordet | [biografía](../biografias/1910s/jules-bordet.md) | 6 | [expediente](../premios/medicina/1919/jules-bordet/README.md) | 3 |
+| 1919 | Woodrow Wilson | [biografía](../biografias/1910s/woodrow-wilson.md) | 5 | [expediente](../premios/paz/1919/woodrow-wilson/README.md) | 4 |
+| 1919 | Carl Spitteler | [biografía](../biografias/1910s/carl-spitteler.md) | 3 | [expediente](../premios/literatura/1919/carl-spitteler/README.md) | 1 |
+| 1920 | Charles Edouard Guillaume | [biografía](../biografias/1920s/charles-edouard-guillaume.md) | 5 | [expediente](../premios/fisica/1920/charles-edouard-guillaume/README.md) | 5 |
+| 1920 | Walther Nernst | [biografía](../biografias/1920s/walther-nernst.md) | 5 | [expediente](../premios/quimica/1920/walther-nernst/README.md) | 1 |
+| 1920 | August Krogh | [biografía](../biografias/1920s/august-krogh.md) | 4 | [expediente](../premios/medicina/1920/august-krogh/README.md) | 30 |
+| 1920 | Léon Bourgeois | [biografía](../biografias/1920s/leon-bourgeois.md) | 6 | [expediente](../premios/paz/1920/leon-bourgeois/README.md) | 3 |
+| 1920 | Knut Hamsun | [biografía](../biografias/1920s/knut-hamsun.md) | 5 | [expediente](../premios/literatura/1920/knut-hamsun/README.md) | 1 |
 | 1921 | Albert Einstein | [biografía](../biografias/1920s/albert-einstein.md) | 0 | [expediente](../premios/fisica/1921/einstein/README.md) | 0 |

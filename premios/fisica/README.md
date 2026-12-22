@@ -20,9 +20,9 @@
 | [1915](1915/README.md) | William Bragg, Lawrence Bragg | ✅ |
 | [1916](1916/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1917](1917/README.md) | Charles Glover Barkla | ✅ |
-| [1918](1918/README.md) | Max Planck | ⬜ |
-| [1919](1919/README.md) | Johannes Stark | ⬜ |
-| [1920](1920/README.md) | Charles Edouard Guillaume | ⬜ |
+| [1918](1918/README.md) | Max Planck | ✅ |
+| [1919](1919/README.md) | Johannes Stark | ✅ |
+| [1920](1920/README.md) | Charles Edouard Guillaume | ✅ |
 | [1921](1921/README.md) | Albert Einstein | ✅ |
 | [1922](1922/README.md) | Niels Bohr | ⬜ |
 | [1923](1923/README.md) | Robert A. Millikan | ⬜ |

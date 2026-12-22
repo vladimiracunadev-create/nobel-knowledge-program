@@ -48,7 +48,7 @@ No tienes que recorrer 126 años. **[Empieza aquí](docs/EMPIEZA-AQUI.md)**: eli
 
 ## ✅ Qué puedes leer hoy
 
-Hay **91 biografías** (3 200–5 300 palabras) y **92 expedientes de 20 unidades**. El resto de carpetas son andamiaje con la ficha oficial, listo para desarrollarse.
+Hay **102 biografías** (3 200–5 300 palabras) y **103 expedientes de 20 unidades**. El resto de carpetas son andamiaje con la ficha oficial, listo para desarrollarse.
 
 <!-- tabla:inicio -->
 | Año | Premio | Galardonado | Nació en | Nacionalidad | Edad | Biografía | Expediente (20 unidades) |
@@ -144,12 +144,23 @@ Hay **91 biografías** (3 200–5 300 palabras) y **92 expedientes de 20 unidade
 | 1917 | 📖 Literatura | Karl Gjellerup | 🇩🇰 Dinamarca | 🇩🇰 Dinamarca | 60 | [leer](biografias/1910s/karl-gjellerup.md) | [abrir](premios/literatura/1917/karl-gjellerup/README.md) |
 | 1917 | 📖 Literatura | Henrik Pontoppidan | 🇩🇰 Dinamarca | 🇩🇰 Dinamarca | 60 | [leer](biografias/1910s/henrik-pontoppidan.md) | [abrir](premios/literatura/1917/henrik-pontoppidan/README.md) |
 | 1917 | 🕊️ Paz | International Committee of the Red Cross | — (organización) | — | — | [leer](biografias/1910s/international-committee-of-the-red-cross.md) | [abrir](premios/paz/1917/international-committee-of-the-red-cross/README.md) |
+| 1918 | ⚛️ Física | Max Planck | 🇩🇪 Alemania <sub>(entonces Holstein)</sub> | 🇩🇪 Alemania | 60 | [leer](biografias/1910s/max-planck.md) | [abrir](premios/fisica/1918/max-planck/README.md) |
+| 1918 | 🧪 Química | Fritz Haber | 🇵🇱 Polonia <sub>(entonces Prusia)</sub> | 🇩🇪 Alemania | 50 | [leer](biografias/1910s/fritz-haber.md) | [abrir](premios/quimica/1918/fritz-haber/README.md) |
+| 1919 | ⚛️ Física | Johannes Stark | 🇩🇪 Alemania | 🇩🇪 Alemania | 45 | [leer](biografias/1910s/johannes-stark.md) | [abrir](premios/fisica/1919/johannes-stark/README.md) |
+| 1919 | 🧬 Medicina | Jules Bordet | 🇧🇪 Bélgica | 🇧🇪 Bélgica | 49 | [leer](biografias/1910s/jules-bordet.md) | [abrir](premios/medicina/1919/jules-bordet/README.md) |
+| 1919 | 📖 Literatura | Carl Spitteler | 🇨🇭 Suiza | 🇨🇭 Suiza | 74 | [leer](biografias/1910s/carl-spitteler.md) | [abrir](premios/literatura/1919/carl-spitteler/README.md) |
+| 1919 | 🕊️ Paz | Woodrow Wilson | 🇺🇸 Estados Unidos | 🇺🇸 Estados Unidos | 62 | [leer](biografias/1910s/woodrow-wilson.md) | [abrir](premios/paz/1919/woodrow-wilson/README.md) |
+| 1920 | ⚛️ Física | Charles Edouard Guillaume | 🇨🇭 Suiza | 🇨🇭 Suiza | 59 | [leer](biografias/1920s/charles-edouard-guillaume.md) | [abrir](premios/fisica/1920/charles-edouard-guillaume/README.md) |
+| 1920 | 🧪 Química | Walther Nernst | 🇵🇱 Polonia <sub>(entonces Prusia)</sub> | 🇩🇪 Alemania | 56 | [leer](biografias/1920s/walther-nernst.md) | [abrir](premios/quimica/1920/walther-nernst/README.md) |
+| 1920 | 🧬 Medicina | August Krogh | 🇩🇰 Dinamarca | 🇩🇰 Dinamarca | 46 | [leer](biografias/1920s/august-krogh.md) | [abrir](premios/medicina/1920/august-krogh/README.md) |
+| 1920 | 📖 Literatura | Knut Hamsun | 🇳🇴 Noruega | 🇳🇴 Noruega | 61 | [leer](biografias/1920s/knut-hamsun.md) | [abrir](premios/literatura/1920/knut-hamsun/README.md) |
+| 1920 | 🕊️ Paz | Léon Bourgeois | 🇫🇷 Francia | 🇫🇷 Francia | 69 | [leer](biografias/1920s/leon-bourgeois.md) | [abrir](premios/paz/1920/leon-bourgeois/README.md) |
 | 1921 | ⚛️ Física | Albert Einstein | 🇩🇪 Alemania | 🇩🇪 Alemania · 🇨🇭 Suiza | 42 | [leer](biografias/1920s/albert-einstein.md) | [abrir](premios/fisica/1921/einstein/README.md) |
 
 **Cómo leerla:** «Nació en» usa las fronteras actuales (y entre paréntesis, el Estado de entonces); la nacionalidad es la que tenía al recibir el premio y está [curada a mano](data/curado/README.md), pendiente de verificación externa; la edad es la cumplida el 10 de diciembre del año del premio.
 <!-- tabla:fin -->
 
-Síntesis de cada año: [1901](programa/anios/1901.md) · [1902](programa/anios/1902.md) · [1903](programa/anios/1903.md) · [1904](programa/anios/1904.md) · [1905](programa/anios/1905.md) · [1906](programa/anios/1906.md) · [1907](programa/anios/1907.md) · [1908](programa/anios/1908.md) · [1909](programa/anios/1909.md) · [1910](programa/anios/1910.md) · [1911](programa/anios/1911.md) · [1912](programa/anios/1912.md) · [1913](programa/anios/1913.md) · [1914](programa/anios/1914.md) · [1915](programa/anios/1915.md) · [1916](programa/anios/1916.md) · [1917](programa/anios/1917.md). Todo está pendiente de revisión externa.
+Síntesis de cada año: [1901](programa/anios/1901.md) · [1902](programa/anios/1902.md) · [1903](programa/anios/1903.md) · [1904](programa/anios/1904.md) · [1905](programa/anios/1905.md) · [1906](programa/anios/1906.md) · [1907](programa/anios/1907.md) · [1908](programa/anios/1908.md) · [1909](programa/anios/1909.md) · [1910](programa/anios/1910.md) · [1911](programa/anios/1911.md) · [1912](programa/anios/1912.md) · [1913](programa/anios/1913.md) · [1914](programa/anios/1914.md) · [1915](programa/anios/1915.md) · [1916](programa/anios/1916.md) · [1917](programa/anios/1917.md) · [1918](programa/anios/1918.md) · [1919](programa/anios/1919.md) · [1920](programa/anios/1920.md). Todo está pendiente de revisión externa.
 
 ## 🎯 Objetivo del programa
 
@@ -165,9 +176,9 @@ Para lograrlo, el programa estudia **cada caso a fondo** (un expediente de 20 un
 | Carpeta y ficha oficial por edición | ✅ | 688 (`premios/<disciplina>/<año>/`) |
 | Espacio por galardonado con mapa de 20 unidades | ✅ | 1 036 (`premios/<disciplina>/<año>/<galardonado>/`) |
 | Programa de integración por año, década y conexiones | ✅ | 126 años · 13 décadas · 4 índices de conexiones |
-| Biografía por galardonado (3 000+ palabras), con enlaces de ida y vuelta al expediente | 🟡 | 1 028 fichas con estructura y línea de vida · **91 redactadas** (Einstein y 1901–1917; 3 200–5 300 palabras cada una) |
+| Biografía por galardonado (3 000+ palabras), con enlaces de ida y vuelta al expediente | 🟡 | 1 028 fichas con estructura y línea de vida · **102 redactadas** (Einstein y 1901–1920; 3 200–5 300 palabras cada una) |
 | Sitio web, diagramas SVG y CI | ✅ | GitHub Pages · 1 215 diagramas (línea de vida, años, décadas, páginas) · validación automática |
-| **Expedientes de 20 unidades desarrollados** | 🟡 | **92 de 1 036** (piloto Einstein, Física 1921; y todos los de 1901 a 1917) |
+| **Expedientes de 20 unidades desarrollados** | 🟡 | **103 de 1 036** (piloto Einstein, Física 1921; y todos los de 1901 a 1920) |
 | Revisión externa por especialistas | ⬜ | 0 |
 
 > **Honestidad editorial.** Que exista una carpeta con su ficha oficial **no** significa que el premio esté explicado en profundidad: eso ocurre cuando se escriben las 20 unidades. La cobertura documental (estructura) y la completitud pedagógica (contenido) se miden por separado.
@@ -212,7 +223,7 @@ Antes de estudiar una obra, se estudia a quien la hizo. Cada galardonado tiene u
 
 **Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y, junto al nombre del premio, la edad con que se recibieron. Aquí se ve que Einstein recibió el Nobel de Física (año 1921) a los 42 años, diecisiete años después de los trabajos de 1905 que lo originaron.
 
-Estado: **91 de 1 028 redactadas**. Reglas y estructura en la [guía de biografías](docs/BIOGRAFIAS.md); avance en [`biografias.csv`](data/catalog/biografias.csv).
+Estado: **102 de 1 028 redactadas**. Reglas y estructura en la [guía de biografías](docs/BIOGRAFIAS.md); avance en [`biografias.csv`](data/catalog/biografias.csv).
 
 ## 1. Propósito y principios
 

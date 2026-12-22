@@ -7,11 +7,11 @@
 
 | Galardonado | Premios | Estado | Palabras |
 |---|---|:---:|---:|
-| [Charles Edouard Guillaume](charles-edouard-guillaume.md) | Física 1920 | ⬜ | — |
-| [Walther Nernst](walther-nernst.md) | Química 1920 | ⬜ | — |
-| [August Krogh](august-krogh.md) | Fisiología o Medicina 1920 | ⬜ | — |
-| [Léon Bourgeois](leon-bourgeois.md) | Paz 1920 | ⬜ | — |
-| [Knut Hamsun](knut-hamsun.md) | Literatura 1920 | ⬜ | — |
+| [Charles Edouard Guillaume](charles-edouard-guillaume.md) | Física 1920 | ✅ | 3725 |
+| [Walther Nernst](walther-nernst.md) | Química 1920 | ✅ | 3883 |
+| [August Krogh](august-krogh.md) | Fisiología o Medicina 1920 | ✅ | 3685 |
+| [Léon Bourgeois](leon-bourgeois.md) | Paz 1920 | ✅ | 3508 |
+| [Knut Hamsun](knut-hamsun.md) | Literatura 1920 | ✅ | 3744 |
 | [Albert Einstein](albert-einstein.md) | Física 1921 | ✅ | 3973 |
 | [Frederick Soddy](frederick-soddy.md) | Química 1921 | ⬜ | — |
 | [Hjalmar Branting](hjalmar-branting.md) | Paz 1921 | ⬜ | — |

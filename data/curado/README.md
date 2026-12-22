@@ -8,4 +8,6 @@
 | `entonces` | Estado o región al nacer, si difería | Misma API, campo `country` |
 | `nacionalidades` | Nacionalidad o nacionalidades al recibir el premio | Curaduría a partir de las biografías y referencias generales. La API no la publica: **pendiente de verificación externa** |
 
+Excepción: para Max Planck, nacido en Kiel, la API indica «Schleswig»; se corrige a Holstein, el ducado al que pertenecía la ciudad.
+
 La edad no se guarda: se calcula a 10 de diciembre del año del premio con la fecha de nacimiento del catálogo.

@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../../../README.md) · [📅 Integración del año 1919](../../../programa/anios/1919.md) · [🗂️ Todos los premios de Literatura](../README.md) · [← 1918](../1918/README.md) · [1920 →](../1920/README.md)
 
-**Estado del expediente:** ⬜ andamiaje (carpetas listas)
+**Estado del expediente:** ✅ desarrollado
 **Fuente oficial:** <https://www.nobelprize.org/prizes/literature/1919/summary/>
 **Identificador:** `1919-lit`
 

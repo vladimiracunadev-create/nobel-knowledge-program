@@ -5,7 +5,7 @@
 
 Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de desarrollar su expediente Nobel. Cada expediente enlaza a la biografía y la biografía a sus expedientes.
 
-**91 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
+**102 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
 
 ## ✅ Lo que ya puedes leer
 
@@ -101,6 +101,17 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | 1917 | Paz | [International Committee of the Red Cross](1910s/international-committee-of-the-red-cross.md) | 3,832 | [Expediente de 20 unidades](../premios/paz/1917/international-committee-of-the-red-cross/README.md) |
 | 1917 | Literatura | [Karl Gjellerup](1910s/karl-gjellerup.md) | 3,538 | [Expediente de 20 unidades](../premios/literatura/1917/karl-gjellerup/README.md) |
 | 1917 | Literatura | [Henrik Pontoppidan](1910s/henrik-pontoppidan.md) | 3,378 | [Expediente de 20 unidades](../premios/literatura/1917/henrik-pontoppidan/README.md) |
+| 1918 | Física | [Max Planck](1910s/max-planck.md) | 4,185 | [Expediente de 20 unidades](../premios/fisica/1918/max-planck/README.md) |
+| 1918 | Química | [Fritz Haber](1910s/fritz-haber.md) | 3,282 | [Expediente de 20 unidades](../premios/quimica/1918/fritz-haber/README.md) |
+| 1919 | Física | [Johannes Stark](1910s/johannes-stark.md) | 3,721 | [Expediente de 20 unidades](../premios/fisica/1919/johannes-stark/README.md) |
+| 1919 | Fisiología o Medicina | [Jules Bordet](1910s/jules-bordet.md) | 3,962 | [Expediente de 20 unidades](../premios/medicina/1919/jules-bordet/README.md) |
+| 1919 | Paz | [Woodrow Wilson](1910s/woodrow-wilson.md) | 3,504 | [Expediente de 20 unidades](../premios/paz/1919/woodrow-wilson/README.md) |
+| 1919 | Literatura | [Carl Spitteler](1910s/carl-spitteler.md) | 3,285 | [Expediente de 20 unidades](../premios/literatura/1919/carl-spitteler/README.md) |
+| 1920 | Física | [Charles Edouard Guillaume](1920s/charles-edouard-guillaume.md) | 3,725 | [Expediente de 20 unidades](../premios/fisica/1920/charles-edouard-guillaume/README.md) |
+| 1920 | Química | [Walther Nernst](1920s/walther-nernst.md) | 3,883 | [Expediente de 20 unidades](../premios/quimica/1920/walther-nernst/README.md) |
+| 1920 | Fisiología o Medicina | [August Krogh](1920s/august-krogh.md) | 3,685 | [Expediente de 20 unidades](../premios/medicina/1920/august-krogh/README.md) |
+| 1920 | Paz | [Léon Bourgeois](1920s/leon-bourgeois.md) | 3,508 | [Expediente de 20 unidades](../premios/paz/1920/leon-bourgeois/README.md) |
+| 1920 | Literatura | [Knut Hamsun](1920s/knut-hamsun.md) | 3,744 | [Expediente de 20 unidades](../premios/literatura/1920/knut-hamsun/README.md) |
 | 1921 | Física | [Albert Einstein](1920s/albert-einstein.md) | 3,973 | [Expediente de 20 unidades](../premios/fisica/1921/einstein/README.md) |
 
 ## Todas las décadas
@@ -108,8 +119,8 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | Década del primer Nobel | Galardonados | Redactadas |
 |---|---:|---:|
 | [1900s](1900s/README.md) | 57 | 57 |
-| [1910s](1910s/README.md) | 39 | 33 |
-| [1920s](1920s/README.md) | 54 | 1 |
+| [1910s](1910s/README.md) | 39 | 39 |
+| [1920s](1920s/README.md) | 54 | 6 |
 | [1930s](1930s/README.md) | 56 | 0 |
 | [1940s](1940s/README.md) | 42 | 0 |
 | [1950s](1950s/README.md) | 72 | 0 |

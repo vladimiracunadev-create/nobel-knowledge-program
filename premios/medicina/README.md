@@ -37,8 +37,8 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1916](1916/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1917](1917/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1918](1918/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
-| [1919](1919/README.md) | Jules Bordet | ⬜ |
-| [1920](1920/README.md) | August Krogh | ⬜ |
+| [1919](1919/README.md) | Jules Bordet | ✅ |
+| [1920](1920/README.md) | August Krogh | ✅ |
 | [1921](1921/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1922](1922/README.md) | Archibald V. Hill, Otto Meyerhof | ⬜ |
 | [1923](1923/README.md) | Frederick G. Banting, John Macleod | ⬜ |
