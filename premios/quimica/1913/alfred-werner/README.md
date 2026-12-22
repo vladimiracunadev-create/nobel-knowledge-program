@@ -1,75 +1,70 @@
-<!-- generado:nobel-scaffold -->
-# 🧪 Química 1913 — Alfred Werner
+# 🧪 Química 1913 — Alfred Werner · La forma de los compuestos de coordinación
 
-> **Estado pedagógico: ⬜ NO INICIADO.** Esta carpeta es un espacio listo para el expediente de 20 unidades. Los datos de abajo son la ficha oficial; **no es una explicación profunda** hasta que las unidades existan y pasen revisión.
+**Estado:** expediente desarrollado, pendiente de revisión externa. **Contenido:** 20 unidades con explicación, ejercicios comprobados, actividades y evidencias; lo no verificado lleva la marca `⚠️`.
 
-[🏠 Inicio](../../../../README.md) · [📅 Año 1913](../../../../programa/anios/1913.md) · [🏅 Premio 1913](../README.md) · [🗂️ Química](../../../../premios/quimica/README.md)
+**Tres fechas distintas.** El trabajo reconocido se sitúa sobre todo entre **1893 y 1914** (teoría de la coordinación, 1893; primera resolución óptica publicada, 1911; hexol, 1914); el premio es el del **año 1913**; la **ceremonia** corresponde al **10 de diciembre de 1913** (⚠️ no confirmada en una fuente abierta específica). La conferencia Nobel fue el 11 de diciembre de 1913.
 
-## 📖 Biografía y línea de vida
+[🏠 Inicio](../../../../README.md) · [📅 Año 1913](../../../../programa/anios/1913.md) · [🏅 Premio 1913](../README.md) · [🗂️ Química](../../README.md)
 
-[Lee la biografía completa de Alfred Werner](../../../../biografias/1910s/alfred-werner.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
+[📖 Biografía: Alfred Werner, su vida y su obra](../../../../biografias/1910s/alfred-werner.md) (léela antes de empezar las unidades).
 
 ![Línea de vida de Alfred Werner](../../../../assets/diagramas/biografias/alfred-werner.svg)
 
-**Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y la edad con que se recibieron. Sirve para ubicar el premio dentro de la vida y de la época.
+**Cómo leer el diagrama:** el eje es el tiempo; el círculo de color marca el Nobel. Sirve para ver que el premio llegó veinte años después de la teoría y seis antes de su muerte. La edad rotulada (47) es la diferencia de años; el día de la ceremonia aún tenía 46.
 
 ## Ficha oficial
 
 | Dato | Valor |
 |---|---|
 | Galardonado | Alfred Werner |
-| Tipo | persona |
 | Nacimiento / fallecimiento | 1866-12-12 / 1919-11-15 |
-| Premio | Química 1913 (`1913-chem`) |
-| Porción del premio | 1 |
+| Premio | Química 1913 (`1913-chem`), porción 1, no compartido |
 | Fuente oficial del premio | <https://www.nobelprize.org/prizes/chemistry/1913/summary/> |
 | Fuente oficial del laureado | <https://www.nobelprize.org/laureate/174> |
 
-**Motivación oficial** (texto original en inglés, tal como lo publica la Fundación Nobel):
+**Motivación oficial** (original en inglés):
 
 > in recognition of his work on the linkage of atoms in molecules by which he has thrown new light on earlier investigations and opened up new fields of research especially in inorganic chemistry
 
-## Con quién compartió el premio
+**Con quién compartió el premio:** premio no compartido.
 
-- Premio no compartido.
+## Itinerario completo
 
-## Mapa de las 20 unidades
+| Unidad | Tema | Unidad | Tema |
+|---|---|---|---|
+| [01](unidad-01.md) | Introducción | [11](unidad-11.md) | Ejemplos graduados |
+| [02](unidad-02.md) | Contexto | [12](unidad-12.md) | Recepción |
+| [03](unidad-03.md) | Galardonado y red | [13](unidad-13.md) | Reconocimiento |
+| [04](unidad-04.md) | Antes del avance | [14](unidad-14.md) | Debates |
+| [05](unidad-05.md) | Problema original | [15](unidad-15.md) | Límites |
+| [06](unidad-06.md) | Fundamentos | [16](unidad-16.md) | Aplicaciones |
+| [07](unidad-07.md) | Métodos | [17](unidad-17.md) | Conexiones |
+| [08](unidad-08.md) | Cronología | [18](unidad-18.md) | Ética e impacto |
+| [09](unidad-09.md) | Contribución | [19](unidad-19.md) | Práctica y proyecto |
+| [10](unidad-10.md) | Evidencia primaria | [20](unidad-20.md) | Síntesis e investigación |
 
-![Mapa de las 20 unidades](../../../../assets/diagramas/mapa-20-unidades.svg)
+Las unidades 5, 11, 18 y 19 contienen cálculos o recuentos (masa de cloruro de plata, isómeros por geometría, proporción de tesis de mujeres) comprobados en Python.
 
-**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
+## Claves de fuentes
 
-Enfoque de esta disciplina: **reacciones, estructuras, síntesis y reproducibilidad**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
+| Clave | Fuente |
+|---|---|
+| H | H. Werner, «Alfred Werner: A Forerunner to Modern Inorganic Chemistry», *Angew. Chem. Int. Ed.* 52 (2013), doi:10.1002/anie.201208389 |
+| E | K.-H. Ernst, F. R. W. P. Wild, O. Blacque y H. Berke, *Angew. Chem. Int. Ed.* 50 (2011), 10780-10787, doi:10.1002/anie.201104477 |
+| Z | A. von Zelewsky, *Chimia* 68 (2014), 297-298, doi:10.2533/chimia.2014.297 |
+| D | [Encyclopedia.com: Werner, Alfred](https://www.encyclopedia.com/science/news-wires-white-papers-and-books/werner-alfred) |
+| HU | Wikipedia: [Edith Humphrey](https://en.wikipedia.org/wiki/Edith_Humphrey) |
+| HX | Wikipedia: [Hexol](https://en.wikipedia.org/wiki/Hexol) (su fecha de 1907 para la resolución no coincide con el artículo de 1914) |
+| N | Fundación Nobel: [ficha del premio](https://www.nobelprize.org/prizes/chemistry/1913/summary/) (motivación según los datos de la API, CC0) |
+| B | [Biografía de este programa](../../../../biografias/1910s/alfred-werner.md) |
 
-| # | Unidad | Qué debe resolver | Estado |
-|---:|---|---|---|
-| 01 | Introducción | resultado esperado, diagnóstico y mapa de preguntas | ⬜ pendiente |
-| 02 | Contexto | historia y debates previos, evitando presentismo | ⬜ pendiente |
-| 03 | Galardonados | biografías breves, colaboradores, redes y condiciones institucionales | ⬜ pendiente |
-| 04 | Antes del avance | problemas irresueltos y teorías entonces disponibles | ⬜ pendiente |
-| 05 | Problema original | pregunta precisa y condiciones del momento | ⬜ pendiente |
-| 06 | Fundamentos | conceptos, definiciones y supuestos necesarios | ⬜ pendiente |
-| 07 | Métodos | cómo se obtuvieron y evaluaron los argumentos o datos | ⬜ pendiente |
-| 08 | Cronología | versiones iniciales, dificultades y avances acumulativos | ⬜ pendiente |
-| 09 | Contribución | explicación profunda y articulada del fenómeno, obra o iniciativa | ⬜ pendiente |
-| 10 | Evidencia primaria | experimento, documento, obra o corpus original | ⬜ pendiente |
-| 11 | Ejemplos | problemas graduados, representaciones y errores comunes | ⬜ pendiente |
-| 12 | Recepción | réplicas, crítica, recepción literaria o efectos diplomáticos | ⬜ pendiente |
-| 13 | Reconocimiento | qué reconoció realmente el jurado y cuándo se concedió | ⬜ pendiente |
-| 14 | Debates | controversias sustentadas y diversas interpretaciones | ⬜ pendiente |
-| 15 | Límites | alcance, fallas, resultados corregidos y preguntas abiertas | ⬜ pendiente |
-| 16 | Aplicaciones | usos reales y distinción entre ciencia, tecnología e inferencia | ⬜ pendiente |
-| 17 | Conexiones | influencias antes/después y cruces entre categorías | ⬜ pendiente |
-| 18 | Ética e impacto | beneficios, daños, distribución y responsabilidades | ⬜ pendiente |
-| 19 | Práctica | proyecto, rúbrica, autoevaluación, soluciones diferenciadas | ⬜ pendiente |
-| 20 | Síntesis | explicación integradora, bibliografía y nuevas investigaciones | ⬜ pendiente |
-
-## Cómo desarrollar este expediente
-
-1. Copia la [plantilla editorial](../../../../docs/plantillas/expediente.md) y registra fuentes primarias y secundarias reales.
-2. Escribe las unidades en orden, con explicación, ejemplo, actividad y evidencia (referencia: [expediente Einstein 1921](../../../../premios/fisica/1921/einstein/README.md)).
-3. Cada afirmación factual lleva una fuente trazable; lo que no se pueda verificar se marca como pendiente, nunca se inventa.
-4. Al terminar las 20 unidades ejecuta `python scripts/nobel.py check`: el estado pasa a **desarrollado** y las matrices se actualizan solas.
-5. Enlaza el expediente en la [síntesis del año 1913](../../../../programa/anios/1913.md).
+**Prerrequisitos:** aritmética, masas molares y nociones de enlace químico. No se pudieron abrir la conferencia Nobel, el discurso de presentación ni el archivo de nominaciones (HTTP 403). No se consultaron los artículos originales de Werner ni la monografía de G. B. Kauffman.
 
 Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
+
+<!-- recursos:inicio -->
+## 📦 Recursos del expediente
+
+- [Material integral](material_integral.md): las 20 unidades en un solo archivo, con fuentes y puntos pendientes.
+- [Guía de evaluación y rúbrica](evaluaciones/guia_y_rubrica.md): diagnóstico, criterios de evidencia y autoevaluación.
+<!-- recursos:fin -->
