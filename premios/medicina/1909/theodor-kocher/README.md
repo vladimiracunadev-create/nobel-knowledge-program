@@ -1,13 +1,12 @@
-<!-- generado:nobel-scaffold -->
-# 🧬 Fisiología o Medicina 1909 — Theodor Kocher
+# 🧬 Fisiología o Medicina 1909 — Theodor Kocher · La tiroides: cirugía, enfermedad y función
 
-> **Estado pedagógico: ⬜ NO INICIADO.** Esta carpeta es un espacio listo para el expediente de 20 unidades. Los datos de abajo son la ficha oficial; **no es una explicación profunda** hasta que las unidades existan y pasen revisión.
+**Estado:** expediente desarrollado, pendiente de revisión externa especializada. **Tipo de contenido:** guía didáctica de 20 unidades con preguntas, actividades, evidencia y fuentes. Material histórico y educativo: no ofrece consejo médico.
 
-[🏠 Inicio](../../../../README.md) · [📅 Año 1909](../../../../programa/anios/1909.md) · [🏅 Premio 1909](../README.md) · [🗂️ Fisiología o Medicina](../../../../premios/medicina/README.md)
+**Fechas:** trabajo clave **1883** (cirugía tiroidea desde la década de 1870) · año del premio **1909** · ceremonia **10 de diciembre de 1909** (conferencia Nobel el 11 de diciembre).
 
-## 📖 Biografía y línea de vida
+[🏠 Inicio](../../../../README.md) · [📅 Año 1909](../../../../programa/anios/1909.md) · [🏅 Premio 1909](../README.md) · [🗂️ Fisiología o Medicina](../../README.md)
 
-[Lee la biografía completa de Theodor Kocher](../../../../biografias/1900s/theodor-kocher.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
+[📖 Biografía de Theodor Kocher — su vida y su obra](../../../../biografias/1900s/theodor-kocher.md) (léela antes de empezar las unidades).
 
 ![Línea de vida de Theodor Kocher](../../../../assets/diagramas/biografias/theodor-kocher.svg)
 
@@ -21,55 +20,38 @@
 | Tipo | persona |
 | Nacimiento / fallecimiento | 1841-08-25 / 1917-07-27 |
 | Premio | Fisiología o Medicina 1909 (`1909-med`) |
-| Porción del premio | 1 |
+| Porción del premio | 1 (premio no compartido) |
 | Fuente oficial del premio | <https://www.nobelprize.org/prizes/medicine/1909/summary/> |
 | Fuente oficial del laureado | <https://www.nobelprize.org/laureate/303> |
 
-**Motivación oficial** (texto original en inglés, tal como lo publica la Fundación Nobel):
+## Motivación oficial
 
 > for his work on the physiology, pathology and surgery of the thyroid gland
 
-## Con quién compartió el premio
+## Itinerario completo
 
-- Premio no compartido.
+| Unidad | Tema | Unidad | Tema |
+|---|---|---|---|
+| [01](unidad-01.md) | Introducción | [11](unidad-11.md) | Ejemplos y lectura de datos |
+| [02](unidad-02.md) | Contexto: bocio y nueva cirugía | [12](unidad-12.md) | Recepción |
+| [03](unidad-03.md) | Galardonado y red | [13](unidad-13.md) | Reconocimiento 1909 |
+| [04](unidad-04.md) | Antes del avance | [14](unidad-14.md) | Debates |
+| [05](unidad-05.md) | Problema original | [15](unidad-15.md) | Límites |
+| [06](unidad-06.md) | Fundamentos | [16](unidad-16.md) | Aplicaciones |
+| [07](unidad-07.md) | Métodos: el seguimiento de 1883 | [17](unidad-17.md) | Conexiones |
+| [08](unidad-08.md) | Cronología | [18](unidad-18.md) | Ética e impacto |
+| [09](unidad-09.md) | Contribución | [19](unidad-19.md) | Proyecto integrador |
+| [10](unidad-10.md) | Evidencia primaria | [20](unidad-20.md) | Síntesis e investigación |
 
-## Mapa de las 20 unidades
+**Nota de verificación:** nobelprize.org devolvió bloqueo (HTTP 403) al abrirlo directamente; algunos datos proceden de extractos de buscador y así se indican. No se abrieron la memoria original de 1883 ni la conferencia Nobel. Lo no comprobado se declara en el texto.
 
-![Mapa de las 20 unidades](../../../../assets/diagramas/mapa-20-unidades.svg)
-
-**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
-
-Enfoque de esta disciplina: **estudios biológicos, ensayos y evaluación clínica**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
-
-| # | Unidad | Qué debe resolver | Estado |
-|---:|---|---|---|
-| 01 | Introducción | resultado esperado, diagnóstico y mapa de preguntas | ⬜ pendiente |
-| 02 | Contexto | historia y debates previos, evitando presentismo | ⬜ pendiente |
-| 03 | Galardonados | biografías breves, colaboradores, redes y condiciones institucionales | ⬜ pendiente |
-| 04 | Antes del avance | problemas irresueltos y teorías entonces disponibles | ⬜ pendiente |
-| 05 | Problema original | pregunta precisa y condiciones del momento | ⬜ pendiente |
-| 06 | Fundamentos | conceptos, definiciones y supuestos necesarios | ⬜ pendiente |
-| 07 | Métodos | cómo se obtuvieron y evaluaron los argumentos o datos | ⬜ pendiente |
-| 08 | Cronología | versiones iniciales, dificultades y avances acumulativos | ⬜ pendiente |
-| 09 | Contribución | explicación profunda y articulada del fenómeno, obra o iniciativa | ⬜ pendiente |
-| 10 | Evidencia primaria | experimento, documento, obra o corpus original | ⬜ pendiente |
-| 11 | Ejemplos | problemas graduados, representaciones y errores comunes | ⬜ pendiente |
-| 12 | Recepción | réplicas, crítica, recepción literaria o efectos diplomáticos | ⬜ pendiente |
-| 13 | Reconocimiento | qué reconoció realmente el jurado y cuándo se concedió | ⬜ pendiente |
-| 14 | Debates | controversias sustentadas y diversas interpretaciones | ⬜ pendiente |
-| 15 | Límites | alcance, fallas, resultados corregidos y preguntas abiertas | ⬜ pendiente |
-| 16 | Aplicaciones | usos reales y distinción entre ciencia, tecnología e inferencia | ⬜ pendiente |
-| 17 | Conexiones | influencias antes/después y cruces entre categorías | ⬜ pendiente |
-| 18 | Ética e impacto | beneficios, daños, distribución y responsabilidades | ⬜ pendiente |
-| 19 | Práctica | proyecto, rúbrica, autoevaluación, soluciones diferenciadas | ⬜ pendiente |
-| 20 | Síntesis | explicación integradora, bibliografía y nuevas investigaciones | ⬜ pendiente |
-
-## Cómo desarrollar este expediente
-
-1. Copia la [plantilla editorial](../../../../docs/plantillas/expediente.md) y registra fuentes primarias y secundarias reales.
-2. Escribe las unidades en orden, con explicación, ejemplo, actividad y evidencia (referencia: [expediente Einstein 1921](../../../../premios/fisica/1921/einstein/README.md)).
-3. Cada afirmación factual lleva una fuente trazable; lo que no se pueda verificar se marca como pendiente, nunca se inventa.
-4. Al terminar las 20 unidades ejecuta `python scripts/nobel.py check`: el estado pasa a **desarrollado** y las matrices se actualizan solas.
-5. Enlaza el expediente en la [síntesis del año 1909](../../../../programa/anios/1909.md).
+**Prerrequisitos:** ninguno. Los cálculos usan cifras publicadas por fuentes secundarias, verificadas con Python.
 
 Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
+
+<!-- recursos:inicio -->
+## 📦 Recursos del expediente
+
+- [Material integral](material_integral.md): las 20 unidades en un solo archivo, con fuentes y puntos pendientes.
+- [Guía de evaluación y rúbrica](evaluaciones/guia_y_rubrica.md): diagnóstico, criterios de evidencia y autoevaluación.
+<!-- recursos:fin -->
