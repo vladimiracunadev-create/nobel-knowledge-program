@@ -1,75 +1,59 @@
-<!-- generado:nobel-scaffold -->
 # ⚛️ Física 1914 — Max von Laue
 
-> **Estado pedagógico: ⬜ NO INICIADO.** Esta carpeta es un espacio listo para el expediente de 20 unidades. Los datos de abajo son la ficha oficial; **no es una explicación profunda** hasta que las unidades existan y pasen revisión.
+> **Estado pedagógico: expediente desarrollado, pendiente de revisión externa.**
 
-[🏠 Inicio](../../../../README.md) · [📅 Año 1914](../../../../programa/anios/1914.md) · [🏅 Premio 1914](../README.md) · [🗂️ Física](../../../../premios/fisica/README.md)
+[🏠 Inicio](../../../../README.md) · [📅 Año 1914](../../../../programa/anios/1914.md) · [🏅 Premio 1914](../README.md) · [🗂️ Física](../../README.md)
 
-## 📖 Biografía y línea de vida
-
-[Lee la biografía completa de Max von Laue](../../../../biografias/1910s/max-von-laue.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
+[📖 Biografía de Max von Laue](../../../../biografias/1910s/max-von-laue.md) (conviene leerla antes).
 
 ![Línea de vida de Max von Laue](../../../../assets/diagramas/biografias/max-von-laue.svg)
 
-**Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y la edad con que se recibieron. Sirve para ubicar el premio dentro de la vida y de la época.
+**Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y la edad con que se recibieron.
 
-## Ficha oficial
+## Las tres fechas
 
-| Dato | Valor |
+| Momento | Fecha |
 |---|---|
-| Galardonado | Max von Laue |
-| Tipo | persona |
-| Nacimiento / fallecimiento | 1879-10-09 / 1960-04-23 |
-| Premio | Física 1914 (`1914-phy`) |
-| Porción del premio | 1 |
-| Fuente oficial del premio | <https://www.nobelprize.org/prizes/physics/1914/summary/> |
-| Fuente oficial del laureado | <https://www.nobelprize.org/laureate/19> |
+| Trabajo reconocido | 1912 (Múnich, desde el 21 de abril) |
+| Premio | Física 1914, reservado y concedido el 11 de noviembre de 1915 |
+| Ceremonia del 10 de diciembre | no se celebró en 1914 ni, de forma ordinaria, en 1915; celebración en junio de 1920 |
 
-**Motivación oficial** (texto original en inglés, tal como lo publica la Fundación Nobel):
+**Motivación oficial** (original en inglés):
 
 > for his discovery of the diffraction of X-rays by crystals
 
-## Con quién compartió el premio
+Premio no compartido. El experimento lo realizaron Walter Friedrich y Paul Knipping.
 
-- Premio no compartido.
+## Las 20 unidades
 
-## Mapa de las 20 unidades
-
-![Mapa de las 20 unidades](../../../../assets/diagramas/mapa-20-unidades.svg)
-
-**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
-
-Enfoque de esta disciplina: **modelos, ecuaciones, instrumentos y réplica experimental**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
-
-| # | Unidad | Qué debe resolver | Estado |
-|---:|---|---|---|
-| 01 | Introducción | resultado esperado, diagnóstico y mapa de preguntas | ⬜ pendiente |
-| 02 | Contexto | historia y debates previos, evitando presentismo | ⬜ pendiente |
-| 03 | Galardonados | biografías breves, colaboradores, redes y condiciones institucionales | ⬜ pendiente |
-| 04 | Antes del avance | problemas irresueltos y teorías entonces disponibles | ⬜ pendiente |
-| 05 | Problema original | pregunta precisa y condiciones del momento | ⬜ pendiente |
-| 06 | Fundamentos | conceptos, definiciones y supuestos necesarios | ⬜ pendiente |
-| 07 | Métodos | cómo se obtuvieron y evaluaron los argumentos o datos | ⬜ pendiente |
-| 08 | Cronología | versiones iniciales, dificultades y avances acumulativos | ⬜ pendiente |
-| 09 | Contribución | explicación profunda y articulada del fenómeno, obra o iniciativa | ⬜ pendiente |
-| 10 | Evidencia primaria | experimento, documento, obra o corpus original | ⬜ pendiente |
-| 11 | Ejemplos | problemas graduados, representaciones y errores comunes | ⬜ pendiente |
-| 12 | Recepción | réplicas, crítica, recepción literaria o efectos diplomáticos | ⬜ pendiente |
-| 13 | Reconocimiento | qué reconoció realmente el jurado y cuándo se concedió | ⬜ pendiente |
-| 14 | Debates | controversias sustentadas y diversas interpretaciones | ⬜ pendiente |
-| 15 | Límites | alcance, fallas, resultados corregidos y preguntas abiertas | ⬜ pendiente |
-| 16 | Aplicaciones | usos reales y distinción entre ciencia, tecnología e inferencia | ⬜ pendiente |
-| 17 | Conexiones | influencias antes/después y cruces entre categorías | ⬜ pendiente |
-| 18 | Ética e impacto | beneficios, daños, distribución y responsabilidades | ⬜ pendiente |
-| 19 | Práctica | proyecto, rúbrica, autoevaluación, soluciones diferenciadas | ⬜ pendiente |
-| 20 | Síntesis | explicación integradora, bibliografía y nuevas investigaciones | ⬜ pendiente |
-
-## Cómo desarrollar este expediente
-
-1. Copia la [plantilla editorial](../../../../docs/plantillas/expediente.md) y registra fuentes primarias y secundarias reales.
-2. Escribe las unidades en orden, con explicación, ejemplo, actividad y evidencia (referencia: [expediente Einstein 1921](../../../../premios/fisica/1921/einstein/README.md)).
-3. Cada afirmación factual lleva una fuente trazable; lo que no se pueda verificar se marca como pendiente, nunca se inventa.
-4. Al terminar las 20 unidades ejecuta `python scripts/nobel.py check`: el estado pasa a **desarrollado** y las matrices se actualizan solas.
-5. Enlaza el expediente en la [síntesis del año 1914](../../../../programa/anios/1914.md).
+| # | Unidad |
+|---:|---|
+| 01 | [Introducción: ver átomos sin microscopio](unidad-01.md) |
+| 02 | [Contexto: diecisiete años de rayos sin identidad](unidad-02.md) |
+| 03 | [Galardonados: un premio individual y tres nombres](unidad-03.md) |
+| 04 | [Antes del avance: rejillas, redes y una escala imposible](unidad-04.md) |
+| 05 | [Problema original: ¿puede un cristal ser una rejilla?](unidad-05.md) |
+| 06 | [Fundamentos: interferencia en una, dos y tres direcciones](unidad-06.md) |
+| 07 | [Métodos: tubo, colimador, cristal y placas](unidad-07.md) |
+| 08 | [Cronología: de un paseo en Múnich a una conferencia en Estocolmo](unidad-08.md) |
+| 09 | [Contribución: la red del cristal como instrumento](unidad-09.md) |
+| 10 | [Evidencia primaria: el informe, las placas y el artículo](unidad-10.md) |
+| 11 | [Ejemplos: tres problemas graduados](unidad-11.md) |
+| 12 | [Recepción: entusiasmo, competencia y correcciones](unidad-12.md) |
+| 13 | [Reconocimiento: un premio de 1914 anunciado en 1915](unidad-13.md) |
+| 14 | [Debates: mérito, suerte y relato](unidad-14.md) |
+| 15 | [Límites: lo que la teoría de 1912 no explicaba](unidad-15.md) |
+| 16 | [Aplicaciones: de la sal a las proteínas](unidad-16.md) |
+| 17 | [Conexiones: una red de premios](unidad-17.md) |
+| 18 | [Ética e impacto: un científico bajo el nazismo](unidad-18.md) |
+| 19 | [Práctica: reconstruir una estructura a partir de máximos](unidad-19.md) |
+| 20 | [Síntesis: ordenar una onda con un cristal](unidad-20.md) |
 
 Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
+
+<!-- recursos:inicio -->
+## 📦 Recursos del expediente
+
+- [Material integral](material_integral.md): las 20 unidades en un solo archivo, con fuentes y puntos pendientes.
+- [Guía de evaluación y rúbrica](evaluaciones/guia_y_rubrica.md): diagnóstico, criterios de evidencia y autoevaluación.
+<!-- recursos:fin -->
