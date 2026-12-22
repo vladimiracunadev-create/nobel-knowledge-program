@@ -17,6 +17,9 @@ id,slug,pais_nacimiento,entonces,nacionalidades
 17,gustaf-dalen,SE,,SE
 18,heike-kamerlingh-onnes,NL,,NL
 19,max-von-laue,DE,,DE
+20,william-bragg,GB,,GB
+21,lawrence-bragg,AU,,GB
+22,charles-glover-barkla,GB,,GB
 26,einstein,DE,,DE|CH
 160,jacobus-h-van-t-hoff,NL,,NL
 161,emil-fischer,DE,Prusia,DE
@@ -32,6 +35,7 @@ id,slug,pais_nacimiento,entonces,nacionalidades
 173,paul-sabatier,FR,,FR
 174,alfred-werner,FR,,CH
 175,theodore-w-richards,US,,US
+176,richard-willstatter,DE,,DE
 293,emil-von-behring,PL,Prusia,DE
 294,ronald-ross,IN,,GB
 295,niels-ryberg-finsen,FO,,DK
@@ -79,3 +83,7 @@ id,slug,pais_nacimiento,entonces,nacionalidades
 581,maurice-maeterlinck,BE,,BE
 582,gerhart-hauptmann,PL,Prusia,DE
 583,rabindranath-tagore,IN,,IN
+584,romain-rolland,FR,,FR
+585,verner-von-heidenstam,SE,,SE
+586,karl-gjellerup,DK,,DK
+587,henrik-pontoppidan,DK,,DK

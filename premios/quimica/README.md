@@ -33,7 +33,7 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1912](1912/README.md) | Victor Grignard, Paul Sabatier | ✅ |
 | [1913](1913/README.md) | Alfred Werner | ✅ |
 | [1914](1914/README.md) | Theodore W. Richards | ✅ |
-| [1915](1915/README.md) | Richard Willstätter | ⬜ |
+| [1915](1915/README.md) | Richard Willstätter | ✅ |
 | [1916](1916/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1917](1917/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1918](1918/README.md) | Fritz Haber | ⬜ |

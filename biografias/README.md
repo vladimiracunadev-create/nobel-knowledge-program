@@ -5,7 +5,7 @@
 
 Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de desarrollar su expediente Nobel. Cada expediente enlaza a la biografía y la biografía a sus expedientes.
 
-**82 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
+**91 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
 
 ## ✅ Lo que ya puedes leer
 
@@ -92,6 +92,15 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | 1914 | Física | [Max von Laue](1910s/max-von-laue.md) | 3,743 | [Expediente de 20 unidades](../premios/fisica/1914/max-von-laue/README.md) |
 | 1914 | Química | [Theodore W. Richards](1910s/theodore-w-richards.md) | 3,471 | [Expediente de 20 unidades](../premios/quimica/1914/theodore-w-richards/README.md) |
 | 1914 | Fisiología o Medicina | [Robert Bárány](1910s/robert-barany.md) | 3,691 | [Expediente de 20 unidades](../premios/medicina/1914/robert-barany/README.md) |
+| 1915 | Física | [William Bragg](1910s/william-bragg.md) | 3,298 | [Expediente de 20 unidades](../premios/fisica/1915/william-bragg/README.md) |
+| 1915 | Física | [Lawrence Bragg](1910s/lawrence-bragg.md) | 3,834 | [Expediente de 20 unidades](../premios/fisica/1915/lawrence-bragg/README.md) |
+| 1915 | Química | [Richard Willstätter](1910s/richard-willstatter.md) | 3,776 | [Expediente de 20 unidades](../premios/quimica/1915/richard-willstatter/README.md) |
+| 1915 | Literatura | [Romain Rolland](1910s/romain-rolland.md) | 3,298 | [Expediente de 20 unidades](../premios/literatura/1915/romain-rolland/README.md) |
+| 1916 | Literatura | [Verner von Heidenstam](1910s/verner-von-heidenstam.md) | 3,736 | [Expediente de 20 unidades](../premios/literatura/1916/verner-von-heidenstam/README.md) |
+| 1917 | Física | [Charles Glover Barkla](1910s/charles-glover-barkla.md) | 3,484 | [Expediente de 20 unidades](../premios/fisica/1917/charles-glover-barkla/README.md) |
+| 1917 | Paz | [International Committee of the Red Cross](1910s/international-committee-of-the-red-cross.md) | 3,832 | [Expediente de 20 unidades](../premios/paz/1917/international-committee-of-the-red-cross/README.md) |
+| 1917 | Literatura | [Karl Gjellerup](1910s/karl-gjellerup.md) | 3,538 | [Expediente de 20 unidades](../premios/literatura/1917/karl-gjellerup/README.md) |
+| 1917 | Literatura | [Henrik Pontoppidan](1910s/henrik-pontoppidan.md) | 3,378 | [Expediente de 20 unidades](../premios/literatura/1917/henrik-pontoppidan/README.md) |
 | 1921 | Física | [Albert Einstein](1920s/albert-einstein.md) | 3,973 | [Expediente de 20 unidades](../premios/fisica/1921/einstein/README.md) |
 
 ## Todas las décadas
@@ -99,7 +108,7 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | Década del primer Nobel | Galardonados | Redactadas |
 |---|---:|---:|
 | [1900s](1900s/README.md) | 57 | 57 |
-| [1910s](1910s/README.md) | 39 | 24 |
+| [1910s](1910s/README.md) | 39 | 33 |
 | [1920s](1920s/README.md) | 54 | 1 |
 | [1930s](1930s/README.md) | 56 | 0 |
 | [1940s](1940s/README.md) | 42 | 0 |

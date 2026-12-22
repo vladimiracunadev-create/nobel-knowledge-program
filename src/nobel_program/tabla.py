@@ -11,7 +11,7 @@ INICIO = "<!-- tabla:inicio -->"
 FIN = "<!-- tabla:fin -->"
 
 PAISES = {
-    "AT": "Austria", "BE": "Bélgica", "CH": "Suiza", "CZ": "Chequia", "DE": "Alemania",
+    "AT": "Austria", "AU": "Australia", "BE": "Bélgica", "CH": "Suiza", "CZ": "Chequia", "DE": "Alemania",
     "DK": "Dinamarca", "ES": "España", "FO": "Islas Feroe", "FR": "Francia",
     "GB": "Reino Unido", "HU": "Hungría", "IN": "India", "IT": "Italia",
     "LU": "Luxemburgo", "LV": "Letonia", "NL": "Países Bajos", "NO": "Noruega",

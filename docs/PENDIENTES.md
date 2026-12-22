@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../README.md) · [Revisión externa](REVISION_EXTERNA.md) · [Estándares de evidencia](ESTANDARES_DE_EVIDENCIA.md)
 
-Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **1543** marcas en 82 galardonados.
+Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **1607** marcas en 91 galardonados.
 
 | Año | Galardonado | Biografía | Marcas | Expediente | Marcas |
 |---:|---|---|---:|---|---:|
@@ -88,4 +88,13 @@ Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **n
 | 1914 | Max von Laue | [biografía](../biografias/1910s/max-von-laue.md) | 6 | [expediente](../premios/fisica/1914/max-von-laue/README.md) | 2 |
 | 1914 | Theodore W. Richards | [biografía](../biografias/1910s/theodore-w-richards.md) | 8 | [expediente](../premios/quimica/1914/theodore-w-richards/README.md) | 10 |
 | 1914 | Robert Bárány | [biografía](../biografias/1910s/robert-barany.md) | 7 | [expediente](../premios/medicina/1914/robert-barany/README.md) | 5 |
+| 1915 | William Bragg | [biografía](../biografias/1910s/william-bragg.md) | 2 | [expediente](../premios/fisica/1915/william-bragg/README.md) | 6 |
+| 1915 | Lawrence Bragg | [biografía](../biografias/1910s/lawrence-bragg.md) | 2 | [expediente](../premios/fisica/1915/lawrence-bragg/README.md) | 3 |
+| 1915 | Richard Willstätter | [biografía](../biografias/1910s/richard-willstatter.md) | 7 | [expediente](../premios/quimica/1915/richard-willstatter/README.md) | 4 |
+| 1915 | Romain Rolland | [biografía](../biografias/1910s/romain-rolland.md) | 6 | [expediente](../premios/literatura/1915/romain-rolland/README.md) | 1 |
+| 1916 | Verner von Heidenstam | [biografía](../biografias/1910s/verner-von-heidenstam.md) | 6 | [expediente](../premios/literatura/1916/verner-von-heidenstam/README.md) | 0 |
+| 1917 | Charles Glover Barkla | [biografía](../biografias/1910s/charles-glover-barkla.md) | 1 | [expediente](../premios/fisica/1917/charles-glover-barkla/README.md) | 2 |
+| 1917 | International Committee of the Red Cross | [biografía](../biografias/1910s/international-committee-of-the-red-cross.md) | 4 | [expediente](../premios/paz/1917/international-committee-of-the-red-cross/README.md) | 5 |
+| 1917 | Karl Gjellerup | [biografía](../biografias/1910s/karl-gjellerup.md) | 4 | [expediente](../premios/literatura/1917/karl-gjellerup/README.md) | 5 |
+| 1917 | Henrik Pontoppidan | [biografía](../biografias/1910s/henrik-pontoppidan.md) | 4 | [expediente](../premios/literatura/1917/henrik-pontoppidan/README.md) | 2 |
 | 1921 | Albert Einstein | [biografía](../biografias/1920s/albert-einstein.md) | 0 | [expediente](../premios/fisica/1921/einstein/README.md) | 0 |

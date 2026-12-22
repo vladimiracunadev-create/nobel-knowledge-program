@@ -17,9 +17,9 @@
 | [1912](1912/README.md) | Gustaf Dalén | ✅ |
 | [1913](1913/README.md) | Heike Kamerlingh Onnes | ✅ |
 | [1914](1914/README.md) | Max von Laue | ✅ |
-| [1915](1915/README.md) | William Bragg, Lawrence Bragg | ⬜ |
+| [1915](1915/README.md) | William Bragg, Lawrence Bragg | ✅ |
 | [1916](1916/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
-| [1917](1917/README.md) | Charles Glover Barkla | ⬜ |
+| [1917](1917/README.md) | Charles Glover Barkla | ✅ |
 | [1918](1918/README.md) | Max Planck | ⬜ |
 | [1919](1919/README.md) | Johannes Stark | ⬜ |
 | [1920](1920/README.md) | Charles Edouard Guillaume | ⬜ |

@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../../../README.md) · [📅 Integración del año 1915](../../../programa/anios/1915.md) · [🗂️ Todos los premios de Química](../README.md) · [← 1914](../1914/README.md) · [1916 →](../1916/README.md)
 
-**Estado del expediente:** ⬜ andamiaje (carpetas listas)
+**Estado del expediente:** ✅ desarrollado
 **Fuente oficial:** <https://www.nobelprize.org/prizes/chemistry/1915/summary/>
 **Identificador:** `1915-chem`
 

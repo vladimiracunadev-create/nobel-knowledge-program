@@ -33,9 +33,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1912](1912/README.md) | Gerhart Hauptmann | ✅ |
 | [1913](1913/README.md) | Rabindranath Tagore | ✅ |
 | [1914](1914/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
-| [1915](1915/README.md) | Romain Rolland | ⬜ |
-| [1916](1916/README.md) | Verner von Heidenstam | ⬜ |
-| [1917](1917/README.md) | Karl Gjellerup, Henrik Pontoppidan | ⬜ |
+| [1915](1915/README.md) | Romain Rolland | ✅ |
+| [1916](1916/README.md) | Verner von Heidenstam | ✅ |
+| [1917](1917/README.md) | Karl Gjellerup, Henrik Pontoppidan | ✅ |
 | [1918](1918/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1919](1919/README.md) | Carl Spitteler | ⬜ |
 | [1920](1920/README.md) | Knut Hamsun | ⬜ |

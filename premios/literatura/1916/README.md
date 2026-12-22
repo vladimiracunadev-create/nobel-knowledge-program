@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../../../README.md) · [📅 Integración del año 1916](../../../programa/anios/1916.md) · [🗂️ Todos los premios de Literatura](../README.md) · [← 1915](../1915/README.md) · [1917 →](../1917/README.md)
 
-**Estado del expediente:** ⬜ andamiaje (carpetas listas)
+**Estado del expediente:** ✅ desarrollado
 **Fuente oficial:** <https://www.nobelprize.org/prizes/literature/1916/summary/>
 **Identificador:** `1916-lit`
 

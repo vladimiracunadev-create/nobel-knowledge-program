@@ -31,15 +31,15 @@
 | [Max von Laue](max-von-laue.md) | Física 1914 | ✅ | 3743 |
 | [Theodore W. Richards](theodore-w-richards.md) | Química 1914 | ✅ | 3471 |
 | [Robert Bárány](robert-barany.md) | Fisiología o Medicina 1914 | ✅ | 3691 |
-| [William Bragg](william-bragg.md) | Física 1915 | ⬜ | — |
-| [Lawrence Bragg](lawrence-bragg.md) | Física 1915 | ⬜ | — |
-| [Richard Willstätter](richard-willstatter.md) | Química 1915 | ⬜ | — |
-| [Romain Rolland](romain-rolland.md) | Literatura 1915 | ⬜ | — |
-| [Verner von Heidenstam](verner-von-heidenstam.md) | Literatura 1916 | ⬜ | — |
-| [Charles Glover Barkla](charles-glover-barkla.md) | Física 1917 | ⬜ | — |
-| [International Committee of the Red Cross](international-committee-of-the-red-cross.md) | Paz 1917, Paz 1944, Paz 1963 | ⬜ | — |
-| [Karl Gjellerup](karl-gjellerup.md) | Literatura 1917 | ⬜ | — |
-| [Henrik Pontoppidan](henrik-pontoppidan.md) | Literatura 1917 | ⬜ | — |
+| [William Bragg](william-bragg.md) | Física 1915 | ✅ | 3298 |
+| [Lawrence Bragg](lawrence-bragg.md) | Física 1915 | ✅ | 3834 |
+| [Richard Willstätter](richard-willstatter.md) | Química 1915 | ✅ | 3776 |
+| [Romain Rolland](romain-rolland.md) | Literatura 1915 | ✅ | 3298 |
+| [Verner von Heidenstam](verner-von-heidenstam.md) | Literatura 1916 | ✅ | 3736 |
+| [Charles Glover Barkla](charles-glover-barkla.md) | Física 1917 | ✅ | 3484 |
+| [International Committee of the Red Cross](international-committee-of-the-red-cross.md) | Paz 1917, Paz 1944, Paz 1963 | ✅ | 3832 |
+| [Karl Gjellerup](karl-gjellerup.md) | Literatura 1917 | ✅ | 3538 |
+| [Henrik Pontoppidan](henrik-pontoppidan.md) | Literatura 1917 | ✅ | 3378 |
 | [Max Planck](max-planck.md) | Física 1918 | ⬜ | — |
 | [Fritz Haber](fritz-haber.md) | Química 1918 | ⬜ | — |
 | [Johannes Stark](johannes-stark.md) | Física 1919 | ⬜ | — |
