@@ -21,6 +21,6 @@ jobs:
       - name: Regenerar y comprobar que no hay cambios sin commitear
         run: |
           python scripts/nobel.py build-all
-          git diff --exit-code -- premios programa biografias docs assets data || (echo "Hay archivos generados desactualizados: ejecuta 'python scripts/nobel.py build-all' y haz commit." && exit 1)
+          git diff --exit-code -- README.md premios programa biografias docs assets data || (echo "Hay archivos generados desactualizados: ejecuta 'python scripts/nobel.py build-all' y haz commit." && exit 1)
       - name: Validar estructura, enlaces y cifras
         run: python scripts/nobel.py check

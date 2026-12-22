@@ -14,6 +14,7 @@ from .validar import validar
 from .biografias import build_biografias
 from .docs_estandar import aplicar_docs
 from .recursos import build_recursos
+from .tabla import build_tabla
 
 
 def root_path():
@@ -96,6 +97,7 @@ def main(argv=None):
             r2 = build_programa(cat, root)
             r6 = aplicar_docs(cat, root)
             r7 = build_recursos(cat, root)
+            build_tabla(cat, root)
             r4 = build_site(cat, root, root / "dist" / "sitio")
             print(json.dumps({"recursos": r7, "scaffold": r1, "biografias": r5, "programa": r2, "diagramas": r3, "docs": r6, "sitio": r4}, ensure_ascii=False))
         elif args.cmd == "build-recursos":

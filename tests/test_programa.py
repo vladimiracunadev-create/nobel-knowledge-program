@@ -81,6 +81,19 @@ class ProgramaTests(unittest.TestCase):
             self.assertEqual(expediente_state(root, p), "desarrollado")
 
 
+class TestTabla(unittest.TestCase):
+    def test_edad_se_cuenta_a_10_de_diciembre(self):
+        from nobel_program.tabla import edad
+        self.assertEqual(edad("1867-11-07", 1903), 36)
+        self.assertEqual(edad("1867-11-07", 1911), 44)
+        self.assertEqual(edad("1865-12-30", 1907), 41)
+
+    def test_bandera_desde_codigo_iso(self):
+        from nobel_program.tabla import bandera, pais
+        self.assertEqual(bandera("SE"), "\U0001F1F8\U0001F1EA")
+        self.assertTrue(pais("CH").endswith("Suiza"))
+
+
 if __name__ == "__main__":
     unittest.main()
 
