@@ -101,7 +101,7 @@ Un congreso de paz de la época no era un órgano de decisión. No obligaba a ni
 
 Ducommun fue el secretario que mantenía el hilo. En términos prácticos, fue la persona a cuyo escritorio llegaba la correspondencia y desde el que salía el boletín. La entrada inglesa subraya que rechazó un salario, y la francesa que dirigió la Oficina gratuitamente. Ese detalle admite dos lecturas que no se excluyen: refleja una entrega personal, y también la modestia de los recursos de la Oficina, que dependía de donaciones y cuotas (`⚠️ pendiente de verificación`: de dónde venía exactamente su financiamiento, en qué proporción y qué ayudas dio el Estado suizo o los cantones).
 
-Es importante precisar un punto sobre presidencia y secretaría. Según un dato de conocimiento general no contrastado en esta redacción, la presidencia de la Oficina la ocupó el danés [Fredrik Bajer](fredrik-bajer.md), con Ducommun como secretario honorario; lo que sí consta en la fuente consultada es que Ducommun y Gobat fueron los primeros secretarios honorarios (`⚠️ pendiente de verificación`: presidencia de Bajer y fechas).
+Es importante precisar un punto sobre presidencia y secretaría. La presidencia de la Oficina la ocupó el danés [Fredrik Bajer](fredrik-bajer.md), que la dejó en 1907 según el [Dansk Biografisk Leksikon](https://biografiskleksikon.lex.dk/Fredrik_Bajer); Ducommun y Gobat fueron los primeros secretarios honorarios.
 
 ## Contexto histórico
 
