@@ -1,75 +1,60 @@
-<!-- generado:nobel-scaffold -->
-# 📖 Literatura 1924 — Władysław Reymont
+# Literatura 1924 — Władysław Reymont · *Chłopi*, la epopeya de una aldea
 
-> **Estado pedagógico: ⬜ NO INICIADO.** Esta carpeta es un espacio listo para el expediente de 20 unidades. Los datos de abajo son la ficha oficial; **no es una explicación profunda** hasta que las unidades existan y pasen revisión.
+**Estado:** expediente desarrollado (20 unidades), pendiente de revisión externa. **Tipo de contenido:** guía de lectura crítica de una novela, con actividades de análisis textual y de recepción (sin ecuaciones ni laboratorio).
 
-[🏠 Inicio](../../../../README.md) · [📅 Año 1924](../../../../programa/anios/1924.md) · [🏅 Premio 1924](../README.md) · [🗂️ Literatura](../../../../premios/literatura/README.md)
+**Tres fechas que no se mezclan:** trabajo reconocido, 1897-1909 (entregas de 1902 a 1908; libro de 1904 a 1909) · premio del **año 1924**, anunciado el 13 de noviembre de 1924 · ceremonia: la referencia habitual es el 10 de diciembre, pero las fuentes consultadas indican que no hubo entrega oficial del premio de Literatura y que el autor no viajó `⚠️ pendiente de verificación`.
 
-## 📖 Biografía y línea de vida
-
-[Lee la biografía completa de Władysław Reymont](../../../../biografias/1920s/wladyslaw-reymont.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
+[📖 Biografía de Władysław Reymont — su vida y su obra](../../../../biografias/1920s/wladyslaw-reymont.md) (léela antes de empezar las unidades).
 
 ![Línea de vida de Władysław Reymont](../../../../assets/diagramas/biografias/wladyslaw-reymont.svg)
 
-**Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y la edad con que se recibieron. Sirve para ubicar el premio dentro de la vida y de la época.
+**Cómo leer el diagrama:** el eje es el tiempo; el círculo de color marca el Nobel y la edad con que se recibió (57 años). Sirve para ubicar el premio dentro de la vida y de la época.
 
-## Ficha oficial
-
-| Dato | Valor |
-|---|---|
-| Galardonado | Władysław Reymont |
-| Tipo | persona |
-| Nacimiento / fallecimiento | 1867-05-07 / 1925-12-05 |
-| Premio | Literatura 1924 (`1924-lit`) |
-| Porción del premio | 1 |
-| Fuente oficial del premio | <https://www.nobelprize.org/prizes/literature/1924/summary/> |
-| Fuente oficial del laureado | <https://www.nobelprize.org/laureate/594> |
-
-**Motivación oficial** (texto original en inglés, tal como lo publica la Fundación Nobel):
+**Motivación oficial** (texto original en inglés, Fundación Nobel):
 
 > for his great national epic, <I>The Peasants</I>
 
-## Con quién compartió el premio
+Ficha oficial: [premio](https://www.nobelprize.org/prizes/literature/1924/summary/) · [laureado](https://www.nobelprize.org/laureate/594). Premio no compartido.
 
-- Premio no compartido.
+[🏠 Inicio](../../../../README.md) · [🏅 Premio 1924](../README.md) · [📅 Año 1924](../../../../programa/anios/1924.md)
 
-## Mapa de las 20 unidades
+## Itinerario completo
 
-![Mapa de las 20 unidades](../../../../assets/diagramas/mapa-20-unidades.svg)
+| Unidad | Tema |
+|---|---|
+| [01](unidad-01.md) | Introducción: qué se aprende al leer una epopeya de aldea |
+| [02](unidad-02.md) | Contexto: una nación repartida, la ciudad que crece y el campo que reclama |
+| [03](unidad-03.md) | El galardonado y su red: sastre, actor, ferroviario y escritor |
+| [04](unidad-04.md) | Antes del avance: el campesino visto desde fuera |
+| [05](unidad-05.md) | El problema original: cómo contar un pueblo entero |
+| [06](unidad-06.md) | Fundamentos: conceptos para leer *Chłopi* |
+| [07](unidad-07.md) | Métodos: cómo leer, comparar y argumentar sobre la novela |
+| [08](unidad-08.md) | Cronología: de los primeros relatos al Nobel |
+| [09](unidad-09.md) | Contribución: un año, una aldea, cuatro estaciones |
+| [10](unidad-10.md) | Evidencia primaria: el texto polaco y su primera escena |
+| [11](unidad-11.md) | Ejemplos graduados y errores comunes |
+| [12](unidad-12.md) | Recepción: de las entregas a la pantalla, pasando por Estocolmo |
+| [13](unidad-13.md) | Reconocimiento: qué premió el jurado en 1924 y cuándo |
+| [14](unidad-14.md) | Debates: Żeromski, Zola, los judíos y la política |
+| [15](unidad-15.md) | Límites: de la obra, del autor y de este expediente |
+| [16](unidad-16.md) | Aplicaciones: la novela en la escuela, el cine y la lectura actual |
+| [17](unidad-17.md) | Conexiones: otros premiados, otras epopeyas, otras disciplinas |
+| [18](unidad-18.md) | Ética e impacto: comunidad, castigo y representación |
+| [19](unidad-19.md) | Proyecto integrador: un ensayo crítico con rúbrica |
+| [20](unidad-20.md) | Síntesis: qué queda y qué falta saber |
 
-**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
+## Notas de método
 
-Enfoque de esta disciplina: **lectura crítica en lengua original, análisis textual y recepción**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
+- Cada unidad lleva actividad, evidencia y fuentes; las unidades 1 a 18 parten además de una pregunta. Las unidades 19 y 20 son de integración.
+- Las fuentes son sobre todo secundarias de acceso abierto. Del texto polaco solo se consultó el comienzo del primer volumen; el desarrollo de la trama se apoya en resúmenes. NobelPrize.org y Culture.pl rechazaron la consulta directa.
+- La novela es de dominio público en su original; el expediente solo cita frases brevísimas y remite a ediciones libres.
+- No es una acreditación formal.
 
-| # | Unidad | Qué debe resolver | Estado |
-|---:|---|---|---|
-| 01 | Introducción | resultado esperado, diagnóstico y mapa de preguntas | ⬜ pendiente |
-| 02 | Contexto | historia y debates previos, evitando presentismo | ⬜ pendiente |
-| 03 | Galardonados | biografías breves, colaboradores, redes y condiciones institucionales | ⬜ pendiente |
-| 04 | Antes del avance | problemas irresueltos y teorías entonces disponibles | ⬜ pendiente |
-| 05 | Problema original | pregunta precisa y condiciones del momento | ⬜ pendiente |
-| 06 | Fundamentos | conceptos, definiciones y supuestos necesarios | ⬜ pendiente |
-| 07 | Métodos | cómo se obtuvieron y evaluaron los argumentos o datos | ⬜ pendiente |
-| 08 | Cronología | versiones iniciales, dificultades y avances acumulativos | ⬜ pendiente |
-| 09 | Contribución | explicación profunda y articulada del fenómeno, obra o iniciativa | ⬜ pendiente |
-| 10 | Evidencia primaria | experimento, documento, obra o corpus original | ⬜ pendiente |
-| 11 | Ejemplos | problemas graduados, representaciones y errores comunes | ⬜ pendiente |
-| 12 | Recepción | réplicas, crítica, recepción literaria o efectos diplomáticos | ⬜ pendiente |
-| 13 | Reconocimiento | qué reconoció realmente el jurado y cuándo se concedió | ⬜ pendiente |
-| 14 | Debates | controversias sustentadas y diversas interpretaciones | ⬜ pendiente |
-| 15 | Límites | alcance, fallas, resultados corregidos y preguntas abiertas | ⬜ pendiente |
-| 16 | Aplicaciones | usos reales y distinción entre ciencia, tecnología e inferencia | ⬜ pendiente |
-| 17 | Conexiones | influencias antes/después y cruces entre categorías | ⬜ pendiente |
-| 18 | Ética e impacto | beneficios, daños, distribución y responsabilidades | ⬜ pendiente |
-| 19 | Práctica | proyecto, rúbrica, autoevaluación, soluciones diferenciadas | ⬜ pendiente |
-| 20 | Síntesis | explicación integradora, bibliografía y nuevas investigaciones | ⬜ pendiente |
+Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel.
 
-## Cómo desarrollar este expediente
+<!-- recursos:inicio -->
+## 📦 Recursos del expediente
 
-1. Copia la [plantilla editorial](../../../../docs/plantillas/expediente.md) y registra fuentes primarias y secundarias reales.
-2. Escribe las unidades en orden, con explicación, ejemplo, actividad y evidencia (referencia: [expediente Einstein 1921](../../../../premios/fisica/1921/einstein/README.md)).
-3. Cada afirmación factual lleva una fuente trazable; lo que no se pueda verificar se marca como pendiente, nunca se inventa.
-4. Al terminar las 20 unidades ejecuta `python scripts/nobel.py check`: el estado pasa a **desarrollado** y las matrices se actualizan solas.
-5. Enlaza el expediente en la [síntesis del año 1924](../../../../programa/anios/1924.md).
-
-Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
+- [Material integral](material_integral.md): las 20 unidades en un solo archivo, con fuentes y puntos pendientes.
+- [Guía de evaluación y rúbrica](evaluaciones/guia_y_rubrica.md): diagnóstico, criterios de evidencia y autoevaluación.
+<!-- recursos:fin -->
