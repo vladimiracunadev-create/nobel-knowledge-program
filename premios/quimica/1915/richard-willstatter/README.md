@@ -1,75 +1,74 @@
-<!-- generado:nobel-scaffold -->
-# 🧪 Química 1915 — Richard Willstätter
+# 🧪 Química 1915 — Richard Willstätter · Clorofila y pigmentos vegetales
 
-> **Estado pedagógico: ⬜ NO INICIADO.** Esta carpeta es un espacio listo para el expediente de 20 unidades. Los datos de abajo son la ficha oficial; **no es una explicación profunda** hasta que las unidades existan y pasen revisión.
+**Estado:** expediente desarrollado, pendiente de revisión externa. **Contenido:** 20 unidades con explicación, cálculos comprobados, actividades y evidencias; lo no verificable lleva la marca `⚠️ pendiente de verificación`.
 
-[🏠 Inicio](../../../../README.md) · [📅 Año 1915](../../../../programa/anios/1915.md) · [🏅 Premio 1915](../README.md) · [🗂️ Química](../../../../premios/quimica/README.md)
+**Importante: tres fechas distintas.** El trabajo reconocido se sitúa sobre todo entre **1906 y 1915** (Zúrich y Berlín); el premio corresponde al **año 1915**; la **ceremonia** estatutaria sería el **10 de diciembre de 1915** (⚠️ pendiente de verificación: no se confirmó que se celebrara ni que asistiera). La conferencia Nobel se pronunció el **3 de junio de 1920**.
 
-## 📖 Biografía y línea de vida
+[🏠 Inicio](../../../../README.md) · [📅 Año 1915](../../../../programa/anios/1915.md) · [🏅 Premio 1915](../README.md) · [🗂️ Química](../../README.md)
 
-[Lee la biografía completa de Richard Willstätter](../../../../biografias/1910s/richard-willstatter.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
+[📖 Biografía: Richard Willstätter, su vida y su obra](../../../../biografias/1910s/richard-willstatter.md) (léela antes de empezar las unidades).
 
 ![Línea de vida de Richard Willstätter](../../../../assets/diagramas/biografias/richard-willstatter.svg)
 
-**Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y la edad con que se recibieron. Sirve para ubicar el premio dentro de la vida y de la época.
+**Cómo leer el diagrama:** el eje es el tiempo; el círculo de color marca el Nobel y la edad con que se recibió (43 años). Ubica el premio dentro de la vida y la época.
 
 ## Ficha oficial
 
 | Dato | Valor |
 |---|---|
 | Galardonado | Richard Willstätter |
-| Tipo | persona |
 | Nacimiento / fallecimiento | 1872-08-13 / 1942-08-03 |
-| Premio | Química 1915 (`1915-chem`) |
-| Porción del premio | 1 |
+| Premio | Química 1915 (`1915-chem`), porción 1, no compartido |
 | Fuente oficial del premio | <https://www.nobelprize.org/prizes/chemistry/1915/summary/> |
 | Fuente oficial del laureado | <https://www.nobelprize.org/laureate/176> |
 
-**Motivación oficial** (texto original en inglés, tal como lo publica la Fundación Nobel):
+**Motivación oficial** (original en inglés):
 
 > for his researches on plant pigments, especially chlorophyll
 
-## Con quién compartió el premio
+**Con quién compartió el premio:** premio no compartido.
 
-- Premio no compartido.
+## Itinerario completo
 
-## Mapa de las 20 unidades
+| Unidad | Tema | Unidad | Tema |
+|---|---|---|---|
+| [01](unidad-01.md) | Introducción | [11](unidad-11.md) | Ejemplos con cálculo |
+| [02](unidad-02.md) | Contexto | [12](unidad-12.md) | Recepción |
+| [03](unidad-03.md) | Galardonado y red | [13](unidad-13.md) | Reconocimiento |
+| [04](unidad-04.md) | Antes del avance | [14](unidad-14.md) | Debates |
+| [05](unidad-05.md) | Problema original | [15](unidad-15.md) | Límites |
+| [06](unidad-06.md) | Fundamentos | [16](unidad-16.md) | Aplicaciones |
+| [07](unidad-07.md) | Métodos | [17](unidad-17.md) | Conexiones |
+| [08](unidad-08.md) | Cronología | [18](unidad-18.md) | Ética e impacto |
+| [09](unidad-09.md) | Contribución | [19](unidad-19.md) | Práctica y proyecto |
+| [10](unidad-10.md) | Evidencia primaria | [20](unidad-20.md) | Síntesis e investigación |
 
-![Mapa de las 20 unidades](../../../../assets/diagramas/mapa-20-unidades.svg)
+Las unidades 5, 7, 9, 10, 11 y 19 contienen cálculos (masas molares, porcentaje de magnesio, fitol, antocianidinas, anillo de ocho carbonos) comprobados en Python.
 
-**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
+## Claves de fuentes
 
-Enfoque de esta disciplina: **reacciones, estructuras, síntesis y reproducibilidad**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
+| Clave | Fuente |
+|---|---|
+| N | NobelPrize.org: [premio](https://www.nobelprize.org/prizes/chemistry/1915/summary/) · [laureado](https://www.nobelprize.org/laureate/176) |
+| NL | R. Willstätter, [*On plant pigments*, conferencia Nobel](https://www.nobelprize.org/uploads/2018/06/willstatter-lecture.pdf), 3-06-1920 (no se pudo abrir; solo encabezado en un buscador) |
+| EC | [Complete Dictionary of Scientific Biography (Encyclopedia.com)](https://www.encyclopedia.com/people/science-and-technology/chemistry-biographies/richard-willstatter) |
+| EB | [EBSCO Research Starters: composición de la clorofila](https://www.ebsco.com/research-starters/history/willstatter-discovers-composition-chlorophyll) |
+| W1 / W2 | Wikipedia: [inglés](https://en.wikipedia.org/wiki/Richard_Willst%C3%A4tter) · [alemán](https://de.wikipedia.org/wiki/Richard_Willst%C3%A4tter) |
+| MPG | [Sociedad Max Planck, 1915](https://www.mpg.de/10720821/1915-richard-willstaetter) |
+| LMU | [Universidad de Múnich, 1925](https://www.lmu.de/de/die-lmu/die-lmu-auf-einen-blick/geschichte/1925/) |
+| M93 | [Wikipedia: Manifesto of the Ninety-Three](https://en.wikipedia.org/wiki/Manifesto_of_the_Ninety-Three) |
+| CL / AN | Wikipedia: [Chlorophyll](https://en.wikipedia.org/wiki/Chlorophyll) · [Anthocyanin](https://en.wikipedia.org/wiki/Anthocyanin) |
+| TS / CO | Wikipedia: [Mikhail Tsvet](https://en.wikipedia.org/wiki/Mikhail_Tsvet) · [Cyclooctatetraene](https://en.wikipedia.org/wiki/Cyclooctatetraene) |
+| SU / ST | Wikipedia: [James B. Sumner](https://en.wikipedia.org/wiki/James_B._Sumner) · [Arthur Stoll](https://en.wikipedia.org/wiki/Arthur_Stoll) |
+| B1 | [Biografía de este programa](../../../../biografias/1910s/richard-willstatter.md) |
 
-| # | Unidad | Qué debe resolver | Estado |
-|---:|---|---|---|
-| 01 | Introducción | resultado esperado, diagnóstico y mapa de preguntas | ⬜ pendiente |
-| 02 | Contexto | historia y debates previos, evitando presentismo | ⬜ pendiente |
-| 03 | Galardonados | biografías breves, colaboradores, redes y condiciones institucionales | ⬜ pendiente |
-| 04 | Antes del avance | problemas irresueltos y teorías entonces disponibles | ⬜ pendiente |
-| 05 | Problema original | pregunta precisa y condiciones del momento | ⬜ pendiente |
-| 06 | Fundamentos | conceptos, definiciones y supuestos necesarios | ⬜ pendiente |
-| 07 | Métodos | cómo se obtuvieron y evaluaron los argumentos o datos | ⬜ pendiente |
-| 08 | Cronología | versiones iniciales, dificultades y avances acumulativos | ⬜ pendiente |
-| 09 | Contribución | explicación profunda y articulada del fenómeno, obra o iniciativa | ⬜ pendiente |
-| 10 | Evidencia primaria | experimento, documento, obra o corpus original | ⬜ pendiente |
-| 11 | Ejemplos | problemas graduados, representaciones y errores comunes | ⬜ pendiente |
-| 12 | Recepción | réplicas, crítica, recepción literaria o efectos diplomáticos | ⬜ pendiente |
-| 13 | Reconocimiento | qué reconoció realmente el jurado y cuándo se concedió | ⬜ pendiente |
-| 14 | Debates | controversias sustentadas y diversas interpretaciones | ⬜ pendiente |
-| 15 | Límites | alcance, fallas, resultados corregidos y preguntas abiertas | ⬜ pendiente |
-| 16 | Aplicaciones | usos reales y distinción entre ciencia, tecnología e inferencia | ⬜ pendiente |
-| 17 | Conexiones | influencias antes/después y cruces entre categorías | ⬜ pendiente |
-| 18 | Ética e impacto | beneficios, daños, distribución y responsabilidades | ⬜ pendiente |
-| 19 | Práctica | proyecto, rúbrica, autoevaluación, soluciones diferenciadas | ⬜ pendiente |
-| 20 | Síntesis | explicación integradora, bibliografía y nuevas investigaciones | ⬜ pendiente |
-
-## Cómo desarrollar este expediente
-
-1. Copia la [plantilla editorial](../../../../docs/plantillas/expediente.md) y registra fuentes primarias y secundarias reales.
-2. Escribe las unidades en orden, con explicación, ejemplo, actividad y evidencia (referencia: [expediente Einstein 1921](../../../../premios/fisica/1921/einstein/README.md)).
-3. Cada afirmación factual lleva una fuente trazable; lo que no se pueda verificar se marca como pendiente, nunca se inventa.
-4. Al terminar las 20 unidades ejecuta `python scripts/nobel.py check`: el estado pasa a **desarrollado** y las matrices se actualizan solas.
-5. Enlaza el expediente en la [síntesis del año 1915](../../../../programa/anios/1915.md).
+**Prerrequisitos:** aritmética elemental y nociones de fórmula química. No se consultaron el libro de 1913, los artículos originales, las memorias ni la monografía de Litten. El dato de Shibata (1919) y la estructura moderna del pigmento del aciano proceden de resultados de buscador. Varias fechas difieren entre fuentes y se señalan en el texto.
 
 Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
+
+<!-- recursos:inicio -->
+## 📦 Recursos del expediente
+
+- [Material integral](material_integral.md): las 20 unidades en un solo archivo, con fuentes y puntos pendientes.
+- [Guía de evaluación y rúbrica](evaluaciones/guia_y_rubrica.md): diagnóstico, criterios de evidencia y autoevaluación.
+<!-- recursos:fin -->
