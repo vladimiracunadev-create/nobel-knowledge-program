@@ -1,13 +1,14 @@
-<!-- generado:nobel-scaffold -->
-# 🧪 Química 1911 — Marie Curie
+# 🧪 Química 1911 — Marie Curie · El radio y el polonio como elementos
 
-> **Estado pedagógico: ⬜ NO INICIADO.** Esta carpeta es un espacio listo para el expediente de 20 unidades. Los datos de abajo son la ficha oficial; **no es una explicación profunda** hasta que las unidades existan y pasen revisión.
+**Estado:** expediente desarrollado, pendiente de revisión externa. **Tipo de contenido:** guía didáctica de 20 unidades basada en análisis de fuentes y cálculo con datos publicados; sin actividades que impliquen material radiactivo. El Nobel de Física de 1903 tiene [su propio expediente](../../../fisica/1903/marie-curie/README.md), que trata la medida de la radiación; este trata la química de los dos elementos.
+
+**Importante — tres fechas:** el **trabajo** reconocido va de **1898** (notas sobre el polonio y el radio) a **1910** (radio metálico); el **premio** corresponde a la edición de **1911**; la **ceremonia** se celebró el **10 de diciembre de 1911** (la conferencia Nobel fue el día 11).
 
 [🏠 Inicio](../../../../README.md) · [📅 Año 1911](../../../../programa/anios/1911.md) · [🏅 Premio 1911](../README.md) · [🗂️ Química](../../../../premios/quimica/README.md)
 
 ## 📖 Biografía y línea de vida
 
-[Lee la biografía completa de Marie Curie](../../../../biografias/1900s/marie-curie.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
+[📖 Biografía completa de Marie Curie](../../../../biografias/1900s/marie-curie.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
 
 ![Línea de vida de Marie Curie](../../../../assets/diagramas/biografias/marie-curie.svg)
 
@@ -17,13 +18,13 @@
 
 | Dato | Valor |
 |---|---|
-| Galardonado | Marie Curie |
+| Galardonada | Marie Curie (Maria Skłodowska-Curie) |
 | Tipo | persona |
 | Nacimiento / fallecimiento | 1867-11-07 / 1934-07-04 |
 | Premio | Química 1911 (`1911-chem`) |
 | Porción del premio | 1 |
 | Fuente oficial del premio | <https://www.nobelprize.org/prizes/chemistry/1911/summary/> |
-| Fuente oficial del laureado | <https://www.nobelprize.org/laureate/6> |
+| Fuente oficial de la laureada | <https://www.nobelprize.org/laureate/6> |
 
 **Motivación oficial** (texto original en inglés, tal como lo publica la Fundación Nobel):
 
@@ -33,43 +34,38 @@
 
 - Premio no compartido.
 
-## Mapa de las 20 unidades
+## Itinerario completo
 
-![Mapa de las 20 unidades](../../../../assets/diagramas/mapa-20-unidades.svg)
+| Unidad | Tema |
+|---|---|
+| [01](unidad-01.md) | Introducción: de una radiación a una sustancia |
+| [02](unidad-02.md) | Contexto: qué pedía la química para admitir un elemento |
+| [03](unidad-03.md) | La galardonada y sus colaboradores químicos |
+| [04](unidad-04.md) | Antes del avance: dónde terminaba la evidencia en 1898 |
+| [05](unidad-05.md) | El problema original: convertir una actividad en un elemento |
+| [06](unidad-06.md) | Fundamentos: peso atómico, fraccionamiento y familia química |
+| [07](unidad-07.md) | Métodos: separar, seguir, mirar el espectro y pesar |
+| [08](unidad-08.md) | Cronología: doce años entre una nota y un metal |
+| [09](unidad-09.md) | Contribución: un elemento pesado, identificado y puesto en la tabla |
+| [10](unidad-10.md) | Evidencia primaria: las masas que se publicaron |
+| [11](unidad-11.md) | Ejemplos: tres problemas graduados con datos publicados |
+| [12](unidad-12.md) | Recepción: réplica, revisión y patrón |
+| [13](unidad-13.md) | Reconocimiento: qué premió la Academia en 1911 |
+| [14](unidad-14.md) | Debates: ¿premiar dos veces lo mismo? |
+| [15](unidad-15.md) | Límites: lo que la química de 1911 no resolvió |
+| [16](unidad-16.md) | Aplicaciones: patrón, fuente y mercado |
+| [17](unidad-17.md) | Conexiones: la química de los elementos que cambian |
+| [18](unidad-18.md) | Ética e impacto: cuidado, crédito y vida privada |
+| [19](unidad-19.md) | Práctica: auditar un descubrimiento |
+| [20](unidad-20.md) | Síntesis y bibliografía |
 
-**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
-
-Enfoque de esta disciplina: **reacciones, estructuras, síntesis y reproducibilidad**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
-
-| # | Unidad | Qué debe resolver | Estado |
-|---:|---|---|---|
-| 01 | Introducción | resultado esperado, diagnóstico y mapa de preguntas | ⬜ pendiente |
-| 02 | Contexto | historia y debates previos, evitando presentismo | ⬜ pendiente |
-| 03 | Galardonados | biografías breves, colaboradores, redes y condiciones institucionales | ⬜ pendiente |
-| 04 | Antes del avance | problemas irresueltos y teorías entonces disponibles | ⬜ pendiente |
-| 05 | Problema original | pregunta precisa y condiciones del momento | ⬜ pendiente |
-| 06 | Fundamentos | conceptos, definiciones y supuestos necesarios | ⬜ pendiente |
-| 07 | Métodos | cómo se obtuvieron y evaluaron los argumentos o datos | ⬜ pendiente |
-| 08 | Cronología | versiones iniciales, dificultades y avances acumulativos | ⬜ pendiente |
-| 09 | Contribución | explicación profunda y articulada del fenómeno, obra o iniciativa | ⬜ pendiente |
-| 10 | Evidencia primaria | experimento, documento, obra o corpus original | ⬜ pendiente |
-| 11 | Ejemplos | problemas graduados, representaciones y errores comunes | ⬜ pendiente |
-| 12 | Recepción | réplicas, crítica, recepción literaria o efectos diplomáticos | ⬜ pendiente |
-| 13 | Reconocimiento | qué reconoció realmente el jurado y cuándo se concedió | ⬜ pendiente |
-| 14 | Debates | controversias sustentadas y diversas interpretaciones | ⬜ pendiente |
-| 15 | Límites | alcance, fallas, resultados corregidos y preguntas abiertas | ⬜ pendiente |
-| 16 | Aplicaciones | usos reales y distinción entre ciencia, tecnología e inferencia | ⬜ pendiente |
-| 17 | Conexiones | influencias antes/después y cruces entre categorías | ⬜ pendiente |
-| 18 | Ética e impacto | beneficios, daños, distribución y responsabilidades | ⬜ pendiente |
-| 19 | Práctica | proyecto, rúbrica, autoevaluación, soluciones diferenciadas | ⬜ pendiente |
-| 20 | Síntesis | explicación integradora, bibliografía y nuevas investigaciones | ⬜ pendiente |
-
-## Cómo desarrollar este expediente
-
-1. Copia la [plantilla editorial](../../../../docs/plantillas/expediente.md) y registra fuentes primarias y secundarias reales.
-2. Escribe las unidades en orden, con explicación, ejemplo, actividad y evidencia (referencia: [expediente Einstein 1921](../../../../premios/fisica/1921/einstein/README.md)).
-3. Cada afirmación factual lleva una fuente trazable; lo que no se pueda verificar se marca como pendiente, nunca se inventa.
-4. Al terminar las 20 unidades ejecuta `python scripts/nobel.py check`: el estado pasa a **desarrollado** y las matrices se actualizan solas.
-5. Enlaza el expediente en la [síntesis del año 1911](../../../../programa/anios/1911.md).
+Cada unidad incluye pregunta (salvo la 19), actividad, evidencia y fuentes; lo no verificable está marcado `⚠️ pendiente de verificación`. Los cálculos se verificaron con Python.
 
 Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
+
+<!-- recursos:inicio -->
+## 📦 Recursos del expediente
+
+- [Material integral](material_integral.md): las 20 unidades en un solo archivo, con fuentes y puntos pendientes.
+- [Guía de evaluación y rúbrica](evaluaciones/guia_y_rubrica.md): diagnóstico, criterios de evidencia y autoevaluación.
+<!-- recursos:fin -->
