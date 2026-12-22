@@ -7,16 +7,16 @@
 
 | Galardonado | Premios | Estado | Palabras |
 |---|---|:---:|---:|
-| [Johannes Diderik van der Waals](johannes-diderik-van-der-waals.md) | Física 1910 | ⬜ | — |
-| [Otto Wallach](otto-wallach.md) | Química 1910 | ⬜ | — |
-| [Albrecht Kossel](albrecht-kossel.md) | Fisiología o Medicina 1910 | ⬜ | — |
-| [Permanent International Peace Bureau](permanent-international-peace-bureau.md) | Paz 1910 | ⬜ | — |
-| [Paul Heyse](paul-heyse.md) | Literatura 1910 | ⬜ | — |
-| [Wilhelm Wien](wilhelm-wien.md) | Física 1911 | ⬜ | — |
-| [Allvar Gullstrand](allvar-gullstrand.md) | Fisiología o Medicina 1911 | ⬜ | — |
-| [Tobias Asser](tobias-asser.md) | Paz 1911 | ⬜ | — |
-| [Alfred Fried](alfred-fried.md) | Paz 1911 | ⬜ | — |
-| [Maurice Maeterlinck](maurice-maeterlinck.md) | Literatura 1911 | ⬜ | — |
+| [Johannes Diderik van der Waals](johannes-diderik-van-der-waals.md) | Física 1910 | ✅ | 3862 |
+| [Otto Wallach](otto-wallach.md) | Química 1910 | ✅ | 3581 |
+| [Albrecht Kossel](albrecht-kossel.md) | Fisiología o Medicina 1910 | ✅ | 4116 |
+| [Permanent International Peace Bureau](permanent-international-peace-bureau.md) | Paz 1910 | ✅ | 3223 |
+| [Paul Heyse](paul-heyse.md) | Literatura 1910 | ✅ | 3722 |
+| [Wilhelm Wien](wilhelm-wien.md) | Física 1911 | ✅ | 3782 |
+| [Allvar Gullstrand](allvar-gullstrand.md) | Fisiología o Medicina 1911 | ✅ | 3346 |
+| [Tobias Asser](tobias-asser.md) | Paz 1911 | ✅ | 3968 |
+| [Alfred Fried](alfred-fried.md) | Paz 1911 | ✅ | 4145 |
+| [Maurice Maeterlinck](maurice-maeterlinck.md) | Literatura 1911 | ✅ | 3800 |
 | [Gustaf Dalén](gustaf-dalen.md) | Física 1912 | ⬜ | — |
 | [Victor Grignard](victor-grignard.md) | Química 1912 | ⬜ | — |
 | [Paul Sabatier](paul-sabatier.md) | Química 1912 | ⬜ | — |

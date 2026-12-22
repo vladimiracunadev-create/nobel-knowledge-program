@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../../../README.md) · [📅 Integración del año 1910](../../../programa/anios/1910.md) · [🗂️ Todos los premios de Fisiología o Medicina](../README.md) · [← 1909](../1909/README.md) · [1911 →](../1911/README.md)
 
-**Estado del expediente:** ⬜ andamiaje (carpetas listas)
+**Estado del expediente:** ✅ desarrollado
 **Fuente oficial:** <https://www.nobelprize.org/prizes/medicine/1910/summary/>
 **Identificador:** `1910-med`
 

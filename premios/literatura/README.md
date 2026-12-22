@@ -27,9 +27,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1906](1906/README.md) | Giosuè Carducci | ✅ |
 | [1907](1907/README.md) | Rudyard Kipling | ✅ |
 | [1908](1908/README.md) | Rudolf Eucken | ✅ |
-| [1909](1909/README.md) | Selma Lagerlöf | ⬜ |
-| [1910](1910/README.md) | Paul Heyse | ⬜ |
-| [1911](1911/README.md) | Maurice Maeterlinck | ⬜ |
+| [1909](1909/README.md) | Selma Lagerlöf | ✅ |
+| [1910](1910/README.md) | Paul Heyse | ✅ |
+| [1911](1911/README.md) | Maurice Maeterlinck | ✅ |
 | [1912](1912/README.md) | Gerhart Hauptmann | ⬜ |
 | [1913](1913/README.md) | Rabindranath Tagore | ⬜ |
 | [1914](1914/README.md) | _sin galardonados en el registro oficial_ | ⚪ |

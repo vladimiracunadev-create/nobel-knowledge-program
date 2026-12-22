@@ -9,12 +9,12 @@ id,nombre,tipo,primer_premio,ruta,estado,palabras
 3,Pieter Zeeman,persona,1902,biografias/1900s/pieter-zeeman.md,redactada,3530
 161,Emil Fischer,persona,1902,biografias/1900s/emil-fischer.md,redactada,4286
 294,Ronald Ross,persona,1902,biografias/1900s/ronald-ross.md,redactada,4504
-464,Élie Ducommun,persona,1902,biografias/1900s/elie-ducommun.md,redactada,4375
+464,Élie Ducommun,persona,1902,biografias/1900s/elie-ducommun.md,redactada,4393
 465,Albert Gobat,persona,1902,biografias/1900s/albert-gobat.md,redactada,4203
 571,Theodor Mommsen,persona,1902,biografias/1900s/theodor-mommsen.md,redactada,3856
 4,Henri Becquerel,persona,1903,biografias/1900s/henri-becquerel.md,redactada,3683
 5,Pierre Curie,persona,1903,biografias/1900s/pierre-curie.md,redactada,4061
-6,Marie Curie,persona,1903,biografias/1900s/marie-curie.md,redactada,4855
+6,Marie Curie,persona,1903,biografias/1900s/marie-curie.md,redactada,4879
 162,Svante Arrhenius,persona,1903,biografias/1900s/svante-arrhenius.md,redactada,4373
 295,Niels Ryberg Finsen,persona,1903,biografias/1900s/niels-ryberg-finsen.md,redactada,3645
 466,Randal Cremer,persona,1903,biografias/1900s/randal-cremer.md,redactada,4974
@@ -28,7 +28,7 @@ id,nombre,tipo,primer_premio,ruta,estado,palabras
 9,Philipp Lenard,persona,1905,biografias/1900s/philipp-lenard.md,redactada,4123
 164,Adolf von Baeyer,persona,1905,biografias/1900s/adolf-von-baeyer.md,redactada,4159
 297,Robert Koch,persona,1905,biografias/1900s/robert-koch.md,redactada,5038
-468,Bertha von Suttner,persona,1905,biografias/1900s/bertha-von-suttner.md,redactada,4377
+468,Bertha von Suttner,persona,1905,biografias/1900s/bertha-von-suttner.md,redactada,4371
 575,Henryk Sienkiewicz,persona,1905,biografias/1900s/henryk-sienkiewicz.md,redactada,4655
 10,J.J. Thomson,persona,1906,biografias/1900s/j-j-thomson.md,redactada,3888
 165,Henri Moissan,persona,1906,biografias/1900s/henri-moissan.md,redactada,4160
@@ -49,23 +49,23 @@ id,nombre,tipo,primer_premio,ruta,estado,palabras
 473,Klas Pontus Arnoldson,persona,1908,biografias/1900s/klas-pontus-arnoldson.md,redactada,3858
 474,Fredrik Bajer,persona,1908,biografias/1900s/fredrik-bajer.md,redactada,3733
 578,Rudolf Eucken,persona,1908,biografias/1900s/rudolf-eucken.md,redactada,3589
-13,Guglielmo Marconi,persona,1909,biografias/1900s/guglielmo-marconi.md,pendiente,0
-14,Ferdinand Braun,persona,1909,biografias/1900s/ferdinand-braun.md,pendiente,0
-168,Wilhelm Ostwald,persona,1909,biografias/1900s/wilhelm-ostwald.md,pendiente,0
-303,Theodor Kocher,persona,1909,biografias/1900s/theodor-kocher.md,pendiente,0
-475,Auguste Beernaert,persona,1909,biografias/1900s/auguste-beernaert.md,pendiente,0
-476,Paul Henri d'Estournelles de Constant,persona,1909,biografias/1900s/paul-henri-d-estournelles-de-constant.md,pendiente,0
-579,Selma Lagerlöf,persona,1909,biografias/1900s/selma-lagerlof.md,pendiente,0
-15,Johannes Diderik van der Waals,persona,1910,biografias/1910s/johannes-diderik-van-der-waals.md,pendiente,0
-169,Otto Wallach,persona,1910,biografias/1910s/otto-wallach.md,pendiente,0
-304,Albrecht Kossel,persona,1910,biografias/1910s/albrecht-kossel.md,pendiente,0
-477,Permanent International Peace Bureau,organizacion,1910,biografias/1910s/permanent-international-peace-bureau.md,pendiente,0
-580,Paul Heyse,persona,1910,biografias/1910s/paul-heyse.md,pendiente,0
-16,Wilhelm Wien,persona,1911,biografias/1910s/wilhelm-wien.md,pendiente,0
-305,Allvar Gullstrand,persona,1911,biografias/1910s/allvar-gullstrand.md,pendiente,0
-478,Tobias Asser,persona,1911,biografias/1910s/tobias-asser.md,pendiente,0
-479,Alfred Fried,persona,1911,biografias/1910s/alfred-fried.md,pendiente,0
-581,Maurice Maeterlinck,persona,1911,biografias/1910s/maurice-maeterlinck.md,pendiente,0
+13,Guglielmo Marconi,persona,1909,biografias/1900s/guglielmo-marconi.md,redactada,3644
+14,Ferdinand Braun,persona,1909,biografias/1900s/ferdinand-braun.md,redactada,4116
+168,Wilhelm Ostwald,persona,1909,biografias/1900s/wilhelm-ostwald.md,redactada,3754
+303,Theodor Kocher,persona,1909,biografias/1900s/theodor-kocher.md,redactada,3407
+475,Auguste Beernaert,persona,1909,biografias/1900s/auguste-beernaert.md,redactada,3856
+476,Paul Henri d'Estournelles de Constant,persona,1909,biografias/1900s/paul-henri-d-estournelles-de-constant.md,redactada,3919
+579,Selma Lagerlöf,persona,1909,biografias/1900s/selma-lagerlof.md,redactada,3447
+15,Johannes Diderik van der Waals,persona,1910,biografias/1910s/johannes-diderik-van-der-waals.md,redactada,3862
+169,Otto Wallach,persona,1910,biografias/1910s/otto-wallach.md,redactada,3581
+304,Albrecht Kossel,persona,1910,biografias/1910s/albrecht-kossel.md,redactada,4116
+477,Permanent International Peace Bureau,organizacion,1910,biografias/1910s/permanent-international-peace-bureau.md,redactada,3223
+580,Paul Heyse,persona,1910,biografias/1910s/paul-heyse.md,redactada,3722
+16,Wilhelm Wien,persona,1911,biografias/1910s/wilhelm-wien.md,redactada,3782
+305,Allvar Gullstrand,persona,1911,biografias/1910s/allvar-gullstrand.md,redactada,3346
+478,Tobias Asser,persona,1911,biografias/1910s/tobias-asser.md,redactada,3968
+479,Alfred Fried,persona,1911,biografias/1910s/alfred-fried.md,redactada,4145
+581,Maurice Maeterlinck,persona,1911,biografias/1910s/maurice-maeterlinck.md,redactada,3800
 17,Gustaf Dalén,persona,1912,biografias/1910s/gustaf-dalen.md,pendiente,0
 172,Victor Grignard,persona,1912,biografias/1910s/victor-grignard.md,pendiente,0
 173,Paul Sabatier,persona,1912,biografias/1910s/paul-sabatier.md,pendiente,0

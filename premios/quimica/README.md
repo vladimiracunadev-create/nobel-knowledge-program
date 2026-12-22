@@ -27,9 +27,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1906](1906/README.md) | Henri Moissan | ✅ |
 | [1907](1907/README.md) | Eduard Buchner | ✅ |
 | [1908](1908/README.md) | Ernest Rutherford | ✅ |
-| [1909](1909/README.md) | Wilhelm Ostwald | ⬜ |
-| [1910](1910/README.md) | Otto Wallach | ⬜ |
-| [1911](1911/README.md) | Marie Curie | ⬜ |
+| [1909](1909/README.md) | Wilhelm Ostwald | ✅ |
+| [1910](1910/README.md) | Otto Wallach | ✅ |
+| [1911](1911/README.md) | Marie Curie | ✅ |
 | [1912](1912/README.md) | Victor Grignard, Paul Sabatier | ⬜ |
 | [1913](1913/README.md) | Alfred Werner | ⬜ |
 | [1914](1914/README.md) | Theodore W. Richards | ⬜ |

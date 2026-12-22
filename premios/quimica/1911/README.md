@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../../../README.md) · [📅 Integración del año 1911](../../../programa/anios/1911.md) · [🗂️ Todos los premios de Química](../README.md) · [← 1910](../1910/README.md) · [1912 →](../1912/README.md)
 
-**Estado del expediente:** ⬜ andamiaje (carpetas listas)
+**Estado del expediente:** ✅ desarrollado
 **Fuente oficial:** <https://www.nobelprize.org/prizes/chemistry/1911/summary/>
 **Identificador:** `1911-chem`
 

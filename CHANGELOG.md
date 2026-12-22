@@ -30,7 +30,7 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
-## [Sin publicar] — Años 1901 a 1908
+## [Sin publicar] — Años 1901 a 1911
 
 - 6 biografías redactadas (Röntgen, van 't Hoff, Behring, Sully Prudhomme, Dunant, Passy; 3 600–4 400 palabras cada una).
 - 6 expedientes de 20 unidades desarrollados (todos los premios de 1901), pendientes de revisión externa.
@@ -38,6 +38,8 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 - Años 1903–1905: 18 biografías y 18 expedientes de 20 unidades (Becquerel, P. y M. Curie, Arrhenius, Finsen, Bjørnson, Cremer; Rayleigh, Ramsay, Pavlov, Mistral, Echegaray, Institut de Droit International; Lenard, Baeyer, Koch, Sienkiewicz, Suttner).
 - Síntesis de los años 1901 a 1905 en `programa/anios/`.
 - Años 1906–1908: 19 biografías, 19 expedientes de 20 unidades y 3 síntesis anuales.
+- Años 1909–1911: 17 biografías nuevas, 18 expedientes de 20 unidades (incluido Química 1911 de Marie Curie) y 3 síntesis anuales.
+- Corregida la definición de 1910 del curie en los expedientes de Física 1903.
 - `nobel build-recursos`: material integral, guía de evaluación y rúbrica por expediente, y cartera de verificación `docs/PENDIENTES.md`; protocolo en `docs/REVISION_EXTERNA.md`.
 - `nobel check` audita ahora la estructura de cada expediente con unidades; los generadores del programa no sobrescriben páginas escritas a mano.
 

@@ -11,9 +11,9 @@
 | [1906](1906/README.md) | J.J. Thomson | ✅ |
 | [1907](1907/README.md) | Albert A. Michelson | ✅ |
 | [1908](1908/README.md) | Gabriel Lippmann | ✅ |
-| [1909](1909/README.md) | Guglielmo Marconi, Ferdinand Braun | ⬜ |
-| [1910](1910/README.md) | Johannes Diderik van der Waals | ⬜ |
-| [1911](1911/README.md) | Wilhelm Wien | ⬜ |
+| [1909](1909/README.md) | Guglielmo Marconi, Ferdinand Braun | ✅ |
+| [1910](1910/README.md) | Johannes Diderik van der Waals | ✅ |
+| [1911](1911/README.md) | Wilhelm Wien | ✅ |
 | [1912](1912/README.md) | Gustaf Dalén | ⬜ |
 | [1913](1913/README.md) | Heike Kamerlingh Onnes | ⬜ |
 | [1914](1914/README.md) | Max von Laue | ⬜ |

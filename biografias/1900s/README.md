@@ -17,12 +17,12 @@
 | [Pieter Zeeman](pieter-zeeman.md) | Física 1902 | ✅ | 3530 |
 | [Emil Fischer](emil-fischer.md) | Química 1902 | ✅ | 4286 |
 | [Ronald Ross](ronald-ross.md) | Fisiología o Medicina 1902 | ✅ | 4504 |
-| [Élie Ducommun](elie-ducommun.md) | Paz 1902 | ✅ | 4375 |
+| [Élie Ducommun](elie-ducommun.md) | Paz 1902 | ✅ | 4393 |
 | [Albert Gobat](albert-gobat.md) | Paz 1902 | ✅ | 4203 |
 | [Theodor Mommsen](theodor-mommsen.md) | Literatura 1902 | ✅ | 3856 |
 | [Henri Becquerel](henri-becquerel.md) | Física 1903 | ✅ | 3683 |
 | [Pierre Curie](pierre-curie.md) | Física 1903 | ✅ | 4061 |
-| [Marie Curie](marie-curie.md) | Física 1903, Química 1911 | ✅ | 4855 |
+| [Marie Curie](marie-curie.md) | Física 1903, Química 1911 | ✅ | 4879 |
 | [Svante Arrhenius](svante-arrhenius.md) | Química 1903 | ✅ | 4373 |
 | [Niels Ryberg Finsen](niels-ryberg-finsen.md) | Fisiología o Medicina 1903 | ✅ | 3645 |
 | [Randal Cremer](randal-cremer.md) | Paz 1903 | ✅ | 4974 |
@@ -36,7 +36,7 @@
 | [Philipp Lenard](philipp-lenard.md) | Física 1905 | ✅ | 4123 |
 | [Adolf von Baeyer](adolf-von-baeyer.md) | Química 1905 | ✅ | 4159 |
 | [Robert Koch](robert-koch.md) | Fisiología o Medicina 1905 | ✅ | 5038 |
-| [Bertha von Suttner](bertha-von-suttner.md) | Paz 1905 | ✅ | 4377 |
+| [Bertha von Suttner](bertha-von-suttner.md) | Paz 1905 | ✅ | 4371 |
 | [Henryk Sienkiewicz](henryk-sienkiewicz.md) | Literatura 1905 | ✅ | 4655 |
 | [J.J. Thomson](j-j-thomson.md) | Física 1906 | ✅ | 3888 |
 | [Henri Moissan](henri-moissan.md) | Química 1906 | ✅ | 4160 |
@@ -57,10 +57,10 @@
 | [Klas Pontus Arnoldson](klas-pontus-arnoldson.md) | Paz 1908 | ✅ | 3858 |
 | [Fredrik Bajer](fredrik-bajer.md) | Paz 1908 | ✅ | 3733 |
 | [Rudolf Eucken](rudolf-eucken.md) | Literatura 1908 | ✅ | 3589 |
-| [Guglielmo Marconi](guglielmo-marconi.md) | Física 1909 | ⬜ | — |
-| [Ferdinand Braun](ferdinand-braun.md) | Física 1909 | ⬜ | — |
-| [Wilhelm Ostwald](wilhelm-ostwald.md) | Química 1909 | ⬜ | — |
-| [Theodor Kocher](theodor-kocher.md) | Fisiología o Medicina 1909 | ⬜ | — |
-| [Auguste Beernaert](auguste-beernaert.md) | Paz 1909 | ⬜ | — |
-| [Paul Henri d'Estournelles de Constant](paul-henri-d-estournelles-de-constant.md) | Paz 1909 | ⬜ | — |
-| [Selma Lagerlöf](selma-lagerlof.md) | Literatura 1909 | ⬜ | — |
+| [Guglielmo Marconi](guglielmo-marconi.md) | Física 1909 | ✅ | 3644 |
+| [Ferdinand Braun](ferdinand-braun.md) | Física 1909 | ✅ | 4116 |
+| [Wilhelm Ostwald](wilhelm-ostwald.md) | Química 1909 | ✅ | 3754 |
+| [Theodor Kocher](theodor-kocher.md) | Fisiología o Medicina 1909 | ✅ | 3407 |
+| [Auguste Beernaert](auguste-beernaert.md) | Paz 1909 | ✅ | 3856 |
+| [Paul Henri d'Estournelles de Constant](paul-henri-d-estournelles-de-constant.md) | Paz 1909 | ✅ | 3919 |
+| [Selma Lagerlöf](selma-lagerlof.md) | Literatura 1909 | ✅ | 3447 |

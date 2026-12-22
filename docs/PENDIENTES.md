@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../README.md) · [Revisión externa](REVISION_EXTERNA.md) · [Estándares de evidencia](ESTANDARES_DE_EVIDENCIA.md)
 
-Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **1138** marcas en 51 galardonados.
+Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **1351** marcas en 68 galardonados.
 
 | Año | Galardonado | Biografía | Marcas | Expediente | Marcas |
 |---:|---|---|---:|---|---:|
@@ -17,12 +17,12 @@ Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **n
 | 1902 | Pieter Zeeman | [biografía](../biografias/1900s/pieter-zeeman.md) | 9 | [expediente](../premios/fisica/1902/pieter-zeeman/README.md) | 19 |
 | 1902 | Emil Fischer | [biografía](../biografias/1900s/emil-fischer.md) | 13 | [expediente](../premios/quimica/1902/emil-fischer/README.md) | 17 |
 | 1902 | Ronald Ross | [biografía](../biografias/1900s/ronald-ross.md) | 7 | [expediente](../premios/medicina/1902/ronald-ross/README.md) | 10 |
-| 1902 | Élie Ducommun | [biografía](../biografias/1900s/elie-ducommun.md) | 15 | [expediente](../premios/paz/1902/elie-ducommun/README.md) | 13 |
+| 1902 | Élie Ducommun | [biografía](../biografias/1900s/elie-ducommun.md) | 14 | [expediente](../premios/paz/1902/elie-ducommun/README.md) | 13 |
 | 1902 | Albert Gobat | [biografía](../biografias/1900s/albert-gobat.md) | 12 | [expediente](../premios/paz/1902/albert-gobat/README.md) | 13 |
 | 1902 | Theodor Mommsen | [biografía](../biografias/1900s/theodor-mommsen.md) | 11 | [expediente](../premios/literatura/1902/theodor-mommsen/README.md) | 11 |
 | 1903 | Henri Becquerel | [biografía](../biografias/1900s/henri-becquerel.md) | 7 | [expediente](../premios/fisica/1903/henri-becquerel/README.md) | 15 |
 | 1903 | Pierre Curie | [biografía](../biografias/1900s/pierre-curie.md) | 7 | [expediente](../premios/fisica/1903/pierre-curie/README.md) | 24 |
-| 1903 | Marie Curie | [biografía](../biografias/1900s/marie-curie.md) | 16 | [expediente](../premios/fisica/1903/marie-curie/README.md) | 22 |
+| 1903 | Marie Curie | [biografía](../biografias/1900s/marie-curie.md) | 14 | [expediente](../premios/fisica/1903/marie-curie/README.md) | 22 |
 | 1903 | Svante Arrhenius | [biografía](../biografias/1900s/svante-arrhenius.md) | 24 | [expediente](../premios/quimica/1903/svante-arrhenius/README.md) | 37 |
 | 1903 | Niels Ryberg Finsen | [biografía](../biografias/1900s/niels-ryberg-finsen.md) | 10 | [expediente](../premios/medicina/1903/niels-ryberg-finsen/README.md) | 7 |
 | 1903 | Randal Cremer | [biografía](../biografias/1900s/randal-cremer.md) | 9 | [expediente](../premios/paz/1903/randal-cremer/README.md) | 21 |
@@ -57,4 +57,21 @@ Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **n
 | 1908 | Klas Pontus Arnoldson | [biografía](../biografias/1900s/klas-pontus-arnoldson.md) | 12 | [expediente](../premios/paz/1908/klas-pontus-arnoldson/README.md) | 5 |
 | 1908 | Fredrik Bajer | [biografía](../biografias/1900s/fredrik-bajer.md) | 5 | [expediente](../premios/paz/1908/fredrik-bajer/README.md) | 5 |
 | 1908 | Rudolf Eucken | [biografía](../biografias/1900s/rudolf-eucken.md) | 5 | [expediente](../premios/literatura/1908/rudolf-eucken/README.md) | 3 |
+| 1909 | Guglielmo Marconi | [biografía](../biografias/1900s/guglielmo-marconi.md) | 6 | [expediente](../premios/fisica/1909/guglielmo-marconi/README.md) | 4 |
+| 1909 | Ferdinand Braun | [biografía](../biografias/1900s/ferdinand-braun.md) | 8 | [expediente](../premios/fisica/1909/ferdinand-braun/README.md) | 6 |
+| 1909 | Wilhelm Ostwald | [biografía](../biografias/1900s/wilhelm-ostwald.md) | 3 | [expediente](../premios/quimica/1909/wilhelm-ostwald/README.md) | 7 |
+| 1909 | Theodor Kocher | [biografía](../biografias/1900s/theodor-kocher.md) | 6 | [expediente](../premios/medicina/1909/theodor-kocher/README.md) | 5 |
+| 1909 | Auguste Beernaert | [biografía](../biografias/1900s/auguste-beernaert.md) | 6 | [expediente](../premios/paz/1909/auguste-beernaert/README.md) | 5 |
+| 1909 | Paul Henri d'Estournelles de Constant | [biografía](../biografias/1900s/paul-henri-d-estournelles-de-constant.md) | 5 | [expediente](../premios/paz/1909/paul-henri-d-estournelles-de-constant/README.md) | 5 |
+| 1909 | Selma Lagerlöf | [biografía](../biografias/1900s/selma-lagerlof.md) | 7 | [expediente](../premios/literatura/1909/selma-lagerlof/README.md) | 5 |
+| 1910 | Johannes Diderik van der Waals | [biografía](../biografias/1910s/johannes-diderik-van-der-waals.md) | 9 | [expediente](../premios/fisica/1910/johannes-diderik-van-der-waals/README.md) | 9 |
+| 1910 | Otto Wallach | [biografía](../biografias/1910s/otto-wallach.md) | 11 | [expediente](../premios/quimica/1910/otto-wallach/README.md) | 5 |
+| 1910 | Albrecht Kossel | [biografía](../biografias/1910s/albrecht-kossel.md) | 11 | [expediente](../premios/medicina/1910/albrecht-kossel/README.md) | 13 |
+| 1910 | Permanent International Peace Bureau | [biografía](../biografias/1910s/permanent-international-peace-bureau.md) | 7 | [expediente](../premios/paz/1910/permanent-international-peace-bureau/README.md) | 6 |
+| 1910 | Paul Heyse | [biografía](../biografias/1910s/paul-heyse.md) | 5 | [expediente](../premios/literatura/1910/paul-heyse/README.md) | 2 |
+| 1911 | Wilhelm Wien | [biografía](../biografias/1910s/wilhelm-wien.md) | 6 | [expediente](../premios/fisica/1911/wilhelm-wien/README.md) | 7 |
+| 1911 | Allvar Gullstrand | [biografía](../biografias/1910s/allvar-gullstrand.md) | 7 | [expediente](../premios/medicina/1911/allvar-gullstrand/README.md) | 12 |
+| 1911 | Tobias Asser | [biografía](../biografias/1910s/tobias-asser.md) | 4 | [expediente](../premios/paz/1911/tobias-asser/README.md) | 4 |
+| 1911 | Alfred Fried | [biografía](../biografias/1910s/alfred-fried.md) | 9 | [expediente](../premios/paz/1911/alfred-fried/README.md) | 4 |
+| 1911 | Maurice Maeterlinck | [biografía](../biografias/1910s/maurice-maeterlinck.md) | 7 | [expediente](../premios/literatura/1911/maurice-maeterlinck/README.md) | 0 |
 | 1921 | Albert Einstein | [biografía](../biografias/1920s/albert-einstein.md) | 0 | [expediente](../premios/fisica/1921/einstein/README.md) | 0 |

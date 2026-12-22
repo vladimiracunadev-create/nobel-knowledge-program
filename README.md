@@ -48,7 +48,7 @@ No tienes que recorrer 126 años. **[Empieza aquí](docs/EMPIEZA-AQUI.md)**: eli
 
 ## ✅ Qué puedes leer hoy
 
-Hay **51 biografías** (3 200–5 300 palabras) y **51 expedientes de 20 unidades**. El resto de carpetas son andamiaje con la ficha oficial, listo para desarrollarse.
+Hay **68 biografías** (3 200–5 300 palabras) y **69 expedientes de 20 unidades**. El resto de carpetas son andamiaje con la ficha oficial, listo para desarrollarse.
 
 | Año | Premio | Galardonado | Biografía | Expediente (20 unidades) |
 |---:|---|---|---|---|
@@ -102,9 +102,27 @@ Hay **51 biografías** (3 200–5 300 palabras) y **51 expedientes de 20 unidade
 | 1908 | 📖 Literatura | Rudolf Eucken | [leer](biografias/1900s/rudolf-eucken.md) | [abrir](premios/literatura/1908/rudolf-eucken/README.md) |
 | 1908 | 🕊️ Paz | Klas Pontus Arnoldson | [leer](biografias/1900s/klas-pontus-arnoldson.md) | [abrir](premios/paz/1908/klas-pontus-arnoldson/README.md) |
 | 1908 | 🕊️ Paz | Fredrik Bajer | [leer](biografias/1900s/fredrik-bajer.md) | [abrir](premios/paz/1908/fredrik-bajer/README.md) |
+| 1909 | ⚛️ Física | Guglielmo Marconi | [leer](biografias/1900s/guglielmo-marconi.md) | [abrir](premios/fisica/1909/guglielmo-marconi/README.md) |
+| 1909 | ⚛️ Física | Ferdinand Braun | [leer](biografias/1900s/ferdinand-braun.md) | [abrir](premios/fisica/1909/ferdinand-braun/README.md) |
+| 1909 | 🧪 Química | Wilhelm Ostwald | [leer](biografias/1900s/wilhelm-ostwald.md) | [abrir](premios/quimica/1909/wilhelm-ostwald/README.md) |
+| 1909 | 🧬 Medicina | Theodor Kocher | [leer](biografias/1900s/theodor-kocher.md) | [abrir](premios/medicina/1909/theodor-kocher/README.md) |
+| 1909 | 📖 Literatura | Selma Lagerlöf | [leer](biografias/1900s/selma-lagerlof.md) | [abrir](premios/literatura/1909/selma-lagerlof/README.md) |
+| 1909 | 🕊️ Paz | Auguste Beernaert | [leer](biografias/1900s/auguste-beernaert.md) | [abrir](premios/paz/1909/auguste-beernaert/README.md) |
+| 1909 | 🕊️ Paz | Paul d’Estournelles de Constant | [leer](biografias/1900s/paul-henri-d-estournelles-de-constant.md) | [abrir](premios/paz/1909/paul-henri-d-estournelles-de-constant/README.md) |
+| 1910 | ⚛️ Física | Johannes D. van der Waals | [leer](biografias/1910s/johannes-diderik-van-der-waals.md) | [abrir](premios/fisica/1910/johannes-diderik-van-der-waals/README.md) |
+| 1910 | 🧪 Química | Otto Wallach | [leer](biografias/1910s/otto-wallach.md) | [abrir](premios/quimica/1910/otto-wallach/README.md) |
+| 1910 | 🧬 Medicina | Albrecht Kossel | [leer](biografias/1910s/albrecht-kossel.md) | [abrir](premios/medicina/1910/albrecht-kossel/README.md) |
+| 1910 | 📖 Literatura | Paul Heyse | [leer](biografias/1910s/paul-heyse.md) | [abrir](premios/literatura/1910/paul-heyse/README.md) |
+| 1910 | 🕊️ Paz | Oficina Internacional de la Paz | [leer](biografias/1910s/permanent-international-peace-bureau.md) | [abrir](premios/paz/1910/permanent-international-peace-bureau/README.md) |
+| 1911 | ⚛️ Física | Wilhelm Wien | [leer](biografias/1910s/wilhelm-wien.md) | [abrir](premios/fisica/1911/wilhelm-wien/README.md) |
+| 1911 | 🧪 Química | Marie Curie | [leer](biografias/1900s/marie-curie.md) | [abrir](premios/quimica/1911/marie-curie/README.md) |
+| 1911 | 🧬 Medicina | Allvar Gullstrand | [leer](biografias/1910s/allvar-gullstrand.md) | [abrir](premios/medicina/1911/allvar-gullstrand/README.md) |
+| 1911 | 📖 Literatura | Maurice Maeterlinck | [leer](biografias/1910s/maurice-maeterlinck.md) | [abrir](premios/literatura/1911/maurice-maeterlinck/README.md) |
+| 1911 | 🕊️ Paz | Tobias Asser | [leer](biografias/1910s/tobias-asser.md) | [abrir](premios/paz/1911/tobias-asser/README.md) |
+| 1911 | 🕊️ Paz | Alfred Fried | [leer](biografias/1910s/alfred-fried.md) | [abrir](premios/paz/1911/alfred-fried/README.md) |
 | 1921 | ⚛️ Física | Albert Einstein | [leer](biografias/1920s/albert-einstein.md) | [abrir](premios/fisica/1921/einstein/README.md) |
 
-Síntesis de cada año: [1901](programa/anios/1901.md) · [1902](programa/anios/1902.md) · [1903](programa/anios/1903.md) · [1904](programa/anios/1904.md) · [1905](programa/anios/1905.md) · [1906](programa/anios/1906.md) · [1907](programa/anios/1907.md) · [1908](programa/anios/1908.md). Todo está pendiente de revisión externa.
+Síntesis de cada año: [1901](programa/anios/1901.md) · [1902](programa/anios/1902.md) · [1903](programa/anios/1903.md) · [1904](programa/anios/1904.md) · [1905](programa/anios/1905.md) · [1906](programa/anios/1906.md) · [1907](programa/anios/1907.md) · [1908](programa/anios/1908.md) · [1909](programa/anios/1909.md) · [1910](programa/anios/1910.md) · [1911](programa/anios/1911.md). Todo está pendiente de revisión externa.
 
 ## 🎯 Objetivo del programa
 
@@ -120,9 +138,9 @@ Para lograrlo, el programa estudia **cada caso a fondo** (un expediente de 20 un
 | Carpeta y ficha oficial por edición | ✅ | 688 (`premios/<disciplina>/<año>/`) |
 | Espacio por galardonado con mapa de 20 unidades | ✅ | 1 036 (`premios/<disciplina>/<año>/<galardonado>/`) |
 | Programa de integración por año, década y conexiones | ✅ | 126 años · 13 décadas · 4 índices de conexiones |
-| Biografía por galardonado (3 000+ palabras), con enlaces de ida y vuelta al expediente | 🟡 | 1 028 fichas con estructura y línea de vida · **51 redactadas** (Einstein y 1901–1908; 3 200–5 300 palabras cada una) |
+| Biografía por galardonado (3 000+ palabras), con enlaces de ida y vuelta al expediente | 🟡 | 1 028 fichas con estructura y línea de vida · **68 redactadas** (Einstein y 1901–1911; 3 200–5 300 palabras cada una) |
 | Sitio web, diagramas SVG y CI | ✅ | GitHub Pages · 1 215 diagramas (línea de vida, años, décadas, páginas) · validación automática |
-| **Expedientes de 20 unidades desarrollados** | 🟡 | **51 de 1 036** (piloto Einstein, Física 1921; y todos los de 1901 a 1908) |
+| **Expedientes de 20 unidades desarrollados** | 🟡 | **69 de 1 036** (piloto Einstein, Física 1921; y todos los de 1901 a 1911) |
 | Revisión externa por especialistas | ⬜ | 0 |
 
 > **Honestidad editorial.** Que exista una carpeta con su ficha oficial **no** significa que el premio esté explicado en profundidad: eso ocurre cuando se escriben las 20 unidades. La cobertura documental (estructura) y la completitud pedagógica (contenido) se miden por separado.
@@ -167,7 +185,7 @@ Antes de estudiar una obra, se estudia a quien la hizo. Cada galardonado tiene u
 
 **Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y, junto al nombre del premio, la edad con que se recibieron. Aquí se ve que Einstein recibió el Nobel de Física (año 1921) a los 42 años, diecisiete años después de los trabajos de 1905 que lo originaron.
 
-Estado: **51 de 1 028 redactadas**. Reglas y estructura en la [guía de biografías](docs/BIOGRAFIAS.md); avance en [`biografias.csv`](data/catalog/biografias.csv).
+Estado: **68 de 1 028 redactadas**. Reglas y estructura en la [guía de biografías](docs/BIOGRAFIAS.md); avance en [`biografias.csv`](data/catalog/biografias.csv).
 
 ## 1. Propósito y principios
 
