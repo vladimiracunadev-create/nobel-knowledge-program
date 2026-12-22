@@ -1,75 +1,60 @@
-<!-- generado:nobel-scaffold -->
-# 📖 Literatura 1927 — Henri Bergson
+# Literatura 1927 — Henri Bergson · La duración, la libertad y el arte de pensar en imágenes
 
-> **Estado pedagógico: ⬜ NO INICIADO.** Esta carpeta es un espacio listo para el expediente de 20 unidades. Los datos de abajo son la ficha oficial; **no es una explicación profunda** hasta que las unidades existan y pasen revisión.
+**Estado:** expediente desarrollado (20 unidades), pendiente de revisión externa. **Tipo de contenido:** guía de lectura crítica de prosa filosófica, con análisis de argumentos, imágenes y recepción.
 
-[🏠 Inicio](../../../../README.md) · [📅 Año 1927](../../../../programa/anios/1927.md) · [🏅 Premio 1927](../README.md) · [🗂️ Literatura](../../../../premios/literatura/README.md)
+**Tres fechas que no se mezclan:** obras principales, sobre todo de 1889 a 1919 · premio del **año 1927**, reservado en 1927 y anunciado el 13 de noviembre de 1928 · ceremonia el **10 de diciembre de 1928** en Estocolmo.
 
-## 📖 Biografía y línea de vida
-
-[Lee la biografía completa de Henri Bergson](../../../../biografias/1920s/henri-bergson.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
+[📖 Biografía de Henri Bergson — su vida y su obra](../../../../biografias/1920s/henri-bergson.md) (léela antes de empezar las unidades).
 
 ![Línea de vida de Henri Bergson](../../../../assets/diagramas/biografias/henri-bergson.svg)
 
-**Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y la edad con que se recibieron. Sirve para ubicar el premio dentro de la vida y de la época.
+**Cómo leer el diagrama:** el eje es el tiempo; el círculo de color marca el Nobel y la edad según el año del premio (68 años). Bergson tenía 69 cuando se entregó, en diciembre de 1928.
 
-## Ficha oficial
-
-| Dato | Valor |
-|---|---|
-| Galardonado | Henri Bergson |
-| Tipo | persona |
-| Nacimiento / fallecimiento | 1859-10-18 / 1941-01-04 |
-| Premio | Literatura 1927 (`1927-lit`) |
-| Porción del premio | 1 |
-| Fuente oficial del premio | <https://www.nobelprize.org/prizes/literature/1927/summary/> |
-| Fuente oficial del laureado | <https://www.nobelprize.org/laureate/600> |
-
-**Motivación oficial** (texto original en inglés, tal como lo publica la Fundación Nobel):
+**Motivación oficial** (texto original en inglés, Fundación Nobel):
 
 > in recognition of his rich and vitalizing ideas and the brilliant skill with which they have been presented
 
-## Con quién compartió el premio
+Ficha oficial: [premio](https://www.nobelprize.org/prizes/literature/1927/summary/) · [laureado](https://www.nobelprize.org/laureate/600). Premio no compartido.
 
-- Premio no compartido.
+[🏠 Inicio](../../../../README.md) · [🏅 Premio 1927](../README.md) · [📅 Año 1927](../../../../programa/anios/1927.md)
 
-## Mapa de las 20 unidades
+## Itinerario completo
 
-![Mapa de las 20 unidades](../../../../assets/diagramas/mapa-20-unidades.svg)
+| Unidad | Tema |
+|---|---|
+| [01](unidad-01.md) | Introducción: leer a un filósofo que ganó el Nobel de Literatura |
+| [02](unidad-02.md) | Contexto: ciencia, positivismo y la Francia de la Tercera República |
+| [03](unidad-03.md) | El galardonado y su red |
+| [04](unidad-04.md) | Antes del avance: cómo se pensaban la conciencia y el tiempo |
+| [05](unidad-05.md) | El problema original: ¿es el tiempo vivido una línea? |
+| [06](unidad-06.md) | Fundamentos: duración, intuición, memoria, impulso |
+| [07](unidad-07.md) | Métodos: cómo argumenta Bergson y cómo leerlo |
+| [08](unidad-08.md) | Cronología: de la tesis de 1889 al premio de 1928 |
+| [09](unidad-09.md) | Contribución: la duración como hilo de cuatro libros |
+| [10](unidad-10.md) | Evidencia primaria: los textos y los discursos de 1928 |
+| [11](unidad-11.md) | Ejemplos graduados y errores comunes |
+| [12](unidad-12.md) | Recepción: fama mundial, réplicas y eclipse |
+| [13](unidad-13.md) | Reconocimiento: qué premió la Academia y cuándo |
+| [14](unidad-14.md) | Debates: el duelo con Einstein sobre el tiempo |
+| [15](unidad-15.md) | Límites: lo que la obra no demuestra |
+| [16](unidad-16.md) | Aplicaciones: usos de las ideas y usos abusivos |
+| [17](unidad-17.md) | Conexiones: antes, después y entre categorías |
+| [18](unidad-18.md) | Ética e impacto: el filósofo en la plaza pública |
+| [19](unidad-19.md) | Práctica: un ensayo sobre una imagen y un argumento |
+| [20](unidad-20.md) | Síntesis e investigación |
 
-**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
+## Notas de método
 
-Enfoque de esta disciplina: **lectura crítica en lengua original, análisis textual y recepción**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
+- Cada unidad lleva actividad, evidencia y fuentes; las unidades 01 a 18 añaden una pregunta. La 19 y la 20 son de integración.
+- nobelprize.org respondió con error 403; los discursos de 1928 se leyeron en las reproducciones de encyclopedia.com. No se consultaron el archivo de la Academia Sueca, la biografía de Soulez y Worms ni el libro de Canales.
+- Los textos originales se enlazan y no se reproducen.
+- No es una acreditación formal.
 
-| # | Unidad | Qué debe resolver | Estado |
-|---:|---|---|---|
-| 01 | Introducción | resultado esperado, diagnóstico y mapa de preguntas | ⬜ pendiente |
-| 02 | Contexto | historia y debates previos, evitando presentismo | ⬜ pendiente |
-| 03 | Galardonados | biografías breves, colaboradores, redes y condiciones institucionales | ⬜ pendiente |
-| 04 | Antes del avance | problemas irresueltos y teorías entonces disponibles | ⬜ pendiente |
-| 05 | Problema original | pregunta precisa y condiciones del momento | ⬜ pendiente |
-| 06 | Fundamentos | conceptos, definiciones y supuestos necesarios | ⬜ pendiente |
-| 07 | Métodos | cómo se obtuvieron y evaluaron los argumentos o datos | ⬜ pendiente |
-| 08 | Cronología | versiones iniciales, dificultades y avances acumulativos | ⬜ pendiente |
-| 09 | Contribución | explicación profunda y articulada del fenómeno, obra o iniciativa | ⬜ pendiente |
-| 10 | Evidencia primaria | experimento, documento, obra o corpus original | ⬜ pendiente |
-| 11 | Ejemplos | problemas graduados, representaciones y errores comunes | ⬜ pendiente |
-| 12 | Recepción | réplicas, crítica, recepción literaria o efectos diplomáticos | ⬜ pendiente |
-| 13 | Reconocimiento | qué reconoció realmente el jurado y cuándo se concedió | ⬜ pendiente |
-| 14 | Debates | controversias sustentadas y diversas interpretaciones | ⬜ pendiente |
-| 15 | Límites | alcance, fallas, resultados corregidos y preguntas abiertas | ⬜ pendiente |
-| 16 | Aplicaciones | usos reales y distinción entre ciencia, tecnología e inferencia | ⬜ pendiente |
-| 17 | Conexiones | influencias antes/después y cruces entre categorías | ⬜ pendiente |
-| 18 | Ética e impacto | beneficios, daños, distribución y responsabilidades | ⬜ pendiente |
-| 19 | Práctica | proyecto, rúbrica, autoevaluación, soluciones diferenciadas | ⬜ pendiente |
-| 20 | Síntesis | explicación integradora, bibliografía y nuevas investigaciones | ⬜ pendiente |
+Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel.
 
-## Cómo desarrollar este expediente
+<!-- recursos:inicio -->
+## 📦 Recursos del expediente
 
-1. Copia la [plantilla editorial](../../../../docs/plantillas/expediente.md) y registra fuentes primarias y secundarias reales.
-2. Escribe las unidades en orden, con explicación, ejemplo, actividad y evidencia (referencia: [expediente Einstein 1921](../../../../premios/fisica/1921/einstein/README.md)).
-3. Cada afirmación factual lleva una fuente trazable; lo que no se pueda verificar se marca como pendiente, nunca se inventa.
-4. Al terminar las 20 unidades ejecuta `python scripts/nobel.py check`: el estado pasa a **desarrollado** y las matrices se actualizan solas.
-5. Enlaza el expediente en la [síntesis del año 1927](../../../../programa/anios/1927.md).
-
-Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
+- [Material integral](material_integral.md): las 20 unidades en un solo archivo, con fuentes y puntos pendientes.
+- [Guía de evaluación y rúbrica](evaluaciones/guia_y_rubrica.md): diagnóstico, criterios de evidencia y autoevaluación.
+<!-- recursos:fin -->
