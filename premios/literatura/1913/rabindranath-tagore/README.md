@@ -1,75 +1,64 @@
-<!-- generado:nobel-scaffold -->
-# 📖 Literatura 1913 — Rabindranath Tagore
+# 📖 Literatura 1913 — Rabindranath Tagore · *Gitanjali* y la mediación de una traducción
 
-> **Estado pedagógico: ⬜ NO INICIADO.** Esta carpeta es un espacio listo para el expediente de 20 unidades. Los datos de abajo son la ficha oficial; **no es una explicación profunda** hasta que las unidades existan y pasen revisión.
+**Estado:** expediente desarrollado (20 unidades), pendiente de revisión externa. **Tipo de contenido:** guía de lectura crítica de una obra bengalí conocida en Europa por la autotraducción inglesa; adaptada a humanidades (sin ecuaciones ni laboratorio).
 
-[🏠 Inicio](../../../../README.md) · [📅 Año 1913](../../../../programa/anios/1913.md) · [🏅 Premio 1913](../README.md) · [🗂️ Literatura](../../../../premios/literatura/README.md)
+**Tres fechas que no se mezclan:** obra, poemas escritos en bengalí aproximadamente entre 1901 y 1912 (*Gitanjali* bengalí, 1910; inglés, 1912, y edición de Macmillan, 1913) · premio del **año 1913**, anunciado el 13 de noviembre de 1913 · ceremonia el **10 de diciembre de 1913** en Estocolmo, sin la presencia del galardonado.
 
-## 📖 Biografía y línea de vida
-
-[Lee la biografía completa de Rabindranath Tagore](../../../../biografias/1910s/rabindranath-tagore.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
+[📖 Biografía de Rabindranath Tagore — su vida y su obra](../../../../biografias/1910s/rabindranath-tagore.md) (léela antes de empezar las unidades).
 
 ![Línea de vida de Rabindranath Tagore](../../../../assets/diagramas/biografias/rabindranath-tagore.svg)
 
-**Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y la edad con que se recibieron. Sirve para ubicar el premio dentro de la vida y de la época.
+**Cómo leer el diagrama:** el eje es el tiempo; el círculo de color marca el Nobel y la edad con que se recibió (52 años). Sirve para ubicar el premio dentro de una vida que va de 1861 a 1941.
 
-## Ficha oficial
-
-| Dato | Valor |
-|---|---|
-| Galardonado | Rabindranath Tagore |
-| Tipo | persona |
-| Nacimiento / fallecimiento | 1861-05-07 / 1941-08-07 |
-| Premio | Literatura 1913 (`1913-lit`) |
-| Porción del premio | 1 |
-| Fuente oficial del premio | <https://www.nobelprize.org/prizes/literature/1913/summary/> |
-| Fuente oficial del laureado | <https://www.nobelprize.org/laureate/583> |
-
-**Motivación oficial** (texto original en inglés, tal como lo publica la Fundación Nobel):
+**Motivación oficial** (texto original en inglés, Fundación Nobel):
 
 > because of his profoundly sensitive, fresh and beautiful verse, by which, with consummate skill, he has made his poetic thought, expressed in his own English words, a part of the literature of the West
 
-## Con quién compartió el premio
+Ficha oficial: [premio](https://www.nobelprize.org/prizes/literature/1913/summary/) · [laureado](https://www.nobelprize.org/laureate/583). Premio no compartido (porción 1).
 
-- Premio no compartido.
+[🏠 Inicio](../../../../README.md) · [🏅 Premio 1913](../README.md) · [📅 Año 1913](../../../../programa/anios/1913.md) · [🗂️ Literatura](../../../../premios/literatura/README.md)
 
-## Mapa de las 20 unidades
+## Itinerario completo
 
 ![Mapa de las 20 unidades](../../../../assets/diagramas/mapa-20-unidades.svg)
 
-**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
+**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar) y se estudian en orden.
 
-Enfoque de esta disciplina: **lectura crítica en lengua original, análisis textual y recepción**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
+| Unidad | Tema |
+|---|---|
+| [01](unidad-01.md) | Introducción: un Nobel para un libro traducido por su autor |
+| [02](unidad-02.md) | Contexto: Bengala bajo el imperio y la Europa que miraba a Asia |
+| [03](unidad-03.md) | El galardonado y su red: padre, mecenas, poetas y mediadores |
+| [04](unidad-04.md) | Antes del avance: Tagore antes de 1912 |
+| [05](unidad-05.md) | El problema original: cómo pasar un poema cantado a otra lengua |
+| [06](unidad-06.md) | Fundamentos: conceptos para leer una autotraducción |
+| [07](unidad-07.md) | Métodos: cómo estudiar una obra entre dos lenguas |
+| [08](unidad-08.md) | Cronología: de Jorasanko a Estocolmo |
+| [09](unidad-09.md) | Contribución: qué hace el *Gitanjali* inglés como libro |
+| [10](unidad-10.md) | Evidencia primaria: el poema 35 y su fuente bengalí |
+| [11](unidad-11.md) | Ejemplos: lecturas graduadas y errores frecuentes |
+| [12](unidad-12.md) | Recepción: del entusiasmo de 1912 a la relectura |
+| [13](unidad-13.md) | Reconocimiento: qué premió la Academia en 1913 |
+| [14](unidad-14.md) | Debates: traducción, mística y mirada imperial |
+| [15](unidad-15.md) | Límites: lo que la obra, la traducción y este expediente no pueden dar |
+| [16](unidad-16.md) | Aplicaciones: canciones, escuela, himnos y traducción hoy |
+| [17](unidad-17.md) | Conexiones: otros Nobel, otras disciplinas |
+| [18](unidad-18.md) | Ética e impacto: prestigio, lengua y representación |
+| [19](unidad-19.md) | Práctica: proyecto de lectura de una mediación, con rúbrica |
+| [20](unidad-20.md) | Síntesis e investigación: qué queda de Tagore y qué falta saber |
 
-| # | Unidad | Qué debe resolver | Estado |
-|---:|---|---|---|
-| 01 | Introducción | resultado esperado, diagnóstico y mapa de preguntas | ⬜ pendiente |
-| 02 | Contexto | historia y debates previos, evitando presentismo | ⬜ pendiente |
-| 03 | Galardonados | biografías breves, colaboradores, redes y condiciones institucionales | ⬜ pendiente |
-| 04 | Antes del avance | problemas irresueltos y teorías entonces disponibles | ⬜ pendiente |
-| 05 | Problema original | pregunta precisa y condiciones del momento | ⬜ pendiente |
-| 06 | Fundamentos | conceptos, definiciones y supuestos necesarios | ⬜ pendiente |
-| 07 | Métodos | cómo se obtuvieron y evaluaron los argumentos o datos | ⬜ pendiente |
-| 08 | Cronología | versiones iniciales, dificultades y avances acumulativos | ⬜ pendiente |
-| 09 | Contribución | explicación profunda y articulada del fenómeno, obra o iniciativa | ⬜ pendiente |
-| 10 | Evidencia primaria | experimento, documento, obra o corpus original | ⬜ pendiente |
-| 11 | Ejemplos | problemas graduados, representaciones y errores comunes | ⬜ pendiente |
-| 12 | Recepción | réplicas, crítica, recepción literaria o efectos diplomáticos | ⬜ pendiente |
-| 13 | Reconocimiento | qué reconoció realmente el jurado y cuándo se concedió | ⬜ pendiente |
-| 14 | Debates | controversias sustentadas y diversas interpretaciones | ⬜ pendiente |
-| 15 | Límites | alcance, fallas, resultados corregidos y preguntas abiertas | ⬜ pendiente |
-| 16 | Aplicaciones | usos reales y distinción entre ciencia, tecnología e inferencia | ⬜ pendiente |
-| 17 | Conexiones | influencias antes/después y cruces entre categorías | ⬜ pendiente |
-| 18 | Ética e impacto | beneficios, daños, distribución y responsabilidades | ⬜ pendiente |
-| 19 | Práctica | proyecto, rúbrica, autoevaluación, soluciones diferenciadas | ⬜ pendiente |
-| 20 | Síntesis | explicación integradora, bibliografía y nuevas investigaciones | ⬜ pendiente |
+## Notas de método
 
-## Cómo desarrollar este expediente
+- Las unidades 01 a 18 llevan pregunta, actividad, evidencia y fuentes; las 19 y 20 son de integración.
+- Las fuentes son sobre todo secundarias de acceso abierto; NobelPrize.org devolvió error 403 y los textos bengalíes no se cotejaron línea por línea. Lo no comprobado se marca `⚠️ pendiente de verificación`.
+- No se reproducen traducciones protegidas: se parafrasea, se cita en fragmentos mínimos y se enlaza.
+- No es una acreditación formal.
 
-1. Copia la [plantilla editorial](../../../../docs/plantillas/expediente.md) y registra fuentes primarias y secundarias reales.
-2. Escribe las unidades en orden, con explicación, ejemplo, actividad y evidencia (referencia: [expediente Einstein 1921](../../../../premios/fisica/1921/einstein/README.md)).
-3. Cada afirmación factual lleva una fuente trazable; lo que no se pueda verificar se marca como pendiente, nunca se inventa.
-4. Al terminar las 20 unidades ejecuta `python scripts/nobel.py check`: el estado pasa a **desarrollado** y las matrices se actualizan solas.
-5. Enlaza el expediente en la [síntesis del año 1913](../../../../programa/anios/1913.md).
+Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel.
 
-Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
+<!-- recursos:inicio -->
+## 📦 Recursos del expediente
+
+- [Material integral](material_integral.md): las 20 unidades en un solo archivo, con fuentes y puntos pendientes.
+- [Guía de evaluación y rúbrica](evaluaciones/guia_y_rubrica.md): diagnóstico, criterios de evidencia y autoevaluación.
+<!-- recursos:fin -->
