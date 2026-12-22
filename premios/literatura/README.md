@@ -24,9 +24,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1903](1903/README.md) | Bjørnstjerne Bjørnson | ✅ |
 | [1904](1904/README.md) | Frédéric Mistral, José Echegaray | ✅ |
 | [1905](1905/README.md) | Henryk Sienkiewicz | ✅ |
-| [1906](1906/README.md) | Giosuè Carducci | ⬜ |
-| [1907](1907/README.md) | Rudyard Kipling | ⬜ |
-| [1908](1908/README.md) | Rudolf Eucken | ⬜ |
+| [1906](1906/README.md) | Giosuè Carducci | ✅ |
+| [1907](1907/README.md) | Rudyard Kipling | ✅ |
+| [1908](1908/README.md) | Rudolf Eucken | ✅ |
 | [1909](1909/README.md) | Selma Lagerlöf | ⬜ |
 | [1910](1910/README.md) | Paul Heyse | ⬜ |
 | [1911](1911/README.md) | Maurice Maeterlinck | ⬜ |

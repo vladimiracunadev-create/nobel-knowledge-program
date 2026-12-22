@@ -17,7 +17,7 @@
 | [Pieter Zeeman](pieter-zeeman.md) | Física 1902 | ✅ | 3530 |
 | [Emil Fischer](emil-fischer.md) | Química 1902 | ✅ | 4286 |
 | [Ronald Ross](ronald-ross.md) | Fisiología o Medicina 1902 | ✅ | 4504 |
-| [Élie Ducommun](elie-ducommun.md) | Paz 1902 | ✅ | 4399 |
+| [Élie Ducommun](elie-ducommun.md) | Paz 1902 | ✅ | 4375 |
 | [Albert Gobat](albert-gobat.md) | Paz 1902 | ✅ | 4203 |
 | [Theodor Mommsen](theodor-mommsen.md) | Literatura 1902 | ✅ | 3856 |
 | [Henri Becquerel](henri-becquerel.md) | Física 1903 | ✅ | 3683 |
@@ -38,25 +38,25 @@
 | [Robert Koch](robert-koch.md) | Fisiología o Medicina 1905 | ✅ | 5038 |
 | [Bertha von Suttner](bertha-von-suttner.md) | Paz 1905 | ✅ | 4377 |
 | [Henryk Sienkiewicz](henryk-sienkiewicz.md) | Literatura 1905 | ✅ | 4655 |
-| [J.J. Thomson](j-j-thomson.md) | Física 1906 | ⬜ | — |
-| [Henri Moissan](henri-moissan.md) | Química 1906 | ⬜ | — |
-| [Camillo Golgi](camillo-golgi.md) | Fisiología o Medicina 1906 | ⬜ | — |
-| [Santiago Ramón y Cajal](santiago-ramon-y-cajal.md) | Fisiología o Medicina 1906 | ⬜ | — |
-| [Theodore Roosevelt](theodore-roosevelt.md) | Paz 1906 | ⬜ | — |
-| [Giosuè Carducci](giosue-carducci.md) | Literatura 1906 | ⬜ | — |
-| [Albert A. Michelson](albert-a-michelson.md) | Física 1907 | ⬜ | — |
-| [Eduard Buchner](eduard-buchner.md) | Química 1907 | ⬜ | — |
-| [Alphonse Laveran](alphonse-laveran.md) | Fisiología o Medicina 1907 | ⬜ | — |
-| [Ernesto Teodoro Moneta](ernesto-teodoro-moneta.md) | Paz 1907 | ⬜ | — |
-| [Louis Renault](louis-renault.md) | Paz 1907 | ⬜ | — |
-| [Rudyard Kipling](rudyard-kipling.md) | Literatura 1907 | ⬜ | — |
-| [Gabriel Lippmann](gabriel-lippmann.md) | Física 1908 | ⬜ | — |
-| [Ernest Rutherford](ernest-rutherford.md) | Química 1908 | ⬜ | — |
-| [Ilya Mechnikov](ilya-mechnikov.md) | Fisiología o Medicina 1908 | ⬜ | — |
-| [Paul Ehrlich](paul-ehrlich.md) | Fisiología o Medicina 1908 | ⬜ | — |
-| [Klas Pontus Arnoldson](klas-pontus-arnoldson.md) | Paz 1908 | ⬜ | — |
-| [Fredrik Bajer](fredrik-bajer.md) | Paz 1908 | ⬜ | — |
-| [Rudolf Eucken](rudolf-eucken.md) | Literatura 1908 | ⬜ | — |
+| [J.J. Thomson](j-j-thomson.md) | Física 1906 | ✅ | 3888 |
+| [Henri Moissan](henri-moissan.md) | Química 1906 | ✅ | 4160 |
+| [Camillo Golgi](camillo-golgi.md) | Fisiología o Medicina 1906 | ✅ | 3287 |
+| [Santiago Ramón y Cajal](santiago-ramon-y-cajal.md) | Fisiología o Medicina 1906 | ✅ | 3511 |
+| [Theodore Roosevelt](theodore-roosevelt.md) | Paz 1906 | ✅ | 3791 |
+| [Giosuè Carducci](giosue-carducci.md) | Literatura 1906 | ✅ | 3629 |
+| [Albert A. Michelson](albert-a-michelson.md) | Física 1907 | ✅ | 4088 |
+| [Eduard Buchner](eduard-buchner.md) | Química 1907 | ✅ | 4130 |
+| [Alphonse Laveran](alphonse-laveran.md) | Fisiología o Medicina 1907 | ✅ | 3539 |
+| [Ernesto Teodoro Moneta](ernesto-teodoro-moneta.md) | Paz 1907 | ✅ | 3519 |
+| [Louis Renault](louis-renault.md) | Paz 1907 | ✅ | 3389 |
+| [Rudyard Kipling](rudyard-kipling.md) | Literatura 1907 | ✅ | 3313 |
+| [Gabriel Lippmann](gabriel-lippmann.md) | Física 1908 | ✅ | 3276 |
+| [Ernest Rutherford](ernest-rutherford.md) | Química 1908 | ✅ | 3695 |
+| [Ilya Mechnikov](ilya-mechnikov.md) | Fisiología o Medicina 1908 | ✅ | 4125 |
+| [Paul Ehrlich](paul-ehrlich.md) | Fisiología o Medicina 1908 | ✅ | 3934 |
+| [Klas Pontus Arnoldson](klas-pontus-arnoldson.md) | Paz 1908 | ✅ | 3858 |
+| [Fredrik Bajer](fredrik-bajer.md) | Paz 1908 | ✅ | 3733 |
+| [Rudolf Eucken](rudolf-eucken.md) | Literatura 1908 | ✅ | 3589 |
 | [Guglielmo Marconi](guglielmo-marconi.md) | Física 1909 | ⬜ | — |
 | [Ferdinand Braun](ferdinand-braun.md) | Física 1909 | ⬜ | — |
 | [Wilhelm Ostwald](wilhelm-ostwald.md) | Química 1909 | ⬜ | — |

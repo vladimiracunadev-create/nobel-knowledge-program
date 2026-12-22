@@ -24,9 +24,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1903](1903/README.md) | Svante Arrhenius | ✅ |
 | [1904](1904/README.md) | Sir William Ramsay | ✅ |
 | [1905](1905/README.md) | Adolf von Baeyer | ✅ |
-| [1906](1906/README.md) | Henri Moissan | ⬜ |
-| [1907](1907/README.md) | Eduard Buchner | ⬜ |
-| [1908](1908/README.md) | Ernest Rutherford | ⬜ |
+| [1906](1906/README.md) | Henri Moissan | ✅ |
+| [1907](1907/README.md) | Eduard Buchner | ✅ |
+| [1908](1908/README.md) | Ernest Rutherford | ✅ |
 | [1909](1909/README.md) | Wilhelm Ostwald | ⬜ |
 | [1910](1910/README.md) | Otto Wallach | ⬜ |
 | [1911](1911/README.md) | Marie Curie | ⬜ |

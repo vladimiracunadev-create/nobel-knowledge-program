@@ -8,9 +8,9 @@
 | [1903](1903/README.md) | Henri Becquerel, Pierre Curie, Marie Curie | ✅ |
 | [1904](1904/README.md) | Lord Rayleigh | ✅ |
 | [1905](1905/README.md) | Philipp Lenard | ✅ |
-| [1906](1906/README.md) | J.J. Thomson | ⬜ |
-| [1907](1907/README.md) | Albert A. Michelson | ⬜ |
-| [1908](1908/README.md) | Gabriel Lippmann | ⬜ |
+| [1906](1906/README.md) | J.J. Thomson | ✅ |
+| [1907](1907/README.md) | Albert A. Michelson | ✅ |
+| [1908](1908/README.md) | Gabriel Lippmann | ✅ |
 | [1909](1909/README.md) | Guglielmo Marconi, Ferdinand Braun | ⬜ |
 | [1910](1910/README.md) | Johannes Diderik van der Waals | ⬜ |
 | [1911](1911/README.md) | Wilhelm Wien | ⬜ |

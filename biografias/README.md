@@ -5,7 +5,7 @@
 
 Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de desarrollar su expediente Nobel. Cada expediente enlaza a la biografía y la biografía a sus expedientes.
 
-**32 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
+**51 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
 
 ## ✅ Lo que ya puedes leer
 
@@ -21,7 +21,7 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | 1902 | Física | [Pieter Zeeman](1900s/pieter-zeeman.md) | 3,530 | [Expediente de 20 unidades](../premios/fisica/1902/pieter-zeeman/README.md) |
 | 1902 | Química | [Emil Fischer](1900s/emil-fischer.md) | 4,286 | [Expediente de 20 unidades](../premios/quimica/1902/emil-fischer/README.md) |
 | 1902 | Fisiología o Medicina | [Ronald Ross](1900s/ronald-ross.md) | 4,504 | [Expediente de 20 unidades](../premios/medicina/1902/ronald-ross/README.md) |
-| 1902 | Paz | [Élie Ducommun](1900s/elie-ducommun.md) | 4,399 | [Expediente de 20 unidades](../premios/paz/1902/elie-ducommun/README.md) |
+| 1902 | Paz | [Élie Ducommun](1900s/elie-ducommun.md) | 4,375 | [Expediente de 20 unidades](../premios/paz/1902/elie-ducommun/README.md) |
 | 1902 | Paz | [Albert Gobat](1900s/albert-gobat.md) | 4,203 | [Expediente de 20 unidades](../premios/paz/1902/albert-gobat/README.md) |
 | 1902 | Literatura | [Theodor Mommsen](1900s/theodor-mommsen.md) | 3,856 | [Expediente de 20 unidades](../premios/literatura/1902/theodor-mommsen/README.md) |
 | 1903 | Física | [Henri Becquerel](1900s/henri-becquerel.md) | 3,683 | [Expediente de 20 unidades](../premios/fisica/1903/henri-becquerel/README.md) |
@@ -42,13 +42,32 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | 1905 | Fisiología o Medicina | [Robert Koch](1900s/robert-koch.md) | 5,038 | [Expediente de 20 unidades](../premios/medicina/1905/robert-koch/README.md) |
 | 1905 | Paz | [Bertha von Suttner](1900s/bertha-von-suttner.md) | 4,377 | [Expediente de 20 unidades](../premios/paz/1905/bertha-von-suttner/README.md) |
 | 1905 | Literatura | [Henryk Sienkiewicz](1900s/henryk-sienkiewicz.md) | 4,655 | [Expediente de 20 unidades](../premios/literatura/1905/henryk-sienkiewicz/README.md) |
+| 1906 | Física | [J.J. Thomson](1900s/j-j-thomson.md) | 3,888 | [Expediente de 20 unidades](../premios/fisica/1906/j-j-thomson/README.md) |
+| 1906 | Química | [Henri Moissan](1900s/henri-moissan.md) | 4,160 | [Expediente de 20 unidades](../premios/quimica/1906/henri-moissan/README.md) |
+| 1906 | Fisiología o Medicina | [Camillo Golgi](1900s/camillo-golgi.md) | 3,287 | [Expediente de 20 unidades](../premios/medicina/1906/camillo-golgi/README.md) |
+| 1906 | Fisiología o Medicina | [Santiago Ramón y Cajal](1900s/santiago-ramon-y-cajal.md) | 3,511 | [Expediente de 20 unidades](../premios/medicina/1906/santiago-ramon-y-cajal/README.md) |
+| 1906 | Paz | [Theodore Roosevelt](1900s/theodore-roosevelt.md) | 3,791 | [Expediente de 20 unidades](../premios/paz/1906/theodore-roosevelt/README.md) |
+| 1906 | Literatura | [Giosuè Carducci](1900s/giosue-carducci.md) | 3,629 | [Expediente de 20 unidades](../premios/literatura/1906/giosue-carducci/README.md) |
+| 1907 | Física | [Albert A. Michelson](1900s/albert-a-michelson.md) | 4,088 | [Expediente de 20 unidades](../premios/fisica/1907/albert-a-michelson/README.md) |
+| 1907 | Química | [Eduard Buchner](1900s/eduard-buchner.md) | 4,130 | [Expediente de 20 unidades](../premios/quimica/1907/eduard-buchner/README.md) |
+| 1907 | Fisiología o Medicina | [Alphonse Laveran](1900s/alphonse-laveran.md) | 3,539 | [Expediente de 20 unidades](../premios/medicina/1907/alphonse-laveran/README.md) |
+| 1907 | Paz | [Ernesto Teodoro Moneta](1900s/ernesto-teodoro-moneta.md) | 3,519 | [Expediente de 20 unidades](../premios/paz/1907/ernesto-teodoro-moneta/README.md) |
+| 1907 | Paz | [Louis Renault](1900s/louis-renault.md) | 3,389 | [Expediente de 20 unidades](../premios/paz/1907/louis-renault/README.md) |
+| 1907 | Literatura | [Rudyard Kipling](1900s/rudyard-kipling.md) | 3,313 | [Expediente de 20 unidades](../premios/literatura/1907/rudyard-kipling/README.md) |
+| 1908 | Física | [Gabriel Lippmann](1900s/gabriel-lippmann.md) | 3,276 | [Expediente de 20 unidades](../premios/fisica/1908/gabriel-lippmann/README.md) |
+| 1908 | Química | [Ernest Rutherford](1900s/ernest-rutherford.md) | 3,695 | [Expediente de 20 unidades](../premios/quimica/1908/ernest-rutherford/README.md) |
+| 1908 | Fisiología o Medicina | [Ilya Mechnikov](1900s/ilya-mechnikov.md) | 4,125 | [Expediente de 20 unidades](../premios/medicina/1908/ilya-mechnikov/README.md) |
+| 1908 | Fisiología o Medicina | [Paul Ehrlich](1900s/paul-ehrlich.md) | 3,934 | [Expediente de 20 unidades](../premios/medicina/1908/paul-ehrlich/README.md) |
+| 1908 | Paz | [Klas Pontus Arnoldson](1900s/klas-pontus-arnoldson.md) | 3,858 | [Expediente de 20 unidades](../premios/paz/1908/klas-pontus-arnoldson/README.md) |
+| 1908 | Paz | [Fredrik Bajer](1900s/fredrik-bajer.md) | 3,733 | [Expediente de 20 unidades](../premios/paz/1908/fredrik-bajer/README.md) |
+| 1908 | Literatura | [Rudolf Eucken](1900s/rudolf-eucken.md) | 3,589 | [Expediente de 20 unidades](../premios/literatura/1908/rudolf-eucken/README.md) |
 | 1921 | Física | [Albert Einstein](1920s/albert-einstein.md) | 3,973 | [Expediente de 20 unidades](../premios/fisica/1921/einstein/README.md) |
 
 ## Todas las décadas
 
 | Década del primer Nobel | Galardonados | Redactadas |
 |---|---:|---:|
-| [1900s](1900s/README.md) | 57 | 31 |
+| [1900s](1900s/README.md) | 57 | 50 |
 | [1910s](1910s/README.md) | 39 | 0 |
 | [1920s](1920s/README.md) | 54 | 1 |
 | [1930s](1930s/README.md) | 56 | 0 |

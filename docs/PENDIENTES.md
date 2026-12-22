@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../README.md) · [Revisión externa](REVISION_EXTERNA.md) · [Estándares de evidencia](ESTANDARES_DE_EVIDENCIA.md)
 
-Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **928** marcas en 32 galardonados.
+Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **1138** marcas en 51 galardonados.
 
 | Año | Galardonado | Biografía | Marcas | Expediente | Marcas |
 |---:|---|---|---:|---|---:|
@@ -17,7 +17,7 @@ Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **n
 | 1902 | Pieter Zeeman | [biografía](../biografias/1900s/pieter-zeeman.md) | 9 | [expediente](../premios/fisica/1902/pieter-zeeman/README.md) | 19 |
 | 1902 | Emil Fischer | [biografía](../biografias/1900s/emil-fischer.md) | 13 | [expediente](../premios/quimica/1902/emil-fischer/README.md) | 17 |
 | 1902 | Ronald Ross | [biografía](../biografias/1900s/ronald-ross.md) | 7 | [expediente](../premios/medicina/1902/ronald-ross/README.md) | 10 |
-| 1902 | Élie Ducommun | [biografía](../biografias/1900s/elie-ducommun.md) | 16 | [expediente](../premios/paz/1902/elie-ducommun/README.md) | 13 |
+| 1902 | Élie Ducommun | [biografía](../biografias/1900s/elie-ducommun.md) | 15 | [expediente](../premios/paz/1902/elie-ducommun/README.md) | 13 |
 | 1902 | Albert Gobat | [biografía](../biografias/1900s/albert-gobat.md) | 12 | [expediente](../premios/paz/1902/albert-gobat/README.md) | 13 |
 | 1902 | Theodor Mommsen | [biografía](../biografias/1900s/theodor-mommsen.md) | 11 | [expediente](../premios/literatura/1902/theodor-mommsen/README.md) | 11 |
 | 1903 | Henri Becquerel | [biografía](../biografias/1900s/henri-becquerel.md) | 7 | [expediente](../premios/fisica/1903/henri-becquerel/README.md) | 15 |
@@ -38,4 +38,23 @@ Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **n
 | 1905 | Robert Koch | [biografía](../biografias/1900s/robert-koch.md) | 23 | [expediente](../premios/medicina/1905/robert-koch/README.md) | 55 |
 | 1905 | Bertha von Suttner | [biografía](../biografias/1900s/bertha-von-suttner.md) | 7 | [expediente](../premios/paz/1905/bertha-von-suttner/README.md) | 16 |
 | 1905 | Henryk Sienkiewicz | [biografía](../biografias/1900s/henryk-sienkiewicz.md) | 12 | [expediente](../premios/literatura/1905/henryk-sienkiewicz/README.md) | 12 |
+| 1906 | J.J. Thomson | [biografía](../biografias/1900s/j-j-thomson.md) | 4 | [expediente](../premios/fisica/1906/j-j-thomson/README.md) | 3 |
+| 1906 | Henri Moissan | [biografía](../biografias/1900s/henri-moissan.md) | 10 | [expediente](../premios/quimica/1906/henri-moissan/README.md) | 4 |
+| 1906 | Camillo Golgi | [biografía](../biografias/1900s/camillo-golgi.md) | 12 | [expediente](../premios/medicina/1906/camillo-golgi/README.md) | 13 |
+| 1906 | Santiago Ramón y Cajal | [biografía](../biografias/1900s/santiago-ramon-y-cajal.md) | 5 | [expediente](../premios/medicina/1906/santiago-ramon-y-cajal/README.md) | 4 |
+| 1906 | Theodore Roosevelt | [biografía](../biografias/1900s/theodore-roosevelt.md) | 3 | [expediente](../premios/paz/1906/theodore-roosevelt/README.md) | 3 |
+| 1906 | Giosuè Carducci | [biografía](../biografias/1900s/giosue-carducci.md) | 2 | [expediente](../premios/literatura/1906/giosue-carducci/README.md) | 1 |
+| 1907 | Albert A. Michelson | [biografía](../biografias/1900s/albert-a-michelson.md) | 6 | [expediente](../premios/fisica/1907/albert-a-michelson/README.md) | 3 |
+| 1907 | Eduard Buchner | [biografía](../biografias/1900s/eduard-buchner.md) | 5 | [expediente](../premios/quimica/1907/eduard-buchner/README.md) | 2 |
+| 1907 | Alphonse Laveran | [biografía](../biografias/1900s/alphonse-laveran.md) | 9 | [expediente](../premios/medicina/1907/alphonse-laveran/README.md) | 3 |
+| 1907 | Ernesto Teodoro Moneta | [biografía](../biografias/1900s/ernesto-teodoro-moneta.md) | 10 | [expediente](../premios/paz/1907/ernesto-teodoro-moneta/README.md) | 8 |
+| 1907 | Louis Renault | [biografía](../biografias/1900s/louis-renault.md) | 8 | [expediente](../premios/paz/1907/louis-renault/README.md) | 5 |
+| 1907 | Rudyard Kipling | [biografía](../biografias/1900s/rudyard-kipling.md) | 3 | [expediente](../premios/literatura/1907/rudyard-kipling/README.md) | 1 |
+| 1908 | Gabriel Lippmann | [biografía](../biografias/1900s/gabriel-lippmann.md) | 4 | [expediente](../premios/fisica/1908/gabriel-lippmann/README.md) | 5 |
+| 1908 | Ernest Rutherford | [biografía](../biografias/1900s/ernest-rutherford.md) | 4 | [expediente](../premios/quimica/1908/ernest-rutherford/README.md) | 5 |
+| 1908 | Ilya Mechnikov | [biografía](../biografias/1900s/ilya-mechnikov.md) | 7 | [expediente](../premios/medicina/1908/ilya-mechnikov/README.md) | 11 |
+| 1908 | Paul Ehrlich | [biografía](../biografias/1900s/paul-ehrlich.md) | 9 | [expediente](../premios/medicina/1908/paul-ehrlich/README.md) | 4 |
+| 1908 | Klas Pontus Arnoldson | [biografía](../biografias/1900s/klas-pontus-arnoldson.md) | 12 | [expediente](../premios/paz/1908/klas-pontus-arnoldson/README.md) | 5 |
+| 1908 | Fredrik Bajer | [biografía](../biografias/1900s/fredrik-bajer.md) | 5 | [expediente](../premios/paz/1908/fredrik-bajer/README.md) | 5 |
+| 1908 | Rudolf Eucken | [biografía](../biografias/1900s/rudolf-eucken.md) | 5 | [expediente](../premios/literatura/1908/rudolf-eucken/README.md) | 3 |
 | 1921 | Albert Einstein | [biografía](../biografias/1920s/albert-einstein.md) | 0 | [expediente](../premios/fisica/1921/einstein/README.md) | 0 |

@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../../../README.md) · [📅 Integración del año 1906](../../../programa/anios/1906.md) · [🗂️ Todos los premios de Literatura](../README.md) · [← 1905](../1905/README.md) · [1907 →](../1907/README.md)
 
-**Estado del expediente:** ⬜ andamiaje (carpetas listas)
+**Estado del expediente:** ✅ desarrollado
 **Fuente oficial:** <https://www.nobelprize.org/prizes/literature/1906/summary/>
 **Identificador:** `1906-lit`
 

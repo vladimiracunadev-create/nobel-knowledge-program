@@ -9,7 +9,7 @@ id,nombre,tipo,primer_premio,ruta,estado,palabras
 3,Pieter Zeeman,persona,1902,biografias/1900s/pieter-zeeman.md,redactada,3530
 161,Emil Fischer,persona,1902,biografias/1900s/emil-fischer.md,redactada,4286
 294,Ronald Ross,persona,1902,biografias/1900s/ronald-ross.md,redactada,4504
-464,Élie Ducommun,persona,1902,biografias/1900s/elie-ducommun.md,redactada,4399
+464,Élie Ducommun,persona,1902,biografias/1900s/elie-ducommun.md,redactada,4375
 465,Albert Gobat,persona,1902,biografias/1900s/albert-gobat.md,redactada,4203
 571,Theodor Mommsen,persona,1902,biografias/1900s/theodor-mommsen.md,redactada,3856
 4,Henri Becquerel,persona,1903,biografias/1900s/henri-becquerel.md,redactada,3683
@@ -30,25 +30,25 @@ id,nombre,tipo,primer_premio,ruta,estado,palabras
 297,Robert Koch,persona,1905,biografias/1900s/robert-koch.md,redactada,5038
 468,Bertha von Suttner,persona,1905,biografias/1900s/bertha-von-suttner.md,redactada,4377
 575,Henryk Sienkiewicz,persona,1905,biografias/1900s/henryk-sienkiewicz.md,redactada,4655
-10,J.J. Thomson,persona,1906,biografias/1900s/j-j-thomson.md,pendiente,0
-165,Henri Moissan,persona,1906,biografias/1900s/henri-moissan.md,pendiente,0
-298,Camillo Golgi,persona,1906,biografias/1900s/camillo-golgi.md,pendiente,0
-299,Santiago Ramón y Cajal,persona,1906,biografias/1900s/santiago-ramon-y-cajal.md,pendiente,0
-470,Theodore Roosevelt,persona,1906,biografias/1900s/theodore-roosevelt.md,pendiente,0
-576,Giosuè Carducci,persona,1906,biografias/1900s/giosue-carducci.md,pendiente,0
-11,Albert A. Michelson,persona,1907,biografias/1900s/albert-a-michelson.md,pendiente,0
-166,Eduard Buchner,persona,1907,biografias/1900s/eduard-buchner.md,pendiente,0
-300,Alphonse Laveran,persona,1907,biografias/1900s/alphonse-laveran.md,pendiente,0
-471,Ernesto Teodoro Moneta,persona,1907,biografias/1900s/ernesto-teodoro-moneta.md,pendiente,0
-472,Louis Renault,persona,1907,biografias/1900s/louis-renault.md,pendiente,0
-577,Rudyard Kipling,persona,1907,biografias/1900s/rudyard-kipling.md,pendiente,0
-12,Gabriel Lippmann,persona,1908,biografias/1900s/gabriel-lippmann.md,pendiente,0
-167,Ernest Rutherford,persona,1908,biografias/1900s/ernest-rutherford.md,pendiente,0
-301,Ilya Mechnikov,persona,1908,biografias/1900s/ilya-mechnikov.md,pendiente,0
-302,Paul Ehrlich,persona,1908,biografias/1900s/paul-ehrlich.md,pendiente,0
-473,Klas Pontus Arnoldson,persona,1908,biografias/1900s/klas-pontus-arnoldson.md,pendiente,0
-474,Fredrik Bajer,persona,1908,biografias/1900s/fredrik-bajer.md,pendiente,0
-578,Rudolf Eucken,persona,1908,biografias/1900s/rudolf-eucken.md,pendiente,0
+10,J.J. Thomson,persona,1906,biografias/1900s/j-j-thomson.md,redactada,3888
+165,Henri Moissan,persona,1906,biografias/1900s/henri-moissan.md,redactada,4160
+298,Camillo Golgi,persona,1906,biografias/1900s/camillo-golgi.md,redactada,3287
+299,Santiago Ramón y Cajal,persona,1906,biografias/1900s/santiago-ramon-y-cajal.md,redactada,3511
+470,Theodore Roosevelt,persona,1906,biografias/1900s/theodore-roosevelt.md,redactada,3791
+576,Giosuè Carducci,persona,1906,biografias/1900s/giosue-carducci.md,redactada,3629
+11,Albert A. Michelson,persona,1907,biografias/1900s/albert-a-michelson.md,redactada,4088
+166,Eduard Buchner,persona,1907,biografias/1900s/eduard-buchner.md,redactada,4130
+300,Alphonse Laveran,persona,1907,biografias/1900s/alphonse-laveran.md,redactada,3539
+471,Ernesto Teodoro Moneta,persona,1907,biografias/1900s/ernesto-teodoro-moneta.md,redactada,3519
+472,Louis Renault,persona,1907,biografias/1900s/louis-renault.md,redactada,3389
+577,Rudyard Kipling,persona,1907,biografias/1900s/rudyard-kipling.md,redactada,3313
+12,Gabriel Lippmann,persona,1908,biografias/1900s/gabriel-lippmann.md,redactada,3276
+167,Ernest Rutherford,persona,1908,biografias/1900s/ernest-rutherford.md,redactada,3695
+301,Ilya Mechnikov,persona,1908,biografias/1900s/ilya-mechnikov.md,redactada,4125
+302,Paul Ehrlich,persona,1908,biografias/1900s/paul-ehrlich.md,redactada,3934
+473,Klas Pontus Arnoldson,persona,1908,biografias/1900s/klas-pontus-arnoldson.md,redactada,3858
+474,Fredrik Bajer,persona,1908,biografias/1900s/fredrik-bajer.md,redactada,3733
+578,Rudolf Eucken,persona,1908,biografias/1900s/rudolf-eucken.md,redactada,3589
 13,Guglielmo Marconi,persona,1909,biografias/1900s/guglielmo-marconi.md,pendiente,0
 14,Ferdinand Braun,persona,1909,biografias/1900s/ferdinand-braun.md,pendiente,0
 168,Wilhelm Ostwald,persona,1909,biografias/1900s/wilhelm-ostwald.md,pendiente,0

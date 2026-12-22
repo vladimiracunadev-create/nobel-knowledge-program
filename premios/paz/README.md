@@ -24,9 +24,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1903](1903/README.md) | Randal Cremer | ✅ |
 | [1904](1904/README.md) | Institute of International Law | ✅ |
 | [1905](1905/README.md) | Bertha von Suttner | ✅ |
-| [1906](1906/README.md) | Theodore Roosevelt | ⬜ |
-| [1907](1907/README.md) | Ernesto Teodoro Moneta, Louis Renault | ⬜ |
-| [1908](1908/README.md) | Klas Pontus Arnoldson, Fredrik Bajer | ⬜ |
+| [1906](1906/README.md) | Theodore Roosevelt | ✅ |
+| [1907](1907/README.md) | Ernesto Teodoro Moneta, Louis Renault | ✅ |
+| [1908](1908/README.md) | Klas Pontus Arnoldson, Fredrik Bajer | ✅ |
 | [1909](1909/README.md) | Auguste Beernaert, Paul Henri d'Estournelles de Constant | ⬜ |
 | [1910](1910/README.md) | Permanent International Peace Bureau | ⬜ |
 | [1911](1911/README.md) | Tobias Asser, Alfred Fried | ⬜ |

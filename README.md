@@ -48,7 +48,7 @@ No tienes que recorrer 126 años. **[Empieza aquí](docs/EMPIEZA-AQUI.md)**: eli
 
 ## ✅ Qué puedes leer hoy
 
-Hay **32 biografías** (3 400–5 300 palabras) y **32 expedientes de 20 unidades**. El resto de carpetas son andamiaje con la ficha oficial, listo para desarrollarse.
+Hay **51 biografías** (3 200–5 300 palabras) y **51 expedientes de 20 unidades**. El resto de carpetas son andamiaje con la ficha oficial, listo para desarrollarse.
 
 | Año | Premio | Galardonado | Biografía | Expediente (20 unidades) |
 |---:|---|---|---|---|
@@ -83,9 +83,28 @@ Hay **32 biografías** (3 400–5 300 palabras) y **32 expedientes de 20 unidade
 | 1905 | 🧬 Medicina | Robert Koch | [leer](biografias/1900s/robert-koch.md) | [abrir](premios/medicina/1905/robert-koch/README.md) |
 | 1905 | 📖 Literatura | Henryk Sienkiewicz | [leer](biografias/1900s/henryk-sienkiewicz.md) | [abrir](premios/literatura/1905/henryk-sienkiewicz/README.md) |
 | 1905 | 🕊️ Paz | Bertha von Suttner | [leer](biografias/1900s/bertha-von-suttner.md) | [abrir](premios/paz/1905/bertha-von-suttner/README.md) |
+| 1906 | ⚛️ Física | J.J. Thomson | [leer](biografias/1900s/j-j-thomson.md) | [abrir](premios/fisica/1906/j-j-thomson/README.md) |
+| 1906 | 🧪 Química | Henri Moissan | [leer](biografias/1900s/henri-moissan.md) | [abrir](premios/quimica/1906/henri-moissan/README.md) |
+| 1906 | 🧬 Medicina | Camillo Golgi | [leer](biografias/1900s/camillo-golgi.md) | [abrir](premios/medicina/1906/camillo-golgi/README.md) |
+| 1906 | 🧬 Medicina | Santiago Ramón y Cajal | [leer](biografias/1900s/santiago-ramon-y-cajal.md) | [abrir](premios/medicina/1906/santiago-ramon-y-cajal/README.md) |
+| 1906 | 📖 Literatura | Giosuè Carducci | [leer](biografias/1900s/giosue-carducci.md) | [abrir](premios/literatura/1906/giosue-carducci/README.md) |
+| 1906 | 🕊️ Paz | Theodore Roosevelt | [leer](biografias/1900s/theodore-roosevelt.md) | [abrir](premios/paz/1906/theodore-roosevelt/README.md) |
+| 1907 | ⚛️ Física | Albert A. Michelson | [leer](biografias/1900s/albert-a-michelson.md) | [abrir](premios/fisica/1907/albert-a-michelson/README.md) |
+| 1907 | 🧪 Química | Eduard Buchner | [leer](biografias/1900s/eduard-buchner.md) | [abrir](premios/quimica/1907/eduard-buchner/README.md) |
+| 1907 | 🧬 Medicina | Alphonse Laveran | [leer](biografias/1900s/alphonse-laveran.md) | [abrir](premios/medicina/1907/alphonse-laveran/README.md) |
+| 1907 | 📖 Literatura | Rudyard Kipling | [leer](biografias/1900s/rudyard-kipling.md) | [abrir](premios/literatura/1907/rudyard-kipling/README.md) |
+| 1907 | 🕊️ Paz | Ernesto Teodoro Moneta | [leer](biografias/1900s/ernesto-teodoro-moneta.md) | [abrir](premios/paz/1907/ernesto-teodoro-moneta/README.md) |
+| 1907 | 🕊️ Paz | Louis Renault | [leer](biografias/1900s/louis-renault.md) | [abrir](premios/paz/1907/louis-renault/README.md) |
+| 1908 | ⚛️ Física | Gabriel Lippmann | [leer](biografias/1900s/gabriel-lippmann.md) | [abrir](premios/fisica/1908/gabriel-lippmann/README.md) |
+| 1908 | 🧪 Química | Ernest Rutherford | [leer](biografias/1900s/ernest-rutherford.md) | [abrir](premios/quimica/1908/ernest-rutherford/README.md) |
+| 1908 | 🧬 Medicina | Ilya Mechnikov | [leer](biografias/1900s/ilya-mechnikov.md) | [abrir](premios/medicina/1908/ilya-mechnikov/README.md) |
+| 1908 | 🧬 Medicina | Paul Ehrlich | [leer](biografias/1900s/paul-ehrlich.md) | [abrir](premios/medicina/1908/paul-ehrlich/README.md) |
+| 1908 | 📖 Literatura | Rudolf Eucken | [leer](biografias/1900s/rudolf-eucken.md) | [abrir](premios/literatura/1908/rudolf-eucken/README.md) |
+| 1908 | 🕊️ Paz | Klas Pontus Arnoldson | [leer](biografias/1900s/klas-pontus-arnoldson.md) | [abrir](premios/paz/1908/klas-pontus-arnoldson/README.md) |
+| 1908 | 🕊️ Paz | Fredrik Bajer | [leer](biografias/1900s/fredrik-bajer.md) | [abrir](premios/paz/1908/fredrik-bajer/README.md) |
 | 1921 | ⚛️ Física | Albert Einstein | [leer](biografias/1920s/albert-einstein.md) | [abrir](premios/fisica/1921/einstein/README.md) |
 
-Síntesis de cada año: [1901](programa/anios/1901.md) · [1902](programa/anios/1902.md) · [1903](programa/anios/1903.md) · [1904](programa/anios/1904.md) · [1905](programa/anios/1905.md). Todo está pendiente de revisión externa.
+Síntesis de cada año: [1901](programa/anios/1901.md) · [1902](programa/anios/1902.md) · [1903](programa/anios/1903.md) · [1904](programa/anios/1904.md) · [1905](programa/anios/1905.md) · [1906](programa/anios/1906.md) · [1907](programa/anios/1907.md) · [1908](programa/anios/1908.md). Todo está pendiente de revisión externa.
 
 ## 🎯 Objetivo del programa
 
@@ -101,9 +120,9 @@ Para lograrlo, el programa estudia **cada caso a fondo** (un expediente de 20 un
 | Carpeta y ficha oficial por edición | ✅ | 688 (`premios/<disciplina>/<año>/`) |
 | Espacio por galardonado con mapa de 20 unidades | ✅ | 1 036 (`premios/<disciplina>/<año>/<galardonado>/`) |
 | Programa de integración por año, década y conexiones | ✅ | 126 años · 13 décadas · 4 índices de conexiones |
-| Biografía por galardonado (3 000+ palabras), con enlaces de ida y vuelta al expediente | 🟡 | 1 028 fichas con estructura y línea de vida · **32 redactadas** (Einstein y 1901–1905; 3 400–5 300 palabras cada una) |
+| Biografía por galardonado (3 000+ palabras), con enlaces de ida y vuelta al expediente | 🟡 | 1 028 fichas con estructura y línea de vida · **51 redactadas** (Einstein y 1901–1908; 3 200–5 300 palabras cada una) |
 | Sitio web, diagramas SVG y CI | ✅ | GitHub Pages · 1 215 diagramas (línea de vida, años, décadas, páginas) · validación automática |
-| **Expedientes de 20 unidades desarrollados** | 🟡 | **32 de 1 036** (piloto Einstein, Física 1921; y todos los de 1901 a 1905) |
+| **Expedientes de 20 unidades desarrollados** | 🟡 | **51 de 1 036** (piloto Einstein, Física 1921; y todos los de 1901 a 1908) |
 | Revisión externa por especialistas | ⬜ | 0 |
 
 > **Honestidad editorial.** Que exista una carpeta con su ficha oficial **no** significa que el premio esté explicado en profundidad: eso ocurre cuando se escriben las 20 unidades. La cobertura documental (estructura) y la completitud pedagógica (contenido) se miden por separado.
@@ -148,7 +167,7 @@ Antes de estudiar una obra, se estudia a quien la hizo. Cada galardonado tiene u
 
 **Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y, junto al nombre del premio, la edad con que se recibieron. Aquí se ve que Einstein recibió el Nobel de Física (año 1921) a los 42 años, diecisiete años después de los trabajos de 1905 que lo originaron.
 
-Estado: **32 de 1 028 redactadas**. Reglas y estructura en la [guía de biografías](docs/BIOGRAFIAS.md); avance en [`biografias.csv`](data/catalog/biografias.csv).
+Estado: **51 de 1 028 redactadas**. Reglas y estructura en la [guía de biografías](docs/BIOGRAFIAS.md); avance en [`biografias.csv`](data/catalog/biografias.csv).
 
 ## 1. Propósito y principios
 
