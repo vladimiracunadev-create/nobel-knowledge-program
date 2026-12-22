@@ -1,75 +1,68 @@
-<!-- generado:nobel-scaffold -->
 # 📖 Literatura 1922 — Jacinto Benavente
 
-> **Estado pedagógico: ⬜ NO INICIADO.** Esta carpeta es un espacio listo para el expediente de 20 unidades. Los datos de abajo son la ficha oficial; **no es una explicación profunda** hasta que las unidades existan y pasen revisión.
+> **Estado pedagógico: expediente desarrollado, pendiente de revisión externa.** Veinte unidades escritas; lo no verificado se marca `⚠️`.
 
-[🏠 Inicio](../../../../README.md) · [📅 Año 1922](../../../../programa/anios/1922.md) · [🏅 Premio 1922](../README.md) · [🗂️ Literatura](../../../../premios/literatura/README.md)
+[🏠 Inicio](../../../../README.md) · [📅 Año 1922](../../../../programa/anios/1922.md) · [🏅 Premio 1922](../README.md) · [🗂️ Literatura](../../README.md)
 
-## 📖 Biografía y línea de vida
-
-[Lee la biografía completa de Jacinto Benavente](../../../../biografias/1920s/jacinto-benavente.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
+[📖 Biografía y línea de vida de Jacinto Benavente](../../../../biografias/1920s/jacinto-benavente.md) — conviene leerla antes del expediente.
 
 ![Línea de vida de Jacinto Benavente](../../../../assets/diagramas/biografias/jacinto-benavente.svg)
 
-**Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y la edad con que se recibieron. Sirve para ubicar el premio dentro de la vida y de la época.
+**Cómo leer el diagrama:** el eje es el tiempo; el círculo de color marca el premio Nobel y la edad con que se recibió. Sirve para ubicar el premio dentro de la vida y de la época.
 
-## Ficha oficial
+## Tres fechas
 
-| Dato | Valor |
+| Fecha | Qué es |
 |---|---|
-| Galardonado | Jacinto Benavente |
-| Tipo | persona |
-| Nacimiento / fallecimiento | 1866-08-12 / 1954-07-14 |
-| Premio | Literatura 1922 (`1922-lit`) |
-| Porción del premio | 1 |
-| Fuente oficial del premio | <https://www.nobelprize.org/prizes/literature/1922/summary/> |
-| Fuente oficial del laureado | <https://www.nobelprize.org/laureate/592> |
+| 1894–1922 | Trabajo reconocido: su producción dramática (desde *El nido ajeno*) |
+| 1922 | Año del premio (anuncio el 9 de noviembre) |
+| 10 de diciembre de 1922 | Ceremonia en Estocolmo, sin la presencia del autor |
 
-**Motivación oficial** (texto original en inglés, tal como lo publica la Fundación Nobel):
+**Motivación oficial** (original en inglés):
 
 > for the happy manner in which he has continued the illustrious traditions of the Spanish drama
 
-## Con quién compartió el premio
+Premio no compartido.
 
-- Premio no compartido.
-
-## Mapa de las 20 unidades
+## Las 20 unidades
 
 ![Mapa de las 20 unidades](../../../../assets/diagramas/mapa-20-unidades.svg)
 
-**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
+**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar) y se estudian en orden.
 
-Enfoque de esta disciplina: **lectura crítica en lengua original, análisis textual y recepción**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
+| # | Unidad |
+|---:|---|
+| 01 | [Qué significa premiar una manera de hacer teatro](unidad-01.md) |
+| 02 | [España y su escena entre 1894 y 1922](unidad-02.md) |
+| 03 | [El galardonado y la red que ponía en pie sus obras](unidad-03.md) |
+| 04 | [La herencia de la declamación y el drama de tesis](unidad-04.md) |
+| 05 | [El problema de 1894: un nido ajeno y un público desconcertado](unidad-05.md) |
+| 06 | [Conceptos: comedia, farsa, drama rural y diálogo implícito](unidad-06.md) |
+| 07 | [Cómo evaluar un argumento sobre una obra de teatro](unidad-07.md) |
+| 08 | [De 1892 a 1922: versiones, tropiezos y acumulación](unidad-08.md) |
+| 09 | [Una escena española hecha de conversación, máscara y silencio](unidad-09.md) |
+| 10 | [Las obras como evidencia: prólogo, copla y desenlaces](unidad-10.md) |
+| 11 | [Tres ejercicios graduados sobre lo que se sabe y lo que se calla](unidad-11.md) |
+| 12 | [Del estreno tibio a la fama y sus detractores](unidad-12.md) |
+| 13 | [Qué reconoció la Academia Sueca y con qué reservas](unidad-13.md) |
+| 14 | [Debates: ¿renovador o proveedor de la buena sociedad?](unidad-14.md) |
+| 15 | [Límites de la obra y de lo que este expediente sabe](unidad-15.md) |
+| 16 | [Usos reales: escena, cine, aula y análisis de la reputación](unidad-16.md) |
+| 17 | [Conexiones: clásicos, máscaras y otros Nobel](unidad-17.md) |
+| 18 | [El escritor público entre regímenes](unidad-18.md) |
+| 19 | [Proyecto: montar la escena y defender la lectura](unidad-19.md) |
+| 20 | [Síntesis: la gracia, sus alcances y sus preguntas](unidad-20.md) |
 
-| # | Unidad | Qué debe resolver | Estado |
-|---:|---|---|---|
-| 01 | Introducción | resultado esperado, diagnóstico y mapa de preguntas | ⬜ pendiente |
-| 02 | Contexto | historia y debates previos, evitando presentismo | ⬜ pendiente |
-| 03 | Galardonados | biografías breves, colaboradores, redes y condiciones institucionales | ⬜ pendiente |
-| 04 | Antes del avance | problemas irresueltos y teorías entonces disponibles | ⬜ pendiente |
-| 05 | Problema original | pregunta precisa y condiciones del momento | ⬜ pendiente |
-| 06 | Fundamentos | conceptos, definiciones y supuestos necesarios | ⬜ pendiente |
-| 07 | Métodos | cómo se obtuvieron y evaluaron los argumentos o datos | ⬜ pendiente |
-| 08 | Cronología | versiones iniciales, dificultades y avances acumulativos | ⬜ pendiente |
-| 09 | Contribución | explicación profunda y articulada del fenómeno, obra o iniciativa | ⬜ pendiente |
-| 10 | Evidencia primaria | experimento, documento, obra o corpus original | ⬜ pendiente |
-| 11 | Ejemplos | problemas graduados, representaciones y errores comunes | ⬜ pendiente |
-| 12 | Recepción | réplicas, crítica, recepción literaria o efectos diplomáticos | ⬜ pendiente |
-| 13 | Reconocimiento | qué reconoció realmente el jurado y cuándo se concedió | ⬜ pendiente |
-| 14 | Debates | controversias sustentadas y diversas interpretaciones | ⬜ pendiente |
-| 15 | Límites | alcance, fallas, resultados corregidos y preguntas abiertas | ⬜ pendiente |
-| 16 | Aplicaciones | usos reales y distinción entre ciencia, tecnología e inferencia | ⬜ pendiente |
-| 17 | Conexiones | influencias antes/después y cruces entre categorías | ⬜ pendiente |
-| 18 | Ética e impacto | beneficios, daños, distribución y responsabilidades | ⬜ pendiente |
-| 19 | Práctica | proyecto, rúbrica, autoevaluación, soluciones diferenciadas | ⬜ pendiente |
-| 20 | Síntesis | explicación integradora, bibliografía y nuevas investigaciones | ⬜ pendiente |
+## Fuentes oficiales
 
-## Cómo desarrollar este expediente
-
-1. Copia la [plantilla editorial](../../../../docs/plantillas/expediente.md) y registra fuentes primarias y secundarias reales.
-2. Escribe las unidades en orden, con explicación, ejemplo, actividad y evidencia (referencia: [expediente Einstein 1921](../../../../premios/fisica/1921/einstein/README.md)).
-3. Cada afirmación factual lleva una fuente trazable; lo que no se pueda verificar se marca como pendiente, nunca se inventa.
-4. Al terminar las 20 unidades ejecuta `python scripts/nobel.py check`: el estado pasa a **desarrollado** y las matrices se actualizan solas.
-5. Enlaza el expediente en la [síntesis del año 1922](../../../../programa/anios/1922.md).
+- Premio: <https://www.nobelprize.org/prizes/literature/1922/summary/>
+- Laureado: <https://www.nobelprize.org/laureate/592>
 
 Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
+
+<!-- recursos:inicio -->
+## 📦 Recursos del expediente
+
+- [Material integral](material_integral.md): las 20 unidades en un solo archivo, con fuentes y puntos pendientes.
+- [Guía de evaluación y rúbrica](evaluaciones/guia_y_rubrica.md): diagnóstico, criterios de evidencia y autoevaluación.
+<!-- recursos:fin -->
