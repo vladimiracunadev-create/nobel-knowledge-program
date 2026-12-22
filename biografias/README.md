@@ -5,7 +5,7 @@
 
 Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de desarrollar su expediente Nobel. Cada expediente enlaza a la biografía y la biografía a sus expedientes.
 
-**68 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
+**82 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
 
 ## ✅ Lo que ya puedes leer
 
@@ -78,6 +78,20 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | 1911 | Paz | [Tobias Asser](1910s/tobias-asser.md) | 3,968 | [Expediente de 20 unidades](../premios/paz/1911/tobias-asser/README.md) |
 | 1911 | Paz | [Alfred Fried](1910s/alfred-fried.md) | 4,145 | [Expediente de 20 unidades](../premios/paz/1911/alfred-fried/README.md) |
 | 1911 | Literatura | [Maurice Maeterlinck](1910s/maurice-maeterlinck.md) | 3,800 | [Expediente de 20 unidades](../premios/literatura/1911/maurice-maeterlinck/README.md) |
+| 1912 | Física | [Gustaf Dalén](1910s/gustaf-dalen.md) | 3,670 | [Expediente de 20 unidades](../premios/fisica/1912/gustaf-dalen/README.md) |
+| 1912 | Química | [Victor Grignard](1910s/victor-grignard.md) | 3,418 | [Expediente de 20 unidades](../premios/quimica/1912/victor-grignard/README.md) |
+| 1912 | Química | [Paul Sabatier](1910s/paul-sabatier.md) | 3,308 | [Expediente de 20 unidades](../premios/quimica/1912/paul-sabatier/README.md) |
+| 1912 | Fisiología o Medicina | [Alexis Carrel](1910s/alexis-carrel.md) | 3,943 | [Expediente de 20 unidades](../premios/medicina/1912/alexis-carrel/README.md) |
+| 1912 | Paz | [Elihu Root](1910s/elihu-root.md) | 3,562 | [Expediente de 20 unidades](../premios/paz/1912/elihu-root/README.md) |
+| 1912 | Literatura | [Gerhart Hauptmann](1910s/gerhart-hauptmann.md) | 3,823 | [Expediente de 20 unidades](../premios/literatura/1912/gerhart-hauptmann/README.md) |
+| 1913 | Física | [Heike Kamerlingh Onnes](1910s/heike-kamerlingh-onnes.md) | 3,453 | [Expediente de 20 unidades](../premios/fisica/1913/heike-kamerlingh-onnes/README.md) |
+| 1913 | Química | [Alfred Werner](1910s/alfred-werner.md) | 4,402 | [Expediente de 20 unidades](../premios/quimica/1913/alfred-werner/README.md) |
+| 1913 | Fisiología o Medicina | [Charles Richet](1910s/charles-richet.md) | 3,913 | [Expediente de 20 unidades](../premios/medicina/1913/charles-richet/README.md) |
+| 1913 | Paz | [Henri La Fontaine](1910s/henri-la-fontaine.md) | 3,416 | [Expediente de 20 unidades](../premios/paz/1913/henri-la-fontaine/README.md) |
+| 1913 | Literatura | [Rabindranath Tagore](1910s/rabindranath-tagore.md) | 3,826 | [Expediente de 20 unidades](../premios/literatura/1913/rabindranath-tagore/README.md) |
+| 1914 | Física | [Max von Laue](1910s/max-von-laue.md) | 3,743 | [Expediente de 20 unidades](../premios/fisica/1914/max-von-laue/README.md) |
+| 1914 | Química | [Theodore W. Richards](1910s/theodore-w-richards.md) | 3,471 | [Expediente de 20 unidades](../premios/quimica/1914/theodore-w-richards/README.md) |
+| 1914 | Fisiología o Medicina | [Robert Bárány](1910s/robert-barany.md) | 3,691 | [Expediente de 20 unidades](../premios/medicina/1914/robert-barany/README.md) |
 | 1921 | Física | [Albert Einstein](1920s/albert-einstein.md) | 3,973 | [Expediente de 20 unidades](../premios/fisica/1921/einstein/README.md) |
 
 ## Todas las décadas
@@ -85,7 +99,7 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | Década del primer Nobel | Galardonados | Redactadas |
 |---|---:|---:|
 | [1900s](1900s/README.md) | 57 | 57 |
-| [1910s](1910s/README.md) | 39 | 10 |
+| [1910s](1910s/README.md) | 39 | 24 |
 | [1920s](1920s/README.md) | 54 | 1 |
 | [1930s](1930s/README.md) | 56 | 0 |
 | [1940s](1940s/README.md) | 42 | 0 |

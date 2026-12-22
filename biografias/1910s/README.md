@@ -17,20 +17,20 @@
 | [Tobias Asser](tobias-asser.md) | Paz 1911 | ✅ | 3968 |
 | [Alfred Fried](alfred-fried.md) | Paz 1911 | ✅ | 4145 |
 | [Maurice Maeterlinck](maurice-maeterlinck.md) | Literatura 1911 | ✅ | 3800 |
-| [Gustaf Dalén](gustaf-dalen.md) | Física 1912 | ⬜ | — |
-| [Victor Grignard](victor-grignard.md) | Química 1912 | ⬜ | — |
-| [Paul Sabatier](paul-sabatier.md) | Química 1912 | ⬜ | — |
-| [Alexis Carrel](alexis-carrel.md) | Fisiología o Medicina 1912 | ⬜ | — |
-| [Elihu Root](elihu-root.md) | Paz 1912 | ⬜ | — |
-| [Gerhart Hauptmann](gerhart-hauptmann.md) | Literatura 1912 | ⬜ | — |
-| [Heike Kamerlingh Onnes](heike-kamerlingh-onnes.md) | Física 1913 | ⬜ | — |
-| [Alfred Werner](alfred-werner.md) | Química 1913 | ⬜ | — |
-| [Charles Richet](charles-richet.md) | Fisiología o Medicina 1913 | ⬜ | — |
-| [Henri La Fontaine](henri-la-fontaine.md) | Paz 1913 | ⬜ | — |
-| [Rabindranath Tagore](rabindranath-tagore.md) | Literatura 1913 | ⬜ | — |
-| [Max von Laue](max-von-laue.md) | Física 1914 | ⬜ | — |
-| [Theodore W. Richards](theodore-w-richards.md) | Química 1914 | ⬜ | — |
-| [Robert Bárány](robert-barany.md) | Fisiología o Medicina 1914 | ⬜ | — |
+| [Gustaf Dalén](gustaf-dalen.md) | Física 1912 | ✅ | 3670 |
+| [Victor Grignard](victor-grignard.md) | Química 1912 | ✅ | 3418 |
+| [Paul Sabatier](paul-sabatier.md) | Química 1912 | ✅ | 3308 |
+| [Alexis Carrel](alexis-carrel.md) | Fisiología o Medicina 1912 | ✅ | 3943 |
+| [Elihu Root](elihu-root.md) | Paz 1912 | ✅ | 3562 |
+| [Gerhart Hauptmann](gerhart-hauptmann.md) | Literatura 1912 | ✅ | 3823 |
+| [Heike Kamerlingh Onnes](heike-kamerlingh-onnes.md) | Física 1913 | ✅ | 3453 |
+| [Alfred Werner](alfred-werner.md) | Química 1913 | ✅ | 4402 |
+| [Charles Richet](charles-richet.md) | Fisiología o Medicina 1913 | ✅ | 3913 |
+| [Henri La Fontaine](henri-la-fontaine.md) | Paz 1913 | ✅ | 3416 |
+| [Rabindranath Tagore](rabindranath-tagore.md) | Literatura 1913 | ✅ | 3826 |
+| [Max von Laue](max-von-laue.md) | Física 1914 | ✅ | 3743 |
+| [Theodore W. Richards](theodore-w-richards.md) | Química 1914 | ✅ | 3471 |
+| [Robert Bárány](robert-barany.md) | Fisiología o Medicina 1914 | ✅ | 3691 |
 | [William Bragg](william-bragg.md) | Física 1915 | ⬜ | — |
 | [Lawrence Bragg](lawrence-bragg.md) | Física 1915 | ⬜ | — |
 | [Richard Willstätter](richard-willstatter.md) | Química 1915 | ⬜ | — |

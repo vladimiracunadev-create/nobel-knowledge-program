@@ -66,20 +66,20 @@ id,nombre,tipo,primer_premio,ruta,estado,palabras
 478,Tobias Asser,persona,1911,biografias/1910s/tobias-asser.md,redactada,3968
 479,Alfred Fried,persona,1911,biografias/1910s/alfred-fried.md,redactada,4145
 581,Maurice Maeterlinck,persona,1911,biografias/1910s/maurice-maeterlinck.md,redactada,3800
-17,Gustaf Dalén,persona,1912,biografias/1910s/gustaf-dalen.md,pendiente,0
-172,Victor Grignard,persona,1912,biografias/1910s/victor-grignard.md,pendiente,0
-173,Paul Sabatier,persona,1912,biografias/1910s/paul-sabatier.md,pendiente,0
-306,Alexis Carrel,persona,1912,biografias/1910s/alexis-carrel.md,pendiente,0
-480,Elihu Root,persona,1912,biografias/1910s/elihu-root.md,pendiente,0
-582,Gerhart Hauptmann,persona,1912,biografias/1910s/gerhart-hauptmann.md,pendiente,0
-18,Heike Kamerlingh Onnes,persona,1913,biografias/1910s/heike-kamerlingh-onnes.md,pendiente,0
-174,Alfred Werner,persona,1913,biografias/1910s/alfred-werner.md,pendiente,0
-307,Charles Richet,persona,1913,biografias/1910s/charles-richet.md,pendiente,0
-481,Henri La Fontaine,persona,1913,biografias/1910s/henri-la-fontaine.md,pendiente,0
-583,Rabindranath Tagore,persona,1913,biografias/1910s/rabindranath-tagore.md,pendiente,0
-19,Max von Laue,persona,1914,biografias/1910s/max-von-laue.md,pendiente,0
-175,Theodore W. Richards,persona,1914,biografias/1910s/theodore-w-richards.md,pendiente,0
-308,Robert Bárány,persona,1914,biografias/1910s/robert-barany.md,pendiente,0
+17,Gustaf Dalén,persona,1912,biografias/1910s/gustaf-dalen.md,redactada,3670
+172,Victor Grignard,persona,1912,biografias/1910s/victor-grignard.md,redactada,3418
+173,Paul Sabatier,persona,1912,biografias/1910s/paul-sabatier.md,redactada,3308
+306,Alexis Carrel,persona,1912,biografias/1910s/alexis-carrel.md,redactada,3943
+480,Elihu Root,persona,1912,biografias/1910s/elihu-root.md,redactada,3562
+582,Gerhart Hauptmann,persona,1912,biografias/1910s/gerhart-hauptmann.md,redactada,3823
+18,Heike Kamerlingh Onnes,persona,1913,biografias/1910s/heike-kamerlingh-onnes.md,redactada,3453
+174,Alfred Werner,persona,1913,biografias/1910s/alfred-werner.md,redactada,4402
+307,Charles Richet,persona,1913,biografias/1910s/charles-richet.md,redactada,3913
+481,Henri La Fontaine,persona,1913,biografias/1910s/henri-la-fontaine.md,redactada,3416
+583,Rabindranath Tagore,persona,1913,biografias/1910s/rabindranath-tagore.md,redactada,3826
+19,Max von Laue,persona,1914,biografias/1910s/max-von-laue.md,redactada,3743
+175,Theodore W. Richards,persona,1914,biografias/1910s/theodore-w-richards.md,redactada,3471
+308,Robert Bárány,persona,1914,biografias/1910s/robert-barany.md,redactada,3691
 20,William Bragg,persona,1915,biografias/1910s/william-bragg.md,pendiente,0
 21,Lawrence Bragg,persona,1915,biografias/1910s/lawrence-bragg.md,pendiente,0
 176,Richard Willstätter,persona,1915,biografias/1910s/richard-willstatter.md,pendiente,0

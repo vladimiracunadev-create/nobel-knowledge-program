@@ -30,8 +30,8 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1909](1909/README.md) | Selma Lagerlöf | ✅ |
 | [1910](1910/README.md) | Paul Heyse | ✅ |
 | [1911](1911/README.md) | Maurice Maeterlinck | ✅ |
-| [1912](1912/README.md) | Gerhart Hauptmann | ⬜ |
-| [1913](1913/README.md) | Rabindranath Tagore | ⬜ |
+| [1912](1912/README.md) | Gerhart Hauptmann | ✅ |
+| [1913](1913/README.md) | Rabindranath Tagore | ✅ |
 | [1914](1914/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1915](1915/README.md) | Romain Rolland | ⬜ |
 | [1916](1916/README.md) | Verner von Heidenstam | ⬜ |

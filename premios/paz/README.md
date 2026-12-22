@@ -30,8 +30,8 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1909](1909/README.md) | Auguste Beernaert, Paul Henri d'Estournelles de Constant | ✅ |
 | [1910](1910/README.md) | Permanent International Peace Bureau | ✅ |
 | [1911](1911/README.md) | Tobias Asser, Alfred Fried | ✅ |
-| [1912](1912/README.md) | Elihu Root | ⬜ |
-| [1913](1913/README.md) | Henri La Fontaine | ⬜ |
+| [1912](1912/README.md) | Elihu Root | ✅ |
+| [1913](1913/README.md) | Henri La Fontaine | ✅ |
 | [1914](1914/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1915](1915/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1916](1916/README.md) | _sin galardonados en el registro oficial_ | ⚪ |

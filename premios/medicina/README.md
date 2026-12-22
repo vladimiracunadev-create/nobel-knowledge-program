@@ -30,9 +30,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1909](1909/README.md) | Theodor Kocher | ✅ |
 | [1910](1910/README.md) | Albrecht Kossel | ✅ |
 | [1911](1911/README.md) | Allvar Gullstrand | ✅ |
-| [1912](1912/README.md) | Alexis Carrel | ⬜ |
-| [1913](1913/README.md) | Charles Richet | ⬜ |
-| [1914](1914/README.md) | Robert Bárány | ⬜ |
+| [1912](1912/README.md) | Alexis Carrel | ✅ |
+| [1913](1913/README.md) | Charles Richet | ✅ |
+| [1914](1914/README.md) | Robert Bárány | ✅ |
 | [1915](1915/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1916](1916/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1917](1917/README.md) | _sin galardonados en el registro oficial_ | ⚪ |

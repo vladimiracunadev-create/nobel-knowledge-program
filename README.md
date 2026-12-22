@@ -48,81 +48,99 @@ No tienes que recorrer 126 años. **[Empieza aquí](docs/EMPIEZA-AQUI.md)**: eli
 
 ## ✅ Qué puedes leer hoy
 
-Hay **68 biografías** (3 200–5 300 palabras) y **69 expedientes de 20 unidades**. El resto de carpetas son andamiaje con la ficha oficial, listo para desarrollarse.
+Hay **82 biografías** (3 200–5 300 palabras) y **83 expedientes de 20 unidades**. El resto de carpetas son andamiaje con la ficha oficial, listo para desarrollarse.
 
-| Año | Premio | Galardonado | Biografía | Expediente (20 unidades) |
-|---:|---|---|---|---|
-| 1901 | ⚛️ Física | Wilhelm Conrad Röntgen | [leer](biografias/1900s/wilhelm-conrad-rontgen.md) | [abrir](premios/fisica/1901/wilhelm-conrad-rontgen/README.md) |
-| 1901 | 🧪 Química | Jacobus H. van 't Hoff | [leer](biografias/1900s/jacobus-h-van-t-hoff.md) | [abrir](premios/quimica/1901/jacobus-h-van-t-hoff/README.md) |
-| 1901 | 🧬 Medicina | Emil von Behring | [leer](biografias/1900s/emil-von-behring.md) | [abrir](premios/medicina/1901/emil-von-behring/README.md) |
-| 1901 | 📖 Literatura | Sully Prudhomme | [leer](biografias/1900s/sully-prudhomme.md) | [abrir](premios/literatura/1901/sully-prudhomme/README.md) |
-| 1901 | 🕊️ Paz | Henry Dunant | [leer](biografias/1900s/henry-dunant.md) | [abrir](premios/paz/1901/henry-dunant/README.md) |
-| 1901 | 🕊️ Paz | Frédéric Passy | [leer](biografias/1900s/frederic-passy.md) | [abrir](premios/paz/1901/frederic-passy/README.md) |
-| 1902 | ⚛️ Física | Hendrik A. Lorentz | [leer](biografias/1900s/hendrik-a-lorentz.md) | [abrir](premios/fisica/1902/hendrik-a-lorentz/README.md) |
-| 1902 | ⚛️ Física | Pieter Zeeman | [leer](biografias/1900s/pieter-zeeman.md) | [abrir](premios/fisica/1902/pieter-zeeman/README.md) |
-| 1902 | 🧪 Química | Emil Fischer | [leer](biografias/1900s/emil-fischer.md) | [abrir](premios/quimica/1902/emil-fischer/README.md) |
-| 1902 | 🧬 Medicina | Ronald Ross | [leer](biografias/1900s/ronald-ross.md) | [abrir](premios/medicina/1902/ronald-ross/README.md) |
-| 1902 | 📖 Literatura | Theodor Mommsen | [leer](biografias/1900s/theodor-mommsen.md) | [abrir](premios/literatura/1902/theodor-mommsen/README.md) |
-| 1902 | 🕊️ Paz | Élie Ducommun | [leer](biografias/1900s/elie-ducommun.md) | [abrir](premios/paz/1902/elie-ducommun/README.md) |
-| 1902 | 🕊️ Paz | Albert Gobat | [leer](biografias/1900s/albert-gobat.md) | [abrir](premios/paz/1902/albert-gobat/README.md) |
-| 1903 | ⚛️ Física | Henri Becquerel | [leer](biografias/1900s/henri-becquerel.md) | [abrir](premios/fisica/1903/henri-becquerel/README.md) |
-| 1903 | ⚛️ Física | Pierre Curie | [leer](biografias/1900s/pierre-curie.md) | [abrir](premios/fisica/1903/pierre-curie/README.md) |
-| 1903 | ⚛️ Física | Marie Curie | [leer](biografias/1900s/marie-curie.md) | [abrir](premios/fisica/1903/marie-curie/README.md) |
-| 1903 | 🧪 Química | Svante Arrhenius | [leer](biografias/1900s/svante-arrhenius.md) | [abrir](premios/quimica/1903/svante-arrhenius/README.md) |
-| 1903 | 🧬 Medicina | Niels Ryberg Finsen | [leer](biografias/1900s/niels-ryberg-finsen.md) | [abrir](premios/medicina/1903/niels-ryberg-finsen/README.md) |
-| 1903 | 📖 Literatura | Bjørnstjerne Bjørnson | [leer](biografias/1900s/bjornstjerne-bjornson.md) | [abrir](premios/literatura/1903/bjornstjerne-bjornson/README.md) |
-| 1903 | 🕊️ Paz | Randal Cremer | [leer](biografias/1900s/randal-cremer.md) | [abrir](premios/paz/1903/randal-cremer/README.md) |
-| 1904 | ⚛️ Física | Lord Rayleigh | [leer](biografias/1900s/lord-rayleigh.md) | [abrir](premios/fisica/1904/lord-rayleigh/README.md) |
-| 1904 | 🧪 Química | Sir William Ramsay | [leer](biografias/1900s/sir-william-ramsay.md) | [abrir](premios/quimica/1904/sir-william-ramsay/README.md) |
-| 1904 | 🧬 Medicina | Ivan Pavlov | [leer](biografias/1900s/ivan-pavlov.md) | [abrir](premios/medicina/1904/ivan-pavlov/README.md) |
-| 1904 | 📖 Literatura | Frédéric Mistral | [leer](biografias/1900s/frederic-mistral.md) | [abrir](premios/literatura/1904/frederic-mistral/README.md) |
-| 1904 | 📖 Literatura | José Echegaray | [leer](biografias/1900s/jose-echegaray.md) | [abrir](premios/literatura/1904/jose-echegaray/README.md) |
-| 1904 | 🕊️ Paz | Institut de Droit International | [leer](biografias/1900s/institute-of-international-law.md) | [abrir](premios/paz/1904/institute-of-international-law/README.md) |
-| 1905 | ⚛️ Física | Philipp Lenard | [leer](biografias/1900s/philipp-lenard.md) | [abrir](premios/fisica/1905/philipp-lenard/README.md) |
-| 1905 | 🧪 Química | Adolf von Baeyer | [leer](biografias/1900s/adolf-von-baeyer.md) | [abrir](premios/quimica/1905/adolf-von-baeyer/README.md) |
-| 1905 | 🧬 Medicina | Robert Koch | [leer](biografias/1900s/robert-koch.md) | [abrir](premios/medicina/1905/robert-koch/README.md) |
-| 1905 | 📖 Literatura | Henryk Sienkiewicz | [leer](biografias/1900s/henryk-sienkiewicz.md) | [abrir](premios/literatura/1905/henryk-sienkiewicz/README.md) |
-| 1905 | 🕊️ Paz | Bertha von Suttner | [leer](biografias/1900s/bertha-von-suttner.md) | [abrir](premios/paz/1905/bertha-von-suttner/README.md) |
-| 1906 | ⚛️ Física | J.J. Thomson | [leer](biografias/1900s/j-j-thomson.md) | [abrir](premios/fisica/1906/j-j-thomson/README.md) |
-| 1906 | 🧪 Química | Henri Moissan | [leer](biografias/1900s/henri-moissan.md) | [abrir](premios/quimica/1906/henri-moissan/README.md) |
-| 1906 | 🧬 Medicina | Camillo Golgi | [leer](biografias/1900s/camillo-golgi.md) | [abrir](premios/medicina/1906/camillo-golgi/README.md) |
-| 1906 | 🧬 Medicina | Santiago Ramón y Cajal | [leer](biografias/1900s/santiago-ramon-y-cajal.md) | [abrir](premios/medicina/1906/santiago-ramon-y-cajal/README.md) |
-| 1906 | 📖 Literatura | Giosuè Carducci | [leer](biografias/1900s/giosue-carducci.md) | [abrir](premios/literatura/1906/giosue-carducci/README.md) |
-| 1906 | 🕊️ Paz | Theodore Roosevelt | [leer](biografias/1900s/theodore-roosevelt.md) | [abrir](premios/paz/1906/theodore-roosevelt/README.md) |
-| 1907 | ⚛️ Física | Albert A. Michelson | [leer](biografias/1900s/albert-a-michelson.md) | [abrir](premios/fisica/1907/albert-a-michelson/README.md) |
-| 1907 | 🧪 Química | Eduard Buchner | [leer](biografias/1900s/eduard-buchner.md) | [abrir](premios/quimica/1907/eduard-buchner/README.md) |
-| 1907 | 🧬 Medicina | Alphonse Laveran | [leer](biografias/1900s/alphonse-laveran.md) | [abrir](premios/medicina/1907/alphonse-laveran/README.md) |
-| 1907 | 📖 Literatura | Rudyard Kipling | [leer](biografias/1900s/rudyard-kipling.md) | [abrir](premios/literatura/1907/rudyard-kipling/README.md) |
-| 1907 | 🕊️ Paz | Ernesto Teodoro Moneta | [leer](biografias/1900s/ernesto-teodoro-moneta.md) | [abrir](premios/paz/1907/ernesto-teodoro-moneta/README.md) |
-| 1907 | 🕊️ Paz | Louis Renault | [leer](biografias/1900s/louis-renault.md) | [abrir](premios/paz/1907/louis-renault/README.md) |
-| 1908 | ⚛️ Física | Gabriel Lippmann | [leer](biografias/1900s/gabriel-lippmann.md) | [abrir](premios/fisica/1908/gabriel-lippmann/README.md) |
-| 1908 | 🧪 Química | Ernest Rutherford | [leer](biografias/1900s/ernest-rutherford.md) | [abrir](premios/quimica/1908/ernest-rutherford/README.md) |
-| 1908 | 🧬 Medicina | Ilya Mechnikov | [leer](biografias/1900s/ilya-mechnikov.md) | [abrir](premios/medicina/1908/ilya-mechnikov/README.md) |
-| 1908 | 🧬 Medicina | Paul Ehrlich | [leer](biografias/1900s/paul-ehrlich.md) | [abrir](premios/medicina/1908/paul-ehrlich/README.md) |
-| 1908 | 📖 Literatura | Rudolf Eucken | [leer](biografias/1900s/rudolf-eucken.md) | [abrir](premios/literatura/1908/rudolf-eucken/README.md) |
-| 1908 | 🕊️ Paz | Klas Pontus Arnoldson | [leer](biografias/1900s/klas-pontus-arnoldson.md) | [abrir](premios/paz/1908/klas-pontus-arnoldson/README.md) |
-| 1908 | 🕊️ Paz | Fredrik Bajer | [leer](biografias/1900s/fredrik-bajer.md) | [abrir](premios/paz/1908/fredrik-bajer/README.md) |
-| 1909 | ⚛️ Física | Guglielmo Marconi | [leer](biografias/1900s/guglielmo-marconi.md) | [abrir](premios/fisica/1909/guglielmo-marconi/README.md) |
-| 1909 | ⚛️ Física | Ferdinand Braun | [leer](biografias/1900s/ferdinand-braun.md) | [abrir](premios/fisica/1909/ferdinand-braun/README.md) |
-| 1909 | 🧪 Química | Wilhelm Ostwald | [leer](biografias/1900s/wilhelm-ostwald.md) | [abrir](premios/quimica/1909/wilhelm-ostwald/README.md) |
-| 1909 | 🧬 Medicina | Theodor Kocher | [leer](biografias/1900s/theodor-kocher.md) | [abrir](premios/medicina/1909/theodor-kocher/README.md) |
-| 1909 | 📖 Literatura | Selma Lagerlöf | [leer](biografias/1900s/selma-lagerlof.md) | [abrir](premios/literatura/1909/selma-lagerlof/README.md) |
-| 1909 | 🕊️ Paz | Auguste Beernaert | [leer](biografias/1900s/auguste-beernaert.md) | [abrir](premios/paz/1909/auguste-beernaert/README.md) |
-| 1909 | 🕊️ Paz | Paul d’Estournelles de Constant | [leer](biografias/1900s/paul-henri-d-estournelles-de-constant.md) | [abrir](premios/paz/1909/paul-henri-d-estournelles-de-constant/README.md) |
-| 1910 | ⚛️ Física | Johannes D. van der Waals | [leer](biografias/1910s/johannes-diderik-van-der-waals.md) | [abrir](premios/fisica/1910/johannes-diderik-van-der-waals/README.md) |
-| 1910 | 🧪 Química | Otto Wallach | [leer](biografias/1910s/otto-wallach.md) | [abrir](premios/quimica/1910/otto-wallach/README.md) |
-| 1910 | 🧬 Medicina | Albrecht Kossel | [leer](biografias/1910s/albrecht-kossel.md) | [abrir](premios/medicina/1910/albrecht-kossel/README.md) |
-| 1910 | 📖 Literatura | Paul Heyse | [leer](biografias/1910s/paul-heyse.md) | [abrir](premios/literatura/1910/paul-heyse/README.md) |
-| 1910 | 🕊️ Paz | Oficina Internacional de la Paz | [leer](biografias/1910s/permanent-international-peace-bureau.md) | [abrir](premios/paz/1910/permanent-international-peace-bureau/README.md) |
-| 1911 | ⚛️ Física | Wilhelm Wien | [leer](biografias/1910s/wilhelm-wien.md) | [abrir](premios/fisica/1911/wilhelm-wien/README.md) |
-| 1911 | 🧪 Química | Marie Curie | [leer](biografias/1900s/marie-curie.md) | [abrir](premios/quimica/1911/marie-curie/README.md) |
-| 1911 | 🧬 Medicina | Allvar Gullstrand | [leer](biografias/1910s/allvar-gullstrand.md) | [abrir](premios/medicina/1911/allvar-gullstrand/README.md) |
-| 1911 | 📖 Literatura | Maurice Maeterlinck | [leer](biografias/1910s/maurice-maeterlinck.md) | [abrir](premios/literatura/1911/maurice-maeterlinck/README.md) |
-| 1911 | 🕊️ Paz | Tobias Asser | [leer](biografias/1910s/tobias-asser.md) | [abrir](premios/paz/1911/tobias-asser/README.md) |
-| 1911 | 🕊️ Paz | Alfred Fried | [leer](biografias/1910s/alfred-fried.md) | [abrir](premios/paz/1911/alfred-fried/README.md) |
-| 1921 | ⚛️ Física | Albert Einstein | [leer](biografias/1920s/albert-einstein.md) | [abrir](premios/fisica/1921/einstein/README.md) |
+<!-- tabla:inicio -->
+| Año | Premio | Galardonado | Nació en | Nacionalidad | Edad | Biografía | Expediente (20 unidades) |
+|---:|---|---|---|---|---:|---|---|
+| 1901 | ⚛️ Física | Wilhelm Conrad Röntgen | 🇩🇪 Alemania <sub>(entonces Prusia)</sub> | 🇩🇪 Alemania | 56 | [leer](biografias/1900s/wilhelm-conrad-rontgen.md) | [abrir](premios/fisica/1901/wilhelm-conrad-rontgen/README.md) |
+| 1901 | 🧪 Química | Jacobus H. van 't Hoff | 🇳🇱 Países Bajos | 🇳🇱 Países Bajos | 49 | [leer](biografias/1900s/jacobus-h-van-t-hoff.md) | [abrir](premios/quimica/1901/jacobus-h-van-t-hoff/README.md) |
+| 1901 | 🧬 Medicina | Emil von Behring | 🇵🇱 Polonia <sub>(entonces Prusia)</sub> | 🇩🇪 Alemania | 47 | [leer](biografias/1900s/emil-von-behring.md) | [abrir](premios/medicina/1901/emil-von-behring/README.md) |
+| 1901 | 📖 Literatura | Sully Prudhomme | 🇫🇷 Francia | 🇫🇷 Francia | 62 | [leer](biografias/1900s/sully-prudhomme.md) | [abrir](premios/literatura/1901/sully-prudhomme/README.md) |
+| 1901 | 🕊️ Paz | Henry Dunant | 🇨🇭 Suiza | 🇨🇭 Suiza | 73 | [leer](biografias/1900s/henry-dunant.md) | [abrir](premios/paz/1901/henry-dunant/README.md) |
+| 1901 | 🕊️ Paz | Frédéric Passy | 🇫🇷 Francia | 🇫🇷 Francia | 79 | [leer](biografias/1900s/frederic-passy.md) | [abrir](premios/paz/1901/frederic-passy/README.md) |
+| 1902 | ⚛️ Física | Hendrik A. Lorentz | 🇳🇱 Países Bajos | 🇳🇱 Países Bajos | 49 | [leer](biografias/1900s/hendrik-a-lorentz.md) | [abrir](premios/fisica/1902/hendrik-a-lorentz/README.md) |
+| 1902 | ⚛️ Física | Pieter Zeeman | 🇳🇱 Países Bajos | 🇳🇱 Países Bajos | 37 | [leer](biografias/1900s/pieter-zeeman.md) | [abrir](premios/fisica/1902/pieter-zeeman/README.md) |
+| 1902 | 🧪 Química | Emil Fischer | 🇩🇪 Alemania <sub>(entonces Prusia)</sub> | 🇩🇪 Alemania | 50 | [leer](biografias/1900s/emil-fischer.md) | [abrir](premios/quimica/1902/emil-fischer/README.md) |
+| 1902 | 🧬 Medicina | Ronald Ross | 🇮🇳 India | 🇬🇧 Reino Unido | 45 | [leer](biografias/1900s/ronald-ross.md) | [abrir](premios/medicina/1902/ronald-ross/README.md) |
+| 1902 | 📖 Literatura | Theodor Mommsen | 🇩🇪 Alemania <sub>(entonces Schleswig)</sub> | 🇩🇪 Alemania | 85 | [leer](biografias/1900s/theodor-mommsen.md) | [abrir](premios/literatura/1902/theodor-mommsen/README.md) |
+| 1902 | 🕊️ Paz | Élie Ducommun | 🇨🇭 Suiza | 🇨🇭 Suiza | 69 | [leer](biografias/1900s/elie-ducommun.md) | [abrir](premios/paz/1902/elie-ducommun/README.md) |
+| 1902 | 🕊️ Paz | Albert Gobat | 🇨🇭 Suiza | 🇨🇭 Suiza | 59 | [leer](biografias/1900s/albert-gobat.md) | [abrir](premios/paz/1902/albert-gobat/README.md) |
+| 1903 | ⚛️ Física | Henri Becquerel | 🇫🇷 Francia | 🇫🇷 Francia | 50 | [leer](biografias/1900s/henri-becquerel.md) | [abrir](premios/fisica/1903/henri-becquerel/README.md) |
+| 1903 | ⚛️ Física | Pierre Curie | 🇫🇷 Francia | 🇫🇷 Francia | 44 | [leer](biografias/1900s/pierre-curie.md) | [abrir](premios/fisica/1903/pierre-curie/README.md) |
+| 1903 | ⚛️ Física | Marie Curie | 🇵🇱 Polonia <sub>(entonces Imperio ruso)</sub> | 🇫🇷 Francia · 🇵🇱 Polonia | 36 | [leer](biografias/1900s/marie-curie.md) | [abrir](premios/fisica/1903/marie-curie/README.md) |
+| 1903 | 🧪 Química | Svante Arrhenius | 🇸🇪 Suecia | 🇸🇪 Suecia | 44 | [leer](biografias/1900s/svante-arrhenius.md) | [abrir](premios/quimica/1903/svante-arrhenius/README.md) |
+| 1903 | 🧬 Medicina | Niels Ryberg Finsen | 🇫🇴 Islas Feroe | 🇩🇰 Dinamarca | 42 | [leer](biografias/1900s/niels-ryberg-finsen.md) | [abrir](premios/medicina/1903/niels-ryberg-finsen/README.md) |
+| 1903 | 📖 Literatura | Bjørnstjerne Bjørnson | 🇳🇴 Noruega | 🇳🇴 Noruega | 71 | [leer](biografias/1900s/bjornstjerne-bjornson.md) | [abrir](premios/literatura/1903/bjornstjerne-bjornson/README.md) |
+| 1903 | 🕊️ Paz | Randal Cremer | 🇬🇧 Reino Unido | 🇬🇧 Reino Unido | 75 | [leer](biografias/1900s/randal-cremer.md) | [abrir](premios/paz/1903/randal-cremer/README.md) |
+| 1904 | ⚛️ Física | Lord Rayleigh | 🇬🇧 Reino Unido | 🇬🇧 Reino Unido | 62 | [leer](biografias/1900s/lord-rayleigh.md) | [abrir](premios/fisica/1904/lord-rayleigh/README.md) |
+| 1904 | 🧪 Química | Sir William Ramsay | 🇬🇧 Reino Unido | 🇬🇧 Reino Unido | 52 | [leer](biografias/1900s/sir-william-ramsay.md) | [abrir](premios/quimica/1904/sir-william-ramsay/README.md) |
+| 1904 | 🧬 Medicina | Ivan Pavlov | 🇷🇺 Rusia | 🇷🇺 Rusia | 55 | [leer](biografias/1900s/ivan-pavlov.md) | [abrir](premios/medicina/1904/ivan-pavlov/README.md) |
+| 1904 | 📖 Literatura | Frédéric Mistral | 🇫🇷 Francia | 🇫🇷 Francia | 74 | [leer](biografias/1900s/frederic-mistral.md) | [abrir](premios/literatura/1904/frederic-mistral/README.md) |
+| 1904 | 📖 Literatura | José Echegaray | 🇪🇸 España | 🇪🇸 España | 72 | [leer](biografias/1900s/jose-echegaray.md) | [abrir](premios/literatura/1904/jose-echegaray/README.md) |
+| 1904 | 🕊️ Paz | Institute of International Law | — (organización) | — | — | [leer](biografias/1900s/institute-of-international-law.md) | [abrir](premios/paz/1904/institute-of-international-law/README.md) |
+| 1905 | ⚛️ Física | Philipp Lenard | 🇸🇰 Eslovaquia <sub>(entonces Hungría)</sub> | 🇭🇺 Hungría | 43 | [leer](biografias/1900s/philipp-lenard.md) | [abrir](premios/fisica/1905/philipp-lenard/README.md) |
+| 1905 | 🧪 Química | Adolf von Baeyer | 🇩🇪 Alemania <sub>(entonces Prusia)</sub> | 🇩🇪 Alemania | 70 | [leer](biografias/1900s/adolf-von-baeyer.md) | [abrir](premios/quimica/1905/adolf-von-baeyer/README.md) |
+| 1905 | 🧬 Medicina | Robert Koch | 🇩🇪 Alemania | 🇩🇪 Alemania | 61 | [leer](biografias/1900s/robert-koch.md) | [abrir](premios/medicina/1905/robert-koch/README.md) |
+| 1905 | 📖 Literatura | Henryk Sienkiewicz | 🇵🇱 Polonia | 🇵🇱 Polonia | 59 | [leer](biografias/1900s/henryk-sienkiewicz.md) | [abrir](premios/literatura/1905/henryk-sienkiewicz/README.md) |
+| 1905 | 🕊️ Paz | Bertha von Suttner | 🇨🇿 Chequia <sub>(entonces Imperio austríaco)</sub> | 🇦🇹 Austria | 62 | [leer](biografias/1900s/bertha-von-suttner.md) | [abrir](premios/paz/1905/bertha-von-suttner/README.md) |
+| 1906 | ⚛️ Física | J.J. Thomson | 🇬🇧 Reino Unido | 🇬🇧 Reino Unido | 49 | [leer](biografias/1900s/j-j-thomson.md) | [abrir](premios/fisica/1906/j-j-thomson/README.md) |
+| 1906 | 🧪 Química | Henri Moissan | 🇫🇷 Francia | 🇫🇷 Francia | 54 | [leer](biografias/1900s/henri-moissan.md) | [abrir](premios/quimica/1906/henri-moissan/README.md) |
+| 1906 | 🧬 Medicina | Camillo Golgi | 🇮🇹 Italia | 🇮🇹 Italia | 63 | [leer](biografias/1900s/camillo-golgi.md) | [abrir](premios/medicina/1906/camillo-golgi/README.md) |
+| 1906 | 🧬 Medicina | Santiago Ramón y Cajal | 🇪🇸 España | 🇪🇸 España | 54 | [leer](biografias/1900s/santiago-ramon-y-cajal.md) | [abrir](premios/medicina/1906/santiago-ramon-y-cajal/README.md) |
+| 1906 | 📖 Literatura | Giosuè Carducci | 🇮🇹 Italia <sub>(entonces Toscana)</sub> | 🇮🇹 Italia | 71 | [leer](biografias/1900s/giosue-carducci.md) | [abrir](premios/literatura/1906/giosue-carducci/README.md) |
+| 1906 | 🕊️ Paz | Theodore Roosevelt | 🇺🇸 Estados Unidos | 🇺🇸 Estados Unidos | 48 | [leer](biografias/1900s/theodore-roosevelt.md) | [abrir](premios/paz/1906/theodore-roosevelt/README.md) |
+| 1907 | ⚛️ Física | Albert A. Michelson | 🇵🇱 Polonia <sub>(entonces Prusia)</sub> | 🇺🇸 Estados Unidos | 54 | [leer](biografias/1900s/albert-a-michelson.md) | [abrir](premios/fisica/1907/albert-a-michelson/README.md) |
+| 1907 | 🧪 Química | Eduard Buchner | 🇩🇪 Alemania <sub>(entonces Baviera)</sub> | 🇩🇪 Alemania | 47 | [leer](biografias/1900s/eduard-buchner.md) | [abrir](premios/quimica/1907/eduard-buchner/README.md) |
+| 1907 | 🧬 Medicina | Alphonse Laveran | 🇫🇷 Francia | 🇫🇷 Francia | 62 | [leer](biografias/1900s/alphonse-laveran.md) | [abrir](premios/medicina/1907/alphonse-laveran/README.md) |
+| 1907 | 📖 Literatura | Rudyard Kipling | 🇮🇳 India <sub>(entonces India británica)</sub> | 🇬🇧 Reino Unido | 41 | [leer](biografias/1900s/rudyard-kipling.md) | [abrir](premios/literatura/1907/rudyard-kipling/README.md) |
+| 1907 | 🕊️ Paz | Ernesto Teodoro Moneta | 🇮🇹 Italia <sub>(entonces Imperio austríaco)</sub> | 🇮🇹 Italia | 74 | [leer](biografias/1900s/ernesto-teodoro-moneta.md) | [abrir](premios/paz/1907/ernesto-teodoro-moneta/README.md) |
+| 1907 | 🕊️ Paz | Louis Renault | 🇫🇷 Francia | 🇫🇷 Francia | 64 | [leer](biografias/1900s/louis-renault.md) | [abrir](premios/paz/1907/louis-renault/README.md) |
+| 1908 | ⚛️ Física | Gabriel Lippmann | 🇱🇺 Luxemburgo | 🇫🇷 Francia | 63 | [leer](biografias/1900s/gabriel-lippmann.md) | [abrir](premios/fisica/1908/gabriel-lippmann/README.md) |
+| 1908 | 🧪 Química | Ernest Rutherford | 🇳🇿 Nueva Zelanda | 🇳🇿 Nueva Zelanda · 🇬🇧 Reino Unido | 37 | [leer](biografias/1900s/ernest-rutherford.md) | [abrir](premios/quimica/1908/ernest-rutherford/README.md) |
+| 1908 | 🧬 Medicina | Ilya Mechnikov | 🇺🇦 Ucrania <sub>(entonces Imperio ruso)</sub> | 🇷🇺 Rusia | 63 | [leer](biografias/1900s/ilya-mechnikov.md) | [abrir](premios/medicina/1908/ilya-mechnikov/README.md) |
+| 1908 | 🧬 Medicina | Paul Ehrlich | 🇵🇱 Polonia <sub>(entonces Prusia)</sub> | 🇩🇪 Alemania | 54 | [leer](biografias/1900s/paul-ehrlich.md) | [abrir](premios/medicina/1908/paul-ehrlich/README.md) |
+| 1908 | 📖 Literatura | Rudolf Eucken | 🇩🇪 Alemania <sub>(entonces Frisia Oriental)</sub> | 🇩🇪 Alemania | 62 | [leer](biografias/1900s/rudolf-eucken.md) | [abrir](premios/literatura/1908/rudolf-eucken/README.md) |
+| 1908 | 🕊️ Paz | Klas Pontus Arnoldson | 🇸🇪 Suecia | 🇸🇪 Suecia | 64 | [leer](biografias/1900s/klas-pontus-arnoldson.md) | [abrir](premios/paz/1908/klas-pontus-arnoldson/README.md) |
+| 1908 | 🕊️ Paz | Fredrik Bajer | 🇩🇰 Dinamarca | 🇩🇰 Dinamarca | 71 | [leer](biografias/1900s/fredrik-bajer.md) | [abrir](premios/paz/1908/fredrik-bajer/README.md) |
+| 1909 | ⚛️ Física | Guglielmo Marconi | 🇮🇹 Italia | 🇮🇹 Italia | 35 | [leer](biografias/1900s/guglielmo-marconi.md) | [abrir](premios/fisica/1909/guglielmo-marconi/README.md) |
+| 1909 | ⚛️ Física | Ferdinand Braun | 🇩🇪 Alemania <sub>(entonces Hesse-Kassel)</sub> | 🇩🇪 Alemania | 59 | [leer](biografias/1900s/ferdinand-braun.md) | [abrir](premios/fisica/1909/ferdinand-braun/README.md) |
+| 1909 | 🧪 Química | Wilhelm Ostwald | 🇱🇻 Letonia <sub>(entonces Imperio ruso)</sub> | 🇩🇪 Alemania | 56 | [leer](biografias/1900s/wilhelm-ostwald.md) | [abrir](premios/quimica/1909/wilhelm-ostwald/README.md) |
+| 1909 | 🧬 Medicina | Theodor Kocher | 🇨🇭 Suiza | 🇨🇭 Suiza | 68 | [leer](biografias/1900s/theodor-kocher.md) | [abrir](premios/medicina/1909/theodor-kocher/README.md) |
+| 1909 | 📖 Literatura | Selma Lagerlöf | 🇸🇪 Suecia | 🇸🇪 Suecia | 51 | [leer](biografias/1900s/selma-lagerlof.md) | [abrir](premios/literatura/1909/selma-lagerlof/README.md) |
+| 1909 | 🕊️ Paz | Auguste Beernaert | 🇧🇪 Bélgica | 🇧🇪 Bélgica | 80 | [leer](biografias/1900s/auguste-beernaert.md) | [abrir](premios/paz/1909/auguste-beernaert/README.md) |
+| 1909 | 🕊️ Paz | Paul Henri d'Estournelles de Constant | 🇫🇷 Francia | 🇫🇷 Francia | 57 | [leer](biografias/1900s/paul-henri-d-estournelles-de-constant.md) | [abrir](premios/paz/1909/paul-henri-d-estournelles-de-constant/README.md) |
+| 1910 | ⚛️ Física | Johannes Diderik van der Waals | 🇳🇱 Países Bajos | 🇳🇱 Países Bajos | 73 | [leer](biografias/1910s/johannes-diderik-van-der-waals.md) | [abrir](premios/fisica/1910/johannes-diderik-van-der-waals/README.md) |
+| 1910 | 🧪 Química | Otto Wallach | 🇷🇺 Rusia <sub>(entonces Alemania)</sub> | 🇩🇪 Alemania | 63 | [leer](biografias/1910s/otto-wallach.md) | [abrir](premios/quimica/1910/otto-wallach/README.md) |
+| 1910 | 🧬 Medicina | Albrecht Kossel | 🇩🇪 Alemania <sub>(entonces Mecklemburgo)</sub> | 🇩🇪 Alemania | 57 | [leer](biografias/1910s/albrecht-kossel.md) | [abrir](premios/medicina/1910/albrecht-kossel/README.md) |
+| 1910 | 📖 Literatura | Paul Heyse | 🇩🇪 Alemania <sub>(entonces Prusia)</sub> | 🇩🇪 Alemania | 80 | [leer](biografias/1910s/paul-heyse.md) | [abrir](premios/literatura/1910/paul-heyse/README.md) |
+| 1910 | 🕊️ Paz | Permanent International Peace Bureau | — (organización) | — | — | [leer](biografias/1910s/permanent-international-peace-bureau.md) | [abrir](premios/paz/1910/permanent-international-peace-bureau/README.md) |
+| 1911 | ⚛️ Física | Wilhelm Wien | 🇷🇺 Rusia <sub>(entonces Prusia)</sub> | 🇩🇪 Alemania | 47 | [leer](biografias/1910s/wilhelm-wien.md) | [abrir](premios/fisica/1911/wilhelm-wien/README.md) |
+| 1911 | 🧪 Química | Marie Curie | 🇵🇱 Polonia <sub>(entonces Imperio ruso)</sub> | 🇫🇷 Francia · 🇵🇱 Polonia | 44 | [leer](biografias/1900s/marie-curie.md) | [abrir](premios/quimica/1911/marie-curie/README.md) |
+| 1911 | 🧬 Medicina | Allvar Gullstrand | 🇸🇪 Suecia | 🇸🇪 Suecia | 49 | [leer](biografias/1910s/allvar-gullstrand.md) | [abrir](premios/medicina/1911/allvar-gullstrand/README.md) |
+| 1911 | 📖 Literatura | Maurice Maeterlinck | 🇧🇪 Bélgica | 🇧🇪 Bélgica | 49 | [leer](biografias/1910s/maurice-maeterlinck.md) | [abrir](premios/literatura/1911/maurice-maeterlinck/README.md) |
+| 1911 | 🕊️ Paz | Tobias Asser | 🇳🇱 Países Bajos | 🇳🇱 Países Bajos | 73 | [leer](biografias/1910s/tobias-asser.md) | [abrir](premios/paz/1911/tobias-asser/README.md) |
+| 1911 | 🕊️ Paz | Alfred Fried | 🇦🇹 Austria | 🇦🇹 Austria | 47 | [leer](biografias/1910s/alfred-fried.md) | [abrir](premios/paz/1911/alfred-fried/README.md) |
+| 1912 | ⚛️ Física | Gustaf Dalén | 🇸🇪 Suecia | 🇸🇪 Suecia | 43 | [leer](biografias/1910s/gustaf-dalen.md) | [abrir](premios/fisica/1912/gustaf-dalen/README.md) |
+| 1912 | 🧪 Química | Victor Grignard | 🇫🇷 Francia | 🇫🇷 Francia | 41 | [leer](biografias/1910s/victor-grignard.md) | [abrir](premios/quimica/1912/victor-grignard/README.md) |
+| 1912 | 🧪 Química | Paul Sabatier | 🇫🇷 Francia | 🇫🇷 Francia | 58 | [leer](biografias/1910s/paul-sabatier.md) | [abrir](premios/quimica/1912/paul-sabatier/README.md) |
+| 1912 | 🧬 Medicina | Alexis Carrel | 🇫🇷 Francia | 🇫🇷 Francia | 39 | [leer](biografias/1910s/alexis-carrel.md) | [abrir](premios/medicina/1912/alexis-carrel/README.md) |
+| 1912 | 📖 Literatura | Gerhart Hauptmann | 🇵🇱 Polonia <sub>(entonces Prusia)</sub> | 🇩🇪 Alemania | 50 | [leer](biografias/1910s/gerhart-hauptmann.md) | [abrir](premios/literatura/1912/gerhart-hauptmann/README.md) |
+| 1912 | 🕊️ Paz | Elihu Root | 🇺🇸 Estados Unidos | 🇺🇸 Estados Unidos | 67 | [leer](biografias/1910s/elihu-root.md) | [abrir](premios/paz/1912/elihu-root/README.md) |
+| 1913 | ⚛️ Física | Heike Kamerlingh Onnes | 🇳🇱 Países Bajos | 🇳🇱 Países Bajos | 60 | [leer](biografias/1910s/heike-kamerlingh-onnes.md) | [abrir](premios/fisica/1913/heike-kamerlingh-onnes/README.md) |
+| 1913 | 🧪 Química | Alfred Werner | 🇫🇷 Francia | 🇨🇭 Suiza | 46 | [leer](biografias/1910s/alfred-werner.md) | [abrir](premios/quimica/1913/alfred-werner/README.md) |
+| 1913 | 🧬 Medicina | Charles Richet | 🇫🇷 Francia | 🇫🇷 Francia | 63 | [leer](biografias/1910s/charles-richet.md) | [abrir](premios/medicina/1913/charles-richet/README.md) |
+| 1913 | 📖 Literatura | Rabindranath Tagore | 🇮🇳 India | 🇮🇳 India | 52 | [leer](biografias/1910s/rabindranath-tagore.md) | [abrir](premios/literatura/1913/rabindranath-tagore/README.md) |
+| 1913 | 🕊️ Paz | Henri La Fontaine | 🇧🇪 Bélgica | 🇧🇪 Bélgica | 59 | [leer](biografias/1910s/henri-la-fontaine.md) | [abrir](premios/paz/1913/henri-la-fontaine/README.md) |
+| 1914 | ⚛️ Física | Max von Laue | 🇩🇪 Alemania | 🇩🇪 Alemania | 35 | [leer](biografias/1910s/max-von-laue.md) | [abrir](premios/fisica/1914/max-von-laue/README.md) |
+| 1914 | 🧪 Química | Theodore W. Richards | 🇺🇸 Estados Unidos | 🇺🇸 Estados Unidos | 46 | [leer](biografias/1910s/theodore-w-richards.md) | [abrir](premios/quimica/1914/theodore-w-richards/README.md) |
+| 1914 | 🧬 Medicina | Robert Bárány | 🇦🇹 Austria | 🇦🇹 Austria | 38 | [leer](biografias/1910s/robert-barany.md) | [abrir](premios/medicina/1914/robert-barany/README.md) |
+| 1921 | ⚛️ Física | Albert Einstein | 🇩🇪 Alemania | 🇩🇪 Alemania · 🇨🇭 Suiza | 42 | [leer](biografias/1920s/albert-einstein.md) | [abrir](premios/fisica/1921/einstein/README.md) |
 
-Síntesis de cada año: [1901](programa/anios/1901.md) · [1902](programa/anios/1902.md) · [1903](programa/anios/1903.md) · [1904](programa/anios/1904.md) · [1905](programa/anios/1905.md) · [1906](programa/anios/1906.md) · [1907](programa/anios/1907.md) · [1908](programa/anios/1908.md) · [1909](programa/anios/1909.md) · [1910](programa/anios/1910.md) · [1911](programa/anios/1911.md). Todo está pendiente de revisión externa.
+**Cómo leerla:** «Nació en» usa las fronteras actuales (y entre paréntesis, el Estado de entonces); la nacionalidad es la que tenía al recibir el premio y está [curada a mano](data/curado/README.md), pendiente de verificación externa; la edad es la cumplida el 10 de diciembre del año del premio.
+<!-- tabla:fin -->
+
+Síntesis de cada año: [1901](programa/anios/1901.md) · [1902](programa/anios/1902.md) · [1903](programa/anios/1903.md) · [1904](programa/anios/1904.md) · [1905](programa/anios/1905.md) · [1906](programa/anios/1906.md) · [1907](programa/anios/1907.md) · [1908](programa/anios/1908.md) · [1909](programa/anios/1909.md) · [1910](programa/anios/1910.md) · [1911](programa/anios/1911.md) · [1912](programa/anios/1912.md) · [1913](programa/anios/1913.md) · [1914](programa/anios/1914.md). Todo está pendiente de revisión externa.
 
 ## 🎯 Objetivo del programa
 
@@ -138,9 +156,9 @@ Para lograrlo, el programa estudia **cada caso a fondo** (un expediente de 20 un
 | Carpeta y ficha oficial por edición | ✅ | 688 (`premios/<disciplina>/<año>/`) |
 | Espacio por galardonado con mapa de 20 unidades | ✅ | 1 036 (`premios/<disciplina>/<año>/<galardonado>/`) |
 | Programa de integración por año, década y conexiones | ✅ | 126 años · 13 décadas · 4 índices de conexiones |
-| Biografía por galardonado (3 000+ palabras), con enlaces de ida y vuelta al expediente | 🟡 | 1 028 fichas con estructura y línea de vida · **68 redactadas** (Einstein y 1901–1911; 3 200–5 300 palabras cada una) |
+| Biografía por galardonado (3 000+ palabras), con enlaces de ida y vuelta al expediente | 🟡 | 1 028 fichas con estructura y línea de vida · **82 redactadas** (Einstein y 1901–1914; 3 200–5 300 palabras cada una) |
 | Sitio web, diagramas SVG y CI | ✅ | GitHub Pages · 1 215 diagramas (línea de vida, años, décadas, páginas) · validación automática |
-| **Expedientes de 20 unidades desarrollados** | 🟡 | **69 de 1 036** (piloto Einstein, Física 1921; y todos los de 1901 a 1911) |
+| **Expedientes de 20 unidades desarrollados** | 🟡 | **83 de 1 036** (piloto Einstein, Física 1921; y todos los de 1901 a 1914) |
 | Revisión externa por especialistas | ⬜ | 0 |
 
 > **Honestidad editorial.** Que exista una carpeta con su ficha oficial **no** significa que el premio esté explicado en profundidad: eso ocurre cuando se escriben las 20 unidades. La cobertura documental (estructura) y la completitud pedagógica (contenido) se miden por separado.
@@ -185,7 +203,7 @@ Antes de estudiar una obra, se estudia a quien la hizo. Cada galardonado tiene u
 
 **Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y, junto al nombre del premio, la edad con que se recibieron. Aquí se ve que Einstein recibió el Nobel de Física (año 1921) a los 42 años, diecisiete años después de los trabajos de 1905 que lo originaron.
 
-Estado: **68 de 1 028 redactadas**. Reglas y estructura en la [guía de biografías](docs/BIOGRAFIAS.md); avance en [`biografias.csv`](data/catalog/biografias.csv).
+Estado: **82 de 1 028 redactadas**. Reglas y estructura en la [guía de biografías](docs/BIOGRAFIAS.md); avance en [`biografias.csv`](data/catalog/biografias.csv).
 
 ## 1. Propósito y principios
 

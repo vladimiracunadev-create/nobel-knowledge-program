@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../README.md) · [Revisión externa](REVISION_EXTERNA.md) · [Estándares de evidencia](ESTANDARES_DE_EVIDENCIA.md)
 
-Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **1351** marcas en 68 galardonados.
+Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **1543** marcas en 82 galardonados.
 
 | Año | Galardonado | Biografía | Marcas | Expediente | Marcas |
 |---:|---|---|---:|---|---:|
@@ -74,4 +74,18 @@ Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **n
 | 1911 | Tobias Asser | [biografía](../biografias/1910s/tobias-asser.md) | 4 | [expediente](../premios/paz/1911/tobias-asser/README.md) | 4 |
 | 1911 | Alfred Fried | [biografía](../biografias/1910s/alfred-fried.md) | 9 | [expediente](../premios/paz/1911/alfred-fried/README.md) | 4 |
 | 1911 | Maurice Maeterlinck | [biografía](../biografias/1910s/maurice-maeterlinck.md) | 7 | [expediente](../premios/literatura/1911/maurice-maeterlinck/README.md) | 0 |
+| 1912 | Gustaf Dalén | [biografía](../biografias/1910s/gustaf-dalen.md) | 8 | [expediente](../premios/fisica/1912/gustaf-dalen/README.md) | 9 |
+| 1912 | Victor Grignard | [biografía](../biografias/1910s/victor-grignard.md) | 10 | [expediente](../premios/quimica/1912/victor-grignard/README.md) | 4 |
+| 1912 | Paul Sabatier | [biografía](../biografias/1910s/paul-sabatier.md) | 4 | [expediente](../premios/quimica/1912/paul-sabatier/README.md) | 2 |
+| 1912 | Alexis Carrel | [biografía](../biografias/1910s/alexis-carrel.md) | 5 | [expediente](../premios/medicina/1912/alexis-carrel/README.md) | 24 |
+| 1912 | Elihu Root | [biografía](../biografias/1910s/elihu-root.md) | 7 | [expediente](../premios/paz/1912/elihu-root/README.md) | 11 |
+| 1912 | Gerhart Hauptmann | [biografía](../biografias/1910s/gerhart-hauptmann.md) | 9 | [expediente](../premios/literatura/1912/gerhart-hauptmann/README.md) | 3 |
+| 1913 | Heike Kamerlingh Onnes | [biografía](../biografias/1910s/heike-kamerlingh-onnes.md) | 5 | [expediente](../premios/fisica/1913/heike-kamerlingh-onnes/README.md) | 6 |
+| 1913 | Alfred Werner | [biografía](../biografias/1910s/alfred-werner.md) | 4 | [expediente](../premios/quimica/1913/alfred-werner/README.md) | 3 |
+| 1913 | Charles Richet | [biografía](../biografias/1910s/charles-richet.md) | 6 | [expediente](../premios/medicina/1913/charles-richet/README.md) | 7 |
+| 1913 | Henri La Fontaine | [biografía](../biografias/1910s/henri-la-fontaine.md) | 6 | [expediente](../premios/paz/1913/henri-la-fontaine/README.md) | 3 |
+| 1913 | Rabindranath Tagore | [biografía](../biografias/1910s/rabindranath-tagore.md) | 11 | [expediente](../premios/literatura/1913/rabindranath-tagore/README.md) | 7 |
+| 1914 | Max von Laue | [biografía](../biografias/1910s/max-von-laue.md) | 6 | [expediente](../premios/fisica/1914/max-von-laue/README.md) | 2 |
+| 1914 | Theodore W. Richards | [biografía](../biografias/1910s/theodore-w-richards.md) | 8 | [expediente](../premios/quimica/1914/theodore-w-richards/README.md) | 10 |
+| 1914 | Robert Bárány | [biografía](../biografias/1910s/robert-barany.md) | 7 | [expediente](../premios/medicina/1914/robert-barany/README.md) | 5 |
 | 1921 | Albert Einstein | [biografía](../biografias/1920s/albert-einstein.md) | 0 | [expediente](../premios/fisica/1921/einstein/README.md) | 0 |

@@ -14,9 +14,9 @@
 | [1909](1909/README.md) | Guglielmo Marconi, Ferdinand Braun | ✅ |
 | [1910](1910/README.md) | Johannes Diderik van der Waals | ✅ |
 | [1911](1911/README.md) | Wilhelm Wien | ✅ |
-| [1912](1912/README.md) | Gustaf Dalén | ⬜ |
-| [1913](1913/README.md) | Heike Kamerlingh Onnes | ⬜ |
-| [1914](1914/README.md) | Max von Laue | ⬜ |
+| [1912](1912/README.md) | Gustaf Dalén | ✅ |
+| [1913](1913/README.md) | Heike Kamerlingh Onnes | ✅ |
+| [1914](1914/README.md) | Max von Laue | ✅ |
 | [1915](1915/README.md) | William Bragg, Lawrence Bragg | ⬜ |
 | [1916](1916/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1917](1917/README.md) | Charles Glover Barkla | ⬜ |

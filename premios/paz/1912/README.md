@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../../../README.md) · [📅 Integración del año 1912](../../../programa/anios/1912.md) · [🗂️ Todos los premios de Paz](../README.md) · [← 1911](../1911/README.md) · [1913 →](../1913/README.md)
 
-**Estado del expediente:** ⬜ andamiaje (carpetas listas)
+**Estado del expediente:** ✅ desarrollado
 **Fuente oficial:** <https://www.nobelprize.org/prizes/peace/1912/summary/>
 **Identificador:** `1912-pea`
 
