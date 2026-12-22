@@ -1,13 +1,12 @@
-<!-- generado:nobel-scaffold -->
-# 🧬 Fisiología o Medicina 1919 — Jules Bordet
+# 🧬 Fisiología o Medicina 1919 — Jules Bordet · Complemento e inmunidad
 
-> **Estado pedagógico: ⬜ NO INICIADO.** Esta carpeta es un espacio listo para el expediente de 20 unidades. Los datos de abajo son la ficha oficial; **no es una explicación profunda** hasta que las unidades existan y pasen revisión.
+**Estado:** expediente desarrollado, pendiente de revisión externa. Material histórico y educativo: no ofrece consejo médico.
 
-[🏠 Inicio](../../../../README.md) · [📅 Año 1919](../../../../programa/anios/1919.md) · [🏅 Premio 1919](../README.md) · [🗂️ Fisiología o Medicina](../../../../premios/medicina/README.md)
+**Fechas:** trabajo clave **1895–1901** · año del premio **1919** (reservado y adjudicado en 1920) · ceremonia **10 de diciembre de 1920** (⚠️ pendiente de verificación directa).
 
-## 📖 Biografía y línea de vida
+[🏠 Inicio](../../../../README.md) · [📅 Año 1919](../../../../programa/anios/1919.md) · [🏅 Premio 1919](../README.md) · [🗂️ Fisiología o Medicina](../../README.md)
 
-[Lee la biografía completa de Jules Bordet](../../../../biografias/1910s/jules-bordet.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
+[📖 Biografía de Jules Bordet — su vida y su obra](../../../../biografias/1910s/jules-bordet.md) (léela antes de empezar las unidades).
 
 ![Línea de vida de Jules Bordet](../../../../assets/diagramas/biografias/jules-bordet.svg)
 
@@ -25,51 +24,46 @@
 | Fuente oficial del premio | <https://www.nobelprize.org/prizes/medicine/1919/summary/> |
 | Fuente oficial del laureado | <https://www.nobelprize.org/laureate/309> |
 
-**Motivación oficial** (texto original en inglés, tal como lo publica la Fundación Nobel):
+**Motivación oficial** (texto original en inglés):
 
 > for his discoveries relating to immunity
 
-## Con quién compartió el premio
+Premio no compartido.
 
-- Premio no compartido.
+## Itinerario completo
 
-## Mapa de las 20 unidades
+| Unidad | Tema |
+|---|---|
+| [01](unidad-01.md) | Introducción: ver lo que no se ve gracias a lo que se gasta |
+| [02](unidad-02.md) | Contexto: células contra sueros al final del siglo XIX |
+| [03](unidad-03.md) | El galardonado: de Soignies a Bruselas, pasando por París |
+| [04](unidad-04.md) | Antes del avance: un fenómeno llamativo sin mecanismo |
+| [05](unidad-05.md) | El problema original: ¿qué destruye exactamente a la bacteria? |
+| [06](unidad-06.md) | Fundamentos: antígeno, anticuerpo, complemento y control |
+| [07](unidad-07.md) | Métodos: calentar, mezclar, comparar |
+| [08](unidad-08.md) | Cronología: del laboratorio de Méchnikov al anuncio de 1920 |
+| [09](unidad-09.md) | La contribución: dos factores que cooperan y una prueba que se deriva de ellos |
+| [10](unidad-10.md) | Evidencia primaria: cómo leer los artículos de 1895 a 1901 |
+| [11](unidad-11.md) | Ejemplos: leer tubos ficticios y errores comunes |
+| [12](unidad-12.md) | Recepción: un método adoptado y un mecanismo discutido |
+| [13](unidad-13.md) | Reconocimiento: el premio de 1919 adjudicado en 1920 |
+| [14](unidad-14.md) | Debates: puentes, superficies y virus |
+| [15](unidad-15.md) | Límites: lo que la obra no alcanzaba y lo que se corrigió |
+| [16](unidad-16.md) | Aplicaciones: diagnóstico, tos ferina y fármacos |
+| [17](unidad-17.md) | Conexiones: hacia atrás, hacia delante y entre premios |
+| [18](unidad-18.md) | Ética e impacto: errores de diagnóstico, animales y reparto del mérito |
+| [19](unidad-19.md) | Práctica: proyecto integrador y rúbrica |
+| [20](unidad-20.md) | Síntesis: distinguir, medir lo que falta y corregirse |
 
-![Mapa de las 20 unidades](../../../../assets/diagramas/mapa-20-unidades.svg)
+**Nota de verificación:** nobelprize.org devolvió HTTP 403 y no se abrieron los artículos originales, el discurso de presentación ni los archivos del comité. Las fuentes son secundarias y algunos datos proceden de resúmenes de búsqueda; lo no comprobado lleva la marca `⚠️`.
 
-**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
-
-Enfoque de esta disciplina: **estudios biológicos, ensayos y evaluación clínica**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
-
-| # | Unidad | Qué debe resolver | Estado |
-|---:|---|---|---|
-| 01 | Introducción | resultado esperado, diagnóstico y mapa de preguntas | ⬜ pendiente |
-| 02 | Contexto | historia y debates previos, evitando presentismo | ⬜ pendiente |
-| 03 | Galardonados | biografías breves, colaboradores, redes y condiciones institucionales | ⬜ pendiente |
-| 04 | Antes del avance | problemas irresueltos y teorías entonces disponibles | ⬜ pendiente |
-| 05 | Problema original | pregunta precisa y condiciones del momento | ⬜ pendiente |
-| 06 | Fundamentos | conceptos, definiciones y supuestos necesarios | ⬜ pendiente |
-| 07 | Métodos | cómo se obtuvieron y evaluaron los argumentos o datos | ⬜ pendiente |
-| 08 | Cronología | versiones iniciales, dificultades y avances acumulativos | ⬜ pendiente |
-| 09 | Contribución | explicación profunda y articulada del fenómeno, obra o iniciativa | ⬜ pendiente |
-| 10 | Evidencia primaria | experimento, documento, obra o corpus original | ⬜ pendiente |
-| 11 | Ejemplos | problemas graduados, representaciones y errores comunes | ⬜ pendiente |
-| 12 | Recepción | réplicas, crítica, recepción literaria o efectos diplomáticos | ⬜ pendiente |
-| 13 | Reconocimiento | qué reconoció realmente el jurado y cuándo se concedió | ⬜ pendiente |
-| 14 | Debates | controversias sustentadas y diversas interpretaciones | ⬜ pendiente |
-| 15 | Límites | alcance, fallas, resultados corregidos y preguntas abiertas | ⬜ pendiente |
-| 16 | Aplicaciones | usos reales y distinción entre ciencia, tecnología e inferencia | ⬜ pendiente |
-| 17 | Conexiones | influencias antes/después y cruces entre categorías | ⬜ pendiente |
-| 18 | Ética e impacto | beneficios, daños, distribución y responsabilidades | ⬜ pendiente |
-| 19 | Práctica | proyecto, rúbrica, autoevaluación, soluciones diferenciadas | ⬜ pendiente |
-| 20 | Síntesis | explicación integradora, bibliografía y nuevas investigaciones | ⬜ pendiente |
-
-## Cómo desarrollar este expediente
-
-1. Copia la [plantilla editorial](../../../../docs/plantillas/expediente.md) y registra fuentes primarias y secundarias reales.
-2. Escribe las unidades en orden, con explicación, ejemplo, actividad y evidencia (referencia: [expediente Einstein 1921](../../../../premios/fisica/1921/einstein/README.md)).
-3. Cada afirmación factual lleva una fuente trazable; lo que no se pueda verificar se marca como pendiente, nunca se inventa.
-4. Al terminar las 20 unidades ejecuta `python scripts/nobel.py check`: el estado pasa a **desarrollado** y las matrices se actualizan solas.
-5. Enlaza el expediente en la [síntesis del año 1919](../../../../programa/anios/1919.md).
+**Prerrequisitos:** ninguno. Las actividades usan datos ficticios rotulados y no requieren microorganismos, sangre ni sueros.
 
 Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
+
+<!-- recursos:inicio -->
+## 📦 Recursos del expediente
+
+- [Material integral](material_integral.md): las 20 unidades en un solo archivo, con fuentes y puntos pendientes.
+- [Guía de evaluación y rúbrica](evaluaciones/guia_y_rubrica.md): diagnóstico, criterios de evidencia y autoevaluación.
+<!-- recursos:fin -->
