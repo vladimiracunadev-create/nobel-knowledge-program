@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../README.md) · [Revisión externa](REVISION_EXTERNA.md) · [Estándares de evidencia](ESTANDARES_DE_EVIDENCIA.md)
 
-Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **1995** marcas en 132 galardonados.
+Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **2224** marcas en 150 galardonados.
 
 | Año | Galardonado | Biografía | Marcas | Expediente | Marcas |
 |---:|---|---|---:|---|---:|
@@ -139,3 +139,21 @@ Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **n
 | 1926 | Aristide Briand | [biografía](../biografias/1920s/aristide-briand.md) | 7 | [expediente](../premios/paz/1926/aristide-briand/README.md) | 7 |
 | 1926 | Gustav Stresemann | [biografía](../biografias/1920s/gustav-stresemann.md) | 1 | [expediente](../premios/paz/1926/gustav-stresemann/README.md) | 3 |
 | 1926 | Grazia Deledda | [biografía](../biografias/1920s/grazia-deledda.md) | 4 | [expediente](../premios/literatura/1926/grazia-deledda/README.md) | 4 |
+| 1927 | Arthur H. Compton | [biografía](../biografias/1920s/arthur-h-compton.md) | 4 | [expediente](../premios/fisica/1927/arthur-h-compton/README.md) | 3 |
+| 1927 | C.T.R. Wilson | [biografía](../biografias/1920s/c-t-r-wilson.md) | 7 | [expediente](../premios/fisica/1927/c-t-r-wilson/README.md) | 6 |
+| 1927 | Heinrich Wieland | [biografía](../biografias/1920s/heinrich-wieland.md) | 10 | [expediente](../premios/quimica/1927/heinrich-wieland/README.md) | 7 |
+| 1927 | Julius Wagner-Jauregg | [biografía](../biografias/1920s/julius-wagner-jauregg.md) | 11 | [expediente](../premios/medicina/1927/julius-wagner-jauregg/README.md) | 11 |
+| 1927 | Ferdinand Buisson | [biografía](../biografias/1920s/ferdinand-buisson.md) | 9 | [expediente](../premios/paz/1927/ferdinand-buisson/README.md) | 8 |
+| 1927 | Ludwig Quidde | [biografía](../biografias/1920s/ludwig-quidde.md) | 4 | [expediente](../premios/paz/1927/ludwig-quidde/README.md) | 3 |
+| 1927 | Henri Bergson | [biografía](../biografias/1920s/henri-bergson.md) | 3 | [expediente](../premios/literatura/1927/henri-bergson/README.md) | 0 |
+| 1928 | Owen Willans Richardson | [biografía](../biografias/1920s/owen-willans-richardson.md) | 5 | [expediente](../premios/fisica/1928/owen-willans-richardson/README.md) | 7 |
+| 1928 | Adolf Windaus | [biografía](../biografias/1920s/adolf-windaus.md) | 11 | [expediente](../premios/quimica/1928/adolf-windaus/README.md) | 8 |
+| 1928 | Charles Nicolle | [biografía](../biografias/1920s/charles-nicolle.md) | 6 | [expediente](../premios/medicina/1928/charles-nicolle/README.md) | 18 |
+| 1928 | Sigrid Undset | [biografía](../biografias/1920s/sigrid-undset.md) | 6 | [expediente](../premios/literatura/1928/sigrid-undset/README.md) | 3 |
+| 1929 | Louis de Broglie | [biografía](../biografias/1920s/louis-de-broglie.md) | 4 | [expediente](../premios/fisica/1929/louis-de-broglie/README.md) | 4 |
+| 1929 | Arthur Harden | [biografía](../biografias/1920s/arthur-harden.md) | 5 | [expediente](../premios/quimica/1929/arthur-harden/README.md) | 6 |
+| 1929 | Hans von Euler-Chelpin | [biografía](../biografias/1920s/hans-von-euler-chelpin.md) | 4 | [expediente](../premios/quimica/1929/hans-von-euler-chelpin/README.md) | 6 |
+| 1929 | Christiaan Eijkman | [biografía](../biografias/1920s/christiaan-eijkman.md) | 5 | [expediente](../premios/medicina/1929/christiaan-eijkman/README.md) | 21 |
+| 1929 | Sir Frederick Hopkins | [biografía](../biografias/1920s/sir-frederick-hopkins.md) | 3 | [expediente](../premios/medicina/1929/sir-frederick-hopkins/README.md) | 5 |
+| 1929 | Frank B. Kellogg | [biografía](../biografias/1920s/frank-b-kellogg.md) | 1 | [expediente](../premios/paz/1929/frank-b-kellogg/README.md) | 5 |
+| 1929 | Thomas Mann | [biografía](../biografias/1920s/thomas-mann.md) | 6 | [expediente](../premios/literatura/1929/thomas-mann/README.md) | 4 |

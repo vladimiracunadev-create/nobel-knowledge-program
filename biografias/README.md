@@ -5,7 +5,7 @@
 
 Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de desarrollar su expediente Nobel. Cada expediente enlaza a la biografía y la biografía a sus expedientes.
 
-**132 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
+**150 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
 
 ## ✅ Lo que ya puedes leer
 
@@ -143,6 +143,24 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | 1926 | Paz | [Aristide Briand](1920s/aristide-briand.md) | 3,254 | [Expediente de 20 unidades](../premios/paz/1926/aristide-briand/README.md) |
 | 1926 | Paz | [Gustav Stresemann](1920s/gustav-stresemann.md) | 3,311 | [Expediente de 20 unidades](../premios/paz/1926/gustav-stresemann/README.md) |
 | 1926 | Literatura | [Grazia Deledda](1920s/grazia-deledda.md) | 3,294 | [Expediente de 20 unidades](../premios/literatura/1926/grazia-deledda/README.md) |
+| 1927 | Física | [Arthur H. Compton](1920s/arthur-h-compton.md) | 3,503 | [Expediente de 20 unidades](../premios/fisica/1927/arthur-h-compton/README.md) |
+| 1927 | Física | [C.T.R. Wilson](1920s/c-t-r-wilson.md) | 3,546 | [Expediente de 20 unidades](../premios/fisica/1927/c-t-r-wilson/README.md) |
+| 1927 | Química | [Heinrich Wieland](1920s/heinrich-wieland.md) | 3,369 | [Expediente de 20 unidades](../premios/quimica/1927/heinrich-wieland/README.md) |
+| 1927 | Fisiología o Medicina | [Julius Wagner-Jauregg](1920s/julius-wagner-jauregg.md) | 3,766 | [Expediente de 20 unidades](../premios/medicina/1927/julius-wagner-jauregg/README.md) |
+| 1927 | Paz | [Ferdinand Buisson](1920s/ferdinand-buisson.md) | 3,566 | [Expediente de 20 unidades](../premios/paz/1927/ferdinand-buisson/README.md) |
+| 1927 | Paz | [Ludwig Quidde](1920s/ludwig-quidde.md) | 3,588 | [Expediente de 20 unidades](../premios/paz/1927/ludwig-quidde/README.md) |
+| 1927 | Literatura | [Henri Bergson](1920s/henri-bergson.md) | 3,515 | [Expediente de 20 unidades](../premios/literatura/1927/henri-bergson/README.md) |
+| 1928 | Física | [Owen Willans Richardson](1920s/owen-willans-richardson.md) | 3,323 | [Expediente de 20 unidades](../premios/fisica/1928/owen-willans-richardson/README.md) |
+| 1928 | Química | [Adolf Windaus](1920s/adolf-windaus.md) | 3,290 | [Expediente de 20 unidades](../premios/quimica/1928/adolf-windaus/README.md) |
+| 1928 | Fisiología o Medicina | [Charles Nicolle](1920s/charles-nicolle.md) | 3,395 | [Expediente de 20 unidades](../premios/medicina/1928/charles-nicolle/README.md) |
+| 1928 | Literatura | [Sigrid Undset](1920s/sigrid-undset.md) | 3,507 | [Expediente de 20 unidades](../premios/literatura/1928/sigrid-undset/README.md) |
+| 1929 | Física | [Louis de Broglie](1920s/louis-de-broglie.md) | 3,616 | [Expediente de 20 unidades](../premios/fisica/1929/louis-de-broglie/README.md) |
+| 1929 | Química | [Arthur Harden](1920s/arthur-harden.md) | 3,297 | [Expediente de 20 unidades](../premios/quimica/1929/arthur-harden/README.md) |
+| 1929 | Química | [Hans von Euler-Chelpin](1920s/hans-von-euler-chelpin.md) | 3,376 | [Expediente de 20 unidades](../premios/quimica/1929/hans-von-euler-chelpin/README.md) |
+| 1929 | Fisiología o Medicina | [Christiaan Eijkman](1920s/christiaan-eijkman.md) | 3,564 | [Expediente de 20 unidades](../premios/medicina/1929/christiaan-eijkman/README.md) |
+| 1929 | Fisiología o Medicina | [Sir Frederick Hopkins](1920s/sir-frederick-hopkins.md) | 3,545 | [Expediente de 20 unidades](../premios/medicina/1929/sir-frederick-hopkins/README.md) |
+| 1929 | Paz | [Frank B. Kellogg](1920s/frank-b-kellogg.md) | 3,261 | [Expediente de 20 unidades](../premios/paz/1929/frank-b-kellogg/README.md) |
+| 1929 | Literatura | [Thomas Mann](1920s/thomas-mann.md) | 3,572 | [Expediente de 20 unidades](../premios/literatura/1929/thomas-mann/README.md) |
 
 ## Todas las décadas
 
@@ -150,7 +168,7 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 |---|---:|---:|
 | [1900s](1900s/README.md) | 57 | 57 |
 | [1910s](1910s/README.md) | 39 | 39 |
-| [1920s](1920s/README.md) | 54 | 36 |
+| [1920s](1920s/README.md) | 54 | 54 |
 | [1930s](1930s/README.md) | 56 | 0 |
 | [1940s](1940s/README.md) | 42 | 0 |
 | [1950s](1950s/README.md) | 72 | 0 |

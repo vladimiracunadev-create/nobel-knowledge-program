@@ -45,9 +45,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1924](1924/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1925](1925/README.md) | Richard Zsigmondy | ✅ |
 | [1926](1926/README.md) | The Svedberg | ✅ |
-| [1927](1927/README.md) | Heinrich Wieland | ⬜ |
-| [1928](1928/README.md) | Adolf Windaus | ⬜ |
-| [1929](1929/README.md) | Arthur Harden, Hans von Euler-Chelpin | ⬜ |
+| [1927](1927/README.md) | Heinrich Wieland | ✅ |
+| [1928](1928/README.md) | Adolf Windaus | ✅ |
+| [1929](1929/README.md) | Arthur Harden, Hans von Euler-Chelpin | ✅ |
 | [1930](1930/README.md) | Hans Fischer | ⬜ |
 | [1931](1931/README.md) | Carl Bosch, Friedrich Bergius | ⬜ |
 | [1932](1932/README.md) | Irving Langmuir | ⬜ |

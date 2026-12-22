@@ -45,9 +45,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1924](1924/README.md) | Willem Einthoven | ✅ |
 | [1925](1925/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1926](1926/README.md) | Johannes Fibiger | ✅ |
-| [1927](1927/README.md) | Julius Wagner-Jauregg | ⬜ |
-| [1928](1928/README.md) | Charles Nicolle | ⬜ |
-| [1929](1929/README.md) | Christiaan Eijkman, Sir Frederick Hopkins | ⬜ |
+| [1927](1927/README.md) | Julius Wagner-Jauregg | ✅ |
+| [1928](1928/README.md) | Charles Nicolle | ✅ |
+| [1929](1929/README.md) | Christiaan Eijkman, Sir Frederick Hopkins | ✅ |
 | [1930](1930/README.md) | Karl Landsteiner | ⬜ |
 | [1931](1931/README.md) | Otto Warburg | ⬜ |
 | [1932](1932/README.md) | Sir Charles Sherrington, Edgar Adrian | ⬜ |

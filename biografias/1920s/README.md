@@ -43,21 +43,21 @@
 | [Aristide Briand](aristide-briand.md) | Paz 1926 | ✅ | 3254 |
 | [Gustav Stresemann](gustav-stresemann.md) | Paz 1926 | ✅ | 3311 |
 | [Grazia Deledda](grazia-deledda.md) | Literatura 1926 | ✅ | 3294 |
-| [Arthur H. Compton](arthur-h-compton.md) | Física 1927 | ⬜ | — |
-| [C.T.R. Wilson](c-t-r-wilson.md) | Física 1927 | ⬜ | — |
-| [Heinrich Wieland](heinrich-wieland.md) | Química 1927 | ⬜ | — |
-| [Julius Wagner-Jauregg](julius-wagner-jauregg.md) | Fisiología o Medicina 1927 | ⬜ | — |
-| [Ferdinand Buisson](ferdinand-buisson.md) | Paz 1927 | ⬜ | — |
-| [Ludwig Quidde](ludwig-quidde.md) | Paz 1927 | ⬜ | — |
-| [Henri Bergson](henri-bergson.md) | Literatura 1927 | ⬜ | — |
-| [Owen Willans Richardson](owen-willans-richardson.md) | Física 1928 | ⬜ | — |
-| [Adolf Windaus](adolf-windaus.md) | Química 1928 | ⬜ | — |
-| [Charles Nicolle](charles-nicolle.md) | Fisiología o Medicina 1928 | ⬜ | — |
-| [Sigrid Undset](sigrid-undset.md) | Literatura 1928 | ⬜ | — |
-| [Louis de Broglie](louis-de-broglie.md) | Física 1929 | ⬜ | — |
-| [Arthur Harden](arthur-harden.md) | Química 1929 | ⬜ | — |
-| [Hans von Euler-Chelpin](hans-von-euler-chelpin.md) | Química 1929 | ⬜ | — |
-| [Christiaan Eijkman](christiaan-eijkman.md) | Fisiología o Medicina 1929 | ⬜ | — |
-| [Sir Frederick Hopkins](sir-frederick-hopkins.md) | Fisiología o Medicina 1929 | ⬜ | — |
-| [Frank B. Kellogg](frank-b-kellogg.md) | Paz 1929 | ⬜ | — |
-| [Thomas Mann](thomas-mann.md) | Literatura 1929 | ⬜ | — |
+| [Arthur H. Compton](arthur-h-compton.md) | Física 1927 | ✅ | 3503 |
+| [C.T.R. Wilson](c-t-r-wilson.md) | Física 1927 | ✅ | 3546 |
+| [Heinrich Wieland](heinrich-wieland.md) | Química 1927 | ✅ | 3369 |
+| [Julius Wagner-Jauregg](julius-wagner-jauregg.md) | Fisiología o Medicina 1927 | ✅ | 3766 |
+| [Ferdinand Buisson](ferdinand-buisson.md) | Paz 1927 | ✅ | 3566 |
+| [Ludwig Quidde](ludwig-quidde.md) | Paz 1927 | ✅ | 3588 |
+| [Henri Bergson](henri-bergson.md) | Literatura 1927 | ✅ | 3515 |
+| [Owen Willans Richardson](owen-willans-richardson.md) | Física 1928 | ✅ | 3323 |
+| [Adolf Windaus](adolf-windaus.md) | Química 1928 | ✅ | 3290 |
+| [Charles Nicolle](charles-nicolle.md) | Fisiología o Medicina 1928 | ✅ | 3395 |
+| [Sigrid Undset](sigrid-undset.md) | Literatura 1928 | ✅ | 3507 |
+| [Louis de Broglie](louis-de-broglie.md) | Física 1929 | ✅ | 3616 |
+| [Arthur Harden](arthur-harden.md) | Química 1929 | ✅ | 3297 |
+| [Hans von Euler-Chelpin](hans-von-euler-chelpin.md) | Química 1929 | ✅ | 3376 |
+| [Christiaan Eijkman](christiaan-eijkman.md) | Fisiología o Medicina 1929 | ✅ | 3564 |
+| [Sir Frederick Hopkins](sir-frederick-hopkins.md) | Fisiología o Medicina 1929 | ✅ | 3545 |
+| [Frank B. Kellogg](frank-b-kellogg.md) | Paz 1929 | ✅ | 3261 |
+| [Thomas Mann](thomas-mann.md) | Literatura 1929 | ✅ | 3572 |

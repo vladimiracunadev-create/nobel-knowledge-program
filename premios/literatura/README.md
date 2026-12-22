@@ -45,9 +45,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1924](1924/README.md) | Władysław Reymont | ✅ |
 | [1925](1925/README.md) | George Bernard Shaw | ✅ |
 | [1926](1926/README.md) | Grazia Deledda | ✅ |
-| [1927](1927/README.md) | Henri Bergson | ⬜ |
-| [1928](1928/README.md) | Sigrid Undset | ⬜ |
-| [1929](1929/README.md) | Thomas Mann | ⬜ |
+| [1927](1927/README.md) | Henri Bergson | ✅ |
+| [1928](1928/README.md) | Sigrid Undset | ✅ |
+| [1929](1929/README.md) | Thomas Mann | ✅ |
 | [1930](1930/README.md) | Sinclair Lewis | ⬜ |
 | [1931](1931/README.md) | Erik Axel Karlfeldt | ⬜ |
 | [1932](1932/README.md) | John Galsworthy | ⬜ |

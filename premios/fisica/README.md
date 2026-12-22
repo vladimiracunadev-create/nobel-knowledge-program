@@ -29,9 +29,9 @@
 | [1924](1924/README.md) | Manne Siegbahn | ✅ |
 | [1925](1925/README.md) | James Franck, Gustav Hertz | ✅ |
 | [1926](1926/README.md) | Jean Baptiste Perrin | ✅ |
-| [1927](1927/README.md) | Arthur H. Compton, C.T.R. Wilson | ⬜ |
-| [1928](1928/README.md) | Owen Willans Richardson | ⬜ |
-| [1929](1929/README.md) | Louis de Broglie | ⬜ |
+| [1927](1927/README.md) | Arthur H. Compton, C.T.R. Wilson | ✅ |
+| [1928](1928/README.md) | Owen Willans Richardson | ✅ |
+| [1929](1929/README.md) | Louis de Broglie | ✅ |
 | [1930](1930/README.md) | Sir Chandrasekhara Venkata Raman | ⬜ |
 | [1931](1931/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1932](1932/README.md) | Werner Heisenberg | ⬜ |
