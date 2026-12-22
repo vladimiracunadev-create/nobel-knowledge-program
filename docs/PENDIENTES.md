@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../README.md) · [Revisión externa](REVISION_EXTERNA.md) · [Estándares de evidencia](ESTANDARES_DE_EVIDENCIA.md)
 
-Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **1705** marcas en 102 galardonados.
+Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **1851** marcas en 117 galardonados.
 
 | Año | Galardonado | Biografía | Marcas | Expediente | Marcas |
 |---:|---|---|---:|---|---:|
@@ -109,3 +109,18 @@ Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **n
 | 1920 | Léon Bourgeois | [biografía](../biografias/1920s/leon-bourgeois.md) | 6 | [expediente](../premios/paz/1920/leon-bourgeois/README.md) | 3 |
 | 1920 | Knut Hamsun | [biografía](../biografias/1920s/knut-hamsun.md) | 5 | [expediente](../premios/literatura/1920/knut-hamsun/README.md) | 1 |
 | 1921 | Albert Einstein | [biografía](../biografias/1920s/albert-einstein.md) | 0 | [expediente](../premios/fisica/1921/einstein/README.md) | 0 |
+| 1921 | Frederick Soddy | [biografía](../biografias/1920s/frederick-soddy.md) | 4 | [expediente](../premios/quimica/1921/frederick-soddy/README.md) | 9 |
+| 1921 | Hjalmar Branting | [biografía](../biografias/1920s/hjalmar-branting.md) | 4 | [expediente](../premios/paz/1921/hjalmar-branting/README.md) | 1 |
+| 1921 | Christian Lange | [biografía](../biografias/1920s/christian-lange.md) | 11 | [expediente](../premios/paz/1921/christian-lange/README.md) | 4 |
+| 1921 | Anatole France | [biografía](../biografias/1920s/anatole-france.md) | 5 | [expediente](../premios/literatura/1921/anatole-france/README.md) | 3 |
+| 1922 | Niels Bohr | [biografía](../biografias/1920s/niels-bohr.md) | 4 | [expediente](../premios/fisica/1922/niels-bohr/README.md) | 1 |
+| 1922 | Francis W. Aston | [biografía](../biografias/1920s/francis-w-aston.md) | 2 | [expediente](../premios/quimica/1922/francis-w-aston/README.md) | 4 |
+| 1922 | Archibald V. Hill | [biografía](../biografias/1920s/archibald-v-hill.md) | 3 | [expediente](../premios/medicina/1922/archibald-v-hill/README.md) | 8 |
+| 1922 | Otto Meyerhof | [biografía](../biografias/1920s/otto-meyerhof.md) | 3 | [expediente](../premios/medicina/1922/otto-meyerhof/README.md) | 15 |
+| 1922 | Fridtjof Nansen | [biografía](../biografias/1920s/fridtjof-nansen.md) | 7 | [expediente](../premios/paz/1922/fridtjof-nansen/README.md) | 11 |
+| 1922 | Jacinto Benavente | [biografía](../biografias/1920s/jacinto-benavente.md) | 6 | [expediente](../premios/literatura/1922/jacinto-benavente/README.md) | 5 |
+| 1923 | Robert A. Millikan | [biografía](../biografias/1920s/robert-a-millikan.md) | 1 | [expediente](../premios/fisica/1923/robert-a-millikan/README.md) | 4 |
+| 1923 | Fritz Pregl | [biografía](../biografias/1920s/fritz-pregl.md) | 5 | [expediente](../premios/quimica/1923/fritz-pregl/README.md) | 3 |
+| 1923 | Frederick G. Banting | [biografía](../biografias/1920s/frederick-g-banting.md) | 2 | [expediente](../premios/medicina/1923/frederick-g-banting/README.md) | 6 |
+| 1923 | John Macleod | [biografía](../biografias/1920s/john-macleod.md) | 4 | [expediente](../premios/medicina/1923/john-macleod/README.md) | 4 |
+| 1923 | William Butler Yeats | [biografía](../biografias/1920s/william-butler-yeats.md) | 5 | [expediente](../premios/literatura/1923/william-butler-yeats/README.md) | 2 |

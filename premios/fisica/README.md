@@ -24,8 +24,8 @@
 | [1919](1919/README.md) | Johannes Stark | ✅ |
 | [1920](1920/README.md) | Charles Edouard Guillaume | ✅ |
 | [1921](1921/README.md) | Albert Einstein | ✅ |
-| [1922](1922/README.md) | Niels Bohr | ⬜ |
-| [1923](1923/README.md) | Robert A. Millikan | ⬜ |
+| [1922](1922/README.md) | Niels Bohr | ✅ |
+| [1923](1923/README.md) | Robert A. Millikan | ✅ |
 | [1924](1924/README.md) | Manne Siegbahn | ⬜ |
 | [1925](1925/README.md) | James Franck, Gustav Hertz | ⬜ |
 | [1926](1926/README.md) | Jean Baptiste Perrin | ⬜ |

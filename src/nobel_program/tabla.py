@@ -11,12 +11,15 @@ INICIO = "<!-- tabla:inicio -->"
 FIN = "<!-- tabla:fin -->"
 
 PAISES = {
-    "AT": "Austria", "AU": "Australia", "BE": "Bélgica", "CH": "Suiza", "CZ": "Chequia", "DE": "Alemania",
-    "DK": "Dinamarca", "ES": "España", "FO": "Islas Feroe", "FR": "Francia",
-    "GB": "Reino Unido", "HU": "Hungría", "IN": "India", "IT": "Italia",
-    "LU": "Luxemburgo", "LV": "Letonia", "NL": "Países Bajos", "NO": "Noruega",
-    "NZ": "Nueva Zelanda", "PL": "Polonia", "RU": "Rusia", "SE": "Suecia",
-    "SK": "Eslovaquia", "UA": "Ucrania", "US": "Estados Unidos",
+    "AR": "Argentina", "AT": "Austria", "AU": "Australia", "BE": "Bélgica", "BY": "Bielorrusia",
+    "CA": "Canadá", "CH": "Suiza", "CL": "Chile", "CN": "China", "CZ": "Chequia",
+    "DE": "Alemania", "DK": "Dinamarca", "EG": "Egipto", "ES": "España", "FI": "Finlandia",
+    "FO": "Islas Feroe", "FR": "Francia", "GB": "Reino Unido", "HR": "Croacia", "HU": "Hungría",
+    "IE": "Irlanda", "IN": "India", "IS": "Islandia", "IT": "Italia", "JP": "Japón",
+    "LT": "Lituania", "LU": "Luxemburgo", "LV": "Letonia", "NL": "Países Bajos", "NO": "Noruega",
+    "NZ": "Nueva Zelanda", "PL": "Polonia", "PT": "Portugal", "RO": "Rumanía", "RU": "Rusia",
+    "SE": "Suecia", "SI": "Eslovenia", "SK": "Eslovaquia", "UA": "Ucrania", "US": "Estados Unidos",
+    "ZA": "Sudáfrica",
 }
 DISCIPLINAS = {
     "phy": "⚛️ Física", "che": "🧪 Química", "chem": "🧪 Química", "med": "🧬 Medicina",

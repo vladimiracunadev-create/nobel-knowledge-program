@@ -40,8 +40,8 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1919](1919/README.md) | Jules Bordet | ✅ |
 | [1920](1920/README.md) | August Krogh | ✅ |
 | [1921](1921/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
-| [1922](1922/README.md) | Archibald V. Hill, Otto Meyerhof | ⬜ |
-| [1923](1923/README.md) | Frederick G. Banting, John Macleod | ⬜ |
+| [1922](1922/README.md) | Archibald V. Hill, Otto Meyerhof | ✅ |
+| [1923](1923/README.md) | Frederick G. Banting, John Macleod | ✅ |
 | [1924](1924/README.md) | Willem Einthoven | ⬜ |
 | [1925](1925/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1926](1926/README.md) | Johannes Fibiger | ⬜ |

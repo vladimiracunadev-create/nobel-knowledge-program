@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../../../README.md) · [📅 Integración del año 1923](../../../programa/anios/1923.md) · [🗂️ Todos los premios de Literatura](../README.md) · [← 1922](../1922/README.md) · [1924 →](../1924/README.md)
 
-**Estado del expediente:** ⬜ andamiaje (carpetas listas)
+**Estado del expediente:** ✅ desarrollado
 **Fuente oficial:** <https://www.nobelprize.org/prizes/literature/1923/summary/>
 **Identificador:** `1923-lit`
 

@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../../../README.md) · [📅 Integración del año 1922](../../../programa/anios/1922.md) · [🗂️ Todos los premios de Física](../README.md) · [← 1921](../1921/README.md) · [1923 →](../1923/README.md)
 
-**Estado del expediente:** ⬜ andamiaje (carpetas listas)
+**Estado del expediente:** ✅ desarrollado
 **Fuente oficial:** <https://www.nobelprize.org/prizes/physics/1922/summary/>
 **Identificador:** `1922-phy`
 

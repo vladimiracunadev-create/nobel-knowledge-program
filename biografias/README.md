@@ -5,7 +5,7 @@
 
 Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de desarrollar su expediente Nobel. Cada expediente enlaza a la biografía y la biografía a sus expedientes.
 
-**102 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
+**117 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
 
 ## ✅ Lo que ya puedes leer
 
@@ -113,6 +113,21 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | 1920 | Paz | [Léon Bourgeois](1920s/leon-bourgeois.md) | 3,508 | [Expediente de 20 unidades](../premios/paz/1920/leon-bourgeois/README.md) |
 | 1920 | Literatura | [Knut Hamsun](1920s/knut-hamsun.md) | 3,744 | [Expediente de 20 unidades](../premios/literatura/1920/knut-hamsun/README.md) |
 | 1921 | Física | [Albert Einstein](1920s/albert-einstein.md) | 3,973 | [Expediente de 20 unidades](../premios/fisica/1921/einstein/README.md) |
+| 1921 | Química | [Frederick Soddy](1920s/frederick-soddy.md) | 3,413 | [Expediente de 20 unidades](../premios/quimica/1921/frederick-soddy/README.md) |
+| 1921 | Paz | [Hjalmar Branting](1920s/hjalmar-branting.md) | 4,086 | [Expediente de 20 unidades](../premios/paz/1921/hjalmar-branting/README.md) |
+| 1921 | Paz | [Christian Lange](1920s/christian-lange.md) | 3,784 | [Expediente de 20 unidades](../premios/paz/1921/christian-lange/README.md) |
+| 1921 | Literatura | [Anatole France](1920s/anatole-france.md) | 3,590 | [Expediente de 20 unidades](../premios/literatura/1921/anatole-france/README.md) |
+| 1922 | Física | [Niels Bohr](1920s/niels-bohr.md) | 3,649 | [Expediente de 20 unidades](../premios/fisica/1922/niels-bohr/README.md) |
+| 1922 | Química | [Francis W. Aston](1920s/francis-w-aston.md) | 3,399 | [Expediente de 20 unidades](../premios/quimica/1922/francis-w-aston/README.md) |
+| 1922 | Fisiología o Medicina | [Archibald V. Hill](1920s/archibald-v-hill.md) | 3,387 | [Expediente de 20 unidades](../premios/medicina/1922/archibald-v-hill/README.md) |
+| 1922 | Fisiología o Medicina | [Otto Meyerhof](1920s/otto-meyerhof.md) | 3,410 | [Expediente de 20 unidades](../premios/medicina/1922/otto-meyerhof/README.md) |
+| 1922 | Paz | [Fridtjof Nansen](1920s/fridtjof-nansen.md) | 3,497 | [Expediente de 20 unidades](../premios/paz/1922/fridtjof-nansen/README.md) |
+| 1922 | Literatura | [Jacinto Benavente](1920s/jacinto-benavente.md) | 3,301 | [Expediente de 20 unidades](../premios/literatura/1922/jacinto-benavente/README.md) |
+| 1923 | Física | [Robert A. Millikan](1920s/robert-a-millikan.md) | 4,033 | [Expediente de 20 unidades](../premios/fisica/1923/robert-a-millikan/README.md) |
+| 1923 | Química | [Fritz Pregl](1920s/fritz-pregl.md) | 3,207 | [Expediente de 20 unidades](../premios/quimica/1923/fritz-pregl/README.md) |
+| 1923 | Fisiología o Medicina | [Frederick G. Banting](1920s/frederick-g-banting.md) | 3,329 | [Expediente de 20 unidades](../premios/medicina/1923/frederick-g-banting/README.md) |
+| 1923 | Fisiología o Medicina | [John Macleod](1920s/john-macleod.md) | 3,302 | [Expediente de 20 unidades](../premios/medicina/1923/john-macleod/README.md) |
+| 1923 | Literatura | [William Butler Yeats](1920s/william-butler-yeats.md) | 3,872 | [Expediente de 20 unidades](../premios/literatura/1923/william-butler-yeats/README.md) |
 
 ## Todas las décadas
 
@@ -120,7 +135,7 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 |---|---:|---:|
 | [1900s](1900s/README.md) | 57 | 57 |
 | [1910s](1910s/README.md) | 39 | 39 |
-| [1920s](1920s/README.md) | 54 | 6 |
+| [1920s](1920s/README.md) | 54 | 21 |
 | [1930s](1930s/README.md) | 56 | 0 |
 | [1940s](1940s/README.md) | 42 | 0 |
 | [1950s](1950s/README.md) | 72 | 0 |

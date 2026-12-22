@@ -39,9 +39,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1918](1918/README.md) | Fritz Haber | ✅ |
 | [1919](1919/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1920](1920/README.md) | Walther Nernst | ✅ |
-| [1921](1921/README.md) | Frederick Soddy | ⬜ |
-| [1922](1922/README.md) | Francis W. Aston | ⬜ |
-| [1923](1923/README.md) | Fritz Pregl | ⬜ |
+| [1921](1921/README.md) | Frederick Soddy | ✅ |
+| [1922](1922/README.md) | Francis W. Aston | ✅ |
+| [1923](1923/README.md) | Fritz Pregl | ✅ |
 | [1924](1924/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1925](1925/README.md) | Richard Zsigmondy | ⬜ |
 | [1926](1926/README.md) | The Svedberg | ⬜ |

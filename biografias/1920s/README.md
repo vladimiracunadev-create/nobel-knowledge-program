@@ -13,21 +13,21 @@
 | [Léon Bourgeois](leon-bourgeois.md) | Paz 1920 | ✅ | 3508 |
 | [Knut Hamsun](knut-hamsun.md) | Literatura 1920 | ✅ | 3744 |
 | [Albert Einstein](albert-einstein.md) | Física 1921 | ✅ | 3973 |
-| [Frederick Soddy](frederick-soddy.md) | Química 1921 | ⬜ | — |
-| [Hjalmar Branting](hjalmar-branting.md) | Paz 1921 | ⬜ | — |
-| [Christian Lange](christian-lange.md) | Paz 1921 | ⬜ | — |
-| [Anatole France](anatole-france.md) | Literatura 1921 | ⬜ | — |
-| [Niels Bohr](niels-bohr.md) | Física 1922 | ⬜ | — |
-| [Francis W. Aston](francis-w-aston.md) | Química 1922 | ⬜ | — |
-| [Archibald V. Hill](archibald-v-hill.md) | Fisiología o Medicina 1922 | ⬜ | — |
-| [Otto Meyerhof](otto-meyerhof.md) | Fisiología o Medicina 1922 | ⬜ | — |
-| [Fridtjof Nansen](fridtjof-nansen.md) | Paz 1922 | ⬜ | — |
-| [Jacinto Benavente](jacinto-benavente.md) | Literatura 1922 | ⬜ | — |
-| [Robert A. Millikan](robert-a-millikan.md) | Física 1923 | ⬜ | — |
-| [Fritz Pregl](fritz-pregl.md) | Química 1923 | ⬜ | — |
-| [Frederick G. Banting](frederick-g-banting.md) | Fisiología o Medicina 1923 | ⬜ | — |
-| [John Macleod](john-macleod.md) | Fisiología o Medicina 1923 | ⬜ | — |
-| [William Butler Yeats](william-butler-yeats.md) | Literatura 1923 | ⬜ | — |
+| [Frederick Soddy](frederick-soddy.md) | Química 1921 | ✅ | 3413 |
+| [Hjalmar Branting](hjalmar-branting.md) | Paz 1921 | ✅ | 4086 |
+| [Christian Lange](christian-lange.md) | Paz 1921 | ✅ | 3784 |
+| [Anatole France](anatole-france.md) | Literatura 1921 | ✅ | 3590 |
+| [Niels Bohr](niels-bohr.md) | Física 1922 | ✅ | 3649 |
+| [Francis W. Aston](francis-w-aston.md) | Química 1922 | ✅ | 3399 |
+| [Archibald V. Hill](archibald-v-hill.md) | Fisiología o Medicina 1922 | ✅ | 3387 |
+| [Otto Meyerhof](otto-meyerhof.md) | Fisiología o Medicina 1922 | ✅ | 3410 |
+| [Fridtjof Nansen](fridtjof-nansen.md) | Paz 1922 | ✅ | 3497 |
+| [Jacinto Benavente](jacinto-benavente.md) | Literatura 1922 | ✅ | 3301 |
+| [Robert A. Millikan](robert-a-millikan.md) | Física 1923 | ✅ | 4033 |
+| [Fritz Pregl](fritz-pregl.md) | Química 1923 | ✅ | 3207 |
+| [Frederick G. Banting](frederick-g-banting.md) | Fisiología o Medicina 1923 | ✅ | 3329 |
+| [John Macleod](john-macleod.md) | Fisiología o Medicina 1923 | ✅ | 3302 |
+| [William Butler Yeats](william-butler-yeats.md) | Literatura 1923 | ✅ | 3872 |
 | [Manne Siegbahn](manne-siegbahn.md) | Física 1924 | ⬜ | — |
 | [Willem Einthoven](willem-einthoven.md) | Fisiología o Medicina 1924 | ⬜ | — |
 | [Władysław Reymont](wladyslaw-reymont.md) | Literatura 1924 | ⬜ | — |
