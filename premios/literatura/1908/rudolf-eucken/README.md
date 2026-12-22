@@ -1,75 +1,60 @@
-<!-- generado:nobel-scaffold -->
-# 📖 Literatura 1908 — Rudolf Eucken
+# Literatura 1908 — Rudolf Eucken · El idealismo de la «vida del espíritu»
 
-> **Estado pedagógico: ⬜ NO INICIADO.** Esta carpeta es un espacio listo para el expediente de 20 unidades. Los datos de abajo son la ficha oficial; **no es una explicación profunda** hasta que las unidades existan y pasen revisión.
+**Estado:** expediente desarrollado (20 unidades), pendiente de revisión externa. **Tipo de contenido:** guía de lectura crítica de prosa filosófica y de su recepción; adaptada a humanidades (sin ecuaciones ni laboratorio).
 
-[🏠 Inicio](../../../../README.md) · [📅 Año 1908](../../../../programa/anios/1908.md) · [🏅 Premio 1908](../README.md) · [🗂️ Literatura](../../../../premios/literatura/README.md)
+**Tres fechas que no se mezclan:** obras reconocidas, sobre todo de 1878 a 1908 · premio del **año 1908**, anunciado según Wikipedia el 12 de noviembre · ceremonia el **10 de diciembre de 1908** en Estocolmo (la conferencia Nobel fue el 27 de marzo de 1909).
 
-## 📖 Biografía y línea de vida
-
-[Lee la biografía completa de Rudolf Eucken](../../../../biografias/1900s/rudolf-eucken.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
+[📖 Biografía de Rudolf Eucken — su vida y su obra](../../../../biografias/1900s/rudolf-eucken.md) (léela antes de empezar las unidades).
 
 ![Línea de vida de Rudolf Eucken](../../../../assets/diagramas/biografias/rudolf-eucken.svg)
 
-**Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y la edad con que se recibieron. Sirve para ubicar el premio dentro de la vida y de la época.
+**Cómo leer el diagrama:** el eje es el tiempo; el círculo de color marca el Nobel y la edad con que se recibió (62 años). Sirve para ubicar el premio dentro de la vida y de la época.
 
-## Ficha oficial
-
-| Dato | Valor |
-|---|---|
-| Galardonado | Rudolf Eucken |
-| Tipo | persona |
-| Nacimiento / fallecimiento | 1846-01-05 / 1926-09-14 |
-| Premio | Literatura 1908 (`1908-lit`) |
-| Porción del premio | 1 |
-| Fuente oficial del premio | <https://www.nobelprize.org/prizes/literature/1908/summary/> |
-| Fuente oficial del laureado | <https://www.nobelprize.org/laureate/578> |
-
-**Motivación oficial** (texto original en inglés, tal como lo publica la Fundación Nobel):
+**Motivación oficial** (texto original en inglés, Fundación Nobel):
 
 > in recognition of his earnest search for truth, his penetrating power of thought, his wide range of vision, and the warmth and strength in presentation with which in his numerous works he has vindicated and developed an idealistic philosophy of life
 
-## Con quién compartió el premio
+Ficha oficial: [premio](https://www.nobelprize.org/prizes/literature/1908/summary/) · [laureado](https://www.nobelprize.org/laureate/578). Premio no compartido.
 
-- Premio no compartido.
+[🏠 Inicio](../../../../README.md) · [🏅 Premio 1908](../README.md) · [📅 Año 1908](../../../../programa/anios/1908.md)
 
-## Mapa de las 20 unidades
+## Itinerario completo
 
-![Mapa de las 20 unidades](../../../../assets/diagramas/mapa-20-unidades.svg)
+| Unidad | Tema |
+|---|---|
+| [01](unidad-01.md) | Introducción: leer a un filósofo premiado como escritor |
+| [02](unidad-02.md) | Contexto: naturalismo, monismo y malestar cultural hacia 1900 |
+| [03](unidad-03.md) | El galardonado y su red: de Aurich a Jena |
+| [04](unidad-04.md) | Antes de la propuesta: el idealismo heredado y sus grietas |
+| [05](unidad-05.md) | El problema original: mucho poder, poco sentido |
+| [06](unidad-06.md) | Fundamentos: espíritu, personalidad, activismo |
+| [07](unidad-07.md) | Métodos: el camino noológico y cómo evaluarlo |
+| [08](unidad-08.md) | Cronología: de la historia de los conceptos al Nobel y a la guerra |
+| [09](unidad-09.md) | Contribución: una filosofía de la vida del espíritu |
+| [10](unidad-10.md) | Evidencia primaria: tres textos para leer directamente |
+| [11](unidad-11.md) | Ejemplos graduados y errores comunes |
+| [12](unidad-12.md) | Recepción: admiradores, silencio académico y adversarios |
+| [13](unidad-13.md) | Reconocimiento: la decisión de 1908 y el compromiso |
+| [14](unidad-14.md) | Debates: literatura, filosofía o batalla cultural |
+| [15](unidad-15.md) | Límites: de la obra, del premio y de este expediente |
+| [16](unidad-16.md) | Aplicaciones: qué se puede usar hoy y qué no |
+| [17](unidad-17.md) | Conexiones: Jena, Estocolmo y otras disciplinas |
+| [18](unidad-18.md) | Ética e impacto: el idealismo en guerra |
+| [19](unidad-19.md) | Proyecto integrador: informe sobre una elección de 1908 |
+| [20](unidad-20.md) | Síntesis e investigación: por qué se apagó una fama |
 
-**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
+## Notas de método
 
-Enfoque de esta disciplina: **lectura crítica en lengua original, análisis textual y recepción**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
+- Cada unidad lleva actividad, evidencia y fuentes; las unidades 01 a 18 llevan además una pregunta.
+- nobelprize.org rechazó las consultas automáticas. Discursos y conferencia se leyeron en reproducciones de Encyclopedia.com; lo no comprobado se marca `⚠️ pendiente de verificación`.
+- Las obras de Eucken citadas están en dominio público; se remite a las ediciones libres.
+- No es una acreditación formal.
 
-| # | Unidad | Qué debe resolver | Estado |
-|---:|---|---|---|
-| 01 | Introducción | resultado esperado, diagnóstico y mapa de preguntas | ⬜ pendiente |
-| 02 | Contexto | historia y debates previos, evitando presentismo | ⬜ pendiente |
-| 03 | Galardonados | biografías breves, colaboradores, redes y condiciones institucionales | ⬜ pendiente |
-| 04 | Antes del avance | problemas irresueltos y teorías entonces disponibles | ⬜ pendiente |
-| 05 | Problema original | pregunta precisa y condiciones del momento | ⬜ pendiente |
-| 06 | Fundamentos | conceptos, definiciones y supuestos necesarios | ⬜ pendiente |
-| 07 | Métodos | cómo se obtuvieron y evaluaron los argumentos o datos | ⬜ pendiente |
-| 08 | Cronología | versiones iniciales, dificultades y avances acumulativos | ⬜ pendiente |
-| 09 | Contribución | explicación profunda y articulada del fenómeno, obra o iniciativa | ⬜ pendiente |
-| 10 | Evidencia primaria | experimento, documento, obra o corpus original | ⬜ pendiente |
-| 11 | Ejemplos | problemas graduados, representaciones y errores comunes | ⬜ pendiente |
-| 12 | Recepción | réplicas, crítica, recepción literaria o efectos diplomáticos | ⬜ pendiente |
-| 13 | Reconocimiento | qué reconoció realmente el jurado y cuándo se concedió | ⬜ pendiente |
-| 14 | Debates | controversias sustentadas y diversas interpretaciones | ⬜ pendiente |
-| 15 | Límites | alcance, fallas, resultados corregidos y preguntas abiertas | ⬜ pendiente |
-| 16 | Aplicaciones | usos reales y distinción entre ciencia, tecnología e inferencia | ⬜ pendiente |
-| 17 | Conexiones | influencias antes/después y cruces entre categorías | ⬜ pendiente |
-| 18 | Ética e impacto | beneficios, daños, distribución y responsabilidades | ⬜ pendiente |
-| 19 | Práctica | proyecto, rúbrica, autoevaluación, soluciones diferenciadas | ⬜ pendiente |
-| 20 | Síntesis | explicación integradora, bibliografía y nuevas investigaciones | ⬜ pendiente |
+Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel.
 
-## Cómo desarrollar este expediente
+<!-- recursos:inicio -->
+## 📦 Recursos del expediente
 
-1. Copia la [plantilla editorial](../../../../docs/plantillas/expediente.md) y registra fuentes primarias y secundarias reales.
-2. Escribe las unidades en orden, con explicación, ejemplo, actividad y evidencia (referencia: [expediente Einstein 1921](../../../../premios/fisica/1921/einstein/README.md)).
-3. Cada afirmación factual lleva una fuente trazable; lo que no se pueda verificar se marca como pendiente, nunca se inventa.
-4. Al terminar las 20 unidades ejecuta `python scripts/nobel.py check`: el estado pasa a **desarrollado** y las matrices se actualizan solas.
-5. Enlaza el expediente en la [síntesis del año 1908](../../../../programa/anios/1908.md).
-
-Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
+- [Material integral](material_integral.md): las 20 unidades en un solo archivo, con fuentes y puntos pendientes.
+- [Guía de evaluación y rúbrica](evaluaciones/guia_y_rubrica.md): diagnóstico, criterios de evidencia y autoevaluación.
+<!-- recursos:fin -->
