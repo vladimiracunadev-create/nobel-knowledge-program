@@ -1,75 +1,57 @@
-<!-- generado:nobel-scaffold -->
 # 🕊️ Paz 1925 — Charles G. Dawes
 
-> **Estado pedagógico: ⬜ NO INICIADO.** Esta carpeta es un espacio listo para el expediente de 20 unidades. Los datos de abajo son la ficha oficial; **no es una explicación profunda** hasta que las unidades existan y pasen revisión.
+> **Estado: ✅ expediente desarrollado (20 unidades), pendiente de revisión externa.** Lo que no pudo verificarse se marca `⚠️ pendiente de verificación`. NobelPrize.org devolvió error 403 durante la redacción; los datos se contrastaron con documentos de FRUS, un resumen del informe en el boletín de la Reserva Federal, un estudio académico de Robert Yee, instituciones estadounidenses y enciclopedias, citados en cada unidad. El informe de 1924 no se leyó íntegro.
 
-[🏠 Inicio](../../../../README.md) · [📅 Año 1925](../../../../programa/anios/1925.md) · [🏅 Premio 1925](../README.md) · [🗂️ Paz](../../../../premios/paz/README.md)
+[🏠 Inicio](../../../../README.md) · [📅 Año 1925](../../../../programa/anios/1925.md) · [🏅 Premio 1925](../README.md) · [🗂️ Paz](../../README.md)
 
-## 📖 Biografía y línea de vida
+[📖 Biografía de Charles G. Dawes](../../../../biografias/1920s/charles-g-dawes.md): su vida, su obra y el contexto del premio. Léela antes de empezar las unidades.
 
-[Lee la biografía completa de Charles G. Dawes](../../../../biografias/1920s/charles-g-dawes.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
+## Tres fechas que no deben confundirse
 
-![Línea de vida de Charles G. Dawes](../../../../assets/diagramas/biografias/charles-g-dawes.svg)
-
-**Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y la edad con que se recibieron. Sirve para ubicar el premio dentro de la vida y de la época.
-
-## Ficha oficial
-
-| Dato | Valor |
+| Qué | Cuándo |
 |---|---|
-| Galardonado | Charles G. Dawes |
-| Tipo | persona |
-| Nacimiento / fallecimiento | 1865-08-27 / 1951-04-23 |
-| Premio | Paz 1925 (`1925-pea`) |
-| Porción del premio | 1/2 |
-| Fuente oficial del premio | <https://www.nobelprize.org/prizes/peace/1925/summary/> |
-| Fuente oficial del laureado | <https://www.nobelprize.org/laureate/489> |
+| **Trabajo reconocido** (comité de expertos y Plan Dawes) | 1924 (informe del 9 de abril; aplicación desde el 1 de septiembre) |
+| **Premio** | Paz **1925**, reservado y concedido en 1926 (porción 1/2) |
+| **Ceremonia** | **10 de diciembre de 1926** |
 
-**Motivación oficial** (texto original en inglés, tal como lo publica la Fundación Nobel):
+**Motivación oficial** (original en inglés): *for his crucial role in bringing about the Dawes Plan*. Fuente: [NobelPrize.org](https://www.nobelprize.org/prizes/peace/1925/summary/).
 
-> for his crucial role in bringing about the Dawes Plan
+**Copremiado:** [Sir Austen Chamberlain](../sir-austen-chamberlain/README.md), con la otra mitad.
 
-## Con quién compartió el premio
+## Itinerario de las 20 unidades
 
-- [Sir Austen Chamberlain](../sir-austen-chamberlain/README.md)
+| Unidad | Tema |
+|---|---|
+| [01](unidad-01.md) | Introducción: un premio por una hoja de pagos |
+| [02](unidad-02.md) | Contexto: Versalles, deudas cruzadas y un continente sin cerrar |
+| [03](unidad-03.md) | Galardonados y red: Dawes, Young y quienes hicieron el trabajo |
+| [04](unidad-04.md) | Antes del avance: el calendario de 1921 y el Ruhr |
+| [05](unidad-05.md) | El problema original: cobrar sin destruir al que paga |
+| [06](unidad-06.md) | Fundamentos: anualidad, transferencia, garantía y préstamo |
+| [07](unidad-07.md) | Métodos: cómo trabajó el comité y cómo se lee su trabajo |
+| [08](unidad-08.md) | Cronología 1919-1932: de Versalles a Lausana |
+| [09](unidad-09.md) | Contribución: convertir una disputa en un procedimiento |
+| [10](unidad-10.md) | Evidencia primaria: el informe, los acuerdos y sus cifras |
+| [11](unidad-11.md) | Ejemplos: cuatro cálculos para no engañarse |
+| [12](unidad-12.md) | Recepción: aplauso, rechazo y voto en el Reichstag |
+| [13](unidad-13.md) | Reconocimiento: qué premió el Comité y cuándo |
+| [14](unidad-14.md) | Debates: ¿solución, aplazamiento o espejismo? |
+| [15](unidad-15.md) | Límites: lo que el plan no podía hacer |
+| [16](unidad-16.md) | Aplicaciones: herramientas para deudas que no se pueden pagar de golpe |
+| [17](unidad-17.md) | Conexiones: Locarno, Young, Lausana y otros Nobel |
+| [18](unidad-18.md) | Ética e impacto: quién paga, quién decide, quién gana |
+| [19](unidad-19.md) | Práctica: auditar un plan de reparaciones |
+| [20](unidad-20.md) | Síntesis, bibliografía y nuevas investigaciones |
 
-## Mapa de las 20 unidades
+## Cómo estudiar este expediente
 
-![Mapa de las 20 unidades](../../../../assets/diagramas/mapa-20-unidades.svg)
+Se trabaja con documentos, cronologías y cuentas sencillas en marcos oro. Cada unidad trae actividad, evidencia esperada y fuentes (las 1 a 18 incluyen además una pregunta); las unidades 19 y 20 integran el trabajo.
 
-**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
+Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
 
-Enfoque de esta disciplina: **documentos históricos, actuaciones y resultados comprobables**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
+<!-- recursos:inicio -->
+## 📦 Recursos del expediente
 
-| # | Unidad | Qué debe resolver | Estado |
-|---:|---|---|---|
-| 01 | Introducción | resultado esperado, diagnóstico y mapa de preguntas | ⬜ pendiente |
-| 02 | Contexto | historia y debates previos, evitando presentismo | ⬜ pendiente |
-| 03 | Galardonados | biografías breves, colaboradores, redes y condiciones institucionales | ⬜ pendiente |
-| 04 | Antes del avance | problemas irresueltos y teorías entonces disponibles | ⬜ pendiente |
-| 05 | Problema original | pregunta precisa y condiciones del momento | ⬜ pendiente |
-| 06 | Fundamentos | conceptos, definiciones y supuestos necesarios | ⬜ pendiente |
-| 07 | Métodos | cómo se obtuvieron y evaluaron los argumentos o datos | ⬜ pendiente |
-| 08 | Cronología | versiones iniciales, dificultades y avances acumulativos | ⬜ pendiente |
-| 09 | Contribución | explicación profunda y articulada del fenómeno, obra o iniciativa | ⬜ pendiente |
-| 10 | Evidencia primaria | experimento, documento, obra o corpus original | ⬜ pendiente |
-| 11 | Ejemplos | problemas graduados, representaciones y errores comunes | ⬜ pendiente |
-| 12 | Recepción | réplicas, crítica, recepción literaria o efectos diplomáticos | ⬜ pendiente |
-| 13 | Reconocimiento | qué reconoció realmente el jurado y cuándo se concedió | ⬜ pendiente |
-| 14 | Debates | controversias sustentadas y diversas interpretaciones | ⬜ pendiente |
-| 15 | Límites | alcance, fallas, resultados corregidos y preguntas abiertas | ⬜ pendiente |
-| 16 | Aplicaciones | usos reales y distinción entre ciencia, tecnología e inferencia | ⬜ pendiente |
-| 17 | Conexiones | influencias antes/después y cruces entre categorías | ⬜ pendiente |
-| 18 | Ética e impacto | beneficios, daños, distribución y responsabilidades | ⬜ pendiente |
-| 19 | Práctica | proyecto, rúbrica, autoevaluación, soluciones diferenciadas | ⬜ pendiente |
-| 20 | Síntesis | explicación integradora, bibliografía y nuevas investigaciones | ⬜ pendiente |
-
-## Cómo desarrollar este expediente
-
-1. Copia la [plantilla editorial](../../../../docs/plantillas/expediente.md) y registra fuentes primarias y secundarias reales.
-2. Escribe las unidades en orden, con explicación, ejemplo, actividad y evidencia (referencia: [expediente Einstein 1921](../../../../premios/fisica/1921/einstein/README.md)).
-3. Cada afirmación factual lleva una fuente trazable; lo que no se pueda verificar se marca como pendiente, nunca se inventa.
-4. Al terminar las 20 unidades ejecuta `python scripts/nobel.py check`: el estado pasa a **desarrollado** y las matrices se actualizan solas.
-5. Enlaza el expediente en la [síntesis del año 1925](../../../../programa/anios/1925.md).
-
-Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
+- [Material integral](material_integral.md): las 20 unidades en un solo archivo, con fuentes y puntos pendientes.
+- [Guía de evaluación y rúbrica](evaluaciones/guia_y_rubrica.md): diagnóstico, criterios de evidencia y autoevaluación.
+<!-- recursos:fin -->
