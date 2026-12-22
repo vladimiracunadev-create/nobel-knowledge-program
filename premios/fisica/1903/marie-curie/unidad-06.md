@@ -4,7 +4,7 @@
 
 Para razonar con la radiactividad hacen falta cuatro conceptos, expuestos con las ideas de hoy y marcando qué sabían los Curie.
 
-**Actividad.** Es el número de desintegraciones por segundo de una muestra; se mide en becquerel (Bq, una desintegración por segundo). La unidad histórica, el **curie**, se definió originalmente como la actividad de un gramo de radio y hoy equivale a 3,7 × 10¹⁰ Bq. En 1898 se medía una cantidad proporcional (la corriente de ionización), no un número de desintegraciones.
+**Actividad.** Es el número de desintegraciones por segundo de una muestra; se mide en becquerel (Bq, una desintegración por segundo). La unidad histórica, el **curie**, se definió en 1910 como la cantidad de emanación (radón) en equilibrio con un gramo de radio, y hoy equivale a 3,7 × 10¹⁰ Bq. En 1898 se medía una cantidad proporcional (la corriente de ionización), no un número de desintegraciones.
 
 **Vida media.** Es el tiempo en que la actividad de una cantidad de un isótopo se reduce a la mitad. Es una propiedad de cada isótopo. Los Curie no disponían de una teoría de la vida media (llegaría con Rutherford y Soddy); sí observaban que la actividad del polonio disminuía con el tiempo. Datos modernos: radio-226 ≈ 1 600 años, polonio-210 ≈ 138 días, uranio-238 ≈ 4,47 × 10⁹ años.
 

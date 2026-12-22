@@ -1,6 +1,6 @@
 # ⚛️ Física 1903 — Marie Curie · Radiactividad, polonio y radio
 
-**Estado:** expediente desarrollado, pendiente de revisión externa. **Tipo de contenido:** guía didáctica de 20 unidades basada en análisis de fuentes y razonamiento; sin actividades que impliquen material radiactivo. El Nobel de Química de 1911 de Marie Curie tiene [su propio expediente](../../../quimica/1911/marie-curie/README.md), todavía sin desarrollar.
+**Estado:** expediente desarrollado, pendiente de revisión externa. **Tipo de contenido:** guía didáctica de 20 unidades basada en análisis de fuentes y razonamiento; sin actividades que impliquen material radiactivo. El Nobel de Química de 1911 de Marie Curie tiene [su propio expediente](../../../quimica/1911/marie-curie/README.md).
 
 **Importante — tres fechas:** el **trabajo** reconocido abarca de **1896** (radiación del uranio, Becquerel) a **1898-1903** (polonio, radio y tesis doctoral, defendida el 25 de junio de 1903); el **premio** corresponde a la edición de **1903**; la **ceremonia** se celebró el **10 de diciembre de 1903**, sin la presencia de los Curie (la conferencia Nobel de Pierre Curie fue en junio de 1905). [Ficha oficial del premio](https://www.nobelprize.org/prizes/physics/1903/summary/) (no abrió en la verificación: error 403).
 

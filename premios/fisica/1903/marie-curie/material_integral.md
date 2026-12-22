@@ -105,7 +105,7 @@ Marie Curie eligió como tema de tesis la radiación del uranio. Su problema, fo
 
 Para razonar con la radiactividad hacen falta cuatro conceptos, expuestos con las ideas de hoy y marcando qué sabían los Curie.
 
-**Actividad.** Es el número de desintegraciones por segundo de una muestra; se mide en becquerel (Bq, una desintegración por segundo). La unidad histórica, el **curie**, se definió originalmente como la actividad de un gramo de radio y hoy equivale a 3,7 × 10¹⁰ Bq. En 1898 se medía una cantidad proporcional (la corriente de ionización), no un número de desintegraciones.
+**Actividad.** Es el número de desintegraciones por segundo de una muestra; se mide en becquerel (Bq, una desintegración por segundo). La unidad histórica, el **curie**, se definió en 1910 como la cantidad de emanación (radón) en equilibrio con un gramo de radio, y hoy equivale a 3,7 × 10¹⁰ Bq. En 1898 se medía una cantidad proporcional (la corriente de ionización), no un número de desintegraciones.
 
 **Vida media.** Es el tiempo en que la actividad de una cantidad de un isótopo se reduce a la mitad. Es una propiedad de cada isótopo. Los Curie no disponían de una teoría de la vida media (llegaría con Rutherford y Soddy); sí observaban que la actividad del polonio disminuía con el tiempo. Datos modernos: radio-226 ≈ 1 600 años, polonio-210 ≈ 138 días, uranio-238 ≈ 4,47 × 10⁹ años.
 
@@ -315,7 +315,7 @@ Un expediente honesto dedica una unidad a lo que el trabajo no pudo hacer.
 
 Conviene distinguir entre lo que la ciencia de los Curie estableció, lo que la tecnología construyó sobre ella y lo que se infirió o exageró.
 
-**Ciencia: una fuente de referencia.** El radio sirvió como patrón de actividad. Un congreso de radiología aprobó en 1910 la unidad «curie», definida originalmente como la actividad de un gramo de radio. Para tener una escala: un microgramo de radio-226 produce unas 36 600 desintegraciones por segundo, cálculo hecho con la vida media moderna.
+**Ciencia: una fuente de referencia.** El radio sirvió como patrón de actividad. Un congreso de radiología aprobó en 1910 la unidad «curie», definida entonces como la cantidad de emanación (radón) en equilibrio con un gramo de radio. Para tener una escala: un microgramo de radio-226 produce unas 36 600 desintegraciones por segundo, cálculo hecho con la vida media moderna.
 
 **Medicina.** Pronto se observó que la radiación de radio quemaba tejidos (primer caso de «dermatitis por radio» en 1900; Antoine Becquerel y Pierre Curie sufrieron lesiones). De esa observación surgió el uso terapéutico: el radio y su producto, el radón, se emplearon contra el cáncer. En la Primera Guerra Mundial, Marie organizó unidades radiológicas móviles, las *petites Curies*, para llevar rayos X a hospitales de campaña, y en 1915 produjo agujas con emanación de radio (más tarde identificada como radón) para esterilizar tejido infectado, según una fuente de referencia. Los rayos X no son un producto de la radiactividad, pero la organización de radiología sí lo fue en su contexto.
 

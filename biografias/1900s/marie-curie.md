@@ -23,7 +23,7 @@
 ## Sus Premios Nobel
 
 - ⚛️ [Física 1903](../../premios/fisica/1903/marie-curie/README.md) (expediente desarrollado; compartido con [Pierre Curie](pierre-curie.md) y [Henri Becquerel](henri-becquerel.md))
-- 🧪 [Química 1911](../../premios/quimica/1911/marie-curie/README.md) (hoy solo andamiaje documental, sin las 20 unidades)
+- 🧪 [Química 1911](../../premios/quimica/1911/marie-curie/README.md) (expediente desarrollado; premio no compartido)
 
 **Motivación oficial** (original en inglés):
 
@@ -76,11 +76,11 @@ Tras el descubrimiento de Becquerel en 1896, Marie buscó un tema de tesis. Elig
 
 ### Polonio y radio (1898)
 
-En julio de 1898 Marie y Pierre anunciaron un primer elemento nuevo, que Marie nombró «polonio» en honor de su patria; el 26 de diciembre de 1898 anunciaron un segundo, el «radio». En esa comunicación acuñaron la palabra «radiactividad». Nótese lo que se afirma y lo que no: en 1898 no habían aislado ninguno de los dos elementos; los habían deducido de la actividad que quedaba tras separaciones químicas sucesivas del mineral. Era una prueba indirecta, fuerte pero discutible, y los químicos de la época tenían razones para pedir el elemento en un frasco, con su peso atómico y su espectro.
+En julio de 1898 Marie y Pierre anunciaron un primer elemento nuevo, que Marie nombró «polonio» en honor de su patria; el 26 de diciembre de 1898 anunciaron un segundo, el «radio», en una nota que firmó también Gustave Bémont. En esa comunicación acuñaron la palabra «radiactividad». Nótese lo que se afirma y lo que no: en 1898 no habían aislado ninguno de los dos elementos; los habían deducido de la actividad que quedaba tras separaciones químicas sucesivas del mineral. Era una prueba indirecta, fuerte pero discutible, y los químicos de la época tenían razones para pedir el elemento en un frasco, con su peso atómico y su espectro.
 
 ### Aislar el radio (1898-1902)
 
-De 1898 a 1902 los Curie publicaron, por separado o juntos, 32 trabajos. La parte más ardua fue química y fue sobre todo obra de Marie: tratar toneladas de residuos de pecblenda, separar sus componentes y concentrar la fracción radiactiva. La literatura de referencia ofrece la cifra de una décima de gramo de cloruro de radio extraído de una tonelada de mineral en 1902; en el expediente se usa esa cifra con la cautela de ser un dato de segunda mano. El valor del peso atómico del radio que determinó en esos años se cita con frecuencia como cercano a 225, pero no pudimos verificar la cifra exacta ni la fecha de su primera publicación: `⚠️ pendiente de verificación`. Lo que importa para la historia es que, con una muestra pura, el radio pasaba de hipótesis a elemento. En cambio, nunca aisló el polonio, cuya vida media es de pocos meses, y eso explica una limitación que veremos más abajo.
+De 1898 a 1902 los Curie publicaron, por separado o juntos, 32 trabajos. La parte más ardua fue química y fue sobre todo obra de Marie: tratar toneladas de residuos de pecblenda, separar sus componentes y concentrar la fracción radiactiva. La literatura de referencia ofrece la cifra de una décima de gramo de cloruro de radio extraído de una tonelada de mineral en 1902; en el expediente se usa esa cifra con la cautela de ser un dato de segunda mano. En 1902, con unos 90 mg de cloruro de radio, obtuvo un peso atómico medio de 225,3, y en 1907, con unos 400 mg, de 226,45, según reproduce Otto Hönigschmid en su revisión de 1911. Lo que importa para la historia es que, con una muestra pura, el radio pasaba de hipótesis a elemento. En cambio, nunca aisló el polonio, cuya vida media es de pocos meses, y eso explica una limitación que veremos más abajo.
 
 ### La tesis doctoral
 
@@ -98,7 +98,7 @@ Imaginemos el problema tal como lo veía Marie en 1897. Becquerel había mostrad
 
 **Segunda: la pecblenda es más activa de lo que su uranio explica.** Si la radiación fuera una propiedad solo del uranio, la actividad de un mineral sería proporcional a su contenido de uranio, y no lo era: resultaba mucho mayor. La conclusión lógica era que el mineral contenía otra sustancia, mucho más radiactiva, en cantidades mínimas. A partir de ahí el trabajo era químico: separar el mineral, medir la actividad de cada fracción y seguir la que concentraba la radiación, como quien sigue un rastro. Así se obtuvo primero el polonio y luego el radio.
 
-Para tener una escala de lo ocurrido conviene un cálculo hecho con datos modernos y que no figura en las fuentes de la época. Con una vida media de aproximadamente 1 600 años y una masa atómica de 226, un gramo de radio-226 produce unas 3,66 × 10¹⁰ desintegraciones por segundo; esa es la razón por la cual la unidad llamada «curie» se definió, en origen, como la actividad de un gramo de radio. Un microgramo daría unas 36 600 desintegraciones por segundo, cantidad medible con un electrómetro sensible aunque invisible a simple vista. El polonio-210, en cambio, tiene una vida media de unos 138 días: tras un año queda cerca del 16 % de lo que había. Por eso un elemento tan activo resultaba casi imposible de aislar en cantidades visibles con los medios de 1900.
+Para tener una escala de lo ocurrido conviene un cálculo hecho con datos modernos y que no figura en las fuentes de la época. Con una vida media de aproximadamente 1 600 años y una masa atómica de 226, un gramo de radio-226 produce unas 3,66 × 10¹⁰ desintegraciones por segundo; la unidad llamada «curie» quedó ligada a ese gramo: en 1910 se definió como la cantidad de emanación (radón) en equilibrio con un gramo de radio, y en 1964 se redefinió como 3,7 × 10¹⁰ desintegraciones por segundo. Un microgramo daría unas 36 600 desintegraciones por segundo, cantidad medible con un electrómetro sensible aunque invisible a simple vista. El polonio-210, en cambio, tiene una vida media de unos 138 días: tras un año queda cerca del 16 % de lo que había. Por eso un elemento tan activo resultaba casi imposible de aislar en cantidades visibles con los medios de 1900.
 
 El otro gran cambio fue conceptual: si un elemento emite energía de forma continua sin consumirse de manera evidente, o bien la conservación de la energía fallaba o bien el átomo no era la unidad indivisible e inmutable que enseñaba la física del siglo XIX. Los Curie no resolvieron la pregunta en 1898; la explicación como transmutación de elementos vino en los años siguientes, con el trabajo de Rutherford y Soddy, véase [Ernest Rutherford](ernest-rutherford.md). La intervención de Marie fue anterior y distinta: demostró que había un fenómeno que reclamaba esa explicación.
 
@@ -130,7 +130,7 @@ Ninguno de los Curie viajó a Estocolmo en diciembre de 1903. Según la fuente i
 
 ### Segundo Nobel
 
-En 1911 recibió el Premio Nobel de Química, solo, con la motivación citada arriba. El expediente de ese premio está pendiente; baste decir que fue el momento en que se reconoció lo que la motivación de 1903 había callado. Su contexto, con el escándalo de prensa, se trata en la sección de controversias.
+En 1911 recibió el Premio Nobel de Química, solo, con la motivación citada arriba. El [expediente de Química 1911](../../premios/quimica/1911/marie-curie/README.md) desarrolla la parte química; baste decir que fue el momento en que se reconoció lo que la motivación de 1903 había callado. Su contexto, con el escándalo de prensa, se trata en la sección de controversias.
 
 ## Colaboradores, maestros y rivales
 
@@ -138,7 +138,7 @@ En 1911 recibió el Premio Nobel de Química, solo, con la motivación citada ar
 
 **Henri Becquerel** abrió el campo y, además, no era un rival hostil: compartió el premio y fue el único francés presente en la ceremonia de 1903. Murió el 25 de agosto de 1908. Véase su [biografía](henri-becquerel.md) y la de [Pierre Curie](pierre-curie.md).
 
-**Gabriel Lippmann**, su director de tesis y físico experimental (Nobel de Física 1908), presentó sus primeras notas ante la Academia, un requisito formal para las publicaciones de la época. **André Debierne**, colaborador cercano, la ayudó en 1910 a obtener radio metálico por electrólisis (según la fuente consultada, septiembre de 1910) y está ligado al descubrimiento del actinio, dato sobre el que no pudimos confirmar nada: `⚠️ pendiente de verificación`.
+**Gabriel Lippmann**, su director de tesis y físico experimental (Nobel de Física 1908), presentó sus primeras notas ante la Academia, un requisito formal para las publicaciones de la época. **André Debierne**, colaborador cercano, la ayudó en 1910 a obtener radio metálico por electrólisis (según la fuente consultada, septiembre de 1910) y está ligado al descubrimiento del actinio, según la propia conferencia Nobel de Marie de 1911 (leída solo en extractos).
 
 **Rivales.** El caso de Schmidt y el torio muestra que la prioridad era un tema desde el primer momento. Más tarde, Willy Marckwald aisló unos 3 mg de un material que creyó un elemento nuevo, el «radiotelurio», hasta que en 1905 se demostró que era polonio. No es una rivalidad personal; ilustra la competencia normal por la prioridad en un campo que se movía rápido.
 
@@ -201,7 +201,7 @@ La memoria de Marie Curie tiene también sus riesgos. El mito de la científica 
 | abr 1898 | Nota sobre la radiación del uranio y el torio, presentada por Lippmann | Wikipedia |
 | jul 1898 | Anuncio del polonio | Wikipedia; Wikipedia, «Polonium» |
 | 26 dic 1898 | Anuncio del radio; acuñación de «radiactividad» | Wikipedia; Wikipedia, «Radium» |
-| 1902 | Obtención de cloruro de radio (cifra de 0,1 g de una tonelada, de segunda mano) | Wikipedia |
+| 1902 | Cloruro de radio casi puro (unos 90 mg) y peso atómico de 225,3; la cifra de 0,1 g por tonelada es de segunda mano | Hönigschmid (1911); Wikipedia |
 | 25 jun 1903 | Defensa de la tesis doctoral en la Sorbona | AIP; Wikipedia |
 | 6 ago 1903 | Pierre pide que se considere a Marie en el premio | Curie-Joliot-Curie |
 | 12 nov 1903 | Decisión del premio de Física (según fuente institucional) | Curie-Joliot-Curie |
@@ -213,7 +213,7 @@ La memoria de Marie Curie tiene también sus riesgos. El mito de la científica 
 | sep 1910 | Radio metálico, con Debierne | Wikipedia, «Radium» |
 | 23 ene 1911 | Pierde por dos votos la elección a la Academia de Ciencias | AIP |
 | 4 nov 1911 | *Le Journal* publica la historia de Langevin | AIP |
-| 1911 | Nobel de Química (expediente aparte) | NobelPrize.org |
+| 10 dic 1911 | Recibe en Estocolmo el Nobel de Química; conferencia al día siguiente | AIP |
 | 1914 | Se completa el Instituto del Radio; comienza la guerra | Wikipedia |
 | 1919 | Publica *La radiologie et la guerre* | Wikipedia |
 | 4 jul 1934 | Muere en Sancellemoz, Passy | Wikipedia |
@@ -229,6 +229,11 @@ La memoria de Marie Curie tiene también sus riesgos. El mito de la científica 
 - NobelPrize.org: ficha del premiado, <https://www.nobelprize.org/laureate/6> (la página biográfica oficial devolvió error 403 en esta sesión; los datos se contrastaron con las fuentes secundarias de abajo).
 
 **Secundarias**
+
+- Hönigschmid, O. (1911). *Revision des Atomgewichtes des Radiums und Herstellung von Radiumstandardpräparaten*: <https://opac.geologie.ac.at/ais312/dokumente/H%C3%B6nigschmid_1911_Atomgewicht_Radium_Radiumstandardpr%C3%A4parat.pdf> (determinaciones de Curie de 1902 y 1907).
+- Traducción de C. Giunta de la nota sobre el radio (1898): <https://web.lemoyne.edu/GIUNTA/curiesra.html> (firma de Bémont).
+- Wikipedia, «Curie (unit)»: <https://en.wikipedia.org/wiki/Curie_(unit)> (definición de 1910 y 1964).
+- American Institute of Physics, <https://history.aip.org/exhibits/curie/scandal2_text.htm> (ceremonia y conferencia de 1911).
 
 - Wikipedia, «Marie Curie»: <https://en.wikipedia.org/wiki/Marie_Curie> (orientación; respalda infancia, formación, matrimonio, 1898, tesis, 1906, 1911 y guerra).
 - Wikipedia, «Radium», «Polonium», «Pierre Curie», «Henri Becquerel» y «Paul Langevin», en en.wikipedia.org (fechas del descubrimiento, aislamiento del metal, peligros y datos de los copremiados).

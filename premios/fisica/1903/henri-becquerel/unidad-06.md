@@ -8,7 +8,7 @@ Para razonar sobre la radiactividad hacen falta cuatro ideas que Becquerel no te
 
 **2. Ley exponencial.** Si hay *N* núcleos y cada uno tiene probabilidad λ por unidad de tiempo de desintegrarse, la actividad es A = λN y el número disminuye según N(t) = N₀·e^(−λt). La **semivida** T½ cumple λ = ln 2 / T½. Después de n semividas queda la fracción 1/2ⁿ.
 
-**3. Actividad.** La actividad es el número de desintegraciones por segundo. Su unidad es el **becquerel** (Bq): 1 Bq = 1 s⁻¹. El curie, su antecesor, equivale a 1 Ci = 3,7 × 10¹⁰ Bq (originalmente, la actividad de un gramo de radio).
+**3. Actividad.** La actividad es el número de desintegraciones por segundo. Su unidad es el **becquerel** (Bq): 1 Bq = 1 s⁻¹. El curie, su antecesor, equivale a 1 Ci = 3,7 × 10¹⁰ Bq (en su definición de 1910, la emanación en equilibrio con un gramo de radio).
 
 **4. Actividad no es dosis.** El becquerel mide cuántos eventos ocurren por segundo. El gray (Gy) mide energía absorbida por kilogramo; el sievert (Sv) pondera esa dosis por su efecto biológico. Una fuente de alta actividad puede dar poca dosis si está lejos o blindada.
 
