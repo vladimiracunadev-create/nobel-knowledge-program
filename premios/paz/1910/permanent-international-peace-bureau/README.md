@@ -1,75 +1,61 @@
-<!-- generado:nobel-scaffold -->
 # 🕊️ Paz 1910 — Permanent International Peace Bureau
 
-> **Estado pedagógico: ⬜ NO INICIADO.** Esta carpeta es un espacio listo para el expediente de 20 unidades. Los datos de abajo son la ficha oficial; **no es una explicación profunda** hasta que las unidades existan y pasen revisión.
+> **Estado: ✅ expediente desarrollado (20 unidades), pendiente de revisión externa.** Es un caso institucional. NobelPrize.org no se pudo abrir (error 403); lo que no pudo verificarse se marca `⚠️ pendiente de verificación`.
 
-[🏠 Inicio](../../../../README.md) · [📅 Año 1910](../../../../programa/anios/1910.md) · [🏅 Premio 1910](../README.md) · [🗂️ Paz](../../../../premios/paz/README.md)
+[🏠 Inicio](../../../../README.md) · [📅 Año 1910](../../../../programa/anios/1910.md) · [🏅 Premio 1910](../README.md) · [🗂️ Paz](../../README.md)
 
-## 📖 Biografía y línea de vida
-
-[Lee la biografía completa de Permanent International Peace Bureau](../../../../biografias/1910s/permanent-international-peace-bureau.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
+[📖 Biografía de la Oficina Internacional Permanente de la Paz](../../../../biografias/1910s/permanent-international-peace-bureau.md): historia institucional y contexto del premio. Léela antes de empezar las unidades.
 
 ![Línea de vida de Permanent International Peace Bureau](../../../../assets/diagramas/biografias/permanent-international-peace-bureau.svg)
 
-**Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y la edad con que se recibieron. Sirve para ubicar el premio dentro de la vida y de la época.
+**Cómo leer el diagrama:** el eje es el tiempo; el círculo marca el Nobel de la Paz de 1910. Sirve para ubicar el premio dentro de la historia de la organización.
 
-## Ficha oficial
+## Tres fechas que no deben confundirse
 
-| Dato | Valor |
+| Qué | Cuándo |
 |---|---|
-| Galardonado | Permanent International Peace Bureau |
-| Tipo | organizacion |
-| Nacimiento / fallecimiento | — / — |
-| Premio | Paz 1910 (`1910-pea`) |
-| Porción del premio | 1 |
-| Fuente oficial del premio | <https://www.nobelprize.org/prizes/peace/1910/summary/> |
-| Fuente oficial del laureado | <https://www.nobelprize.org/laureate/477> |
+| **Trabajo premiado** (enlace entre sociedades y organización de congresos) | 1891-1910 |
+| **Premio** | Paz **1910** (no compartido) |
+| **Ceremonia** | **10 de diciembre de 1910** (según fragmentos de NobelPrize.org; ⚠️ pendiente de verificación en la página completa) |
 
-**Motivación oficial** (texto original en inglés, tal como lo publica la Fundación Nobel):
+**Motivación oficial** (original en inglés): *for acting as a link between the peace societies of the various countries, and helping them to organize the world rallies of the international peace movement*.
 
-> for acting as a link between the peace societies of the various countries, and helping them to organize the world rallies of the international peace movement
+**Copremiados:** ninguno (premio no compartido).
 
-## Con quién compartió el premio
+## Itinerario de las 20 unidades
 
-- Premio no compartido.
+| Unidad | Tema |
+|---|---|
+| [01](unidad-01.md) | Introducción: premiar una secretaría |
+| [02](unidad-02.md) | Contexto: entre el optimismo jurídico y la carrera de armamentos |
+| [03](unidad-03.md) | La galardonada y su gente: asamblea, Consejo, comité y secretario |
+| [04](unidad-04.md) | Antes del avance: congresos sin memoria permanente |
+| [05](unidad-05.md) | El problema original: coordinar sin mandar |
+| [06](unidad-06.md) | Fundamentos: conceptos para leer su historia |
+| [07](unidad-07.md) | Métodos: cómo trabajaba la Oficina y cómo lo sabemos |
+| [08](unidad-08.md) | Cronología: de la idea a la ruptura (1867-1924) |
+| [09](unidad-09.md) | Contribución: un nodo para una red sin mando |
+| [10](unidad-10.md) | Evidencia primaria y sus sustitutos: leer el discurso y el archivo |
+| [11](unidad-11.md) | Ejemplos: tres problemas graduados y errores comunes |
+| [12](unidad-12.md) | Recepción: apoyos, recelos y críticas |
+| [13](unidad-13.md) | Reconocimiento: qué premió el Comité en 1910 |
+| [14](unidad-14.md) | Debates: neutralidad, dirección y dinero |
+| [15](unidad-15.md) | Límites: lo que un enlace no puede hacer |
+| [16](unidad-16.md) | Aplicaciones: diseñar una secretaría de red |
+| [17](unidad-17.md) | Conexiones: una red de premios y de instituciones |
+| [18](unidad-18.md) | Ética e impacto: quién habla, quién paga, quién queda fuera |
+| [19](unidad-19.md) | Proyecto integrador: informe al Consejo en una crisis |
+| [20](unidad-20.md) | Síntesis, bibliografía y nuevas investigaciones |
 
-## Mapa de las 20 unidades
+## Cómo estudiar este expediente
 
-![Mapa de las 20 unidades](../../../../assets/diagramas/mapa-20-unidades.svg)
+No hay ecuaciones: se trabaja con cronologías, organigramas, cifras sencillas y lectura crítica de fuentes. Cada unidad trae una actividad y la evidencia esperada; las unidades 19 y 20 integran el trabajo. No se requiere formación previa.
 
-**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
+Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
 
-Enfoque de esta disciplina: **documentos históricos, actuaciones y resultados comprobables**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
+<!-- recursos:inicio -->
+## 📦 Recursos del expediente
 
-| # | Unidad | Qué debe resolver | Estado |
-|---:|---|---|---|
-| 01 | Introducción | resultado esperado, diagnóstico y mapa de preguntas | ⬜ pendiente |
-| 02 | Contexto | historia y debates previos, evitando presentismo | ⬜ pendiente |
-| 03 | Galardonados | biografías breves, colaboradores, redes y condiciones institucionales | ⬜ pendiente |
-| 04 | Antes del avance | problemas irresueltos y teorías entonces disponibles | ⬜ pendiente |
-| 05 | Problema original | pregunta precisa y condiciones del momento | ⬜ pendiente |
-| 06 | Fundamentos | conceptos, definiciones y supuestos necesarios | ⬜ pendiente |
-| 07 | Métodos | cómo se obtuvieron y evaluaron los argumentos o datos | ⬜ pendiente |
-| 08 | Cronología | versiones iniciales, dificultades y avances acumulativos | ⬜ pendiente |
-| 09 | Contribución | explicación profunda y articulada del fenómeno, obra o iniciativa | ⬜ pendiente |
-| 10 | Evidencia primaria | experimento, documento, obra o corpus original | ⬜ pendiente |
-| 11 | Ejemplos | problemas graduados, representaciones y errores comunes | ⬜ pendiente |
-| 12 | Recepción | réplicas, crítica, recepción literaria o efectos diplomáticos | ⬜ pendiente |
-| 13 | Reconocimiento | qué reconoció realmente el jurado y cuándo se concedió | ⬜ pendiente |
-| 14 | Debates | controversias sustentadas y diversas interpretaciones | ⬜ pendiente |
-| 15 | Límites | alcance, fallas, resultados corregidos y preguntas abiertas | ⬜ pendiente |
-| 16 | Aplicaciones | usos reales y distinción entre ciencia, tecnología e inferencia | ⬜ pendiente |
-| 17 | Conexiones | influencias antes/después y cruces entre categorías | ⬜ pendiente |
-| 18 | Ética e impacto | beneficios, daños, distribución y responsabilidades | ⬜ pendiente |
-| 19 | Práctica | proyecto, rúbrica, autoevaluación, soluciones diferenciadas | ⬜ pendiente |
-| 20 | Síntesis | explicación integradora, bibliografía y nuevas investigaciones | ⬜ pendiente |
-
-## Cómo desarrollar este expediente
-
-1. Copia la [plantilla editorial](../../../../docs/plantillas/expediente.md) y registra fuentes primarias y secundarias reales.
-2. Escribe las unidades en orden, con explicación, ejemplo, actividad y evidencia (referencia: [expediente Einstein 1921](../../../../premios/fisica/1921/einstein/README.md)).
-3. Cada afirmación factual lleva una fuente trazable; lo que no se pueda verificar se marca como pendiente, nunca se inventa.
-4. Al terminar las 20 unidades ejecuta `python scripts/nobel.py check`: el estado pasa a **desarrollado** y las matrices se actualizan solas.
-5. Enlaza el expediente en la [síntesis del año 1910](../../../../programa/anios/1910.md).
-
-Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
+- [Material integral](material_integral.md): las 20 unidades en un solo archivo, con fuentes y puntos pendientes.
+- [Guía de evaluación y rúbrica](evaluaciones/guia_y_rubrica.md): diagnóstico, criterios de evidencia y autoevaluación.
+<!-- recursos:fin -->
