@@ -1,13 +1,12 @@
-<!-- generado:nobel-scaffold -->
-# 🧪 Química 1921 — Frederick Soddy
+# 🧪 Química 1921 — Frederick Soddy · Isótopos
 
-> **Estado pedagógico: ⬜ NO INICIADO.** Esta carpeta es un espacio listo para el expediente de 20 unidades. Los datos de abajo son la ficha oficial; **no es una explicación profunda** hasta que las unidades existan y pasen revisión.
+**Estado:** expediente desarrollado, pendiente de revisión externa. **Contenido:** 20 unidades con explicación, cálculos comprobados, actividades y evidencias; lo no verificable lleva la marca `⚠️ pendiente de verificación`.
 
-[🏠 Inicio](../../../../README.md) · [📅 Año 1921](../../../../programa/anios/1921.md) · [🏅 Premio 1921](../README.md) · [🗂️ Química](../../../../premios/quimica/README.md)
+**Importante: tres fechas distintas.** El trabajo reconocido se sitúa aproximadamente entre **1902 y 1918** (núcleo en 1910–1913); el premio corresponde al **año 1921**, pero se reservó y se concedió en 1922; la **ceremonia** fue el **10 de diciembre de 1922** en Estocolmo.
 
-## 📖 Biografía y línea de vida
+[🏠 Inicio](../../../../README.md) · [📅 Año 1921](../../../../programa/anios/1921.md) · [🏅 Premio 1921](../README.md) · [🗂️ Química](../../README.md)
 
-[Lee la biografía completa de Frederick Soddy](../../../../biografias/1920s/frederick-soddy.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
+[📖 Biografía: Frederick Soddy, su vida y su obra](../../../../biografias/1920s/frederick-soddy.md) (léela antes de empezar las unidades).
 
 ![Línea de vida de Frederick Soddy](../../../../assets/diagramas/biografias/frederick-soddy.svg)
 
@@ -18,58 +17,78 @@
 | Dato | Valor |
 |---|---|
 | Galardonado | Frederick Soddy |
-| Tipo | persona |
 | Nacimiento / fallecimiento | 1877-09-02 / 1956-09-22 |
-| Premio | Química 1921 (`1921-chem`) |
-| Porción del premio | 1 |
+| Premio | Química 1921 (`1921-chem`), porción 1, no compartido |
 | Fuente oficial del premio | <https://www.nobelprize.org/prizes/chemistry/1921/summary/> |
 | Fuente oficial del laureado | <https://www.nobelprize.org/laureate/179> |
 
-**Motivación oficial** (texto original en inglés, tal como lo publica la Fundación Nobel):
+**Motivación oficial** (original en inglés):
 
 > for his contributions to our knowledge of the chemistry of radioactive substances, and his investigations into the origin and nature of isotopes
 
-## Con quién compartió el premio
+**Con quién compartió el premio:** premio no compartido. Relacionado: [Rutherford, Química 1908](../../1908/ernest-rutherford/README.md).
 
-- Premio no compartido.
+## Itinerario completo
 
-## Mapa de las 20 unidades
+| Unidad | Tema | Unidad | Tema |
+|---|---|---|---|
+| [01](unidad-01.md) | Introducción | [11](unidad-11.md) | Ejemplos |
+| [02](unidad-02.md) | Contexto | [12](unidad-12.md) | Recepción |
+| [03](unidad-03.md) | Galardonado y red | [13](unidad-13.md) | Reconocimiento |
+| [04](unidad-04.md) | Antes del avance | [14](unidad-14.md) | Debates |
+| [05](unidad-05.md) | Problema original | [15](unidad-15.md) | Límites |
+| [06](unidad-06.md) | Fundamentos | [16](unidad-16.md) | Aplicaciones |
+| [07](unidad-07.md) | Métodos | [17](unidad-17.md) | Conexiones |
+| [08](unidad-08.md) | Cronología | [18](unidad-18.md) | Ética e impacto |
+| [09](unidad-09.md) | Contribución | [19](unidad-19.md) | Práctica y proyecto |
+| [10](unidad-10.md) | Evidencia primaria | [20](unidad-20.md) | Síntesis e investigación |
 
-![Mapa de las 20 unidades](../../../../assets/diagramas/mapa-20-unidades.svg)
+Las unidades 6, 10, 11, 16 y 19 contienen cálculos (cadenas, promedios, densidad, crecimiento del radio) comprobados en Python.
 
-**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
+**Seguridad:** ninguna actividad usa material radiactivo.
 
-Enfoque de esta disciplina: **reacciones, estructuras, síntesis y reproducibilidad**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
+## Claves de fuentes
 
-| # | Unidad | Qué debe resolver | Estado |
-|---:|---|---|---|
-| 01 | Introducción | resultado esperado, diagnóstico y mapa de preguntas | ⬜ pendiente |
-| 02 | Contexto | historia y debates previos, evitando presentismo | ⬜ pendiente |
-| 03 | Galardonados | biografías breves, colaboradores, redes y condiciones institucionales | ⬜ pendiente |
-| 04 | Antes del avance | problemas irresueltos y teorías entonces disponibles | ⬜ pendiente |
-| 05 | Problema original | pregunta precisa y condiciones del momento | ⬜ pendiente |
-| 06 | Fundamentos | conceptos, definiciones y supuestos necesarios | ⬜ pendiente |
-| 07 | Métodos | cómo se obtuvieron y evaluaron los argumentos o datos | ⬜ pendiente |
-| 08 | Cronología | versiones iniciales, dificultades y avances acumulativos | ⬜ pendiente |
-| 09 | Contribución | explicación profunda y articulada del fenómeno, obra o iniciativa | ⬜ pendiente |
-| 10 | Evidencia primaria | experimento, documento, obra o corpus original | ⬜ pendiente |
-| 11 | Ejemplos | problemas graduados, representaciones y errores comunes | ⬜ pendiente |
-| 12 | Recepción | réplicas, crítica, recepción literaria o efectos diplomáticos | ⬜ pendiente |
-| 13 | Reconocimiento | qué reconoció realmente el jurado y cuándo se concedió | ⬜ pendiente |
-| 14 | Debates | controversias sustentadas y diversas interpretaciones | ⬜ pendiente |
-| 15 | Límites | alcance, fallas, resultados corregidos y preguntas abiertas | ⬜ pendiente |
-| 16 | Aplicaciones | usos reales y distinción entre ciencia, tecnología e inferencia | ⬜ pendiente |
-| 17 | Conexiones | influencias antes/después y cruces entre categorías | ⬜ pendiente |
-| 18 | Ética e impacto | beneficios, daños, distribución y responsabilidades | ⬜ pendiente |
-| 19 | Práctica | proyecto, rúbrica, autoevaluación, soluciones diferenciadas | ⬜ pendiente |
-| 20 | Síntesis | explicación integradora, bibliografía y nuevas investigaciones | ⬜ pendiente |
+**B1:** [biografía de este programa](../../../../biografias/1920s/frederick-soddy.md). **B2:** [biografía de Rutherford](../../../../biografias/1900s/ernest-rutherford.md). La clave S18 es *The Role of Money*.
 
-## Cómo desarrollar este expediente
 
-1. Copia la [plantilla editorial](../../../../docs/plantillas/expediente.md) y registra fuentes primarias y secundarias reales.
-2. Escribe las unidades en orden, con explicación, ejemplo, actividad y evidencia (referencia: [expediente Einstein 1921](../../../../premios/fisica/1921/einstein/README.md)).
-3. Cada afirmación factual lleva una fuente trazable; lo que no se pueda verificar se marca como pendiente, nunca se inventa.
-4. Al terminar las 20 unidades ejecuta `python scripts/nobel.py check`: el estado pasa a **desarrollado** y las matrices se actualizan solas.
-5. Enlaza el expediente en la [síntesis del año 1921](../../../../programa/anios/1921.md).
+**Primarias**
+
+- [S5] F. Soddy, «The Radio-elements and the Periodic Law», *Chemical News* 107 (1913), 97–99, transcripción de Carmen Giunta: <https://web.lemoyne.edu/giunta/soddycn.html>
+- [S6] E. Rutherford y F. Soddy, «The cause and nature of radioactivity» (1902), transcripción: <https://web.lemoyne.edu/giunta/ruthsod.html> (usado a través de la biografía de Rutherford de este programa).
+- [S12] F. Soddy, *Wealth, Virtual Wealth and Debt*, texto en FadedPage: <https://www.fadedpage.com/books/20140873/20140873.txt> (leídos el comienzo y el tramo final; no la obra entera).
+- [S18] F. Soddy, *The Role of Money*, Internet Archive: <https://archive.org/stream/roleofmoney032861mbp/roleofmoney032861mbp_djvu.txt> (solo la primera parte).
+
+**Secundarias**
+
+- [S1] Wikipedia en inglés, «Frederick Soddy»: <https://en.wikipedia.org/wiki/Frederick_Soddy>
+- [S2] T. J. Trenn, «Soddy, Frederick», en Encyclopedia.com: <https://www.encyclopedia.com/people/science-and-technology/chemistry-biographies/frederick-soddy>
+- [S3] Encyclopedia.com, entrada breve: <https://www.encyclopedia.com/science/news-wires-white-papers-and-books/soddy-frederick>
+- [S4] Universidad de Glasgow: <https://worldchanging.glasgow.ac.uk/notable-people/?id=89> (fecha la medalla Cannizzaro en 1923; [S2] en 1913).
+- [S7] Wikipedia, «Isotope»: <https://en.wikipedia.org/wiki/Isotope>
+- [S8] Wikipedia, «Margaret Todd»: <https://en.wikipedia.org/wiki/Margaret_Todd_(doctor)>
+- [S9] Wikipedia, ley de Fajans y Soddy: <https://en.wikipedia.org/wiki/Radioactive_displacement_law_of_Fajans_and_Soddy>
+- [S10] Wikipedia, «Ada Hitchins»: <https://en.wikipedia.org/wiki/Ada_Hitchins>
+- [S11] C. Jarlskog, sobre el Nobel de Rutherford: <https://arxiv.org/abs/0809.0857> (usado a través de la biografía de Rutherford), y Wikipedia, «Kazimierz Fajans»: <https://en.wikipedia.org/wiki/Kazimierz_Fajans>
+- [S13] Wikipedia, «The Britons»: <https://en.wikipedia.org/wiki/The_Britons>
+- [S14] Ramapo College, ficha del libro: <https://compression.ramapo.edu/wealth-virtual-wealth-and-debt/>
+- [S15] Wikipedia, «Alexander Fleck»: <https://en.wikipedia.org/wiki/Alexander_Fleck,_1st_Baron_Fleck>
+- [S16] D. Cruickshank, «Soddy at Oxford», *British Journal for the History of Science* (solo resumen y notas).
+- [S17] T. J. Trenn, «The central role of energy in Soddy's holistic and critical approach…», *BJHS* 12 (1979), 261–276 (solo extracto).
+- [S19] Páginas de la Fundación Nobel (premio 1921, discurso de presentación, archivo de nominaciones), solo extractos de buscador.
+- [S20] Soddy y Hyman, *J. Chem. Soc.* 105 (1914), 1402, y cartas de Soddy en *Nature* (1915, 1917), solo extractos de buscador.
+- [S21] Wikipedia, «Wealth, Virtual Wealth and Debt»: <https://en.wikipedia.org/wiki/Wealth,_Virtual_Wealth_and_Debt>
+- [S22] Richards y Lembert (1914), según la biografía de Richards de este programa.
+- [S23] «Anti-Semitism in Anti-Economics», solo extracto de buscador; autoría no confirmada.
+- [S24] JF Ptak Science Books, entrada sobre el folleto de 1939, solo extracto de buscador.
+
+**No se pudo abrir o no se consultó:** biografía y conferencia Nobel (la Fundación devolvió 403); la memoria biográfica de Fleck para la Royal Society (1957); el obituario de *Nature*; L. Merricks, *The World Made New* (Oxford University Press); L. Surette, *Pound in Purgatory*; el folleto de 1939.
 
 Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
+
+<!-- recursos:inicio -->
+## 📦 Recursos del expediente
+
+- [Material integral](material_integral.md): las 20 unidades en un solo archivo, con fuentes y puntos pendientes.
+- [Guía de evaluación y rúbrica](evaluaciones/guia_y_rubrica.md): diagnóstico, criterios de evidencia y autoevaluación.
+<!-- recursos:fin -->
