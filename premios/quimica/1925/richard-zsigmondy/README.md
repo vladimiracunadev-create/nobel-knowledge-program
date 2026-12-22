@@ -1,75 +1,63 @@
-<!-- generado:nobel-scaffold -->
-# 🧪 Química 1925 — Richard Zsigmondy
+# 🧪 Química 1925 — Richard Zsigmondy · Coloides y ultramicroscopio
 
-> **Estado pedagógico: ⬜ NO INICIADO.** Esta carpeta es un espacio listo para el expediente de 20 unidades. Los datos de abajo son la ficha oficial; **no es una explicación profunda** hasta que las unidades existan y pasen revisión.
+**Estado:** expediente desarrollado, pendiente de revisión externa. **Contenido:** 20 unidades con explicación, ejemplos numéricos comprobados, actividades y evidencias; lo no verificable lleva la marca `⚠️ pendiente de verificación`.
 
-[🏠 Inicio](../../../../README.md) · [📅 Año 1925](../../../../programa/anios/1925.md) · [🏅 Premio 1925](../README.md) · [🗂️ Química](../../../../premios/quimica/README.md)
+**Importante: tres fechas distintas.** Los trabajos reconocidos se sitúan aproximadamente entre **1898 y la década de 1910** (soles de oro 1898; ultramicroscopio 1902–1903; inmersión 1912); el premio corresponde al **año 1925** (reservado y anunciado en noviembre de 1926); la **ceremonia** fue el **10 de diciembre de 1926** en Estocolmo.
 
-## 📖 Biografía y línea de vida
+[🏠 Inicio](../../../../README.md) · [📅 Año 1925](../../../../programa/anios/1925.md) · [🏅 Premio 1925](../README.md) · [🗂️ Química](../../README.md)
 
-[Lee la biografía completa de Richard Zsigmondy](../../../../biografias/1920s/richard-zsigmondy.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
+[📖 Biografía: Richard Zsigmondy, su vida y su obra](../../../../biografias/1920s/richard-zsigmondy.md) (léela antes de empezar las unidades).
 
 ![Línea de vida de Richard Zsigmondy](../../../../assets/diagramas/biografias/richard-zsigmondy.svg)
 
-**Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y la edad con que se recibieron. Sirve para ubicar el premio dentro de la vida y de la época.
+**Cómo leer el diagrama:** el eje es el tiempo; el círculo de color marca el Nobel y la edad calculada sobre el año del premio (60 años; la entrega fue a los 61). Ubica el premio dentro de la vida y la época.
 
 ## Ficha oficial
 
 | Dato | Valor |
 |---|---|
 | Galardonado | Richard Zsigmondy |
-| Tipo | persona |
-| Nacimiento / fallecimiento | 1865-04-01 / 1929-09-24 |
-| Premio | Química 1925 (`1925-chem`) |
-| Porción del premio | 1 |
+| Nacimiento / fallecimiento | 1865-04-01 / 1929-09-24 (otras fuentes: 23 de septiembre) |
+| Premio | Química 1925 (`1925-chem`), porción 1, no compartido |
 | Fuente oficial del premio | <https://www.nobelprize.org/prizes/chemistry/1925/summary/> |
 | Fuente oficial del laureado | <https://www.nobelprize.org/laureate/182> |
 
-**Motivación oficial** (texto original en inglés, tal como lo publica la Fundación Nobel):
+**Motivación oficial** (original en inglés):
 
 > for his demonstration of the heterogenous nature of colloid solutions and for the methods he used, which have since become fundamental in modern colloid chemistry
 
-## Con quién compartió el premio
+**Con quién compartió el premio:** premio no compartido.
 
-- Premio no compartido.
+## Itinerario completo
 
-## Mapa de las 20 unidades
+| Unidad | Tema | Unidad | Tema |
+|---|---|---|---|
+| [01](unidad-01.md) | Introducción | [11](unidad-11.md) | Ejemplos con cálculo |
+| [02](unidad-02.md) | Contexto | [12](unidad-12.md) | Recepción |
+| [03](unidad-03.md) | Galardonado y red | [13](unidad-13.md) | Reconocimiento |
+| [04](unidad-04.md) | Antes del avance | [14](unidad-14.md) | Debates |
+| [05](unidad-05.md) | Problema original | [15](unidad-15.md) | Límites |
+| [06](unidad-06.md) | Fundamentos | [16](unidad-16.md) | Aplicaciones |
+| [07](unidad-07.md) | Métodos | [17](unidad-17.md) | Conexiones |
+| [08](unidad-08.md) | Cronología | [18](unidad-18.md) | Ética e impacto |
+| [09](unidad-09.md) | Contribución | [19](unidad-19.md) | Práctica y proyecto |
+| [10](unidad-10.md) | Evidencia primaria | [20](unidad-20.md) | Síntesis e investigación |
 
-![Mapa de las 20 unidades](../../../../assets/diagramas/mapa-20-unidades.svg)
+Las unidades 4, 6, 9, 11, 15 y 19 contienen cálculos (límite de Abbe, escala de dispersión, superficie específica, diámetro por conteo, promedios y coagulación) comprobados con Python; los datos de ejemplo son ilustrativos.
 
-**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
+## Fuentes principales
 
-Enfoque de esta disciplina: **reacciones, estructuras, síntesis y reproducibilidad**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
+- Discurso de ceremonia de H. G. Söderbaum, 1926 ([copia de terceros](https://www.oocities.org/jis21nza/zsigmondy-bio-press.html)).
+- [Encyclopedia.com](https://www.encyclopedia.com/people/science-and-technology/chemistry-biographies/richard-zsigmondy) y [sobre Siedentopf](https://encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/siedentopf-henry-friedrich-wilhelm).
+- [TU Wien](https://www.tuwien.at/alle-news/news/hall-of-fame-richard-adolf-zsigmondy) · Wikipedia en [inglés](https://en.wikipedia.org/wiki/Richard_Adolf_Zsigmondy) y [alemán](https://de.wikipedia.org/wiki/Richard_Zsigmondy) · [EBSCO](https://www.ebsco.com/research-starters/history/zsigmondy-invents-ultramicroscope).
 
-| # | Unidad | Qué debe resolver | Estado |
-|---:|---|---|---|
-| 01 | Introducción | resultado esperado, diagnóstico y mapa de preguntas | ⬜ pendiente |
-| 02 | Contexto | historia y debates previos, evitando presentismo | ⬜ pendiente |
-| 03 | Galardonados | biografías breves, colaboradores, redes y condiciones institucionales | ⬜ pendiente |
-| 04 | Antes del avance | problemas irresueltos y teorías entonces disponibles | ⬜ pendiente |
-| 05 | Problema original | pregunta precisa y condiciones del momento | ⬜ pendiente |
-| 06 | Fundamentos | conceptos, definiciones y supuestos necesarios | ⬜ pendiente |
-| 07 | Métodos | cómo se obtuvieron y evaluaron los argumentos o datos | ⬜ pendiente |
-| 08 | Cronología | versiones iniciales, dificultades y avances acumulativos | ⬜ pendiente |
-| 09 | Contribución | explicación profunda y articulada del fenómeno, obra o iniciativa | ⬜ pendiente |
-| 10 | Evidencia primaria | experimento, documento, obra o corpus original | ⬜ pendiente |
-| 11 | Ejemplos | problemas graduados, representaciones y errores comunes | ⬜ pendiente |
-| 12 | Recepción | réplicas, crítica, recepción literaria o efectos diplomáticos | ⬜ pendiente |
-| 13 | Reconocimiento | qué reconoció realmente el jurado y cuándo se concedió | ⬜ pendiente |
-| 14 | Debates | controversias sustentadas y diversas interpretaciones | ⬜ pendiente |
-| 15 | Límites | alcance, fallas, resultados corregidos y preguntas abiertas | ⬜ pendiente |
-| 16 | Aplicaciones | usos reales y distinción entre ciencia, tecnología e inferencia | ⬜ pendiente |
-| 17 | Conexiones | influencias antes/después y cruces entre categorías | ⬜ pendiente |
-| 18 | Ética e impacto | beneficios, daños, distribución y responsabilidades | ⬜ pendiente |
-| 19 | Práctica | proyecto, rúbrica, autoevaluación, soluciones diferenciadas | ⬜ pendiente |
-| 20 | Síntesis | explicación integradora, bibliografía y nuevas investigaciones | ⬜ pendiente |
-
-## Cómo desarrollar este expediente
-
-1. Copia la [plantilla editorial](../../../../docs/plantillas/expediente.md) y registra fuentes primarias y secundarias reales.
-2. Escribe las unidades en orden, con explicación, ejemplo, actividad y evidencia (referencia: [expediente Einstein 1921](../../../../premios/fisica/1921/einstein/README.md)).
-3. Cada afirmación factual lleva una fuente trazable; lo que no se pueda verificar se marca como pendiente, nunca se inventa.
-4. Al terminar las 20 unidades ejecuta `python scripts/nobel.py check`: el estado pasa a **desarrollado** y las matrices se actualizan solas.
-5. Enlaza el expediente en la [síntesis del año 1925](../../../../programa/anios/1925.md).
+La biografía y la conferencia Nobel de nobelprize.org rechazaron la consulta (HTTP 403) y los artículos originales no se leyeron completos.
 
 Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
+
+<!-- recursos:inicio -->
+## 📦 Recursos del expediente
+
+- [Material integral](material_integral.md): las 20 unidades en un solo archivo, con fuentes y puntos pendientes.
+- [Guía de evaluación y rúbrica](evaluaciones/guia_y_rubrica.md): diagnóstico, criterios de evidencia y autoevaluación.
+<!-- recursos:fin -->
