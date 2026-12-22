@@ -1,13 +1,12 @@
-<!-- generado:nobel-scaffold -->
-# 🧬 Fisiología o Medicina 1927 — Julius Wagner-Jauregg
+# 🧬 Fisiología o Medicina 1927 — Julius Wagner-Jauregg · Malarioterapia en la parálisis general
 
-> **Estado pedagógico: ⬜ NO INICIADO.** Esta carpeta es un espacio listo para el expediente de 20 unidades. Los datos de abajo son la ficha oficial; **no es una explicación profunda** hasta que las unidades existan y pasen revisión.
+**Estado:** expediente desarrollado, pendiente de revisión externa especializada. **Tipo de contenido:** guía didáctica de 20 unidades con preguntas, actividades, evidencia y fuentes. Material histórico y educativo: describe un tratamiento abandonado, no ofrece consejo médico. Trata consentimiento, mortalidad, eugenesia y antisemitismo.
 
-[🏠 Inicio](../../../../README.md) · [📅 Año 1927](../../../../programa/anios/1927.md) · [🏅 Premio 1927](../README.md) · [🗂️ Fisiología o Medicina](../../../../premios/medicina/README.md)
+**Fechas:** trabajo reconocido desde **1917** (antecedentes desde 1887) · año del premio **1927** · ceremonia **10 de diciembre de 1927** (⚠️ no confirmada en fuente propia; conferencia Nobel el 13 de diciembre).
 
-## 📖 Biografía y línea de vida
+[🏠 Inicio](../../../../README.md) · [📅 Año 1927](../../../../programa/anios/1927.md) · [🏅 Premio 1927](../README.md) · [🗂️ Fisiología o Medicina](../../README.md)
 
-[Lee la biografía completa de Julius Wagner-Jauregg](../../../../biografias/1920s/julius-wagner-jauregg.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
+[📖 Biografía de Julius Wagner-Jauregg — su vida y su obra](../../../../biografias/1920s/julius-wagner-jauregg.md) (léela antes de empezar las unidades).
 
 ![Línea de vida de Julius Wagner-Jauregg](../../../../assets/diagramas/biografias/julius-wagner-jauregg.svg)
 
@@ -21,55 +20,40 @@
 | Tipo | persona |
 | Nacimiento / fallecimiento | 1857-03-07 / 1940-09-27 |
 | Premio | Fisiología o Medicina 1927 (`1927-med`) |
-| Porción del premio | 1 |
+| Porción del premio | 1 (premio no compartido) |
 | Fuente oficial del premio | <https://www.nobelprize.org/prizes/medicine/1927/summary/> |
 | Fuente oficial del laureado | <https://www.nobelprize.org/laureate/317> |
 
-**Motivación oficial** (texto original en inglés, tal como lo publica la Fundación Nobel):
+## Motivación oficial
 
 > for his discovery of the therapeutic value of malaria inoculation in the treatment of dementia paralytica
 
-## Con quién compartió el premio
+## Itinerario completo
 
-- Premio no compartido.
+| Unidad | Tema | Unidad | Tema |
+|---|---|---|---|
+| [01](unidad-01.md) | Introducción | [11](unidad-11.md) | Ejemplos y lectura de datos |
+| [02](unidad-02.md) | Contexto | [12](unidad-12.md) | Recepción |
+| [03](unidad-03.md) | Galardonado y red | [13](unidad-13.md) | Reconocimiento 1927 |
+| [04](unidad-04.md) | Antes del avance | [14](unidad-14.md) | Debates |
+| [05](unidad-05.md) | Problema original | [15](unidad-15.md) | Límites |
+| [06](unidad-06.md) | Fundamentos | [16](unidad-16.md) | Aplicaciones |
+| [07](unidad-07.md) | Métodos | [17](unidad-17.md) | Conexiones |
+| [08](unidad-08.md) | Cronología | [18](unidad-18.md) | Ética e impacto |
+| [09](unidad-09.md) | Contribución | [19](unidad-19.md) | Proyecto y rúbrica |
+| [10](unidad-10.md) | Evidencia primaria | [20](unidad-20.md) | Síntesis e investigación |
 
-## Mapa de las 20 unidades
+Relacionados: [Robert Koch (Medicina 1905)](../../1905/robert-koch/README.md), autor de la tuberculina que se usó para provocar fiebre.
 
-![Mapa de las 20 unidades](../../../../assets/diagramas/mapa-20-unidades.svg)
+**Nota de verificación:** nobelprize.org respondió con error 403; no se abrieron la conferencia Nobel, los artículos originales, las memorias, la biografía de Whitrow ni el informe de Alta Austria de 2005. Lo no comprobado lleva la marca `⚠️ pendiente de verificación`. Los cálculos se verificaron con Python.
 
-**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
-
-Enfoque de esta disciplina: **estudios biológicos, ensayos y evaluación clínica**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
-
-| # | Unidad | Qué debe resolver | Estado |
-|---:|---|---|---|
-| 01 | Introducción | resultado esperado, diagnóstico y mapa de preguntas | ⬜ pendiente |
-| 02 | Contexto | historia y debates previos, evitando presentismo | ⬜ pendiente |
-| 03 | Galardonados | biografías breves, colaboradores, redes y condiciones institucionales | ⬜ pendiente |
-| 04 | Antes del avance | problemas irresueltos y teorías entonces disponibles | ⬜ pendiente |
-| 05 | Problema original | pregunta precisa y condiciones del momento | ⬜ pendiente |
-| 06 | Fundamentos | conceptos, definiciones y supuestos necesarios | ⬜ pendiente |
-| 07 | Métodos | cómo se obtuvieron y evaluaron los argumentos o datos | ⬜ pendiente |
-| 08 | Cronología | versiones iniciales, dificultades y avances acumulativos | ⬜ pendiente |
-| 09 | Contribución | explicación profunda y articulada del fenómeno, obra o iniciativa | ⬜ pendiente |
-| 10 | Evidencia primaria | experimento, documento, obra o corpus original | ⬜ pendiente |
-| 11 | Ejemplos | problemas graduados, representaciones y errores comunes | ⬜ pendiente |
-| 12 | Recepción | réplicas, crítica, recepción literaria o efectos diplomáticos | ⬜ pendiente |
-| 13 | Reconocimiento | qué reconoció realmente el jurado y cuándo se concedió | ⬜ pendiente |
-| 14 | Debates | controversias sustentadas y diversas interpretaciones | ⬜ pendiente |
-| 15 | Límites | alcance, fallas, resultados corregidos y preguntas abiertas | ⬜ pendiente |
-| 16 | Aplicaciones | usos reales y distinción entre ciencia, tecnología e inferencia | ⬜ pendiente |
-| 17 | Conexiones | influencias antes/después y cruces entre categorías | ⬜ pendiente |
-| 18 | Ética e impacto | beneficios, daños, distribución y responsabilidades | ⬜ pendiente |
-| 19 | Práctica | proyecto, rúbrica, autoevaluación, soluciones diferenciadas | ⬜ pendiente |
-| 20 | Síntesis | explicación integradora, bibliografía y nuevas investigaciones | ⬜ pendiente |
-
-## Cómo desarrollar este expediente
-
-1. Copia la [plantilla editorial](../../../../docs/plantillas/expediente.md) y registra fuentes primarias y secundarias reales.
-2. Escribe las unidades en orden, con explicación, ejemplo, actividad y evidencia (referencia: [expediente Einstein 1921](../../../../premios/fisica/1921/einstein/README.md)).
-3. Cada afirmación factual lleva una fuente trazable; lo que no se pueda verificar se marca como pendiente, nunca se inventa.
-4. Al terminar las 20 unidades ejecuta `python scripts/nobel.py check`: el estado pasa a **desarrollado** y las matrices se actualizan solas.
-5. Enlaza el expediente en la [síntesis del año 1927](../../../../programa/anios/1927.md).
+**Prerrequisitos:** ninguno. Ninguna unidad contiene protocolos.
 
 Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
+
+<!-- recursos:inicio -->
+## 📦 Recursos del expediente
+
+- [Material integral](material_integral.md): las 20 unidades en un solo archivo, con fuentes y puntos pendientes.
+- [Guía de evaluación y rúbrica](evaluaciones/guia_y_rubrica.md): diagnóstico, criterios de evidencia y autoevaluación.
+<!-- recursos:fin -->
