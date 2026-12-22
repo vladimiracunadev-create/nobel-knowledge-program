@@ -26,9 +26,9 @@
 | [1921](1921/README.md) | Albert Einstein | ✅ |
 | [1922](1922/README.md) | Niels Bohr | ✅ |
 | [1923](1923/README.md) | Robert A. Millikan | ✅ |
-| [1924](1924/README.md) | Manne Siegbahn | ⬜ |
-| [1925](1925/README.md) | James Franck, Gustav Hertz | ⬜ |
-| [1926](1926/README.md) | Jean Baptiste Perrin | ⬜ |
+| [1924](1924/README.md) | Manne Siegbahn | ✅ |
+| [1925](1925/README.md) | James Franck, Gustav Hertz | ✅ |
+| [1926](1926/README.md) | Jean Baptiste Perrin | ✅ |
 | [1927](1927/README.md) | Arthur H. Compton, C.T.R. Wilson | ⬜ |
 | [1928](1928/README.md) | Owen Willans Richardson | ⬜ |
 | [1929](1929/README.md) | Louis de Broglie | ⬜ |

@@ -42,9 +42,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1921](1921/README.md) | Anatole France | ✅ |
 | [1922](1922/README.md) | Jacinto Benavente | ✅ |
 | [1923](1923/README.md) | William Butler Yeats | ✅ |
-| [1924](1924/README.md) | Władysław Reymont | ⬜ |
-| [1925](1925/README.md) | George Bernard Shaw | ⬜ |
-| [1926](1926/README.md) | Grazia Deledda | ⬜ |
+| [1924](1924/README.md) | Władysław Reymont | ✅ |
+| [1925](1925/README.md) | George Bernard Shaw | ✅ |
+| [1926](1926/README.md) | Grazia Deledda | ✅ |
 | [1927](1927/README.md) | Henri Bergson | ⬜ |
 | [1928](1928/README.md) | Sigrid Undset | ⬜ |
 | [1929](1929/README.md) | Thomas Mann | ⬜ |

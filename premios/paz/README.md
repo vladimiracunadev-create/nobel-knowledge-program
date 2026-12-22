@@ -43,8 +43,8 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1922](1922/README.md) | Fridtjof Nansen | ✅ |
 | [1923](1923/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1924](1924/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
-| [1925](1925/README.md) | Sir Austen Chamberlain, Charles G. Dawes | ⬜ |
-| [1926](1926/README.md) | Aristide Briand, Gustav Stresemann | ⬜ |
+| [1925](1925/README.md) | Sir Austen Chamberlain, Charles G. Dawes | ✅ |
+| [1926](1926/README.md) | Aristide Briand, Gustav Stresemann | ✅ |
 | [1927](1927/README.md) | Ferdinand Buisson, Ludwig Quidde | ⬜ |
 | [1928](1928/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1929](1929/README.md) | Frank B. Kellogg | ⬜ |

@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../../../README.md) · [📅 Integración del año 1925](../../../programa/anios/1925.md) · [🗂️ Todos los premios de Química](../README.md) · [← 1924](../1924/README.md) · [1926 →](../1926/README.md)
 
-**Estado del expediente:** ⬜ andamiaje (carpetas listas)
+**Estado del expediente:** ✅ desarrollado
 **Fuente oficial:** <https://www.nobelprize.org/prizes/chemistry/1925/summary/>
 **Identificador:** `1925-chem`
 

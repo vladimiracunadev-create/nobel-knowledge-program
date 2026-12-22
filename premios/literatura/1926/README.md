@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../../../README.md) · [📅 Integración del año 1926](../../../programa/anios/1926.md) · [🗂️ Todos los premios de Literatura](../README.md) · [← 1925](../1925/README.md) · [1927 →](../1927/README.md)
 
-**Estado del expediente:** ⬜ andamiaje (carpetas listas)
+**Estado del expediente:** ✅ desarrollado
 **Fuente oficial:** <https://www.nobelprize.org/prizes/literature/1926/summary/>
 **Identificador:** `1926-lit`
 

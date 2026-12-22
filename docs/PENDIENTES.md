@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../README.md) · [Revisión externa](REVISION_EXTERNA.md) · [Estándares de evidencia](ESTANDARES_DE_EVIDENCIA.md)
 
-Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **1851** marcas en 117 galardonados.
+Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **1995** marcas en 132 galardonados.
 
 | Año | Galardonado | Biografía | Marcas | Expediente | Marcas |
 |---:|---|---|---:|---|---:|
@@ -124,3 +124,18 @@ Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **n
 | 1923 | Frederick G. Banting | [biografía](../biografias/1920s/frederick-g-banting.md) | 2 | [expediente](../premios/medicina/1923/frederick-g-banting/README.md) | 6 |
 | 1923 | John Macleod | [biografía](../biografias/1920s/john-macleod.md) | 4 | [expediente](../premios/medicina/1923/john-macleod/README.md) | 4 |
 | 1923 | William Butler Yeats | [biografía](../biografias/1920s/william-butler-yeats.md) | 5 | [expediente](../premios/literatura/1923/william-butler-yeats/README.md) | 2 |
+| 1924 | Manne Siegbahn | [biografía](../biografias/1920s/manne-siegbahn.md) | 3 | [expediente](../premios/fisica/1924/manne-siegbahn/README.md) | 8 |
+| 1924 | Willem Einthoven | [biografía](../biografias/1920s/willem-einthoven.md) | 10 | [expediente](../premios/medicina/1924/willem-einthoven/README.md) | 10 |
+| 1924 | Władysław Reymont | [biografía](../biografias/1920s/wladyslaw-reymont.md) | 6 | [expediente](../premios/literatura/1924/wladyslaw-reymont/README.md) | 5 |
+| 1925 | James Franck | [biografía](../biografias/1920s/james-franck.md) | 3 | [expediente](../premios/fisica/1925/james-franck/README.md) | 2 |
+| 1925 | Gustav Hertz | [biografía](../biografias/1920s/gustav-hertz.md) | 2 | [expediente](../premios/fisica/1925/gustav-hertz/README.md) | 4 |
+| 1925 | Richard Zsigmondy | [biografía](../biografias/1920s/richard-zsigmondy.md) | 5 | [expediente](../premios/quimica/1925/richard-zsigmondy/README.md) | 2 |
+| 1925 | Sir Austen Chamberlain | [biografía](../biografias/1920s/sir-austen-chamberlain.md) | 9 | [expediente](../premios/paz/1925/sir-austen-chamberlain/README.md) | 7 |
+| 1925 | Charles G. Dawes | [biografía](../biografias/1920s/charles-g-dawes.md) | 4 | [expediente](../premios/paz/1925/charles-g-dawes/README.md) | 2 |
+| 1925 | George Bernard Shaw | [biografía](../biografias/1920s/george-bernard-shaw.md) | 5 | [expediente](../premios/literatura/1925/george-bernard-shaw/README.md) | 2 |
+| 1926 | Jean Baptiste Perrin | [biografía](../biografias/1920s/jean-baptiste-perrin.md) | 4 | [expediente](../premios/fisica/1926/jean-baptiste-perrin/README.md) | 5 |
+| 1926 | The Svedberg | [biografía](../biografias/1920s/the-svedberg.md) | 5 | [expediente](../premios/quimica/1926/the-svedberg/README.md) | 4 |
+| 1926 | Johannes Fibiger | [biografía](../biografias/1920s/johannes-fibiger.md) | 5 | [expediente](../premios/medicina/1926/johannes-fibiger/README.md) | 6 |
+| 1926 | Aristide Briand | [biografía](../biografias/1920s/aristide-briand.md) | 7 | [expediente](../premios/paz/1926/aristide-briand/README.md) | 7 |
+| 1926 | Gustav Stresemann | [biografía](../biografias/1920s/gustav-stresemann.md) | 1 | [expediente](../premios/paz/1926/gustav-stresemann/README.md) | 3 |
+| 1926 | Grazia Deledda | [biografía](../biografias/1920s/grazia-deledda.md) | 4 | [expediente](../premios/literatura/1926/grazia-deledda/README.md) | 4 |

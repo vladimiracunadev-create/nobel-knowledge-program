@@ -15,7 +15,7 @@ PAISES = {
     "CA": "Canadá", "CH": "Suiza", "CL": "Chile", "CN": "China", "CZ": "Chequia",
     "DE": "Alemania", "DK": "Dinamarca", "EG": "Egipto", "ES": "España", "FI": "Finlandia",
     "FO": "Islas Feroe", "FR": "Francia", "GB": "Reino Unido", "HR": "Croacia", "HU": "Hungría",
-    "IE": "Irlanda", "IN": "India", "IS": "Islandia", "IT": "Italia", "JP": "Japón",
+    "IE": "Irlanda", "IN": "India", "ID": "Indonesia", "IS": "Islandia", "IT": "Italia", "JP": "Japón",
     "LT": "Lituania", "LU": "Luxemburgo", "LV": "Letonia", "NL": "Países Bajos", "NO": "Noruega",
     "NZ": "Nueva Zelanda", "PL": "Polonia", "PT": "Portugal", "RO": "Rumanía", "RU": "Rusia",
     "SE": "Suecia", "SI": "Eslovenia", "SK": "Eslovaquia", "UA": "Ucrania", "US": "Estados Unidos",

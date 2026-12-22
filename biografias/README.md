@@ -5,7 +5,7 @@
 
 Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de desarrollar su expediente Nobel. Cada expediente enlaza a la biografía y la biografía a sus expedientes.
 
-**117 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
+**132 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
 
 ## ✅ Lo que ya puedes leer
 
@@ -128,6 +128,21 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | 1923 | Fisiología o Medicina | [Frederick G. Banting](1920s/frederick-g-banting.md) | 3,329 | [Expediente de 20 unidades](../premios/medicina/1923/frederick-g-banting/README.md) |
 | 1923 | Fisiología o Medicina | [John Macleod](1920s/john-macleod.md) | 3,302 | [Expediente de 20 unidades](../premios/medicina/1923/john-macleod/README.md) |
 | 1923 | Literatura | [William Butler Yeats](1920s/william-butler-yeats.md) | 3,872 | [Expediente de 20 unidades](../premios/literatura/1923/william-butler-yeats/README.md) |
+| 1924 | Física | [Manne Siegbahn](1920s/manne-siegbahn.md) | 3,233 | [Expediente de 20 unidades](../premios/fisica/1924/manne-siegbahn/README.md) |
+| 1924 | Fisiología o Medicina | [Willem Einthoven](1920s/willem-einthoven.md) | 3,514 | [Expediente de 20 unidades](../premios/medicina/1924/willem-einthoven/README.md) |
+| 1924 | Literatura | [Władysław Reymont](1920s/wladyslaw-reymont.md) | 3,562 | [Expediente de 20 unidades](../premios/literatura/1924/wladyslaw-reymont/README.md) |
+| 1925 | Física | [James Franck](1920s/james-franck.md) | 3,984 | [Expediente de 20 unidades](../premios/fisica/1925/james-franck/README.md) |
+| 1925 | Física | [Gustav Hertz](1920s/gustav-hertz.md) | 3,443 | [Expediente de 20 unidades](../premios/fisica/1925/gustav-hertz/README.md) |
+| 1925 | Química | [Richard Zsigmondy](1920s/richard-zsigmondy.md) | 3,356 | [Expediente de 20 unidades](../premios/quimica/1925/richard-zsigmondy/README.md) |
+| 1925 | Paz | [Sir Austen Chamberlain](1920s/sir-austen-chamberlain.md) | 3,442 | [Expediente de 20 unidades](../premios/paz/1925/sir-austen-chamberlain/README.md) |
+| 1925 | Paz | [Charles G. Dawes](1920s/charles-g-dawes.md) | 3,576 | [Expediente de 20 unidades](../premios/paz/1925/charles-g-dawes/README.md) |
+| 1925 | Literatura | [George Bernard Shaw](1920s/george-bernard-shaw.md) | 3,531 | [Expediente de 20 unidades](../premios/literatura/1925/george-bernard-shaw/README.md) |
+| 1926 | Física | [Jean Baptiste Perrin](1920s/jean-baptiste-perrin.md) | 3,421 | [Expediente de 20 unidades](../premios/fisica/1926/jean-baptiste-perrin/README.md) |
+| 1926 | Química | [The Svedberg](1920s/the-svedberg.md) | 3,835 | [Expediente de 20 unidades](../premios/quimica/1926/the-svedberg/README.md) |
+| 1926 | Fisiología o Medicina | [Johannes Fibiger](1920s/johannes-fibiger.md) | 3,752 | [Expediente de 20 unidades](../premios/medicina/1926/johannes-fibiger/README.md) |
+| 1926 | Paz | [Aristide Briand](1920s/aristide-briand.md) | 3,254 | [Expediente de 20 unidades](../premios/paz/1926/aristide-briand/README.md) |
+| 1926 | Paz | [Gustav Stresemann](1920s/gustav-stresemann.md) | 3,311 | [Expediente de 20 unidades](../premios/paz/1926/gustav-stresemann/README.md) |
+| 1926 | Literatura | [Grazia Deledda](1920s/grazia-deledda.md) | 3,294 | [Expediente de 20 unidades](../premios/literatura/1926/grazia-deledda/README.md) |
 
 ## Todas las décadas
 
@@ -135,7 +150,7 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 |---|---:|---:|
 | [1900s](1900s/README.md) | 57 | 57 |
 | [1910s](1910s/README.md) | 39 | 39 |
-| [1920s](1920s/README.md) | 54 | 21 |
+| [1920s](1920s/README.md) | 54 | 36 |
 | [1930s](1930s/README.md) | 56 | 0 |
 | [1940s](1940s/README.md) | 42 | 0 |
 | [1950s](1950s/README.md) | 72 | 0 |

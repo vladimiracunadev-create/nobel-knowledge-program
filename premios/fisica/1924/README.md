@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../../../README.md) · [📅 Integración del año 1924](../../../programa/anios/1924.md) · [🗂️ Todos los premios de Física](../README.md) · [← 1923](../1923/README.md) · [1925 →](../1925/README.md)
 
-**Estado del expediente:** ⬜ andamiaje (carpetas listas)
+**Estado del expediente:** ✅ desarrollado
 **Fuente oficial:** <https://www.nobelprize.org/prizes/physics/1924/summary/>
 **Identificador:** `1924-phy`
 

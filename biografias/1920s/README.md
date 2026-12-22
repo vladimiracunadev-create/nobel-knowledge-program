@@ -28,21 +28,21 @@
 | [Frederick G. Banting](frederick-g-banting.md) | Fisiología o Medicina 1923 | ✅ | 3329 |
 | [John Macleod](john-macleod.md) | Fisiología o Medicina 1923 | ✅ | 3302 |
 | [William Butler Yeats](william-butler-yeats.md) | Literatura 1923 | ✅ | 3872 |
-| [Manne Siegbahn](manne-siegbahn.md) | Física 1924 | ⬜ | — |
-| [Willem Einthoven](willem-einthoven.md) | Fisiología o Medicina 1924 | ⬜ | — |
-| [Władysław Reymont](wladyslaw-reymont.md) | Literatura 1924 | ⬜ | — |
-| [James Franck](james-franck.md) | Física 1925 | ⬜ | — |
-| [Gustav Hertz](gustav-hertz.md) | Física 1925 | ⬜ | — |
-| [Richard Zsigmondy](richard-zsigmondy.md) | Química 1925 | ⬜ | — |
-| [Sir Austen Chamberlain](sir-austen-chamberlain.md) | Paz 1925 | ⬜ | — |
-| [Charles G. Dawes](charles-g-dawes.md) | Paz 1925 | ⬜ | — |
-| [George Bernard Shaw](george-bernard-shaw.md) | Literatura 1925 | ⬜ | — |
-| [Jean Baptiste Perrin](jean-baptiste-perrin.md) | Física 1926 | ⬜ | — |
-| [The Svedberg](the-svedberg.md) | Química 1926 | ⬜ | — |
-| [Johannes Fibiger](johannes-fibiger.md) | Fisiología o Medicina 1926 | ⬜ | — |
-| [Aristide Briand](aristide-briand.md) | Paz 1926 | ⬜ | — |
-| [Gustav Stresemann](gustav-stresemann.md) | Paz 1926 | ⬜ | — |
-| [Grazia Deledda](grazia-deledda.md) | Literatura 1926 | ⬜ | — |
+| [Manne Siegbahn](manne-siegbahn.md) | Física 1924 | ✅ | 3233 |
+| [Willem Einthoven](willem-einthoven.md) | Fisiología o Medicina 1924 | ✅ | 3514 |
+| [Władysław Reymont](wladyslaw-reymont.md) | Literatura 1924 | ✅ | 3562 |
+| [James Franck](james-franck.md) | Física 1925 | ✅ | 3984 |
+| [Gustav Hertz](gustav-hertz.md) | Física 1925 | ✅ | 3443 |
+| [Richard Zsigmondy](richard-zsigmondy.md) | Química 1925 | ✅ | 3356 |
+| [Sir Austen Chamberlain](sir-austen-chamberlain.md) | Paz 1925 | ✅ | 3442 |
+| [Charles G. Dawes](charles-g-dawes.md) | Paz 1925 | ✅ | 3576 |
+| [George Bernard Shaw](george-bernard-shaw.md) | Literatura 1925 | ✅ | 3531 |
+| [Jean Baptiste Perrin](jean-baptiste-perrin.md) | Física 1926 | ✅ | 3421 |
+| [The Svedberg](the-svedberg.md) | Química 1926 | ✅ | 3835 |
+| [Johannes Fibiger](johannes-fibiger.md) | Fisiología o Medicina 1926 | ✅ | 3752 |
+| [Aristide Briand](aristide-briand.md) | Paz 1926 | ✅ | 3254 |
+| [Gustav Stresemann](gustav-stresemann.md) | Paz 1926 | ✅ | 3311 |
+| [Grazia Deledda](grazia-deledda.md) | Literatura 1926 | ✅ | 3294 |
 | [Arthur H. Compton](arthur-h-compton.md) | Física 1927 | ⬜ | — |
 | [C.T.R. Wilson](c-t-r-wilson.md) | Física 1927 | ⬜ | — |
 | [Heinrich Wieland](heinrich-wieland.md) | Química 1927 | ⬜ | — |

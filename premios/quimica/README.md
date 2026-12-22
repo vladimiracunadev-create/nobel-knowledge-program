@@ -43,8 +43,8 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1922](1922/README.md) | Francis W. Aston | ✅ |
 | [1923](1923/README.md) | Fritz Pregl | ✅ |
 | [1924](1924/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
-| [1925](1925/README.md) | Richard Zsigmondy | ⬜ |
-| [1926](1926/README.md) | The Svedberg | ⬜ |
+| [1925](1925/README.md) | Richard Zsigmondy | ✅ |
+| [1926](1926/README.md) | The Svedberg | ✅ |
 | [1927](1927/README.md) | Heinrich Wieland | ⬜ |
 | [1928](1928/README.md) | Adolf Windaus | ⬜ |
 | [1929](1929/README.md) | Arthur Harden, Hans von Euler-Chelpin | ⬜ |

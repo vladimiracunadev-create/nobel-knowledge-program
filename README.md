@@ -48,7 +48,7 @@ No tienes que recorrer 126 años. **[Empieza aquí](docs/EMPIEZA-AQUI.md)**: eli
 
 ## ✅ Qué puedes leer hoy
 
-Hay **117 biografías** (3 200–5 300 palabras) y **118 expedientes de 20 unidades**. El resto de carpetas son andamiaje con la ficha oficial, listo para desarrollarse.
+Hay **132 biografías** (3 200–5 300 palabras) y **133 expedientes de 20 unidades**. El resto de carpetas son andamiaje con la ficha oficial, listo para desarrollarse.
 
 <!-- tabla:inicio -->
 | Año | Premio | Galardonado | Nació en | Nacionalidad | Edad | Biografía | Expediente (20 unidades) |
@@ -171,11 +171,26 @@ Hay **117 biografías** (3 200–5 300 palabras) y **118 expedientes de 20 unida
 | 1923 | 🧬 Medicina | Frederick G. Banting | 🇨🇦 Canadá | 🇨🇦 Canadá | 32 | [leer](biografias/1920s/frederick-g-banting.md) | [abrir](premios/medicina/1923/frederick-g-banting/README.md) |
 | 1923 | 🧬 Medicina | John Macleod | 🇬🇧 Reino Unido | 🇬🇧 Reino Unido | 47 | [leer](biografias/1920s/john-macleod.md) | [abrir](premios/medicina/1923/john-macleod/README.md) |
 | 1923 | 📖 Literatura | William Butler Yeats | 🇮🇪 Irlanda | 🇮🇪 Irlanda | 58 | [leer](biografias/1920s/william-butler-yeats.md) | [abrir](premios/literatura/1923/william-butler-yeats/README.md) |
+| 1924 | ⚛️ Física | Manne Siegbahn | 🇸🇪 Suecia | 🇸🇪 Suecia | 38 | [leer](biografias/1920s/manne-siegbahn.md) | [abrir](premios/fisica/1924/manne-siegbahn/README.md) |
+| 1924 | 🧬 Medicina | Willem Einthoven | 🇮🇩 Indonesia <sub>(entonces Indias Orientales Neerlandesas)</sub> | 🇳🇱 Países Bajos | 64 | [leer](biografias/1920s/willem-einthoven.md) | [abrir](premios/medicina/1924/willem-einthoven/README.md) |
+| 1924 | 📖 Literatura | Władysław Reymont | 🇵🇱 Polonia <sub>(entonces Imperio ruso)</sub> | 🇵🇱 Polonia | 57 | [leer](biografias/1920s/wladyslaw-reymont.md) | [abrir](premios/literatura/1924/wladyslaw-reymont/README.md) |
+| 1925 | ⚛️ Física | James Franck | 🇩🇪 Alemania | 🇩🇪 Alemania · 🇺🇸 Estados Unidos | 43 | [leer](biografias/1920s/james-franck.md) | [abrir](premios/fisica/1925/james-franck/README.md) |
+| 1925 | ⚛️ Física | Gustav Hertz | 🇩🇪 Alemania | 🇩🇪 Alemania | 38 | [leer](biografias/1920s/gustav-hertz.md) | [abrir](premios/fisica/1925/gustav-hertz/README.md) |
+| 1925 | 🧪 Química | Richard Zsigmondy | 🇦🇹 Austria <sub>(entonces Imperio austríaco)</sub> | 🇦🇹 Austria · 🇩🇪 Alemania | 60 | [leer](biografias/1920s/richard-zsigmondy.md) | [abrir](premios/quimica/1925/richard-zsigmondy/README.md) |
+| 1925 | 📖 Literatura | George Bernard Shaw | 🇮🇪 Irlanda | 🇮🇪 Irlanda · 🇬🇧 Reino Unido | 69 | [leer](biografias/1920s/george-bernard-shaw.md) | [abrir](premios/literatura/1925/george-bernard-shaw/README.md) |
+| 1925 | 🕊️ Paz | Sir Austen Chamberlain | 🇬🇧 Reino Unido | 🇬🇧 Reino Unido | 62 | [leer](biografias/1920s/sir-austen-chamberlain.md) | [abrir](premios/paz/1925/sir-austen-chamberlain/README.md) |
+| 1925 | 🕊️ Paz | Charles G. Dawes | 🇺🇸 Estados Unidos | 🇺🇸 Estados Unidos | 60 | [leer](biografias/1920s/charles-g-dawes.md) | [abrir](premios/paz/1925/charles-g-dawes/README.md) |
+| 1926 | ⚛️ Física | Jean Baptiste Perrin | 🇫🇷 Francia | 🇫🇷 Francia | 56 | [leer](biografias/1920s/jean-baptiste-perrin.md) | [abrir](premios/fisica/1926/jean-baptiste-perrin/README.md) |
+| 1926 | 🧪 Química | The Svedberg | 🇸🇪 Suecia | 🇸🇪 Suecia | 42 | [leer](biografias/1920s/the-svedberg.md) | [abrir](premios/quimica/1926/the-svedberg/README.md) |
+| 1926 | 🧬 Medicina | Johannes Fibiger | 🇩🇰 Dinamarca | 🇩🇰 Dinamarca | 59 | [leer](biografias/1920s/johannes-fibiger.md) | [abrir](premios/medicina/1926/johannes-fibiger/README.md) |
+| 1926 | 📖 Literatura | Grazia Deledda | 🇮🇹 Italia | 🇮🇹 Italia | 55 | [leer](biografias/1920s/grazia-deledda.md) | [abrir](premios/literatura/1926/grazia-deledda/README.md) |
+| 1926 | 🕊️ Paz | Aristide Briand | 🇫🇷 Francia | 🇫🇷 Francia | 64 | [leer](biografias/1920s/aristide-briand.md) | [abrir](premios/paz/1926/aristide-briand/README.md) |
+| 1926 | 🕊️ Paz | Gustav Stresemann | 🇩🇪 Alemania | 🇩🇪 Alemania | 48 | [leer](biografias/1920s/gustav-stresemann.md) | [abrir](premios/paz/1926/gustav-stresemann/README.md) |
 
 **Cómo leerla:** «Nació en» usa las fronteras actuales (y entre paréntesis, el Estado de entonces); la nacionalidad es la que tenía al recibir el premio y está [curada a mano](data/curado/README.md), pendiente de verificación externa; la edad es la cumplida el 10 de diciembre del año del premio.
 <!-- tabla:fin -->
 
-Síntesis de cada año: [1901](programa/anios/1901.md) · [1902](programa/anios/1902.md) · [1903](programa/anios/1903.md) · [1904](programa/anios/1904.md) · [1905](programa/anios/1905.md) · [1906](programa/anios/1906.md) · [1907](programa/anios/1907.md) · [1908](programa/anios/1908.md) · [1909](programa/anios/1909.md) · [1910](programa/anios/1910.md) · [1911](programa/anios/1911.md) · [1912](programa/anios/1912.md) · [1913](programa/anios/1913.md) · [1914](programa/anios/1914.md) · [1915](programa/anios/1915.md) · [1916](programa/anios/1916.md) · [1917](programa/anios/1917.md) · [1918](programa/anios/1918.md) · [1919](programa/anios/1919.md) · [1920](programa/anios/1920.md) · [1921](programa/anios/1921.md) · [1922](programa/anios/1922.md) · [1923](programa/anios/1923.md). Todo está pendiente de revisión externa.
+Síntesis de cada año: [1901](programa/anios/1901.md) · [1902](programa/anios/1902.md) · [1903](programa/anios/1903.md) · [1904](programa/anios/1904.md) · [1905](programa/anios/1905.md) · [1906](programa/anios/1906.md) · [1907](programa/anios/1907.md) · [1908](programa/anios/1908.md) · [1909](programa/anios/1909.md) · [1910](programa/anios/1910.md) · [1911](programa/anios/1911.md) · [1912](programa/anios/1912.md) · [1913](programa/anios/1913.md) · [1914](programa/anios/1914.md) · [1915](programa/anios/1915.md) · [1916](programa/anios/1916.md) · [1917](programa/anios/1917.md) · [1918](programa/anios/1918.md) · [1919](programa/anios/1919.md) · [1920](programa/anios/1920.md) · [1921](programa/anios/1921.md) · [1922](programa/anios/1922.md) · [1923](programa/anios/1923.md) · [1924](programa/anios/1924.md) · [1925](programa/anios/1925.md) · [1926](programa/anios/1926.md). Todo está pendiente de revisión externa.
 
 ## 🎯 Objetivo del programa
 
@@ -191,9 +206,9 @@ Para lograrlo, el programa estudia **cada caso a fondo** (un expediente de 20 un
 | Carpeta y ficha oficial por edición | ✅ | 688 (`premios/<disciplina>/<año>/`) |
 | Espacio por galardonado con mapa de 20 unidades | ✅ | 1 036 (`premios/<disciplina>/<año>/<galardonado>/`) |
 | Programa de integración por año, década y conexiones | ✅ | 126 años · 13 décadas · 4 índices de conexiones |
-| Biografía por galardonado (3 000+ palabras), con enlaces de ida y vuelta al expediente | 🟡 | 1 028 fichas con estructura y línea de vida · **117 redactadas** (Einstein y 1901–1923; 3 200–5 300 palabras cada una) |
+| Biografía por galardonado (3 000+ palabras), con enlaces de ida y vuelta al expediente | 🟡 | 1 028 fichas con estructura y línea de vida · **132 redactadas** (Einstein y 1901–1926; 3 200–5 300 palabras cada una) |
 | Sitio web, diagramas SVG y CI | ✅ | GitHub Pages · 1 215 diagramas (línea de vida, años, décadas, páginas) · validación automática |
-| **Expedientes de 20 unidades desarrollados** | 🟡 | **118 de 1 036** (todos los galardonados de 1901 a 1923) |
+| **Expedientes de 20 unidades desarrollados** | 🟡 | **133 de 1 036** (todos los galardonados de 1901 a 1926) |
 | Revisión externa por especialistas | ⬜ | 0 |
 
 > **Honestidad editorial.** Que exista una carpeta con su ficha oficial **no** significa que el premio esté explicado en profundidad: eso ocurre cuando se escriben las 20 unidades. La cobertura documental (estructura) y la completitud pedagógica (contenido) se miden por separado.
@@ -238,7 +253,7 @@ Antes de estudiar una obra, se estudia a quien la hizo. Cada galardonado tiene u
 
 **Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y, junto al nombre del premio, la edad con que se recibieron. Aquí se ve que Einstein recibió el Nobel de Física (año 1921) a los 42 años, diecisiete años después de los trabajos de 1905 que lo originaron.
 
-Estado: **117 de 1 028 redactadas**. Reglas y estructura en la [guía de biografías](docs/BIOGRAFIAS.md); avance en [`biografias.csv`](data/catalog/biografias.csv).
+Estado: **132 de 1 028 redactadas**. Reglas y estructura en la [guía de biografías](docs/BIOGRAFIAS.md); avance en [`biografias.csv`](data/catalog/biografias.csv).
 
 ## 1. Propósito y principios
 
