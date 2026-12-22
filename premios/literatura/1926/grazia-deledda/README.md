@@ -1,75 +1,60 @@
-<!-- generado:nobel-scaffold -->
-# 📖 Literatura 1926 — Grazia Deledda
+# Literatura 1926 — Grazia Deledda · Culpa, comunidad y paisaje en la narrativa sarda
 
-> **Estado pedagógico: ⬜ NO INICIADO.** Esta carpeta es un espacio listo para el expediente de 20 unidades. Los datos de abajo son la ficha oficial; **no es una explicación profunda** hasta que las unidades existan y pasen revisión.
+**Estado:** expediente desarrollado, pendiente de revisión externa (20 unidades). **Tipo de contenido:** guía de lectura crítica de narrativa en italiano, con actividades de análisis textual y de recepción.
 
-[🏠 Inicio](../../../../README.md) · [📅 Año 1926](../../../../programa/anios/1926.md) · [🏅 Premio 1926](../README.md) · [🗂️ Literatura](../../../../premios/literatura/README.md)
+**Tres fechas que no se mezclan:** obras reconocidas, sobre todo de *Elias Portolu* (1900 en revista, 1903 en libro) a *La madre* (1919-1920) · premio del **año 1926**, reservado y anunciado el 10 de noviembre de **1927** · ceremonia el **10 de diciembre de 1927** en Estocolmo.
 
-## 📖 Biografía y línea de vida
-
-[Lee la biografía completa de Grazia Deledda](../../../../biografias/1920s/grazia-deledda.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
+[📖 Biografía de Grazia Deledda — su vida y su obra](../../../../biografias/1920s/grazia-deledda.md) (léela antes de empezar las unidades).
 
 ![Línea de vida de Grazia Deledda](../../../../assets/diagramas/biografias/grazia-deledda.svg)
 
-**Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y la edad con que se recibieron. Sirve para ubicar el premio dentro de la vida y de la época.
+**Cómo leer el diagrama:** el eje es el tiempo; el círculo de color marca el Nobel. La edad que muestra (55 años) se calcula con el año del premio, 1926; al recibirlo, en diciembre de 1927, tenía 56.
 
-## Ficha oficial
-
-| Dato | Valor |
-|---|---|
-| Galardonado | Grazia Deledda |
-| Tipo | persona |
-| Nacimiento / fallecimiento | 1871-09-27 / 1936-08-15 |
-| Premio | Literatura 1926 (`1926-lit`) |
-| Porción del premio | 1 |
-| Fuente oficial del premio | <https://www.nobelprize.org/prizes/literature/1926/summary/> |
-| Fuente oficial del laureado | <https://www.nobelprize.org/laureate/597> |
-
-**Motivación oficial** (texto original en inglés, tal como lo publica la Fundación Nobel):
+**Motivación oficial** (texto original en inglés, Fundación Nobel):
 
 > for her idealistically inspired writings which with plastic clarity picture the life on her native island and with depth and sympathy deal with human problems in general
 
-## Con quién compartió el premio
+Ficha oficial: [premio](https://www.nobelprize.org/prizes/literature/1926/summary/) · [laureado](https://www.nobelprize.org/laureate/597). Premio no compartido: no hay copremiados.
 
-- Premio no compartido.
+[🏠 Inicio](../../../../README.md) · [🏅 Premio 1926](../README.md) · [📅 Año 1926](../../../../programa/anios/1926.md)
 
-## Mapa de las 20 unidades
+## Itinerario completo
 
-![Mapa de las 20 unidades](../../../../assets/diagramas/mapa-20-unidades.svg)
+| Unidad | Tema |
+|---|---|
+| [01](unidad-01.md) | Introducción: qué se aprende al leer a una novelista de la conciencia |
+| [02](unidad-02.md) | Contexto: una isla periférica en la Italia unificada |
+| [03](unidad-03.md) | Galardonados: una autodidacta de Nuoro y su red |
+| [04](unidad-04.md) | Antes del avance: folletín, relato oral, verismo y la isla sin novela |
+| [05](unidad-05.md) | El problema original: qué se hace con una culpa que no se borra |
+| [06](unidad-06.md) | Fundamentos: conceptos para leer a Deledda |
+| [07](unidad-07.md) | Métodos: cómo argumentar sobre una novela escrita en italiano |
+| [08](unidad-08.md) | Cronología: de las revistas romanas a Estocolmo |
+| [09](unidad-09.md) | Contribución: una novela moral con raíces en un lugar preciso |
+| [10](unidad-10.md) | Evidencia primaria: las novelas, sus versiones y el discurso de 1927 |
+| [11](unidad-11.md) | Ejemplos graduados y errores comunes |
+| [12](unidad-12.md) | Recepción: éxito, reservas y un lugar incómodo en el canon |
+| [13](unidad-13.md) | Reconocimiento: qué premió la Academia y cuándo |
+| [14](unidad-14.md) | Debates: verismo, Cerdeña, Pirandello y el régimen |
+| [15](unidad-15.md) | Límites de la obra, de las fuentes y del premio |
+| [16](unidad-16.md) | Aplicaciones: leer, adaptar y enseñar |
+| [17](unidad-17.md) | Conexiones: Verga, los rusos, Lagerlöf, Pirandello y Undset |
+| [18](unidad-18.md) | Ética e impacto: representar a los propios y pertenecer a una época |
+| [19](unidad-19.md) | Proyecto integrador: un ensayo crítico con rúbrica |
+| [20](unidad-20.md) | Síntesis e investigación: qué queda y qué falta |
 
-**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
+## Notas de método
 
-Enfoque de esta disciplina: **lectura crítica en lengua original, análisis textual y recepción**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
+- Cada unidad lleva pregunta, actividad, evidencia y fuentes. Las unidades 19 y 20 son de integración.
+- Las fuentes son sobre todo secundarias de acceso abierto. nobelprize.org respondió con error 403; lo que llega de ese sitio es de segunda mano o está marcado `⚠️ pendiente de verificación`.
+- Deledda murió en 1936 y sus originales italianos son de dominio público en muchos países; las traducciones pueden estar protegidas. El expediente no reproduce los textos: remite a ellos.
+- No es una acreditación formal.
 
-| # | Unidad | Qué debe resolver | Estado |
-|---:|---|---|---|
-| 01 | Introducción | resultado esperado, diagnóstico y mapa de preguntas | ⬜ pendiente |
-| 02 | Contexto | historia y debates previos, evitando presentismo | ⬜ pendiente |
-| 03 | Galardonados | biografías breves, colaboradores, redes y condiciones institucionales | ⬜ pendiente |
-| 04 | Antes del avance | problemas irresueltos y teorías entonces disponibles | ⬜ pendiente |
-| 05 | Problema original | pregunta precisa y condiciones del momento | ⬜ pendiente |
-| 06 | Fundamentos | conceptos, definiciones y supuestos necesarios | ⬜ pendiente |
-| 07 | Métodos | cómo se obtuvieron y evaluaron los argumentos o datos | ⬜ pendiente |
-| 08 | Cronología | versiones iniciales, dificultades y avances acumulativos | ⬜ pendiente |
-| 09 | Contribución | explicación profunda y articulada del fenómeno, obra o iniciativa | ⬜ pendiente |
-| 10 | Evidencia primaria | experimento, documento, obra o corpus original | ⬜ pendiente |
-| 11 | Ejemplos | problemas graduados, representaciones y errores comunes | ⬜ pendiente |
-| 12 | Recepción | réplicas, crítica, recepción literaria o efectos diplomáticos | ⬜ pendiente |
-| 13 | Reconocimiento | qué reconoció realmente el jurado y cuándo se concedió | ⬜ pendiente |
-| 14 | Debates | controversias sustentadas y diversas interpretaciones | ⬜ pendiente |
-| 15 | Límites | alcance, fallas, resultados corregidos y preguntas abiertas | ⬜ pendiente |
-| 16 | Aplicaciones | usos reales y distinción entre ciencia, tecnología e inferencia | ⬜ pendiente |
-| 17 | Conexiones | influencias antes/después y cruces entre categorías | ⬜ pendiente |
-| 18 | Ética e impacto | beneficios, daños, distribución y responsabilidades | ⬜ pendiente |
-| 19 | Práctica | proyecto, rúbrica, autoevaluación, soluciones diferenciadas | ⬜ pendiente |
-| 20 | Síntesis | explicación integradora, bibliografía y nuevas investigaciones | ⬜ pendiente |
+Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel.
 
-## Cómo desarrollar este expediente
+<!-- recursos:inicio -->
+## 📦 Recursos del expediente
 
-1. Copia la [plantilla editorial](../../../../docs/plantillas/expediente.md) y registra fuentes primarias y secundarias reales.
-2. Escribe las unidades en orden, con explicación, ejemplo, actividad y evidencia (referencia: [expediente Einstein 1921](../../../../premios/fisica/1921/einstein/README.md)).
-3. Cada afirmación factual lleva una fuente trazable; lo que no se pueda verificar se marca como pendiente, nunca se inventa.
-4. Al terminar las 20 unidades ejecuta `python scripts/nobel.py check`: el estado pasa a **desarrollado** y las matrices se actualizan solas.
-5. Enlaza el expediente en la [síntesis del año 1926](../../../../programa/anios/1926.md).
-
-Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
+- [Material integral](material_integral.md): las 20 unidades en un solo archivo, con fuentes y puntos pendientes.
+- [Guía de evaluación y rúbrica](evaluaciones/guia_y_rubrica.md): diagnóstico, criterios de evidencia y autoevaluación.
+<!-- recursos:fin -->
