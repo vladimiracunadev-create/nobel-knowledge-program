@@ -1,75 +1,59 @@
-<!-- generado:nobel-scaffold -->
 # ⚛️ Física 1928 — Owen Willans Richardson
 
-> **Estado pedagógico: ⬜ NO INICIADO.** Esta carpeta es un espacio listo para el expediente de 20 unidades. Los datos de abajo son la ficha oficial; **no es una explicación profunda** hasta que las unidades existan y pasen revisión.
+> **Estado pedagógico: expediente desarrollado, pendiente de revisión externa.**
 
 [🏠 Inicio](../../../../README.md) · [📅 Año 1928](../../../../programa/anios/1928.md) · [🏅 Premio 1928](../README.md) · [🗂️ Física](../../../../premios/fisica/README.md)
 
-## 📖 Biografía y línea de vida
-
-[Lee la biografía completa de Owen Willans Richardson](../../../../biografias/1920s/owen-willans-richardson.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
+[📖 Biografía de Owen Willans Richardson](../../../../biografias/1920s/owen-willans-richardson.md) — conviene leerla antes de estudiar el expediente.
 
 ![Línea de vida de Owen Willans Richardson](../../../../assets/diagramas/biografias/owen-willans-richardson.svg)
 
-**Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y la edad con que se recibieron. Sirve para ubicar el premio dentro de la vida y de la época.
+**Cómo leer el diagrama:** el eje es el tiempo; el círculo de color marca el premio Nobel y la edad que le corresponde en el año del premio. Sirve para situar el trabajo de 1901 casi tres décadas antes del reconocimiento.
 
-## Ficha oficial
+## Tres fechas
 
-| Dato | Valor |
+| Momento | Fecha |
 |---|---|
-| Galardonado | Owen Willans Richardson |
-| Tipo | persona |
-| Nacimiento / fallecimiento | 1879-04-26 / 1959-02-15 |
-| Premio | Física 1928 (`1928-phy`) |
-| Porción del premio | 1 |
-| Fuente oficial del premio | <https://www.nobelprize.org/prizes/physics/1928/summary/> |
-| Fuente oficial del laureado | <https://www.nobelprize.org/laureate/35> |
+| Trabajo reconocido | desde 1901 (ley de emisión) |
+| Año del premio | 1928 (reservado y concedido en 1929) |
+| Ceremonia | 10 de diciembre de 1929 |
 
-**Motivación oficial** (texto original en inglés, tal como lo publica la Fundación Nobel):
+**Motivación oficial** (texto original en inglés):
 
 > for his work on the thermionic phenomenon and especially for the discovery of the law named after him
 
-## Con quién compartió el premio
+**Copremiados:** ninguno; el premio no fue compartido.
 
-- Premio no compartido.
+## Las 20 unidades
 
-## Mapa de las 20 unidades
-
-![Mapa de las 20 unidades](../../../../assets/diagramas/mapa-20-unidades.svg)
-
-**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
-
-Enfoque de esta disciplina: **modelos, ecuaciones, instrumentos y réplica experimental**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
-
-| # | Unidad | Qué debe resolver | Estado |
-|---:|---|---|---|
-| 01 | Introducción | resultado esperado, diagnóstico y mapa de preguntas | ⬜ pendiente |
-| 02 | Contexto | historia y debates previos, evitando presentismo | ⬜ pendiente |
-| 03 | Galardonados | biografías breves, colaboradores, redes y condiciones institucionales | ⬜ pendiente |
-| 04 | Antes del avance | problemas irresueltos y teorías entonces disponibles | ⬜ pendiente |
-| 05 | Problema original | pregunta precisa y condiciones del momento | ⬜ pendiente |
-| 06 | Fundamentos | conceptos, definiciones y supuestos necesarios | ⬜ pendiente |
-| 07 | Métodos | cómo se obtuvieron y evaluaron los argumentos o datos | ⬜ pendiente |
-| 08 | Cronología | versiones iniciales, dificultades y avances acumulativos | ⬜ pendiente |
-| 09 | Contribución | explicación profunda y articulada del fenómeno, obra o iniciativa | ⬜ pendiente |
-| 10 | Evidencia primaria | experimento, documento, obra o corpus original | ⬜ pendiente |
-| 11 | Ejemplos | problemas graduados, representaciones y errores comunes | ⬜ pendiente |
-| 12 | Recepción | réplicas, crítica, recepción literaria o efectos diplomáticos | ⬜ pendiente |
-| 13 | Reconocimiento | qué reconoció realmente el jurado y cuándo se concedió | ⬜ pendiente |
-| 14 | Debates | controversias sustentadas y diversas interpretaciones | ⬜ pendiente |
-| 15 | Límites | alcance, fallas, resultados corregidos y preguntas abiertas | ⬜ pendiente |
-| 16 | Aplicaciones | usos reales y distinción entre ciencia, tecnología e inferencia | ⬜ pendiente |
-| 17 | Conexiones | influencias antes/después y cruces entre categorías | ⬜ pendiente |
-| 18 | Ética e impacto | beneficios, daños, distribución y responsabilidades | ⬜ pendiente |
-| 19 | Práctica | proyecto, rúbrica, autoevaluación, soluciones diferenciadas | ⬜ pendiente |
-| 20 | Síntesis | explicación integradora, bibliografía y nuevas investigaciones | ⬜ pendiente |
-
-## Cómo desarrollar este expediente
-
-1. Copia la [plantilla editorial](../../../../docs/plantillas/expediente.md) y registra fuentes primarias y secundarias reales.
-2. Escribe las unidades en orden, con explicación, ejemplo, actividad y evidencia (referencia: [expediente Einstein 1921](../../../../premios/fisica/1921/einstein/README.md)).
-3. Cada afirmación factual lleva una fuente trazable; lo que no se pueda verificar se marca como pendiente, nunca se inventa.
-4. Al terminar las 20 unidades ejecuta `python scripts/nobel.py check`: el estado pasa a **desarrollado** y las matrices se actualizan solas.
-5. Enlaza el expediente en la [síntesis del año 1928](../../../../programa/anios/1928.md).
+| # | Unidad |
+|---:|---|
+| 01 | [Introducción: una corriente que sale del calor](unidad-01.md) |
+| 02 | [Contexto: de la chispa al electrón](unidad-02.md) |
+| 03 | [Galardonados: un físico y su red](unidad-03.md) |
+| 04 | [Antes del avance: lo que no se podía decidir](unidad-04.md) |
+| 05 | [El problema original: cuánta carga, a qué temperatura](unidad-05.md) |
+| 06 | [Fundamentos: barrera, temperatura y función de trabajo](unidad-06.md) |
+| 07 | [Métodos: medir un goteo de electrones](unidad-07.md) |
+| 08 | [Cronología: tres décadas de acumulación](unidad-08.md) |
+| 09 | [La contribución: una ley y un campo de estudio](unidad-09.md) |
+| 10 | [Evidencia primaria: tres documentos para leer](unidad-10.md) |
+| 11 | [Ejemplos: tres problemas graduados](unidad-11.md) |
+| 12 | [Recepción: dudas, réplicas y apoyos](unidad-12.md) |
+| 13 | [Reconocimiento: qué se premió y cuándo](unidad-13.md) |
+| 14 | [Debates: origen, datos y nombres](unidad-14.md) |
+| 15 | [Límites: dónde la ley deja de bastar](unidad-15.md) |
+| 16 | [Aplicaciones: ciencia, tecnología e inferencia](unidad-16.md) |
+| 17 | [Conexiones: antes, después y alrededor](unidad-17.md) |
+| 18 | [Ética e impacto: a quién sirvió la ley](unidad-18.md) |
+| 19 | [Práctica: proyecto integrador y evaluación](unidad-19.md) |
+| 20 | [Síntesis: una ley que sobrevivió a su modelo](unidad-20.md) |
 
 Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
+
+<!-- recursos:inicio -->
+## 📦 Recursos del expediente
+
+- [Material integral](material_integral.md): las 20 unidades en un solo archivo, con fuentes y puntos pendientes.
+- [Guía de evaluación y rúbrica](evaluaciones/guia_y_rubrica.md): diagnóstico, criterios de evidencia y autoevaluación.
+<!-- recursos:fin -->
