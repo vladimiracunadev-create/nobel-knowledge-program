@@ -1,75 +1,74 @@
-<!-- generado:nobel-scaffold -->
-# 🧪 Química 1926 — The Svedberg
+# 🧪 Química 1926 — The Svedberg · Sistemas dispersos y ultracentrífuga
 
-> **Estado pedagógico: ⬜ NO INICIADO.** Esta carpeta es un espacio listo para el expediente de 20 unidades. Los datos de abajo son la ficha oficial; **no es una explicación profunda** hasta que las unidades existan y pasen revisión.
+**Estado:** expediente desarrollado, pendiente de revisión externa. **Contenido:** 20 unidades con explicación, cálculos comprobados con Python, actividades y evidencias; lo no verificable lleva la marca `⚠️ pendiente de verificación`.
 
-[🏠 Inicio](../../../../README.md) · [📅 Año 1926](../../../../programa/anios/1926.md) · [🏅 Premio 1926](../README.md) · [🗂️ Química](../../../../premios/quimica/README.md)
+**Importante: tres fechas distintas.** El trabajo reconocido se sitúa sobre todo entre **1905 y 1926** (coloides, movimiento browniano, ultracentrífuga de 1923–1926); el premio corresponde al **año 1926** (no compartido); la **ceremonia** fue el **10 de diciembre de 1926** en Estocolmo. La conferencia Nobel, *The ultracentrifuge*, tiene fecha del 19 de mayo de 1927.
 
-## 📖 Biografía y línea de vida
+[🏠 Inicio](../../../../README.md) · [📅 Año 1926](../../../../programa/anios/1926.md) · [🏅 Premio 1926](../README.md) · [🗂️ Química](../../README.md)
 
-[Lee la biografía completa de The Svedberg](../../../../biografias/1920s/the-svedberg.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
+[📖 Biografía: The Svedberg, su vida y su obra](../../../../biografias/1920s/the-svedberg.md) (léela antes de empezar las unidades).
 
 ![Línea de vida de The Svedberg](../../../../assets/diagramas/biografias/the-svedberg.svg)
 
-**Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y la edad con que se recibieron. Sirve para ubicar el premio dentro de la vida y de la época.
+**Cómo leer el diagrama:** el eje es el tiempo; el círculo de color marca el Nobel y la edad con que se recibió (42 años). Ubica el premio dentro de la vida y la época.
 
 ## Ficha oficial
 
 | Dato | Valor |
 |---|---|
 | Galardonado | The Svedberg |
-| Tipo | persona |
-| Nacimiento / fallecimiento | 1884-08-30 / 1971-02-25 |
-| Premio | Química 1926 (`1926-chem`) |
-| Porción del premio | 1 |
+| Nacimiento / fallecimiento | 1884-08-30 / 1971-02-25 (otras fuentes dan el 24 o el 26) |
+| Premio | Química 1926 (`1926-chem`), porción 1, no compartido |
 | Fuente oficial del premio | <https://www.nobelprize.org/prizes/chemistry/1926/summary/> |
 | Fuente oficial del laureado | <https://www.nobelprize.org/laureate/183> |
 
-**Motivación oficial** (texto original en inglés, tal como lo publica la Fundación Nobel):
+**Motivación oficial** (original en inglés):
 
 > for his work on disperse systems
 
-## Con quién compartió el premio
+**Con quién compartió el premio:** premio no compartido.
 
-- Premio no compartido.
+## Itinerario completo
 
-## Mapa de las 20 unidades
+| Unidad | Tema | Unidad | Tema |
+|---|---|---|---|
+| [01](unidad-01.md) | Introducción | [11](unidad-11.md) | Ejemplos con cálculo |
+| [02](unidad-02.md) | Contexto | [12](unidad-12.md) | Recepción |
+| [03](unidad-03.md) | Galardonado y red | [13](unidad-13.md) | Reconocimiento |
+| [04](unidad-04.md) | Antes del avance | [14](unidad-14.md) | Debates |
+| [05](unidad-05.md) | Problema original | [15](unidad-15.md) | Límites |
+| [06](unidad-06.md) | Fundamentos | [16](unidad-16.md) | Aplicaciones |
+| [07](unidad-07.md) | Métodos | [17](unidad-17.md) | Conexiones |
+| [08](unidad-08.md) | Cronología | [18](unidad-18.md) | Ética e impacto |
+| [09](unidad-09.md) | Contribución | [19](unidad-19.md) | Práctica y proyecto |
+| [10](unidad-10.md) | Evidencia primaria | [20](unidad-20.md) | Síntesis e investigación |
 
-![Mapa de las 20 unidades](../../../../assets/diagramas/mapa-20-unidades.svg)
+Las unidades 4, 6, 7, 10, 11, 14, 15 y 19 contienen cálculos comprobados. No hay montajes de centrifugación ni prácticas de laboratorio: se trabaja con datos de manual o ficticios, siempre identificados.
 
-**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
+## Claves de fuentes
 
-Enfoque de esta disciplina: **reacciones, estructuras, síntesis y reproducibilidad**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
+| Clave | Fuente |
+|---|---|
+| DSB | [Claesson y Pedersen, *Complete Dictionary of Scientific Biography* (Encyclopedia.com)](https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/svedberg-theodor) |
+| UU / UUT | Universidad de Uppsala: [biografía](https://www.uu.se/en/about-uu/history/prominent-people/theodor-the-svedberg) · [instituto 1945–1977](https://uu.se/en/research/the-svedberg-laboratory/before-decommission/1945-1977) |
+| UD | [Universidad de Delaware, contexto del artículo de 1926](https://www1.udel.edu/chem/white/teaching/CHEM342/SvedbergBkgd98.html) |
+| EBS | [EBSCO, desarrollo de la ultracentrífuga](https://www.ebsco.com/research-starters/history/svedberg-develops-ultracentrifuge) |
+| EU | [EuChemS](https://www.euchems.eu/communication/publications/100-distinguished-european-chemists/20th-century/svedberg-theodor-h-e/) |
+| ZI | [V. Ziemann, *Swedish Beams*, arXiv:2404.07088](https://arxiv.org/pdf/2404.07088) |
+| FI | [Instituto Franklin](https://fi.edu/laureates/svedberg) |
+| EIN | Nota editorial sobre movimiento browniano de los *Collected Papers of Albert Einstein*, vol. 2 (solo fragmentos de buscador) ⚠️ pendiente de verificación |
+| AT / AA | Wikipedia: [Tiselius](https://en.wikipedia.org/wiki/Arne_Tiselius) · [Andreen](https://en.wikipedia.org/wiki/Andrea_Andreen) |
+| WSV | [Wikipedia en sueco](https://sv.wikipedia.org/wiki/The_Svedberg) |
+| ULT / SVU | Wikipedia: [ultracentrífuga](https://en.wikipedia.org/wiki/Ultracentrifuge) · [unidad svedberg](https://en.wikipedia.org/wiki/Svedberg) |
+| B1 | [Biografía de este programa](../../../../biografias/1920s/the-svedberg.md) |
 
-| # | Unidad | Qué debe resolver | Estado |
-|---:|---|---|---|
-| 01 | Introducción | resultado esperado, diagnóstico y mapa de preguntas | ⬜ pendiente |
-| 02 | Contexto | historia y debates previos, evitando presentismo | ⬜ pendiente |
-| 03 | Galardonados | biografías breves, colaboradores, redes y condiciones institucionales | ⬜ pendiente |
-| 04 | Antes del avance | problemas irresueltos y teorías entonces disponibles | ⬜ pendiente |
-| 05 | Problema original | pregunta precisa y condiciones del momento | ⬜ pendiente |
-| 06 | Fundamentos | conceptos, definiciones y supuestos necesarios | ⬜ pendiente |
-| 07 | Métodos | cómo se obtuvieron y evaluaron los argumentos o datos | ⬜ pendiente |
-| 08 | Cronología | versiones iniciales, dificultades y avances acumulativos | ⬜ pendiente |
-| 09 | Contribución | explicación profunda y articulada del fenómeno, obra o iniciativa | ⬜ pendiente |
-| 10 | Evidencia primaria | experimento, documento, obra o corpus original | ⬜ pendiente |
-| 11 | Ejemplos | problemas graduados, representaciones y errores comunes | ⬜ pendiente |
-| 12 | Recepción | réplicas, crítica, recepción literaria o efectos diplomáticos | ⬜ pendiente |
-| 13 | Reconocimiento | qué reconoció realmente el jurado y cuándo se concedió | ⬜ pendiente |
-| 14 | Debates | controversias sustentadas y diversas interpretaciones | ⬜ pendiente |
-| 15 | Límites | alcance, fallas, resultados corregidos y preguntas abiertas | ⬜ pendiente |
-| 16 | Aplicaciones | usos reales y distinción entre ciencia, tecnología e inferencia | ⬜ pendiente |
-| 17 | Conexiones | influencias antes/después y cruces entre categorías | ⬜ pendiente |
-| 18 | Ética e impacto | beneficios, daños, distribución y responsabilidades | ⬜ pendiente |
-| 19 | Práctica | proyecto, rúbrica, autoevaluación, soluciones diferenciadas | ⬜ pendiente |
-| 20 | Síntesis | explicación integradora, bibliografía y nuevas investigaciones | ⬜ pendiente |
-
-## Cómo desarrollar este expediente
-
-1. Copia la [plantilla editorial](../../../../docs/plantillas/expediente.md) y registra fuentes primarias y secundarias reales.
-2. Escribe las unidades en orden, con explicación, ejemplo, actividad y evidencia (referencia: [expediente Einstein 1921](../../../../premios/fisica/1921/einstein/README.md)).
-3. Cada afirmación factual lleva una fuente trazable; lo que no se pueda verificar se marca como pendiente, nunca se inventa.
-4. Al terminar las 20 unidades ejecuta `python scripts/nobel.py check`: el estado pasa a **desarrollado** y las matrices se actualizan solas.
-5. Enlaza el expediente en la [síntesis del año 1926](../../../../programa/anios/1926.md).
+**Prerrequisitos:** aritmética, logaritmos y nociones elementales de fuerza y energía. Las páginas de la Fundación Nobel rechazaron la consulta automática (HTTP 403) y no se abrieron; tampoco se consultó el texto de los artículos originales ni la memoria de la Royal Society.
 
 Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
+
+<!-- recursos:inicio -->
+## 📦 Recursos del expediente
+
+- [Material integral](material_integral.md): las 20 unidades en un solo archivo, con fuentes y puntos pendientes.
+- [Guía de evaluación y rúbrica](evaluaciones/guia_y_rubrica.md): diagnóstico, criterios de evidencia y autoevaluación.
+<!-- recursos:fin -->
