@@ -1,75 +1,61 @@
-<!-- generado:nobel-scaffold -->
-# 📖 Literatura 1915 — Romain Rolland
+# 📖 Literatura 1915 — Romain Rolland · «Jean-Christophe» y una conciencia en tiempos de guerra
 
-> **Estado pedagógico: ⬜ NO INICIADO.** Esta carpeta es un espacio listo para el expediente de 20 unidades. Los datos de abajo son la ficha oficial; **no es una explicación profunda** hasta que las unidades existan y pasen revisión.
+**Estado:** expediente desarrollado (20 unidades), pendiente de revisión externa. **Tipo de contenido:** guía de lectura crítica de narrativa, ensayo y documentos históricos.
 
-[🏠 Inicio](../../../../README.md) · [📅 Año 1915](../../../../programa/anios/1915.md) · [🏅 Premio 1915](../README.md) · [🗂️ Literatura](../../../../premios/literatura/README.md)
+**Tres fechas que no se mezclan:** obra principal, *Jean-Christophe*, 1904-1912 (los artículos de *Au-dessus de la mêlée* son de 1914-1915) · premio del **año 1915**, anunciado el **9 de noviembre de 1916** tras reservarse en diciembre de 1915 · ceremonia: **10 de diciembre de 1916** según Wikipedia `⚠️ pendiente de verificación` (no se ha confirmado que hubiera acto en plena guerra).
 
-## 📖 Biografía y línea de vida
-
-[Lee la biografía completa de Romain Rolland](../../../../biografias/1910s/romain-rolland.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
+[📖 Biografía de Romain Rolland — su vida y su obra](../../../../biografias/1910s/romain-rolland.md) (léela antes de empezar las unidades).
 
 ![Línea de vida de Romain Rolland](../../../../assets/diagramas/biografias/romain-rolland.svg)
 
-**Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y la edad con que se recibieron. Sirve para ubicar el premio dentro de la vida y de la época.
+**Cómo leer el diagrama:** el eje es el tiempo; el círculo de color marca el Nobel y la edad con que se recibió (49 años en el año del premio; tenía 50 cuando se anunció). Sirve para ubicar el premio dentro de la vida y de la época.
 
-## Ficha oficial
-
-| Dato | Valor |
-|---|---|
-| Galardonado | Romain Rolland |
-| Tipo | persona |
-| Nacimiento / fallecimiento | 1866-01-29 / 1944-12-30 |
-| Premio | Literatura 1915 (`1915-lit`) |
-| Porción del premio | 1 |
-| Fuente oficial del premio | <https://www.nobelprize.org/prizes/literature/1915/summary/> |
-| Fuente oficial del laureado | <https://www.nobelprize.org/laureate/584> |
-
-**Motivación oficial** (texto original en inglés, tal como lo publica la Fundación Nobel):
+**Motivación oficial** (texto original en inglés, Fundación Nobel):
 
 > as a tribute to the lofty idealism of his literary production and to the sympathy and love of truth with which he has described different types of human beings
 
-## Con quién compartió el premio
+Ficha oficial: [premio](https://www.nobelprize.org/prizes/literature/1915/summary/) · [laureado](https://www.nobelprize.org/laureate/584). Premio no compartido.
 
-- Premio no compartido.
+[🏠 Inicio](../../../../README.md) · [🏅 Premio 1915](../README.md) · [📅 Año 1915](../../../../programa/anios/1915.md)
 
-## Mapa de las 20 unidades
+## Itinerario completo
 
-![Mapa de las 20 unidades](../../../../assets/diagramas/mapa-20-unidades.svg)
+| Unidad | Tema |
+|---|---|
+| [01](unidad-01.md) | Introducción: leer a un novelista y a un testigo sin confundirlos |
+| [02](unidad-02.md) | Contexto: la Europa de la Tercera República, la guerra y la revolución |
+| [03](unidad-03.md) | El galardonado y su red: historiador de la música, novelista, intermediario |
+| [04](unidad-04.md) | Antes del avance: la novela total, la biografía heroica y el teatro del pueblo |
+| [05](unidad-05.md) | El problema original: contar una vida entera y no entregar la razón a la guerra |
+| [06](unidad-06.md) | Fundamentos: conceptos para leer a Rolland |
+| [07](unidad-07.md) | Métodos: cómo leer una novela larga, un artículo de guerra y un diario |
+| [08](unidad-08.md) | Cronología: de Clamecy al Nobel y después |
+| [09](unidad-09.md) | Contribución: «Jean-Christophe» como novela de una conciencia europea |
+| [10](unidad-10.md) | Evidencia primaria: los textos y los documentos |
+| [11](unidad-11.md) | Ejemplos graduados y errores comunes |
+| [12](unidad-12.md) | Recepción: el éxito de la novela y la tormenta de 1914 |
+| [13](unidad-13.md) | Reconocimiento: qué premió el jurado y cuándo |
+| [14](unidad-14.md) | Debates: ¿neutralidad o lucidez?, ¿humanista o compañero de viaje? |
+| [15](unidad-15.md) | Límites de la obra, de las fuentes y del juicio |
+| [16](unidad-16.md) | Aplicaciones: qué se puede hacer hoy con Rolland |
+| [17](unidad-17.md) | Conexiones: otros premiados, otras disciplinas |
+| [18](unidad-18.md) | Ética e impacto: la responsabilidad del que tiene prestigio |
+| [19](unidad-19.md) | Práctica: proyecto integrador con rúbrica |
+| [20](unidad-20.md) | Síntesis: qué queda, qué se sabe y qué falta investigar |
 
-**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
+## Notas de método
 
-Enfoque de esta disciplina: **lectura crítica en lengua original, análisis textual y recepción**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
+- Cada unidad lleva actividad, evidencia y fuentes; las unidades 01 a 18 incluyen además una pregunta. Las 19 y 20 son de integración.
+- Las páginas de la Fundación Nobel no se pudieron abrir directamente; la información sobre la decisión procede de Wikipedia y debe contrastarse.
+- Los juicios sobre el apoyo a la URSS se apoyan en documentos y en estudios de Sophie Cœuré; lo no comprobado se declara.
+- Rolland murió en 1944; las ediciones antiguas enlazadas son de libre acceso, y el expediente no reproduce pasajes extensos.
+- No es una acreditación formal.
 
-| # | Unidad | Qué debe resolver | Estado |
-|---:|---|---|---|
-| 01 | Introducción | resultado esperado, diagnóstico y mapa de preguntas | ⬜ pendiente |
-| 02 | Contexto | historia y debates previos, evitando presentismo | ⬜ pendiente |
-| 03 | Galardonados | biografías breves, colaboradores, redes y condiciones institucionales | ⬜ pendiente |
-| 04 | Antes del avance | problemas irresueltos y teorías entonces disponibles | ⬜ pendiente |
-| 05 | Problema original | pregunta precisa y condiciones del momento | ⬜ pendiente |
-| 06 | Fundamentos | conceptos, definiciones y supuestos necesarios | ⬜ pendiente |
-| 07 | Métodos | cómo se obtuvieron y evaluaron los argumentos o datos | ⬜ pendiente |
-| 08 | Cronología | versiones iniciales, dificultades y avances acumulativos | ⬜ pendiente |
-| 09 | Contribución | explicación profunda y articulada del fenómeno, obra o iniciativa | ⬜ pendiente |
-| 10 | Evidencia primaria | experimento, documento, obra o corpus original | ⬜ pendiente |
-| 11 | Ejemplos | problemas graduados, representaciones y errores comunes | ⬜ pendiente |
-| 12 | Recepción | réplicas, crítica, recepción literaria o efectos diplomáticos | ⬜ pendiente |
-| 13 | Reconocimiento | qué reconoció realmente el jurado y cuándo se concedió | ⬜ pendiente |
-| 14 | Debates | controversias sustentadas y diversas interpretaciones | ⬜ pendiente |
-| 15 | Límites | alcance, fallas, resultados corregidos y preguntas abiertas | ⬜ pendiente |
-| 16 | Aplicaciones | usos reales y distinción entre ciencia, tecnología e inferencia | ⬜ pendiente |
-| 17 | Conexiones | influencias antes/después y cruces entre categorías | ⬜ pendiente |
-| 18 | Ética e impacto | beneficios, daños, distribución y responsabilidades | ⬜ pendiente |
-| 19 | Práctica | proyecto, rúbrica, autoevaluación, soluciones diferenciadas | ⬜ pendiente |
-| 20 | Síntesis | explicación integradora, bibliografía y nuevas investigaciones | ⬜ pendiente |
+Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel.
 
-## Cómo desarrollar este expediente
+<!-- recursos:inicio -->
+## 📦 Recursos del expediente
 
-1. Copia la [plantilla editorial](../../../../docs/plantillas/expediente.md) y registra fuentes primarias y secundarias reales.
-2. Escribe las unidades en orden, con explicación, ejemplo, actividad y evidencia (referencia: [expediente Einstein 1921](../../../../premios/fisica/1921/einstein/README.md)).
-3. Cada afirmación factual lleva una fuente trazable; lo que no se pueda verificar se marca como pendiente, nunca se inventa.
-4. Al terminar las 20 unidades ejecuta `python scripts/nobel.py check`: el estado pasa a **desarrollado** y las matrices se actualizan solas.
-5. Enlaza el expediente en la [síntesis del año 1915](../../../../programa/anios/1915.md).
-
-Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
+- [Material integral](material_integral.md): las 20 unidades en un solo archivo, con fuentes y puntos pendientes.
+- [Guía de evaluación y rúbrica](evaluaciones/guia_y_rubrica.md): diagnóstico, criterios de evidencia y autoevaluación.
+<!-- recursos:fin -->
