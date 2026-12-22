@@ -1,75 +1,60 @@
-<!-- generado:nobel-scaffold -->
-# 📖 Literatura 1921 — Anatole France
+# Literatura 1921 — Anatole France · Claridad, ironía y juicio
 
-> **Estado pedagógico: ⬜ NO INICIADO.** Esta carpeta es un espacio listo para el expediente de 20 unidades. Los datos de abajo son la ficha oficial; **no es una explicación profunda** hasta que las unidades existan y pasen revisión.
+**Estado:** expediente desarrollado, pendiente de revisión externa. **Tipo de contenido:** guía de lectura crítica de narrativa y sátira, con actividades de análisis textual y de recepción.
 
-[🏠 Inicio](../../../../README.md) · [📅 Año 1921](../../../../programa/anios/1921.md) · [🏅 Premio 1921](../README.md) · [🗂️ Literatura](../../../../premios/literatura/README.md)
+**Tres fechas que no se mezclan:** obras principales, de 1881 a 1914 · premio del **año 1921** · ceremonia el **10 de diciembre de 1921** en Estocolmo.
 
-## 📖 Biografía y línea de vida
-
-[Lee la biografía completa de Anatole France](../../../../biografias/1920s/anatole-france.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
+[📖 Biografía de Anatole France — su vida y su obra](../../../../biografias/1920s/anatole-france.md) (léela antes de empezar las unidades).
 
 ![Línea de vida de Anatole France](../../../../assets/diagramas/biografias/anatole-france.svg)
 
-**Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y la edad con que se recibieron. Sirve para ubicar el premio dentro de la vida y de la época.
+**Cómo leer el diagrama:** el eje es el tiempo; el círculo de color marca el Nobel y la edad con que se recibió (77 años). Sirve para ubicar el premio dentro de la vida y de la época.
 
-## Ficha oficial
-
-| Dato | Valor |
-|---|---|
-| Galardonado | Anatole France |
-| Tipo | persona |
-| Nacimiento / fallecimiento | 1844-04-16 / 1924-10-12 |
-| Premio | Literatura 1921 (`1921-lit`) |
-| Porción del premio | 1 |
-| Fuente oficial del premio | <https://www.nobelprize.org/prizes/literature/1921/summary/> |
-| Fuente oficial del laureado | <https://www.nobelprize.org/laureate/590> |
-
-**Motivación oficial** (texto original en inglés, tal como lo publica la Fundación Nobel):
+**Motivación oficial** (texto original en inglés, Fundación Nobel):
 
 > in recognition of his brilliant literary achievements, characterized as they are by a nobility of style, a profound human sympathy, grace, and a true Gallic temperament
 
-## Con quién compartió el premio
+Ficha oficial: [premio](https://www.nobelprize.org/prizes/literature/1921/summary/) · [laureado](https://www.nobelprize.org/laureate/590). Premio no compartido.
 
-- Premio no compartido.
+[🏠 Inicio](../../../../README.md) · [🏅 Premio 1921](../README.md) · [📅 Año 1921](../../../../programa/anios/1921.md)
 
-## Mapa de las 20 unidades
+## Itinerario completo
 
-![Mapa de las 20 unidades](../../../../assets/diagramas/mapa-20-unidades.svg)
+| Unidad | Tema |
+|---|---|
+| [01](unidad-01.md) | Introducción: qué significa premiar una manera de escribir |
+| [02](unidad-02.md) | Contexto: la Tercera República, sus crisis y sus libros |
+| [03](unidad-03.md) | El galardonado y su red |
+| [04](unidad-04.md) | Antes de France: la prosa clásica, el escepticismo y la sátira |
+| [05](unidad-05.md) | El problema original: juzgar sin predicar |
+| [06](unidad-06.md) | Fundamentos: conceptos para leer a France |
+| [07](unidad-07.md) | Métodos: cómo leer la ironía y cómo argumentar sobre ella |
+| [08](unidad-08.md) | Cronología: de la librería al Nobel |
+| [09](unidad-09.md) | Contribución: una prosa clásica que convierte la ironía en juicio |
+| [10](unidad-10.md) | Evidencia primaria: los libros y los dos discursos |
+| [11](unidad-11.md) | Ejemplos graduados y errores comunes |
+| [12](unidad-12.md) | Recepción: admiración, condena y olvido |
+| [13](unidad-13.md) | Reconocimiento: qué premió el jurado y cuándo |
+| [14](unidad-14.md) | Debates: estilo, política y religión |
+| [15](unidad-15.md) | Límites de la obra, del premio y de este expediente |
+| [16](unidad-16.md) | Aplicaciones: leer, enseñar y adaptar |
+| [17](unidad-17.md) | Conexiones: antes, después y entre disciplinas |
+| [18](unidad-18.md) | Ética e impacto: la responsabilidad de quien ironiza |
+| [19](unidad-19.md) | Proyecto integrador: un dossier crítico sobre la ironía |
+| [20](unidad-20.md) | Síntesis e investigación: qué queda de una gracia clásica |
 
-**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
+## Notas de método
 
-Enfoque de esta disciplina: **lectura crítica en lengua original, análisis textual y recepción**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
+- Cada unidad lleva actividad, evidencia y fuentes; las unidades 01 a 18 llevan además una pregunta. Las 19 y 20 son de integración.
+- Las fuentes son sobre todo secundarias de acceso abierto y reproducciones de los discursos de 1921. nobelprize.org devolvió un error 403, así que lo que viene de ese sitio llega de segunda mano o está marcado `⚠️ pendiente de verificación`.
+- Las obras de France son de dominio público en Francia; el expediente las resume y remite a las ediciones libres.
+- No es una acreditación formal.
 
-| # | Unidad | Qué debe resolver | Estado |
-|---:|---|---|---|
-| 01 | Introducción | resultado esperado, diagnóstico y mapa de preguntas | ⬜ pendiente |
-| 02 | Contexto | historia y debates previos, evitando presentismo | ⬜ pendiente |
-| 03 | Galardonados | biografías breves, colaboradores, redes y condiciones institucionales | ⬜ pendiente |
-| 04 | Antes del avance | problemas irresueltos y teorías entonces disponibles | ⬜ pendiente |
-| 05 | Problema original | pregunta precisa y condiciones del momento | ⬜ pendiente |
-| 06 | Fundamentos | conceptos, definiciones y supuestos necesarios | ⬜ pendiente |
-| 07 | Métodos | cómo se obtuvieron y evaluaron los argumentos o datos | ⬜ pendiente |
-| 08 | Cronología | versiones iniciales, dificultades y avances acumulativos | ⬜ pendiente |
-| 09 | Contribución | explicación profunda y articulada del fenómeno, obra o iniciativa | ⬜ pendiente |
-| 10 | Evidencia primaria | experimento, documento, obra o corpus original | ⬜ pendiente |
-| 11 | Ejemplos | problemas graduados, representaciones y errores comunes | ⬜ pendiente |
-| 12 | Recepción | réplicas, crítica, recepción literaria o efectos diplomáticos | ⬜ pendiente |
-| 13 | Reconocimiento | qué reconoció realmente el jurado y cuándo se concedió | ⬜ pendiente |
-| 14 | Debates | controversias sustentadas y diversas interpretaciones | ⬜ pendiente |
-| 15 | Límites | alcance, fallas, resultados corregidos y preguntas abiertas | ⬜ pendiente |
-| 16 | Aplicaciones | usos reales y distinción entre ciencia, tecnología e inferencia | ⬜ pendiente |
-| 17 | Conexiones | influencias antes/después y cruces entre categorías | ⬜ pendiente |
-| 18 | Ética e impacto | beneficios, daños, distribución y responsabilidades | ⬜ pendiente |
-| 19 | Práctica | proyecto, rúbrica, autoevaluación, soluciones diferenciadas | ⬜ pendiente |
-| 20 | Síntesis | explicación integradora, bibliografía y nuevas investigaciones | ⬜ pendiente |
+Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel.
 
-## Cómo desarrollar este expediente
+<!-- recursos:inicio -->
+## 📦 Recursos del expediente
 
-1. Copia la [plantilla editorial](../../../../docs/plantillas/expediente.md) y registra fuentes primarias y secundarias reales.
-2. Escribe las unidades en orden, con explicación, ejemplo, actividad y evidencia (referencia: [expediente Einstein 1921](../../../../premios/fisica/1921/einstein/README.md)).
-3. Cada afirmación factual lleva una fuente trazable; lo que no se pueda verificar se marca como pendiente, nunca se inventa.
-4. Al terminar las 20 unidades ejecuta `python scripts/nobel.py check`: el estado pasa a **desarrollado** y las matrices se actualizan solas.
-5. Enlaza el expediente en la [síntesis del año 1921](../../../../programa/anios/1921.md).
-
-Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
+- [Material integral](material_integral.md): las 20 unidades en un solo archivo, con fuentes y puntos pendientes.
+- [Guía de evaluación y rúbrica](evaluaciones/guia_y_rubrica.md): diagnóstico, criterios de evidencia y autoevaluación.
+<!-- recursos:fin -->
