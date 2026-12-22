@@ -1,75 +1,72 @@
-<!-- generado:nobel-scaffold -->
-# 🧪 Química 1907 — Eduard Buchner
+# 🧪 Química 1907 — Eduard Buchner · Fermentación sin células
 
-> **Estado pedagógico: ⬜ NO INICIADO.** Esta carpeta es un espacio listo para el expediente de 20 unidades. Los datos de abajo son la ficha oficial; **no es una explicación profunda** hasta que las unidades existan y pasen revisión.
+**Estado:** expediente desarrollado, pendiente de revisión externa. **Contenido:** 20 unidades con explicación, cálculos comprobados, actividades y evidencias; lo no verificable lleva la marca `⚠️ pendiente de verificación`.
 
-[🏠 Inicio](../../../../README.md) · [📅 Año 1907](../../../../programa/anios/1907.md) · [🏅 Premio 1907](../README.md) · [🗂️ Química](../../../../premios/quimica/README.md)
+**Importante: tres fechas distintas.** El trabajo reconocido es de **1896–1897** (comunicación preliminar fechada en enero de 1897), con desarrollos posteriores; el premio corresponde al **año 1907** (no compartido); la **ceremonia** fue el **10 de diciembre de 1907** en Estocolmo (la conferencia Nobel, el 11).
 
-## 📖 Biografía y línea de vida
+[🏠 Inicio](../../../../README.md) · [📅 Año 1907](../../../../programa/anios/1907.md) · [🏅 Premio 1907](../README.md) · [🗂️ Química](../../README.md)
 
-[Lee la biografía completa de Eduard Buchner](../../../../biografias/1900s/eduard-buchner.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
+[📖 Biografía: Eduard Buchner, su vida y su obra](../../../../biografias/1900s/eduard-buchner.md) (léela antes de empezar las unidades).
 
 ![Línea de vida de Eduard Buchner](../../../../assets/diagramas/biografias/eduard-buchner.svg)
 
-**Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y la edad con que se recibieron. Sirve para ubicar el premio dentro de la vida y de la época.
+**Cómo leer el diagrama:** el eje es el tiempo; el círculo de color marca el Nobel y la edad con que se recibió (47 años). Ubica el premio dentro de la vida y la época.
 
 ## Ficha oficial
 
 | Dato | Valor |
 |---|---|
 | Galardonado | Eduard Buchner |
-| Tipo | persona |
 | Nacimiento / fallecimiento | 1860-05-20 / 1917-08-13 |
-| Premio | Química 1907 (`1907-chem`) |
-| Porción del premio | 1 |
+| Premio | Química 1907 (`1907-chem`), porción 1, no compartido |
 | Fuente oficial del premio | <https://www.nobelprize.org/prizes/chemistry/1907/summary/> |
 | Fuente oficial del laureado | <https://www.nobelprize.org/laureate/166> |
 
-**Motivación oficial** (texto original en inglés, tal como lo publica la Fundación Nobel):
+**Motivación oficial** (original en inglés):
 
 > for his biochemical researches and his discovery of cell-free fermentation
 
-## Con quién compartió el premio
+**Con quién compartió el premio:** premio no compartido.
 
-- Premio no compartido.
+## Itinerario completo
 
-## Mapa de las 20 unidades
+| Unidad | Tema | Unidad | Tema |
+|---|---|---|---|
+| [01](unidad-01.md) | Introducción | [11](unidad-11.md) | Ejemplos con cálculo |
+| [02](unidad-02.md) | Contexto | [12](unidad-12.md) | Recepción |
+| [03](unidad-03.md) | Galardonado y red | [13](unidad-13.md) | Reconocimiento |
+| [04](unidad-04.md) | Antes del avance | [14](unidad-14.md) | Debates |
+| [05](unidad-05.md) | Problema original | [15](unidad-15.md) | Límites |
+| [06](unidad-06.md) | Fundamentos | [16](unidad-16.md) | Aplicaciones |
+| [07](unidad-07.md) | Métodos | [17](unidad-17.md) | Conexiones |
+| [08](unidad-08.md) | Cronología | [18](unidad-18.md) | Ética e impacto |
+| [09](unidad-09.md) | Contribución | [19](unidad-19.md) | Práctica y proyecto |
+| [10](unidad-10.md) | Evidencia primaria | [20](unidad-20.md) | Síntesis e investigación |
 
-![Mapa de las 20 unidades](../../../../assets/diagramas/mapa-20-unidades.svg)
+Las unidades 6, 11 y 19 contienen cálculos estequiométricos comprobados con Python.
 
-**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
+## Claves de fuentes
 
-Enfoque de esta disciplina: **reacciones, estructuras, síntesis y reproducibilidad**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
+| Clave | Fuente |
+|---|---|
+| P1 | E. Buchner, *Berichte* 30 (1897) 117–124, DOI 10.1002/cber.18970300121; leído en la [traducción de H. C. Friedmann](https://mechanism.ucsd.edu/bill/teaching/w22/phil147/buchner.1897.pdf) |
+| P2 | E. Buchner, «Cell-free fermentation», conferencia Nobel, 11-12-1907 ([copia escaneada](https://eltamiz.com/images/2011/January/buchner.pdf)) |
+| N1 | NobelPrize.org: [premio](https://www.nobelprize.org/prizes/chemistry/1907/summary/) (motivación según el catálogo del programa) |
+| S1 / S2 | Wikipedia: [inglés](https://en.wikipedia.org/wiki/Eduard_Buchner) · [alemán](https://de.wikipedia.org/wiki/Eduard_Buchner) |
+| S3 | H. Schriefers, [Complete Dictionary of Scientific Biography](https://www.encyclopedia.com/people/science-and-technology/chemistry-biographies/eduard-buchner) |
+| S4 | [Universidad de Würzburg, archivo](https://www.uni-wuerzburg.de/en/uniarchiv/personalities/eminent-scholars/eduard-buchner/) |
+| S5 | A. Harden, [*Alcoholic Fermentation*](https://www.gutenberg.org/cache/epub/44985/pg44985-images.html) (consultado por partes) |
+| S6 | [Wikipedia: disputa Liebig–Pasteur](https://en.wikipedia.org/wiki/Liebig%E2%80%93Pasteur_dispute) |
+| S7 | [Wikipedia: Zymase](https://en.wikipedia.org/wiki/Zymase) |
+| S8 | Wikipedia: [Glycolysis](https://en.wikipedia.org/wiki/Glycolysis), [Hans Buchner](https://en.wikipedia.org/wiki/Hans_Ernst_August_Buchner), [Martin Hahn](https://de.wikipedia.org/wiki/Martin_Hahn_(Mediziner)) |
 
-| # | Unidad | Qué debe resolver | Estado |
-|---:|---|---|---|
-| 01 | Introducción | resultado esperado, diagnóstico y mapa de preguntas | ⬜ pendiente |
-| 02 | Contexto | historia y debates previos, evitando presentismo | ⬜ pendiente |
-| 03 | Galardonados | biografías breves, colaboradores, redes y condiciones institucionales | ⬜ pendiente |
-| 04 | Antes del avance | problemas irresueltos y teorías entonces disponibles | ⬜ pendiente |
-| 05 | Problema original | pregunta precisa y condiciones del momento | ⬜ pendiente |
-| 06 | Fundamentos | conceptos, definiciones y supuestos necesarios | ⬜ pendiente |
-| 07 | Métodos | cómo se obtuvieron y evaluaron los argumentos o datos | ⬜ pendiente |
-| 08 | Cronología | versiones iniciales, dificultades y avances acumulativos | ⬜ pendiente |
-| 09 | Contribución | explicación profunda y articulada del fenómeno, obra o iniciativa | ⬜ pendiente |
-| 10 | Evidencia primaria | experimento, documento, obra o corpus original | ⬜ pendiente |
-| 11 | Ejemplos | problemas graduados, representaciones y errores comunes | ⬜ pendiente |
-| 12 | Recepción | réplicas, crítica, recepción literaria o efectos diplomáticos | ⬜ pendiente |
-| 13 | Reconocimiento | qué reconoció realmente el jurado y cuándo se concedió | ⬜ pendiente |
-| 14 | Debates | controversias sustentadas y diversas interpretaciones | ⬜ pendiente |
-| 15 | Límites | alcance, fallas, resultados corregidos y preguntas abiertas | ⬜ pendiente |
-| 16 | Aplicaciones | usos reales y distinción entre ciencia, tecnología e inferencia | ⬜ pendiente |
-| 17 | Conexiones | influencias antes/después y cruces entre categorías | ⬜ pendiente |
-| 18 | Ética e impacto | beneficios, daños, distribución y responsabilidades | ⬜ pendiente |
-| 19 | Práctica | proyecto, rúbrica, autoevaluación, soluciones diferenciadas | ⬜ pendiente |
-| 20 | Síntesis | explicación integradora, bibliografía y nuevas investigaciones | ⬜ pendiente |
-
-## Cómo desarrollar este expediente
-
-1. Copia la [plantilla editorial](../../../../docs/plantillas/expediente.md) y registra fuentes primarias y secundarias reales.
-2. Escribe las unidades en orden, con explicación, ejemplo, actividad y evidencia (referencia: [expediente Einstein 1921](../../../../premios/fisica/1921/einstein/README.md)).
-3. Cada afirmación factual lleva una fuente trazable; lo que no se pueda verificar se marca como pendiente, nunca se inventa.
-4. Al terminar las 20 unidades ejecuta `python scripts/nobel.py check`: el estado pasa a **desarrollado** y las matrices se actualizan solas.
-5. Enlaza el expediente en la [síntesis del año 1907](../../../../programa/anios/1907.md).
+**Prerrequisitos:** aritmética elemental y nociones de química (mol, ecuación ajustada). Las páginas de la Fundación Nobel rechazaron la consulta automática (HTTP 403); no se consultaron *Die Zymasegärung*, los estudios de Kohler ni los archivos de nominaciones.
 
 Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
+
+<!-- recursos:inicio -->
+## 📦 Recursos del expediente
+
+- [Material integral](material_integral.md): las 20 unidades en un solo archivo, con fuentes y puntos pendientes.
+- [Guía de evaluación y rúbrica](evaluaciones/guia_y_rubrica.md): diagnóstico, criterios de evidencia y autoevaluación.
+<!-- recursos:fin -->
