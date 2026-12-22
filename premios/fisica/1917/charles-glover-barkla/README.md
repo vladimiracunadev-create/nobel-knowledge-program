@@ -1,13 +1,14 @@
-<!-- generado:nobel-scaffold -->
 # ⚛️ Física 1917 — Charles Glover Barkla
 
-> **Estado pedagógico: ⬜ NO INICIADO.** Esta carpeta es un espacio listo para el expediente de 20 unidades. Los datos de abajo son la ficha oficial; **no es una explicación profunda** hasta que las unidades existan y pasen revisión.
+**Estado:** expediente desarrollado, pendiente de revisión externa. **Tipo de contenido:** guía didáctica de 20 unidades basada en análisis de fuentes, razonamiento y cálculos verificados; sin actividades que requieran fuentes de radiación, alta tensión ni tubos de descarga.
+
+**Tres fechas:** el **trabajo** reconocido se realizó principalmente entre **1906 y 1911**; el **premio** corresponde a la edición de **1917**, reservada y concedida en **1918** (anuncio del 12 de noviembre), porque el comité juzgó que ninguna candidatura de 1917 cumplía los criterios y los estatutos permiten aplazarlo un año. **No hubo ceremonia el 10 de diciembre de 1917** para este premio: Barkla lo recibió en Estocolmo el **1 de junio de 1920** y dio su conferencia el 3 de junio. [Ficha oficial](https://www.nobelprize.org/prizes/physics/1917/summary/) (consultada solo mediante buscador).
 
 [🏠 Inicio](../../../../README.md) · [📅 Año 1917](../../../../programa/anios/1917.md) · [🏅 Premio 1917](../README.md) · [🗂️ Física](../../../../premios/fisica/README.md)
 
 ## 📖 Biografía y línea de vida
 
-[Lee la biografía completa de Charles Glover Barkla](../../../../biografias/1910s/charles-glover-barkla.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
+[📖 Biografía de Charles Glover Barkla](../../../../biografias/1910s/charles-glover-barkla.md): conviene leerla **antes** de estudiar este expediente.
 
 ![Línea de vida de Charles Glover Barkla](../../../../assets/diagramas/biografias/charles-glover-barkla.svg)
 
@@ -33,43 +34,42 @@
 
 - Premio no compartido.
 
-## Mapa de las 20 unidades
+## Itinerario completo
 
 ![Mapa de las 20 unidades](../../../../assets/diagramas/mapa-20-unidades.svg)
 
-**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
+**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar) y se estudian en orden.
 
-Enfoque de esta disciplina: **modelos, ecuaciones, instrumentos y réplica experimental**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
+| Unidad | Tema |
+|---|---|
+| [01](unidad-01.md) | Introducción: una huella en rayos X y un premio con retraso |
+| [02](unidad-02.md) | Contexto: pulsos, corpúsculos y una física en transición |
+| [03](unidad-03.md) | Galardonado y red: de Widnes a Edimburgo |
+| [04](unidad-04.md) | Antes del avance: la radiación secundaria sin ordenar |
+| [05](unidad-05.md) | El problema original: ¿qué sale de un cuerpo irradiado? |
+| [06](unidad-06.md) | Fundamentos: dispersión, absorción, fluorescencia y polarización |
+| [07](unidad-07.md) | Métodos: electroscopios, láminas y comparaciones |
+| [08](unidad-08.md) | Cronología: de la dispersión en gases a las series K y L |
+| [09](unidad-09.md) | Contribución: la radiación característica como huella del elemento |
+| [10](unidad-10.md) | Evidencia primaria: los artículos de 1903 a 1911 |
+| [11](unidad-11.md) | Ejemplos: números para pensar como Barkla |
+| [12](unidad-12.md) | Recepción: autoridad rápida y aislamiento posterior |
+| [13](unidad-13.md) | Reconocimiento: el premio de 1917 decidido en 1918 |
+| [14](unidad-14.md) | Debates: ondas, cuantos y el fenómeno J |
+| [15](unidad-15.md) | Límites: lo que el método y el autor no alcanzaron |
+| [16](unidad-16.md) | Aplicaciones: de la huella elemental al análisis sin destrucción |
+| [17](unidad-17.md) | Conexiones: la cadena de premios de rayos X |
+| [18](unidad-18.md) | Ética e impacto: radiación, autoridad y disenso |
+| [19](unidad-19.md) | Práctica: proyecto integrador y evaluación |
+| [20](unidad-20.md) | Síntesis y bibliografía |
 
-| # | Unidad | Qué debe resolver | Estado |
-|---:|---|---|---|
-| 01 | Introducción | resultado esperado, diagnóstico y mapa de preguntas | ⬜ pendiente |
-| 02 | Contexto | historia y debates previos, evitando presentismo | ⬜ pendiente |
-| 03 | Galardonados | biografías breves, colaboradores, redes y condiciones institucionales | ⬜ pendiente |
-| 04 | Antes del avance | problemas irresueltos y teorías entonces disponibles | ⬜ pendiente |
-| 05 | Problema original | pregunta precisa y condiciones del momento | ⬜ pendiente |
-| 06 | Fundamentos | conceptos, definiciones y supuestos necesarios | ⬜ pendiente |
-| 07 | Métodos | cómo se obtuvieron y evaluaron los argumentos o datos | ⬜ pendiente |
-| 08 | Cronología | versiones iniciales, dificultades y avances acumulativos | ⬜ pendiente |
-| 09 | Contribución | explicación profunda y articulada del fenómeno, obra o iniciativa | ⬜ pendiente |
-| 10 | Evidencia primaria | experimento, documento, obra o corpus original | ⬜ pendiente |
-| 11 | Ejemplos | problemas graduados, representaciones y errores comunes | ⬜ pendiente |
-| 12 | Recepción | réplicas, crítica, recepción literaria o efectos diplomáticos | ⬜ pendiente |
-| 13 | Reconocimiento | qué reconoció realmente el jurado y cuándo se concedió | ⬜ pendiente |
-| 14 | Debates | controversias sustentadas y diversas interpretaciones | ⬜ pendiente |
-| 15 | Límites | alcance, fallas, resultados corregidos y preguntas abiertas | ⬜ pendiente |
-| 16 | Aplicaciones | usos reales y distinción entre ciencia, tecnología e inferencia | ⬜ pendiente |
-| 17 | Conexiones | influencias antes/después y cruces entre categorías | ⬜ pendiente |
-| 18 | Ética e impacto | beneficios, daños, distribución y responsabilidades | ⬜ pendiente |
-| 19 | Práctica | proyecto, rúbrica, autoevaluación, soluciones diferenciadas | ⬜ pendiente |
-| 20 | Síntesis | explicación integradora, bibliografía y nuevas investigaciones | ⬜ pendiente |
-
-## Cómo desarrollar este expediente
-
-1. Copia la [plantilla editorial](../../../../docs/plantillas/expediente.md) y registra fuentes primarias y secundarias reales.
-2. Escribe las unidades en orden, con explicación, ejemplo, actividad y evidencia (referencia: [expediente Einstein 1921](../../../../premios/fisica/1921/einstein/README.md)).
-3. Cada afirmación factual lleva una fuente trazable; lo que no se pueda verificar se marca como pendiente, nunca se inventa.
-4. Al terminar las 20 unidades ejecuta `python scripts/nobel.py check`: el estado pasa a **desarrollado** y las matrices se actualizan solas.
-5. Enlaza el expediente en la [síntesis del año 1917](../../../../programa/anios/1917.md).
+Cada unidad incluye pregunta (salvo 19 y 20), actividad, evidencia y fuentes; lo no verificable está marcado `⚠️ pendiente de verificación`.
 
 Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
+
+<!-- recursos:inicio -->
+## 📦 Recursos del expediente
+
+- [Material integral](material_integral.md): las 20 unidades en un solo archivo, con fuentes y puntos pendientes.
+- [Guía de evaluación y rúbrica](evaluaciones/guia_y_rubrica.md): diagnóstico, criterios de evidencia y autoevaluación.
+<!-- recursos:fin -->
