@@ -12,7 +12,7 @@ FIN = "<!-- tabla:fin -->"
 
 PAISES = {
     "AR": "Argentina", "AT": "Austria", "AU": "Australia", "BE": "Bélgica", "BY": "Bielorrusia",
-    "CA": "Canadá", "CH": "Suiza", "CL": "Chile", "CN": "China", "CZ": "Chequia",
+    "CA": "Canadá", "DZ": "Argelia", "CH": "Suiza", "CL": "Chile", "CN": "China", "CZ": "Chequia",
     "DE": "Alemania", "DK": "Dinamarca", "EG": "Egipto", "ES": "España", "FI": "Finlandia",
     "FO": "Islas Feroe", "FR": "Francia", "GB": "Reino Unido", "HR": "Croacia", "HU": "Hungría",
     "IE": "Irlanda", "IN": "India", "ID": "Indonesia", "IS": "Islandia", "IT": "Italia", "JP": "Japón",

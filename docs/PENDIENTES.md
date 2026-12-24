@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../README.md) · [Revisión externa](REVISION_EXTERNA.md) · [Estándares de evidencia](ESTANDARES_DE_EVIDENCIA.md)
 
-Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **3450** marcas en 297 galardonados.
+Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **3622** marcas en 319 galardonados.
 
 | Año | Galardonado | Biografía | Marcas | Expediente | Marcas |
 |---:|---|---|---:|---|---:|
@@ -304,3 +304,25 @@ Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **n
 | 1956 | Werner Forssmann | [biografía](../biografias/1950s/werner-forssmann.md) | 3 | [expediente](../premios/medicina/1956/werner-forssmann/README.md) | 1 |
 | 1956 | Dickinson W. Richards | [biografía](../biografias/1950s/dickinson-w-richards.md) | 4 | [expediente](../premios/medicina/1956/dickinson-w-richards/README.md) | 6 |
 | 1956 | Juan Ramón Jiménez | [biografía](../biografias/1950s/juan-ramon-jimenez.md) | 2 | [expediente](../premios/literatura/1956/juan-ramon-jimenez/README.md) | 2 |
+| 1957 | Chen Ning Yang | [biografía](../biografias/1950s/chen-ning-yang.md) | 3 | [expediente](../premios/fisica/1957/chen-ning-yang/README.md) | 5 |
+| 1957 | Tsung-Dao Lee | [biografía](../biografias/1950s/tsung-dao-lee.md) | 5 | [expediente](../premios/fisica/1957/tsung-dao-lee/README.md) | 5 |
+| 1957 | Lord Todd | [biografía](../biografias/1950s/lord-todd.md) | 4 | [expediente](../premios/quimica/1957/lord-todd/README.md) | 5 |
+| 1957 | Daniel Bovet | [biografía](../biografias/1950s/daniel-bovet.md) | 7 | [expediente](../premios/medicina/1957/daniel-bovet/README.md) | 8 |
+| 1957 | Lester Bowles Pearson | [biografía](../biografias/1950s/lester-bowles-pearson.md) | 6 | [expediente](../premios/paz/1957/lester-bowles-pearson/README.md) | 7 |
+| 1957 | Albert Camus | [biografía](../biografias/1950s/albert-camus.md) | 2 | [expediente](../premios/literatura/1957/albert-camus/README.md) | 1 |
+| 1958 | Pavel A. Cherenkov | [biografía](../biografias/1950s/pavel-a-cherenkov.md) | 5 | [expediente](../premios/fisica/1958/pavel-a-cherenkov/README.md) | 4 |
+| 1958 | Igor Y. Tamm | [biografía](../biografias/1950s/igor-y-tamm.md) | 4 | [expediente](../premios/fisica/1958/igor-y-tamm/README.md) | 4 |
+| 1958 | Frederick Sanger | [biografía](../biografias/1950s/frederick-sanger.md) | 5 | [expediente](../premios/quimica/1958/frederick-sanger/README.md) | 8 |
+| 1958 | George Beadle | [biografía](../biografias/1950s/george-beadle.md) | 1 | [expediente](../premios/medicina/1958/george-beadle/README.md) | 2 |
+| 1958 | Edward Tatum | [biografía](../biografias/1950s/edward-tatum.md) | 1 | [expediente](../premios/medicina/1958/edward-tatum/README.md) | 2 |
+| 1958 | Joshua Lederberg | [biografía](../biografias/1950s/joshua-lederberg.md) | 4 | [expediente](../premios/medicina/1958/joshua-lederberg/README.md) | 6 |
+| 1958 | Georges Pire | [biografía](../biografias/1950s/georges-pire.md) | 5 | [expediente](../premios/paz/1958/georges-pire/README.md) | 1 |
+| 1958 | Boris Pasternak | [biografía](../biografias/1950s/boris-pasternak.md) | 7 | [expediente](../premios/literatura/1958/boris-pasternak/README.md) | 4 |
+| 1958 | Il´ja M. Frank | [biografía](../biografias/1950s/il-ja-m-frank.md) | 3 | [expediente](../premios/fisica/1958/il-ja-m-frank/README.md) | 3 |
+| 1959 | Emilio Segrè | [biografía](../biografias/1950s/emilio-segre.md) | 3 | [expediente](../premios/fisica/1959/emilio-segre/README.md) | 4 |
+| 1959 | Owen Chamberlain | [biografía](../biografias/1950s/owen-chamberlain.md) | 2 | [expediente](../premios/fisica/1959/owen-chamberlain/README.md) | 3 |
+| 1959 | Jaroslav Heyrovsky | [biografía](../biografias/1950s/jaroslav-heyrovsky.md) | 2 | [expediente](../premios/quimica/1959/jaroslav-heyrovsky/README.md) | 4 |
+| 1959 | Severo Ochoa | [biografía](../biografias/1950s/severo-ochoa.md) | 3 | [expediente](../premios/medicina/1959/severo-ochoa/README.md) | 6 |
+| 1959 | Arthur Kornberg | [biografía](../biografias/1950s/arthur-kornberg.md) | 4 | [expediente](../premios/medicina/1959/arthur-kornberg/README.md) | 4 |
+| 1959 | Philip Noel-Baker | [biografía](../biografias/1950s/philip-noel-baker.md) | 4 | [expediente](../premios/paz/1959/philip-noel-baker/README.md) | 1 |
+| 1959 | Salvatore Quasimodo | [biografía](../biografias/1950s/salvatore-quasimodo.md) | 3 | [expediente](../premios/literatura/1959/salvatore-quasimodo/README.md) | 2 |

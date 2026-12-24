@@ -8,6 +8,7 @@ from nobel_program.programa import build_programa
 from nobel_program.visual import build_visual
 from nobel_program.site import build_site
 from nobel_program.validar import validar
+from nobel_program.recursos import guia
 
 FIX = Path(__file__).parent / "fixtures/api_sample.json"
 
@@ -92,6 +93,17 @@ class TestTabla(unittest.TestCase):
         from nobel_program.tabla import bandera, pais
         self.assertEqual(bandera("SE"), "\U0001F1F8\U0001F1EA")
         self.assertTrue(pais("CH").endswith("Suiza"))
+
+class EnlacesGuiaTests(unittest.TestCase):
+    def test_la_guia_ajusta_los_enlaces_relativos(self):
+        with tempfile.TemporaryDirectory() as d:
+            exp = Path(d)
+            (exp / "unidad-01.md").write_text(
+                "# Unidad 1\n\n**Actividad:** lee la [bio](../../x.md), la [otra](unidad-02.md), "
+                "la [web](https://example.org) y [aquí](#a).\n", encoding="utf-8")
+            texto = guia(exp, "Prueba")
+        for esperado in ("](../../../x.md)", "](../unidad-02.md)", "](https://example.org)", "](#a)"):
+            self.assertIn(esperado, texto)
 
 
 if __name__ == "__main__":

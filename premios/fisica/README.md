@@ -59,9 +59,9 @@
 | [1954](1954/README.md) | Max Born, Walther Bothe | ✅ |
 | [1955](1955/README.md) | Willis E. Lamb, Polykarp Kusch | ✅ |
 | [1956](1956/README.md) | William B. Shockley, John Bardeen, Walter H. Brattain | ✅ |
-| [1957](1957/README.md) | Chen Ning Yang, Tsung-Dao Lee | ⬜ |
-| [1958](1958/README.md) | Pavel A. Cherenkov, Il´ja M. Frank, Igor Y. Tamm | ⬜ |
-| [1959](1959/README.md) | Emilio Segrè, Owen Chamberlain | ⬜ |
+| [1957](1957/README.md) | Chen Ning Yang, Tsung-Dao Lee | ✅ |
+| [1958](1958/README.md) | Pavel A. Cherenkov, Il´ja M. Frank, Igor Y. Tamm | ✅ |
+| [1959](1959/README.md) | Emilio Segrè, Owen Chamberlain | ✅ |
 | [1960](1960/README.md) | Donald A. Glaser | ⬜ |
 | [1961](1961/README.md) | Robert Hofstadter, Rudolf Mössbauer | ⬜ |
 | [1962](1962/README.md) | Lev Landau | ⬜ |

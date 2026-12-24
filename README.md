@@ -48,7 +48,7 @@ No tienes que recorrer 126 años. **[Empieza aquí](docs/EMPIEZA-AQUI.md)**: eli
 
 ## ✅ Qué puedes leer hoy
 
-Hay **297 biografías** (3 200–5 300 palabras) y **299 expedientes de 20 unidades**. El resto de carpetas son andamiaje con la ficha oficial, listo para desarrollarse.
+Hay **319 biografías** (3 200–5 300 palabras) y **321 expedientes de 20 unidades**. El resto de carpetas son andamiaje con la ficha oficial, listo para desarrollarse.
 
 <!-- tabla:inicio -->
 | Año | Premio | Galardonado | Nació en | Nacionalidad | Edad | Biografía | Expediente (20 unidades) |
@@ -352,11 +352,33 @@ Hay **297 biografías** (3 200–5 300 palabras) y **299 expedientes de 20 unida
 | 1956 | 🧬 Medicina | Werner Forssmann | 🇩🇪 Alemania | 🇩🇪 Alemania | 52 | [leer](biografias/1950s/werner-forssmann.md) | [abrir](premios/medicina/1956/werner-forssmann/README.md) |
 | 1956 | 🧬 Medicina | Dickinson W. Richards | 🇺🇸 Estados Unidos | 🇺🇸 Estados Unidos | 61 | [leer](biografias/1950s/dickinson-w-richards.md) | [abrir](premios/medicina/1956/dickinson-w-richards/README.md) |
 | 1956 | 📖 Literatura | Juan Ramón Jiménez | 🇪🇸 España | 🇪🇸 España | 74 | [leer](biografias/1950s/juan-ramon-jimenez.md) | [abrir](premios/literatura/1956/juan-ramon-jimenez/README.md) |
+| 1957 | ⚛️ Física | Chen Ning Yang | 🇨🇳 China | 🇨🇳 China | 35 | [leer](biografias/1950s/chen-ning-yang.md) | [abrir](premios/fisica/1957/chen-ning-yang/README.md) |
+| 1957 | ⚛️ Física | Tsung-Dao Lee | 🇨🇳 China | 🇨🇳 China | 31 | [leer](biografias/1950s/tsung-dao-lee.md) | [abrir](premios/fisica/1957/tsung-dao-lee/README.md) |
+| 1957 | 🧪 Química | Lord Todd | 🇬🇧 Reino Unido | 🇬🇧 Reino Unido | 50 | [leer](biografias/1950s/lord-todd.md) | [abrir](premios/quimica/1957/lord-todd/README.md) |
+| 1957 | 🧬 Medicina | Daniel Bovet | 🇨🇭 Suiza | 🇮🇹 Italia | 50 | [leer](biografias/1950s/daniel-bovet.md) | [abrir](premios/medicina/1957/daniel-bovet/README.md) |
+| 1957 | 📖 Literatura | Albert Camus | 🇩🇿 Argelia <sub>(entonces Argelia francesa)</sub> | 🇫🇷 Francia | 44 | [leer](biografias/1950s/albert-camus.md) | [abrir](premios/literatura/1957/albert-camus/README.md) |
+| 1957 | 🕊️ Paz | Lester Bowles Pearson | 🇨🇦 Canadá | 🇨🇦 Canadá | 60 | [leer](biografias/1950s/lester-bowles-pearson.md) | [abrir](premios/paz/1957/lester-bowles-pearson/README.md) |
+| 1958 | ⚛️ Física | Pavel A. Cherenkov | 🇷🇺 Rusia | 🇷🇺 Rusia | 54 | [leer](biografias/1950s/pavel-a-cherenkov.md) | [abrir](premios/fisica/1958/pavel-a-cherenkov/README.md) |
+| 1958 | ⚛️ Física | Il´ja M. Frank | 🇷🇺 Rusia | 🇷🇺 Rusia | 50 | [leer](biografias/1950s/il-ja-m-frank.md) | [abrir](premios/fisica/1958/il-ja-m-frank/README.md) |
+| 1958 | ⚛️ Física | Igor Y. Tamm | 🇷🇺 Rusia | 🇷🇺 Rusia | 63 | [leer](biografias/1950s/igor-y-tamm.md) | [abrir](premios/fisica/1958/igor-y-tamm/README.md) |
+| 1958 | 🧪 Química | Frederick Sanger | 🇬🇧 Reino Unido | 🇬🇧 Reino Unido | 40 | [leer](biografias/1950s/frederick-sanger.md) | [abrir](premios/quimica/1958/frederick-sanger/README.md) |
+| 1958 | 🧬 Medicina | George Beadle | 🇺🇸 Estados Unidos | 🇺🇸 Estados Unidos | 55 | [leer](biografias/1950s/george-beadle.md) | [abrir](premios/medicina/1958/george-beadle/README.md) |
+| 1958 | 🧬 Medicina | Edward Tatum | 🇺🇸 Estados Unidos | 🇺🇸 Estados Unidos | 48 | [leer](biografias/1950s/edward-tatum.md) | [abrir](premios/medicina/1958/edward-tatum/README.md) |
+| 1958 | 🧬 Medicina | Joshua Lederberg | 🇺🇸 Estados Unidos | 🇺🇸 Estados Unidos | 33 | [leer](biografias/1950s/joshua-lederberg.md) | [abrir](premios/medicina/1958/joshua-lederberg/README.md) |
+| 1958 | 📖 Literatura | Boris Pasternak | 🇷🇺 Rusia | 🇷🇺 Rusia | 68 | [leer](biografias/1950s/boris-pasternak.md) | [abrir](premios/literatura/1958/boris-pasternak/README.md) |
+| 1958 | 🕊️ Paz | Georges Pire | 🇧🇪 Bélgica | 🇧🇪 Bélgica | 48 | [leer](biografias/1950s/georges-pire.md) | [abrir](premios/paz/1958/georges-pire/README.md) |
+| 1959 | ⚛️ Física | Emilio Segrè | 🇮🇹 Italia | 🇺🇸 Estados Unidos | 54 | [leer](biografias/1950s/emilio-segre.md) | [abrir](premios/fisica/1959/emilio-segre/README.md) |
+| 1959 | ⚛️ Física | Owen Chamberlain | 🇺🇸 Estados Unidos | 🇺🇸 Estados Unidos | 39 | [leer](biografias/1950s/owen-chamberlain.md) | [abrir](premios/fisica/1959/owen-chamberlain/README.md) |
+| 1959 | 🧪 Química | Jaroslav Heyrovsky | 🇨🇿 Chequia <sub>(entonces Austria-Hungría)</sub> | 🇨🇿 Chequia | 68 | [leer](biografias/1950s/jaroslav-heyrovsky.md) | [abrir](premios/quimica/1959/jaroslav-heyrovsky/README.md) |
+| 1959 | 🧬 Medicina | Severo Ochoa | 🇪🇸 España | 🇺🇸 Estados Unidos | 54 | [leer](biografias/1950s/severo-ochoa.md) | [abrir](premios/medicina/1959/severo-ochoa/README.md) |
+| 1959 | 🧬 Medicina | Arthur Kornberg | 🇺🇸 Estados Unidos | 🇺🇸 Estados Unidos | 41 | [leer](biografias/1950s/arthur-kornberg.md) | [abrir](premios/medicina/1959/arthur-kornberg/README.md) |
+| 1959 | 📖 Literatura | Salvatore Quasimodo | 🇮🇹 Italia | 🇮🇹 Italia | 58 | [leer](biografias/1950s/salvatore-quasimodo.md) | [abrir](premios/literatura/1959/salvatore-quasimodo/README.md) |
+| 1959 | 🕊️ Paz | Philip Noel-Baker | 🇬🇧 Reino Unido | 🇬🇧 Reino Unido | 70 | [leer](biografias/1950s/philip-noel-baker.md) | [abrir](premios/paz/1959/philip-noel-baker/README.md) |
 
 **Cómo leerla:** «Nació en» usa las fronteras actuales (y entre paréntesis, el Estado de entonces); la nacionalidad es la que tenía al recibir el premio y está [curada a mano](data/curado/README.md), pendiente de verificación externa; la edad es la cumplida el 10 de diciembre del año del premio.
 <!-- tabla:fin -->
 
-Síntesis de cada año: [1901](programa/anios/1901.md) · [1902](programa/anios/1902.md) · [1903](programa/anios/1903.md) · [1904](programa/anios/1904.md) · [1905](programa/anios/1905.md) · [1906](programa/anios/1906.md) · [1907](programa/anios/1907.md) · [1908](programa/anios/1908.md) · [1909](programa/anios/1909.md) · [1910](programa/anios/1910.md) · [1911](programa/anios/1911.md) · [1912](programa/anios/1912.md) · [1913](programa/anios/1913.md) · [1914](programa/anios/1914.md) · [1915](programa/anios/1915.md) · [1916](programa/anios/1916.md) · [1917](programa/anios/1917.md) · [1918](programa/anios/1918.md) · [1919](programa/anios/1919.md) · [1920](programa/anios/1920.md) · [1921](programa/anios/1921.md) · [1922](programa/anios/1922.md) · [1923](programa/anios/1923.md) · [1924](programa/anios/1924.md) · [1925](programa/anios/1925.md) · [1926](programa/anios/1926.md) · [1927](programa/anios/1927.md) · [1928](programa/anios/1928.md) · [1929](programa/anios/1929.md) · [1930](programa/anios/1930.md) · [1931](programa/anios/1931.md) · [1932](programa/anios/1932.md) · [1933](programa/anios/1933.md) · [1934](programa/anios/1934.md) · [1935](programa/anios/1935.md) · [1936](programa/anios/1936.md) · [1937](programa/anios/1937.md) · [1938](programa/anios/1938.md) · [1939](programa/anios/1939.md) · [1940](programa/anios/1940.md) · [1941](programa/anios/1941.md) · [1942](programa/anios/1942.md) · [1943](programa/anios/1943.md) · [1944](programa/anios/1944.md) · [1945](programa/anios/1945.md) · [1946](programa/anios/1946.md) · [1947](programa/anios/1947.md) · [1948](programa/anios/1948.md) · [1949](programa/anios/1949.md) · [1950](programa/anios/1950.md) · [1951](programa/anios/1951.md) · [1952](programa/anios/1952.md) · [1953](programa/anios/1953.md) · [1954](programa/anios/1954.md) · [1955](programa/anios/1955.md) · [1956](programa/anios/1956.md). Todo está pendiente de revisión externa.
+Síntesis de cada año: [1901](programa/anios/1901.md) · [1902](programa/anios/1902.md) · [1903](programa/anios/1903.md) · [1904](programa/anios/1904.md) · [1905](programa/anios/1905.md) · [1906](programa/anios/1906.md) · [1907](programa/anios/1907.md) · [1908](programa/anios/1908.md) · [1909](programa/anios/1909.md) · [1910](programa/anios/1910.md) · [1911](programa/anios/1911.md) · [1912](programa/anios/1912.md) · [1913](programa/anios/1913.md) · [1914](programa/anios/1914.md) · [1915](programa/anios/1915.md) · [1916](programa/anios/1916.md) · [1917](programa/anios/1917.md) · [1918](programa/anios/1918.md) · [1919](programa/anios/1919.md) · [1920](programa/anios/1920.md) · [1921](programa/anios/1921.md) · [1922](programa/anios/1922.md) · [1923](programa/anios/1923.md) · [1924](programa/anios/1924.md) · [1925](programa/anios/1925.md) · [1926](programa/anios/1926.md) · [1927](programa/anios/1927.md) · [1928](programa/anios/1928.md) · [1929](programa/anios/1929.md) · [1930](programa/anios/1930.md) · [1931](programa/anios/1931.md) · [1932](programa/anios/1932.md) · [1933](programa/anios/1933.md) · [1934](programa/anios/1934.md) · [1935](programa/anios/1935.md) · [1936](programa/anios/1936.md) · [1937](programa/anios/1937.md) · [1938](programa/anios/1938.md) · [1939](programa/anios/1939.md) · [1940](programa/anios/1940.md) · [1941](programa/anios/1941.md) · [1942](programa/anios/1942.md) · [1943](programa/anios/1943.md) · [1944](programa/anios/1944.md) · [1945](programa/anios/1945.md) · [1946](programa/anios/1946.md) · [1947](programa/anios/1947.md) · [1948](programa/anios/1948.md) · [1949](programa/anios/1949.md) · [1950](programa/anios/1950.md) · [1951](programa/anios/1951.md) · [1952](programa/anios/1952.md) · [1953](programa/anios/1953.md) · [1954](programa/anios/1954.md) · [1955](programa/anios/1955.md) · [1956](programa/anios/1956.md) · [1957](programa/anios/1957.md) · [1958](programa/anios/1958.md) · [1959](programa/anios/1959.md). Todo está pendiente de revisión externa.
 
 ## 🎯 Objetivo del programa
 
@@ -372,9 +394,9 @@ Para lograrlo, el programa estudia **cada caso a fondo** (un expediente de 20 un
 | Carpeta y ficha oficial por edición | ✅ | 688 (`premios/<disciplina>/<año>/`) |
 | Espacio por galardonado con mapa de 20 unidades | ✅ | 1 036 (`premios/<disciplina>/<año>/<galardonado>/`) |
 | Programa de integración por año, década y conexiones | ✅ | 126 años · 13 décadas · 4 índices de conexiones |
-| Biografía por galardonado (3 000+ palabras), con enlaces de ida y vuelta al expediente | 🟡 | 1 028 fichas con estructura y línea de vida · **297 redactadas** (Einstein y 1901–1956, salvo Wendell M. Stanley; 3 200–5 300 palabras cada una) |
+| Biografía por galardonado (3 000+ palabras), con enlaces de ida y vuelta al expediente | 🟡 | 1 028 fichas con estructura y línea de vida · **319 redactadas** (Einstein y 1901–1959, salvo Wendell M. Stanley; 3 200–5 300 palabras cada una) |
 | Sitio web, diagramas SVG y CI | ✅ | GitHub Pages · 1 215 diagramas (línea de vida, años, décadas, páginas) · validación automática |
-| **Expedientes de 20 unidades desarrollados** | 🟡 | **299 de 1 036** (galardonados de 1901 a 1956, salvo Wendell M. Stanley) |
+| **Expedientes de 20 unidades desarrollados** | 🟡 | **321 de 1 036** (galardonados de 1901 a 1959, salvo Wendell M. Stanley) |
 | Revisión externa por especialistas | ⬜ | 0 |
 
 > **Honestidad editorial.** Que exista una carpeta con su ficha oficial **no** significa que el premio esté explicado en profundidad: eso ocurre cuando se escriben las 20 unidades. La cobertura documental (estructura) y la completitud pedagógica (contenido) se miden por separado.
@@ -419,7 +441,7 @@ Antes de estudiar una obra, se estudia a quien la hizo. Cada galardonado tiene u
 
 **Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y, junto al nombre del premio, la edad con que se recibieron. Aquí se ve que Einstein recibió el Nobel de Física (año 1921) a los 42 años, diecisiete años después de los trabajos de 1905 que lo originaron.
 
-Estado: **297 de 1 028 redactadas**. Reglas y estructura en la [guía de biografías](docs/BIOGRAFIAS.md); avance en [`biografias.csv`](data/catalog/biografias.csv).
+Estado: **319 de 1 028 redactadas**. Reglas y estructura en la [guía de biografías](docs/BIOGRAFIAS.md); avance en [`biografias.csv`](data/catalog/biografias.csv).
 
 ## 1. Propósito y principios
 

@@ -87,10 +87,15 @@ def material_integral(carpeta: Path, nombre: str) -> str:
             + ("\n".join(pend) if pend else "Ninguno marcado.") + "\n")
 
 
+def _un_nivel_abajo(texto: str) -> str:
+    """Ajusta los enlaces relativos de una unidad al copiarlos a ``evaluaciones/``."""
+    return re.sub(r"\]\((?!#|[a-z][a-z0-9+.-]*:|/)", "](../", texto)
+
+
 def guia(carpeta: Path, nombre: str) -> str:
     preguntas, criterios = {}, []
     for u in _unidades(carpeta):
-        t = u.read_text(encoding="utf-8")
+        t = _un_nivel_abajo(u.read_text(encoding="utf-8"))
         n = int(u.stem[-2:])
         tit = _titulo(t)
         q = _campo(t, "**Pregunta:**", ("**Actividad:**", "**Evidencia:**", "**Fuentes:**"))

@@ -57,25 +57,25 @@
 | [Werner Forssmann](werner-forssmann.md) | Fisiología o Medicina 1956 | ✅ | 3451 |
 | [Dickinson W. Richards](dickinson-w-richards.md) | Fisiología o Medicina 1956 | ✅ | 3817 |
 | [Juan Ramón Jiménez](juan-ramon-jimenez.md) | Literatura 1956 | ✅ | 3446 |
-| [Chen Ning Yang](chen-ning-yang.md) | Física 1957 | ⬜ | — |
-| [Tsung-Dao Lee](tsung-dao-lee.md) | Física 1957 | ⬜ | — |
-| [Lord Todd](lord-todd.md) | Química 1957 | ⬜ | — |
-| [Daniel Bovet](daniel-bovet.md) | Fisiología o Medicina 1957 | ⬜ | — |
-| [Lester Bowles Pearson](lester-bowles-pearson.md) | Paz 1957 | ⬜ | — |
-| [Albert Camus](albert-camus.md) | Literatura 1957 | ⬜ | — |
-| [Pavel A. Cherenkov](pavel-a-cherenkov.md) | Física 1958 | ⬜ | — |
-| [Igor Y. Tamm](igor-y-tamm.md) | Física 1958 | ⬜ | — |
-| [Frederick Sanger](frederick-sanger.md) | Química 1958, Química 1980 | ⬜ | — |
-| [George Beadle](george-beadle.md) | Fisiología o Medicina 1958 | ⬜ | — |
-| [Edward Tatum](edward-tatum.md) | Fisiología o Medicina 1958 | ⬜ | — |
-| [Joshua Lederberg](joshua-lederberg.md) | Fisiología o Medicina 1958 | ⬜ | — |
-| [Georges Pire](georges-pire.md) | Paz 1958 | ⬜ | — |
-| [Boris Pasternak](boris-pasternak.md) | Literatura 1958 | ⬜ | — |
-| [Il´ja M. Frank](il-ja-m-frank.md) | Física 1958 | ⬜ | — |
-| [Emilio Segrè](emilio-segre.md) | Física 1959 | ⬜ | — |
-| [Owen Chamberlain](owen-chamberlain.md) | Física 1959 | ⬜ | — |
-| [Jaroslav Heyrovsky](jaroslav-heyrovsky.md) | Química 1959 | ⬜ | — |
-| [Severo Ochoa](severo-ochoa.md) | Fisiología o Medicina 1959 | ⬜ | — |
-| [Arthur Kornberg](arthur-kornberg.md) | Fisiología o Medicina 1959 | ⬜ | — |
-| [Philip Noel-Baker](philip-noel-baker.md) | Paz 1959 | ⬜ | — |
-| [Salvatore Quasimodo](salvatore-quasimodo.md) | Literatura 1959 | ⬜ | — |
+| [Chen Ning Yang](chen-ning-yang.md) | Física 1957 | ✅ | 3245 |
+| [Tsung-Dao Lee](tsung-dao-lee.md) | Física 1957 | ✅ | 3593 |
+| [Lord Todd](lord-todd.md) | Química 1957 | ✅ | 3351 |
+| [Daniel Bovet](daniel-bovet.md) | Fisiología o Medicina 1957 | ✅ | 3603 |
+| [Lester Bowles Pearson](lester-bowles-pearson.md) | Paz 1957 | ✅ | 3492 |
+| [Albert Camus](albert-camus.md) | Literatura 1957 | ✅ | 4006 |
+| [Pavel A. Cherenkov](pavel-a-cherenkov.md) | Física 1958 | ✅ | 3304 |
+| [Igor Y. Tamm](igor-y-tamm.md) | Física 1958 | ✅ | 3245 |
+| [Frederick Sanger](frederick-sanger.md) | Química 1958, Química 1980 | ✅ | 3271 |
+| [George Beadle](george-beadle.md) | Fisiología o Medicina 1958 | ✅ | 3643 |
+| [Edward Tatum](edward-tatum.md) | Fisiología o Medicina 1958 | ✅ | 3429 |
+| [Joshua Lederberg](joshua-lederberg.md) | Fisiología o Medicina 1958 | ✅ | 3440 |
+| [Georges Pire](georges-pire.md) | Paz 1958 | ✅ | 3407 |
+| [Boris Pasternak](boris-pasternak.md) | Literatura 1958 | ✅ | 3247 |
+| [Il´ja M. Frank](il-ja-m-frank.md) | Física 1958 | ✅ | 3320 |
+| [Emilio Segrè](emilio-segre.md) | Física 1959 | ✅ | 3759 |
+| [Owen Chamberlain](owen-chamberlain.md) | Física 1959 | ✅ | 3770 |
+| [Jaroslav Heyrovsky](jaroslav-heyrovsky.md) | Química 1959 | ✅ | 3487 |
+| [Severo Ochoa](severo-ochoa.md) | Fisiología o Medicina 1959 | ✅ | 3593 |
+| [Arthur Kornberg](arthur-kornberg.md) | Fisiología o Medicina 1959 | ✅ | 3506 |
+| [Philip Noel-Baker](philip-noel-baker.md) | Paz 1959 | ✅ | 3270 |
+| [Salvatore Quasimodo](salvatore-quasimodo.md) | Literatura 1959 | ✅ | 3317 |

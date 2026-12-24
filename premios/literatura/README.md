@@ -75,9 +75,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1954](1954/README.md) | Ernest Hemingway | ✅ |
 | [1955](1955/README.md) | Halldór Laxness | ✅ |
 | [1956](1956/README.md) | Juan Ramón Jiménez | ✅ |
-| [1957](1957/README.md) | Albert Camus | ⬜ |
-| [1958](1958/README.md) | Boris Pasternak | ⬜ |
-| [1959](1959/README.md) | Salvatore Quasimodo | ⬜ |
+| [1957](1957/README.md) | Albert Camus | ✅ |
+| [1958](1958/README.md) | Boris Pasternak | ✅ |
+| [1959](1959/README.md) | Salvatore Quasimodo | ✅ |
 | [1960](1960/README.md) | Saint-John Perse | ⬜ |
 | [1961](1961/README.md) | Ivo Andrić | ⬜ |
 | [1962](1962/README.md) | John Steinbeck | ⬜ |

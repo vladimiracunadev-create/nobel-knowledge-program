@@ -75,9 +75,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1954](1954/README.md) | John F. Enders, Thomas H. Weller, Frederick C. Robbins | ✅ |
 | [1955](1955/README.md) | Hugo Theorell | ✅ |
 | [1956](1956/README.md) | André F. Cournand, Werner Forssmann, Dickinson W. Richards | ✅ |
-| [1957](1957/README.md) | Daniel Bovet | ⬜ |
-| [1958](1958/README.md) | George Beadle, Edward Tatum, Joshua Lederberg | ⬜ |
-| [1959](1959/README.md) | Severo Ochoa, Arthur Kornberg | ⬜ |
+| [1957](1957/README.md) | Daniel Bovet | ✅ |
+| [1958](1958/README.md) | George Beadle, Edward Tatum, Joshua Lederberg | ✅ |
+| [1959](1959/README.md) | Severo Ochoa, Arthur Kornberg | ✅ |
 | [1960](1960/README.md) | Sir Frank Macfarlane Burnet, Peter Medawar | ⬜ |
 | [1961](1961/README.md) | Georg von Békésy | ⬜ |
 | [1962](1962/README.md) | Francis Crick, James Watson, Maurice Wilkins | ⬜ |

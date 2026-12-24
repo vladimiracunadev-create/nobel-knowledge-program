@@ -297,28 +297,28 @@ id,nombre,tipo,primer_premio,ruta,estado,palabras
 361,Werner Forssmann,persona,1956,biografias/1950s/werner-forssmann.md,redactada,3451
 362,Dickinson W. Richards,persona,1956,biografias/1950s/dickinson-w-richards.md,redactada,3817
 627,Juan Ramón Jiménez,persona,1956,biografias/1950s/juan-ramon-jimenez.md,redactada,3446
-68,Chen Ning Yang,persona,1957,biografias/1950s/chen-ning-yang.md,pendiente,0
-69,Tsung-Dao Lee,persona,1957,biografias/1950s/tsung-dao-lee.md,pendiente,0
-221,Lord Todd,persona,1957,biografias/1950s/lord-todd.md,pendiente,0
-363,Daniel Bovet,persona,1957,biografias/1950s/daniel-bovet.md,pendiente,0
-516,Lester Bowles Pearson,persona,1957,biografias/1950s/lester-bowles-pearson.md,pendiente,0
-628,Albert Camus,persona,1957,biografias/1950s/albert-camus.md,pendiente,0
-70,Pavel A. Cherenkov,persona,1958,biografias/1950s/pavel-a-cherenkov.md,pendiente,0
-71,Igor Y. Tamm,persona,1958,biografias/1950s/igor-y-tamm.md,pendiente,0
-222,Frederick Sanger,persona,1958,biografias/1950s/frederick-sanger.md,pendiente,0
-364,George Beadle,persona,1958,biografias/1950s/george-beadle.md,pendiente,0
-365,Edward Tatum,persona,1958,biografias/1950s/edward-tatum.md,pendiente,0
-366,Joshua Lederberg,persona,1958,biografias/1950s/joshua-lederberg.md,pendiente,0
-517,Georges Pire,persona,1958,biografias/1950s/georges-pire.md,pendiente,0
-629,Boris Pasternak,persona,1958,biografias/1950s/boris-pasternak.md,pendiente,0
-721,Il´ja M. Frank,persona,1958,biografias/1950s/il-ja-m-frank.md,pendiente,0
-72,Emilio Segrè,persona,1959,biografias/1950s/emilio-segre.md,pendiente,0
-73,Owen Chamberlain,persona,1959,biografias/1950s/owen-chamberlain.md,pendiente,0
-223,Jaroslav Heyrovsky,persona,1959,biografias/1950s/jaroslav-heyrovsky.md,pendiente,0
-367,Severo Ochoa,persona,1959,biografias/1950s/severo-ochoa.md,pendiente,0
-368,Arthur Kornberg,persona,1959,biografias/1950s/arthur-kornberg.md,pendiente,0
-518,Philip Noel-Baker,persona,1959,biografias/1950s/philip-noel-baker.md,pendiente,0
-630,Salvatore Quasimodo,persona,1959,biografias/1950s/salvatore-quasimodo.md,pendiente,0
+68,Chen Ning Yang,persona,1957,biografias/1950s/chen-ning-yang.md,redactada,3245
+69,Tsung-Dao Lee,persona,1957,biografias/1950s/tsung-dao-lee.md,redactada,3593
+221,Lord Todd,persona,1957,biografias/1950s/lord-todd.md,redactada,3351
+363,Daniel Bovet,persona,1957,biografias/1950s/daniel-bovet.md,redactada,3603
+516,Lester Bowles Pearson,persona,1957,biografias/1950s/lester-bowles-pearson.md,redactada,3492
+628,Albert Camus,persona,1957,biografias/1950s/albert-camus.md,redactada,4006
+70,Pavel A. Cherenkov,persona,1958,biografias/1950s/pavel-a-cherenkov.md,redactada,3304
+71,Igor Y. Tamm,persona,1958,biografias/1950s/igor-y-tamm.md,redactada,3245
+222,Frederick Sanger,persona,1958,biografias/1950s/frederick-sanger.md,redactada,3271
+364,George Beadle,persona,1958,biografias/1950s/george-beadle.md,redactada,3643
+365,Edward Tatum,persona,1958,biografias/1950s/edward-tatum.md,redactada,3429
+366,Joshua Lederberg,persona,1958,biografias/1950s/joshua-lederberg.md,redactada,3440
+517,Georges Pire,persona,1958,biografias/1950s/georges-pire.md,redactada,3407
+629,Boris Pasternak,persona,1958,biografias/1950s/boris-pasternak.md,redactada,3247
+721,Il´ja M. Frank,persona,1958,biografias/1950s/il-ja-m-frank.md,redactada,3320
+72,Emilio Segrè,persona,1959,biografias/1950s/emilio-segre.md,redactada,3759
+73,Owen Chamberlain,persona,1959,biografias/1950s/owen-chamberlain.md,redactada,3770
+223,Jaroslav Heyrovsky,persona,1959,biografias/1950s/jaroslav-heyrovsky.md,redactada,3487
+367,Severo Ochoa,persona,1959,biografias/1950s/severo-ochoa.md,redactada,3593
+368,Arthur Kornberg,persona,1959,biografias/1950s/arthur-kornberg.md,redactada,3506
+518,Philip Noel-Baker,persona,1959,biografias/1950s/philip-noel-baker.md,redactada,3270
+630,Salvatore Quasimodo,persona,1959,biografias/1950s/salvatore-quasimodo.md,redactada,3317
 74,Donald A. Glaser,persona,1960,biografias/1960s/donald-a-glaser.md,pendiente,0
 224,Willard F. Libby,persona,1960,biografias/1960s/willard-f-libby.md,pendiente,0
 369,Sir Frank Macfarlane Burnet,persona,1960,biografias/1960s/sir-frank-macfarlane-burnet.md,pendiente,0

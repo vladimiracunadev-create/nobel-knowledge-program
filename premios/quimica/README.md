@@ -75,9 +75,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1954](1954/README.md) | Linus Pauling | ✅ |
 | [1955](1955/README.md) | Vincent du Vigneaud | ✅ |
 | [1956](1956/README.md) | Sir Cyril Hinshelwood, Nikolay Semenov | ✅ |
-| [1957](1957/README.md) | Lord Todd | ⬜ |
-| [1958](1958/README.md) | Frederick Sanger | ⬜ |
-| [1959](1959/README.md) | Jaroslav Heyrovsky | ⬜ |
+| [1957](1957/README.md) | Lord Todd | ✅ |
+| [1958](1958/README.md) | Frederick Sanger | ✅ |
+| [1959](1959/README.md) | Jaroslav Heyrovsky | ✅ |
 | [1960](1960/README.md) | Willard F. Libby | ⬜ |
 | [1961](1961/README.md) | Melvin Calvin | ⬜ |
 | [1962](1962/README.md) | Max F. Perutz, John C. Kendrew | ⬜ |

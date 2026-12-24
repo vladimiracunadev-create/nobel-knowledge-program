@@ -75,9 +75,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1954](1954/README.md) | Office of the United Nations High Commissioner for Refugees | ✅ |
 | [1955](1955/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1956](1956/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
-| [1957](1957/README.md) | Lester Bowles Pearson | ⬜ |
-| [1958](1958/README.md) | Georges Pire | ⬜ |
-| [1959](1959/README.md) | Philip Noel-Baker | ⬜ |
+| [1957](1957/README.md) | Lester Bowles Pearson | ✅ |
+| [1958](1958/README.md) | Georges Pire | ✅ |
+| [1959](1959/README.md) | Philip Noel-Baker | ✅ |
 | [1960](1960/README.md) | Albert Lutuli | ⬜ |
 | [1961](1961/README.md) | Dag Hammarskjöld | ⬜ |
 | [1962](1962/README.md) | Linus Pauling | ⬜ |

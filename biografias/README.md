@@ -5,7 +5,7 @@
 
 Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de desarrollar su expediente Nobel. Cada expediente enlaza a la biografía y la biografía a sus expedientes.
 
-**297 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
+**319 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
 
 ## ✅ Lo que ya puedes leer
 
@@ -308,6 +308,28 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | 1956 | Fisiología o Medicina | [Werner Forssmann](1950s/werner-forssmann.md) | 3,451 | [Expediente de 20 unidades](../premios/medicina/1956/werner-forssmann/README.md) |
 | 1956 | Fisiología o Medicina | [Dickinson W. Richards](1950s/dickinson-w-richards.md) | 3,817 | [Expediente de 20 unidades](../premios/medicina/1956/dickinson-w-richards/README.md) |
 | 1956 | Literatura | [Juan Ramón Jiménez](1950s/juan-ramon-jimenez.md) | 3,446 | [Expediente de 20 unidades](../premios/literatura/1956/juan-ramon-jimenez/README.md) |
+| 1957 | Física | [Chen Ning Yang](1950s/chen-ning-yang.md) | 3,245 | [Expediente de 20 unidades](../premios/fisica/1957/chen-ning-yang/README.md) |
+| 1957 | Física | [Tsung-Dao Lee](1950s/tsung-dao-lee.md) | 3,593 | [Expediente de 20 unidades](../premios/fisica/1957/tsung-dao-lee/README.md) |
+| 1957 | Química | [Lord Todd](1950s/lord-todd.md) | 3,351 | [Expediente de 20 unidades](../premios/quimica/1957/lord-todd/README.md) |
+| 1957 | Fisiología o Medicina | [Daniel Bovet](1950s/daniel-bovet.md) | 3,603 | [Expediente de 20 unidades](../premios/medicina/1957/daniel-bovet/README.md) |
+| 1957 | Paz | [Lester Bowles Pearson](1950s/lester-bowles-pearson.md) | 3,492 | [Expediente de 20 unidades](../premios/paz/1957/lester-bowles-pearson/README.md) |
+| 1957 | Literatura | [Albert Camus](1950s/albert-camus.md) | 4,006 | [Expediente de 20 unidades](../premios/literatura/1957/albert-camus/README.md) |
+| 1958 | Física | [Pavel A. Cherenkov](1950s/pavel-a-cherenkov.md) | 3,304 | [Expediente de 20 unidades](../premios/fisica/1958/pavel-a-cherenkov/README.md) |
+| 1958 | Física | [Igor Y. Tamm](1950s/igor-y-tamm.md) | 3,245 | [Expediente de 20 unidades](../premios/fisica/1958/igor-y-tamm/README.md) |
+| 1958 | Química | [Frederick Sanger](1950s/frederick-sanger.md) | 3,271 | [Expediente de 20 unidades](../premios/quimica/1958/frederick-sanger/README.md) |
+| 1958 | Fisiología o Medicina | [George Beadle](1950s/george-beadle.md) | 3,643 | [Expediente de 20 unidades](../premios/medicina/1958/george-beadle/README.md) |
+| 1958 | Fisiología o Medicina | [Edward Tatum](1950s/edward-tatum.md) | 3,429 | [Expediente de 20 unidades](../premios/medicina/1958/edward-tatum/README.md) |
+| 1958 | Fisiología o Medicina | [Joshua Lederberg](1950s/joshua-lederberg.md) | 3,440 | [Expediente de 20 unidades](../premios/medicina/1958/joshua-lederberg/README.md) |
+| 1958 | Paz | [Georges Pire](1950s/georges-pire.md) | 3,407 | [Expediente de 20 unidades](../premios/paz/1958/georges-pire/README.md) |
+| 1958 | Literatura | [Boris Pasternak](1950s/boris-pasternak.md) | 3,247 | [Expediente de 20 unidades](../premios/literatura/1958/boris-pasternak/README.md) |
+| 1958 | Física | [Il´ja M. Frank](1950s/il-ja-m-frank.md) | 3,320 | [Expediente de 20 unidades](../premios/fisica/1958/il-ja-m-frank/README.md) |
+| 1959 | Física | [Emilio Segrè](1950s/emilio-segre.md) | 3,759 | [Expediente de 20 unidades](../premios/fisica/1959/emilio-segre/README.md) |
+| 1959 | Física | [Owen Chamberlain](1950s/owen-chamberlain.md) | 3,770 | [Expediente de 20 unidades](../premios/fisica/1959/owen-chamberlain/README.md) |
+| 1959 | Química | [Jaroslav Heyrovsky](1950s/jaroslav-heyrovsky.md) | 3,487 | [Expediente de 20 unidades](../premios/quimica/1959/jaroslav-heyrovsky/README.md) |
+| 1959 | Fisiología o Medicina | [Severo Ochoa](1950s/severo-ochoa.md) | 3,593 | [Expediente de 20 unidades](../premios/medicina/1959/severo-ochoa/README.md) |
+| 1959 | Fisiología o Medicina | [Arthur Kornberg](1950s/arthur-kornberg.md) | 3,506 | [Expediente de 20 unidades](../premios/medicina/1959/arthur-kornberg/README.md) |
+| 1959 | Paz | [Philip Noel-Baker](1950s/philip-noel-baker.md) | 3,270 | [Expediente de 20 unidades](../premios/paz/1959/philip-noel-baker/README.md) |
+| 1959 | Literatura | [Salvatore Quasimodo](1950s/salvatore-quasimodo.md) | 3,317 | [Expediente de 20 unidades](../premios/literatura/1959/salvatore-quasimodo/README.md) |
 
 ## Todas las décadas
 
@@ -318,7 +340,7 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | [1920s](1920s/README.md) | 54 | 54 |
 | [1930s](1930s/README.md) | 56 | 56 |
 | [1940s](1940s/README.md) | 42 | 41 |
-| [1950s](1950s/README.md) | 72 | 50 |
+| [1950s](1950s/README.md) | 72 | 72 |
 | [1960s](1960s/README.md) | 77 | 0 |
 | [1970s](1970s/README.md) | 103 | 0 |
 | [1980s](1980s/README.md) | 95 | 0 |

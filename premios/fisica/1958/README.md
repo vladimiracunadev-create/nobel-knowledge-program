@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../../../README.md) · [📅 Integración del año 1958](../../../programa/anios/1958.md) · [🗂️ Todos los premios de Física](../README.md) · [← 1957](../1957/README.md) · [1959 →](../1959/README.md)
 
-**Estado del expediente:** ⬜ andamiaje (carpetas listas)
+**Estado del expediente:** ✅ desarrollado
 **Fuente oficial:** <https://www.nobelprize.org/prizes/physics/1958/summary/>
 **Identificador:** `1958-phy`
 
