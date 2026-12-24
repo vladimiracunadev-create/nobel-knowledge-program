@@ -1,17 +1,16 @@
-<!-- generado:nobel-scaffold -->
-# 📖 Literatura 1944 — Johannes V. Jensen
+# 📖 Literatura 1944 — Johannes V. Jensen · El largo viaje y sus jerarquías
 
-> **Estado pedagógico: ⬜ NO INICIADO.** Esta carpeta es un espacio listo para el expediente de 20 unidades. Los datos de abajo son la ficha oficial; **no es una explicación profunda** hasta que las unidades existan y pasen revisión.
+**Estado:** expediente desarrollado, pendiente de revisión externa. **Tipo de contenido:** guía didáctica de 20 unidades basada en lectura de fragmentos en lengua original, estudios secundarios y recepción. No se cotejaron ediciones originales.
+
+**Importante — tres fechas:** el **trabajo** reconocido es una obra de varias décadas (aproximadamente desde **1898** hasta los años treinta, con *Den lange Rejse* en **1908-1922**); el **premio** es el de la edición de **1944** (anunciado el 9 de noviembre); la **ceremonia** en la que Jensen lo recibió se celebró el **10 de diciembre de 1945**.
 
 [🏠 Inicio](../../../../README.md) · [📅 Año 1944](../../../../programa/anios/1944.md) · [🏅 Premio 1944](../README.md) · [🗂️ Literatura](../../../../premios/literatura/README.md)
 
-## 📖 Biografía y línea de vida
-
-[Lee la biografía completa de Johannes V. Jensen](../../../../biografias/1940s/johannes-v-jensen.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
+[📖 Biografía de Johannes V. Jensen](../../../../biografias/1940s/johannes-v-jensen.md): conviene leerla **antes** de estudiar este expediente.
 
 ![Línea de vida de Johannes V. Jensen](../../../../assets/diagramas/biografias/johannes-v-jensen.svg)
 
-**Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y la edad con que se recibieron. Sirve para ubicar el premio dentro de la vida y de la época.
+**Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y la edad con que se recibieron. Sirve para ver que el premio llega al final de la vida, mucho después de las obras principales.
 
 ## Ficha oficial
 
@@ -33,43 +32,38 @@
 
 - Premio no compartido.
 
-## Mapa de las 20 unidades
+## Itinerario completo
 
-![Mapa de las 20 unidades](../../../../assets/diagramas/mapa-20-unidades.svg)
+| Unidad | Tema |
+|---|---|
+| [01](unidad-01.md) | Introducción: ¿puede leerse una gran obra que jerarquiza a los seres humanos? |
+| [02](unidad-02.md) | Contexto: después de Brandes, después de la derrota |
+| [03](unidad-03.md) | Galardonado y red: un jutlandés entre periódicos |
+| [04](unidad-04.md) | Antes del avance: herencia, decadencia y alma |
+| [05](unidad-05.md) | El problema original: dar al presente un pasado biológico |
+| [06](unidad-06.md) | Fundamentos: evolución, darwinismo social, raza y *myte* |
+| [07](unidad-07.md) | Métodos: cómo leer una obra y evaluar una acusación |
+| [08](unidad-08.md) | Cronología: de los folletines al Nobel |
+| [09](unidad-09.md) | La contribución: nueva prosa, mitos y un largo viaje |
+| [10](unidad-10.md) | Evidencia primaria: los textos en su lengua |
+| [11](unidad-11.md) | Ejemplos: tres lecturas graduadas |
+| [12](unidad-12.md) | Recepción: entusiasmo, polémica y revisión |
+| [13](unidad-13.md) | Reconocimiento: qué premió la Academia en 1944 |
+| [14](unidad-14.md) | Debates: cómo de racista y con qué consecuencias |
+| [15](unidad-15.md) | Límites: ciencia superada y puntos ciegos |
+| [16](unidad-16.md) | Aplicaciones: qué se puede usar hoy |
+| [17](unidad-17.md) | Conexiones: antes, después y entre premios |
+| [18](unidad-18.md) | Ética e impacto: el prestigio también transmite |
+| [19](unidad-19.md) | Práctica: proyecto integrador y evaluación |
+| [20](unidad-20.md) | Síntesis y bibliografía |
 
-**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
-
-Enfoque de esta disciplina: **lectura crítica en lengua original, análisis textual y recepción**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
-
-| # | Unidad | Qué debe resolver | Estado |
-|---:|---|---|---|
-| 01 | Introducción | resultado esperado, diagnóstico y mapa de preguntas | ⬜ pendiente |
-| 02 | Contexto | historia y debates previos, evitando presentismo | ⬜ pendiente |
-| 03 | Galardonados | biografías breves, colaboradores, redes y condiciones institucionales | ⬜ pendiente |
-| 04 | Antes del avance | problemas irresueltos y teorías entonces disponibles | ⬜ pendiente |
-| 05 | Problema original | pregunta precisa y condiciones del momento | ⬜ pendiente |
-| 06 | Fundamentos | conceptos, definiciones y supuestos necesarios | ⬜ pendiente |
-| 07 | Métodos | cómo se obtuvieron y evaluaron los argumentos o datos | ⬜ pendiente |
-| 08 | Cronología | versiones iniciales, dificultades y avances acumulativos | ⬜ pendiente |
-| 09 | Contribución | explicación profunda y articulada del fenómeno, obra o iniciativa | ⬜ pendiente |
-| 10 | Evidencia primaria | experimento, documento, obra o corpus original | ⬜ pendiente |
-| 11 | Ejemplos | problemas graduados, representaciones y errores comunes | ⬜ pendiente |
-| 12 | Recepción | réplicas, crítica, recepción literaria o efectos diplomáticos | ⬜ pendiente |
-| 13 | Reconocimiento | qué reconoció realmente el jurado y cuándo se concedió | ⬜ pendiente |
-| 14 | Debates | controversias sustentadas y diversas interpretaciones | ⬜ pendiente |
-| 15 | Límites | alcance, fallas, resultados corregidos y preguntas abiertas | ⬜ pendiente |
-| 16 | Aplicaciones | usos reales y distinción entre ciencia, tecnología e inferencia | ⬜ pendiente |
-| 17 | Conexiones | influencias antes/después y cruces entre categorías | ⬜ pendiente |
-| 18 | Ética e impacto | beneficios, daños, distribución y responsabilidades | ⬜ pendiente |
-| 19 | Práctica | proyecto, rúbrica, autoevaluación, soluciones diferenciadas | ⬜ pendiente |
-| 20 | Síntesis | explicación integradora, bibliografía y nuevas investigaciones | ⬜ pendiente |
-
-## Cómo desarrollar este expediente
-
-1. Copia la [plantilla editorial](../../../../docs/plantillas/expediente.md) y registra fuentes primarias y secundarias reales.
-2. Escribe las unidades en orden, con explicación, ejemplo, actividad y evidencia (referencia: [expediente Einstein 1921](../../../../premios/fisica/1921/einstein/README.md)).
-3. Cada afirmación factual lleva una fuente trazable; lo que no se pueda verificar se marca como pendiente, nunca se inventa.
-4. Al terminar las 20 unidades ejecuta `python scripts/nobel.py check`: el estado pasa a **desarrollado** y las matrices se actualizan solas.
-5. Enlaza el expediente en la [síntesis del año 1944](../../../../programa/anios/1944.md).
+Cada unidad incluye pregunta (salvo 19 y 20), actividad, evidencia y fuentes. Las ideas raciales y el darwinismo social de Jensen se tratan en especial en las unidades 6, 10, 14, 15 y 18; la motivación del premio no los menciona.
 
 Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
+
+<!-- recursos:inicio -->
+## 📦 Recursos del expediente
+
+- [Material integral](material_integral.md): las 20 unidades en un solo archivo, con fuentes y puntos pendientes.
+- [Guía de evaluación y rúbrica](evaluaciones/guia_y_rubrica.md): diagnóstico, criterios de evidencia y autoevaluación.
+<!-- recursos:fin -->
