@@ -1,7 +1,8 @@
-<!-- generado:nobel-scaffold -->
-# 🕊️ Paz 1959 — Philip Noel-Baker
+# 🕊️ Paz 1959 — Philip Noel-Baker · Desarme y protección de las víctimas de la guerra
 
-> **Estado pedagógico: ⬜ NO INICIADO.** Esta carpeta es un espacio listo para el expediente de 20 unidades. Los datos de abajo son la ficha oficial; **no es una explicación profunda** hasta que las unidades existan y pasen revisión.
+**Estado:** expediente desarrollado, pendiente de revisión externa. **Tipo de contenido:** guía didáctica de 20 unidades basada en análisis de fuentes y razonamiento; las armas se tratan solo como tema político e histórico.
+
+**Importante — tres fechas:** el **trabajo** reconocido es una labor prolongada (de 1914 a 1958, sin un año único); el **premio** es el de la edición de **1959**; la **ceremonia** se celebró el **10 de diciembre de 1959** en Oslo. No fue un premio diferido.
 
 [🏠 Inicio](../../../../README.md) · [📅 Año 1959](../../../../programa/anios/1959.md) · [🏅 Premio 1959](../README.md) · [🗂️ Paz](../../../../premios/paz/README.md)
 
@@ -33,43 +34,38 @@
 
 - Premio no compartido.
 
-## Mapa de las 20 unidades
+## Itinerario completo
 
-![Mapa de las 20 unidades](../../../../assets/diagramas/mapa-20-unidades.svg)
+| Unidad | Tema |
+|---|---|
+| [01](unidad-01.md) | Introducción: ¿qué se premia cuando no hay un único logro? |
+| [02](unidad-02.md) | Contexto: armarse y desarmarse antes de 1959 |
+| [03](unidad-03.md) | Galardonado y redes: atleta, cuáquero, funcionario, diputado |
+| [04](unidad-04.md) | Antes del avance: problemas abiertos en 1919 |
+| [05](unidad-05.md) | El problema original: seguridad sin carrera de armamentos |
+| [06](unidad-06.md) | Fundamentos: conceptos y supuestos |
+| [07](unidad-07.md) | Métodos: cómo evaluar una contribución a la paz |
+| [08](unidad-08.md) | Cronología: de las ambulancias a Oslo |
+| [09](unidad-09.md) | Contribución: tres líneas y una tesis |
+| [10](unidad-10.md) | Evidencia primaria: qué documentos mirar |
+| [11](unidad-11.md) | Ejemplos: razonar sobre carreras y acuerdos |
+| [12](unidad-12.md) | Recepción: reconocimiento y réplica |
+| [13](unidad-13.md) | Reconocimiento: qué premió el Nobel de 1959 |
+| [14](unidad-14.md) | Debates: desarme general o control de armamentos |
+| [15](unidad-15.md) | Límites: lo que no se consiguió y lo que no sabemos |
+| [16](unidad-16.md) | Aplicaciones: usar las ideas sin confundirlas |
+| [17](unidad-17.md) | Conexiones: genealogías de la paz |
+| [18](unidad-18.md) | Ética e impacto: convicción y responsabilidad |
+| [19](unidad-19.md) | Práctica: proyecto integrador y evaluación |
+| [20](unidad-20.md) | Síntesis y bibliografía |
 
-**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
-
-Enfoque de esta disciplina: **documentos históricos, actuaciones y resultados comprobables**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
-
-| # | Unidad | Qué debe resolver | Estado |
-|---:|---|---|---|
-| 01 | Introducción | resultado esperado, diagnóstico y mapa de preguntas | ⬜ pendiente |
-| 02 | Contexto | historia y debates previos, evitando presentismo | ⬜ pendiente |
-| 03 | Galardonados | biografías breves, colaboradores, redes y condiciones institucionales | ⬜ pendiente |
-| 04 | Antes del avance | problemas irresueltos y teorías entonces disponibles | ⬜ pendiente |
-| 05 | Problema original | pregunta precisa y condiciones del momento | ⬜ pendiente |
-| 06 | Fundamentos | conceptos, definiciones y supuestos necesarios | ⬜ pendiente |
-| 07 | Métodos | cómo se obtuvieron y evaluaron los argumentos o datos | ⬜ pendiente |
-| 08 | Cronología | versiones iniciales, dificultades y avances acumulativos | ⬜ pendiente |
-| 09 | Contribución | explicación profunda y articulada del fenómeno, obra o iniciativa | ⬜ pendiente |
-| 10 | Evidencia primaria | experimento, documento, obra o corpus original | ⬜ pendiente |
-| 11 | Ejemplos | problemas graduados, representaciones y errores comunes | ⬜ pendiente |
-| 12 | Recepción | réplicas, crítica, recepción literaria o efectos diplomáticos | ⬜ pendiente |
-| 13 | Reconocimiento | qué reconoció realmente el jurado y cuándo se concedió | ⬜ pendiente |
-| 14 | Debates | controversias sustentadas y diversas interpretaciones | ⬜ pendiente |
-| 15 | Límites | alcance, fallas, resultados corregidos y preguntas abiertas | ⬜ pendiente |
-| 16 | Aplicaciones | usos reales y distinción entre ciencia, tecnología e inferencia | ⬜ pendiente |
-| 17 | Conexiones | influencias antes/después y cruces entre categorías | ⬜ pendiente |
-| 18 | Ética e impacto | beneficios, daños, distribución y responsabilidades | ⬜ pendiente |
-| 19 | Práctica | proyecto, rúbrica, autoevaluación, soluciones diferenciadas | ⬜ pendiente |
-| 20 | Síntesis | explicación integradora, bibliografía y nuevas investigaciones | ⬜ pendiente |
-
-## Cómo desarrollar este expediente
-
-1. Copia la [plantilla editorial](../../../../docs/plantillas/expediente.md) y registra fuentes primarias y secundarias reales.
-2. Escribe las unidades en orden, con explicación, ejemplo, actividad y evidencia (referencia: [expediente Einstein 1921](../../../../premios/fisica/1921/einstein/README.md)).
-3. Cada afirmación factual lleva una fuente trazable; lo que no se pueda verificar se marca como pendiente, nunca se inventa.
-4. Al terminar las 20 unidades ejecuta `python scripts/nobel.py check`: el estado pasa a **desarrollado** y las matrices se actualizan solas.
-5. Enlaza el expediente en la [síntesis del año 1959](../../../../programa/anios/1959.md).
+Cada unidad incluye pregunta (salvo 19 y 20), actividad, evidencia y fuentes; lo no verificable está marcado `⚠️ pendiente de verificación` o declarado en el texto. Premios relacionados: Paz 1922 (Nansen), 1934 (Henderson), 1937 (Cecil).
 
 Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
+
+<!-- recursos:inicio -->
+## 📦 Recursos del expediente
+
+- [Material integral](material_integral.md): las 20 unidades en un solo archivo, con fuentes y puntos pendientes.
+- [Guía de evaluación y rúbrica](evaluaciones/guia_y_rubrica.md): diagnóstico, criterios de evidencia y autoevaluación.
+<!-- recursos:fin -->
