@@ -7,22 +7,22 @@
 
 | Galardonado | Premios | Estado | Palabras |
 |---|---|:---:|---:|
-| [Sir Chandrasekhara Venkata Raman](sir-chandrasekhara-venkata-raman.md) | Física 1930 | ⬜ | — |
-| [Hans Fischer](hans-fischer.md) | Química 1930 | ⬜ | — |
-| [Karl Landsteiner](karl-landsteiner.md) | Fisiología o Medicina 1930 | ⬜ | — |
-| [Nathan Söderblom](nathan-soderblom.md) | Paz 1930 | ⬜ | — |
-| [Sinclair Lewis](sinclair-lewis.md) | Literatura 1930 | ⬜ | — |
-| [Carl Bosch](carl-bosch.md) | Química 1931 | ⬜ | — |
-| [Friedrich Bergius](friedrich-bergius.md) | Química 1931 | ⬜ | — |
-| [Otto Warburg](otto-warburg.md) | Fisiología o Medicina 1931 | ⬜ | — |
-| [Jane Addams](jane-addams.md) | Paz 1931 | ⬜ | — |
-| [Nicholas Murray Butler](nicholas-murray-butler.md) | Paz 1931 | ⬜ | — |
-| [Erik Axel Karlfeldt](erik-axel-karlfeldt.md) | Literatura 1931 | ⬜ | — |
-| [Werner Heisenberg](werner-heisenberg.md) | Física 1932 | ⬜ | — |
-| [Irving Langmuir](irving-langmuir.md) | Química 1932 | ⬜ | — |
-| [Sir Charles Sherrington](sir-charles-sherrington.md) | Fisiología o Medicina 1932 | ⬜ | — |
-| [Edgar Adrian](edgar-adrian.md) | Fisiología o Medicina 1932 | ⬜ | — |
-| [John Galsworthy](john-galsworthy.md) | Literatura 1932 | ⬜ | — |
+| [Sir Chandrasekhara Venkata Raman](sir-chandrasekhara-venkata-raman.md) | Física 1930 | ✅ | 3729 |
+| [Hans Fischer](hans-fischer.md) | Química 1930 | ✅ | 3520 |
+| [Karl Landsteiner](karl-landsteiner.md) | Fisiología o Medicina 1930 | ✅ | 3383 |
+| [Nathan Söderblom](nathan-soderblom.md) | Paz 1930 | ✅ | 3471 |
+| [Sinclair Lewis](sinclair-lewis.md) | Literatura 1930 | ✅ | 3434 |
+| [Carl Bosch](carl-bosch.md) | Química 1931 | ✅ | 3173 |
+| [Friedrich Bergius](friedrich-bergius.md) | Química 1931 | ✅ | 3317 |
+| [Otto Warburg](otto-warburg.md) | Fisiología o Medicina 1931 | ✅ | 3436 |
+| [Jane Addams](jane-addams.md) | Paz 1931 | ✅ | 3408 |
+| [Nicholas Murray Butler](nicholas-murray-butler.md) | Paz 1931 | ✅ | 3593 |
+| [Erik Axel Karlfeldt](erik-axel-karlfeldt.md) | Literatura 1931 | ✅ | 3434 |
+| [Werner Heisenberg](werner-heisenberg.md) | Física 1932 | ✅ | 3678 |
+| [Irving Langmuir](irving-langmuir.md) | Química 1932 | ✅ | 3473 |
+| [Sir Charles Sherrington](sir-charles-sherrington.md) | Fisiología o Medicina 1932 | ✅ | 3424 |
+| [Edgar Adrian](edgar-adrian.md) | Fisiología o Medicina 1932 | ✅ | 3327 |
+| [John Galsworthy](john-galsworthy.md) | Literatura 1932 | ✅ | 3663 |
 | [Erwin Schrödinger](erwin-schrodinger.md) | Física 1933 | ⬜ | — |
 | [Paul A.M. Dirac](paul-a-m-dirac.md) | Física 1933 | ⬜ | — |
 | [Thomas H. Morgan](thomas-h-morgan.md) | Fisiología o Medicina 1933 | ⬜ | — |

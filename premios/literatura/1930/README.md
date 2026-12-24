@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../../../README.md) · [📅 Integración del año 1930](../../../programa/anios/1930.md) · [🗂️ Todos los premios de Literatura](../README.md) · [← 1929](../1929/README.md) · [1931 →](../1931/README.md)
 
-**Estado del expediente:** ⬜ andamiaje (carpetas listas)
+**Estado del expediente:** ✅ desarrollado
 **Fuente oficial:** <https://www.nobelprize.org/prizes/literature/1930/summary/>
 **Identificador:** `1930-lit`
 

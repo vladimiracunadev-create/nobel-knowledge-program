@@ -5,7 +5,7 @@
 
 Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de desarrollar su expediente Nobel. Cada expediente enlaza a la biografía y la biografía a sus expedientes.
 
-**150 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
+**166 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
 
 ## ✅ Lo que ya puedes leer
 
@@ -161,6 +161,22 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | 1929 | Fisiología o Medicina | [Sir Frederick Hopkins](1920s/sir-frederick-hopkins.md) | 3,545 | [Expediente de 20 unidades](../premios/medicina/1929/sir-frederick-hopkins/README.md) |
 | 1929 | Paz | [Frank B. Kellogg](1920s/frank-b-kellogg.md) | 3,261 | [Expediente de 20 unidades](../premios/paz/1929/frank-b-kellogg/README.md) |
 | 1929 | Literatura | [Thomas Mann](1920s/thomas-mann.md) | 3,572 | [Expediente de 20 unidades](../premios/literatura/1929/thomas-mann/README.md) |
+| 1930 | Física | [Sir Chandrasekhara Venkata Raman](1930s/sir-chandrasekhara-venkata-raman.md) | 3,729 | [Expediente de 20 unidades](../premios/fisica/1930/sir-chandrasekhara-venkata-raman/README.md) |
+| 1930 | Química | [Hans Fischer](1930s/hans-fischer.md) | 3,520 | [Expediente de 20 unidades](../premios/quimica/1930/hans-fischer/README.md) |
+| 1930 | Fisiología o Medicina | [Karl Landsteiner](1930s/karl-landsteiner.md) | 3,383 | [Expediente de 20 unidades](../premios/medicina/1930/karl-landsteiner/README.md) |
+| 1930 | Paz | [Nathan Söderblom](1930s/nathan-soderblom.md) | 3,471 | [Expediente de 20 unidades](../premios/paz/1930/nathan-soderblom/README.md) |
+| 1930 | Literatura | [Sinclair Lewis](1930s/sinclair-lewis.md) | 3,434 | [Expediente de 20 unidades](../premios/literatura/1930/sinclair-lewis/README.md) |
+| 1931 | Química | [Carl Bosch](1930s/carl-bosch.md) | 3,173 | [Expediente de 20 unidades](../premios/quimica/1931/carl-bosch/README.md) |
+| 1931 | Química | [Friedrich Bergius](1930s/friedrich-bergius.md) | 3,317 | [Expediente de 20 unidades](../premios/quimica/1931/friedrich-bergius/README.md) |
+| 1931 | Fisiología o Medicina | [Otto Warburg](1930s/otto-warburg.md) | 3,436 | [Expediente de 20 unidades](../premios/medicina/1931/otto-warburg/README.md) |
+| 1931 | Paz | [Jane Addams](1930s/jane-addams.md) | 3,408 | [Expediente de 20 unidades](../premios/paz/1931/jane-addams/README.md) |
+| 1931 | Paz | [Nicholas Murray Butler](1930s/nicholas-murray-butler.md) | 3,593 | [Expediente de 20 unidades](../premios/paz/1931/nicholas-murray-butler/README.md) |
+| 1931 | Literatura | [Erik Axel Karlfeldt](1930s/erik-axel-karlfeldt.md) | 3,434 | [Expediente de 20 unidades](../premios/literatura/1931/erik-axel-karlfeldt/README.md) |
+| 1932 | Física | [Werner Heisenberg](1930s/werner-heisenberg.md) | 3,678 | [Expediente de 20 unidades](../premios/fisica/1932/werner-heisenberg/README.md) |
+| 1932 | Química | [Irving Langmuir](1930s/irving-langmuir.md) | 3,473 | [Expediente de 20 unidades](../premios/quimica/1932/irving-langmuir/README.md) |
+| 1932 | Fisiología o Medicina | [Sir Charles Sherrington](1930s/sir-charles-sherrington.md) | 3,424 | [Expediente de 20 unidades](../premios/medicina/1932/sir-charles-sherrington/README.md) |
+| 1932 | Fisiología o Medicina | [Edgar Adrian](1930s/edgar-adrian.md) | 3,327 | [Expediente de 20 unidades](../premios/medicina/1932/edgar-adrian/README.md) |
+| 1932 | Literatura | [John Galsworthy](1930s/john-galsworthy.md) | 3,663 | [Expediente de 20 unidades](../premios/literatura/1932/john-galsworthy/README.md) |
 
 ## Todas las décadas
 
@@ -169,7 +185,7 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | [1900s](1900s/README.md) | 57 | 57 |
 | [1910s](1910s/README.md) | 39 | 39 |
 | [1920s](1920s/README.md) | 54 | 54 |
-| [1930s](1930s/README.md) | 56 | 0 |
+| [1930s](1930s/README.md) | 56 | 16 |
 | [1940s](1940s/README.md) | 42 | 0 |
 | [1950s](1950s/README.md) | 72 | 0 |
 | [1960s](1960s/README.md) | 77 | 0 |

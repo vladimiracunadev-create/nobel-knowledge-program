@@ -48,9 +48,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1927](1927/README.md) | Heinrich Wieland | ✅ |
 | [1928](1928/README.md) | Adolf Windaus | ✅ |
 | [1929](1929/README.md) | Arthur Harden, Hans von Euler-Chelpin | ✅ |
-| [1930](1930/README.md) | Hans Fischer | ⬜ |
-| [1931](1931/README.md) | Carl Bosch, Friedrich Bergius | ⬜ |
-| [1932](1932/README.md) | Irving Langmuir | ⬜ |
+| [1930](1930/README.md) | Hans Fischer | ✅ |
+| [1931](1931/README.md) | Carl Bosch, Friedrich Bergius | ✅ |
+| [1932](1932/README.md) | Irving Langmuir | ✅ |
 | [1933](1933/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1934](1934/README.md) | Harold C. Urey | ⬜ |
 | [1935](1935/README.md) | Frédéric Joliot, Irène Joliot-Curie | ⬜ |

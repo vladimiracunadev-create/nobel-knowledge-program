@@ -48,9 +48,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1927](1927/README.md) | Henri Bergson | ✅ |
 | [1928](1928/README.md) | Sigrid Undset | ✅ |
 | [1929](1929/README.md) | Thomas Mann | ✅ |
-| [1930](1930/README.md) | Sinclair Lewis | ⬜ |
-| [1931](1931/README.md) | Erik Axel Karlfeldt | ⬜ |
-| [1932](1932/README.md) | John Galsworthy | ⬜ |
+| [1930](1930/README.md) | Sinclair Lewis | ✅ |
+| [1931](1931/README.md) | Erik Axel Karlfeldt | ✅ |
+| [1932](1932/README.md) | John Galsworthy | ✅ |
 | [1933](1933/README.md) | Ivan Bunin | ⬜ |
 | [1934](1934/README.md) | Luigi Pirandello | ⬜ |
 | [1935](1935/README.md) | _sin galardonados en el registro oficial_ | ⚪ |

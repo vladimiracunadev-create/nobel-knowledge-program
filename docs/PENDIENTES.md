@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../README.md) · [Revisión externa](REVISION_EXTERNA.md) · [Estándares de evidencia](ESTANDARES_DE_EVIDENCIA.md)
 
-Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **2224** marcas en 150 galardonados.
+Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **2353** marcas en 166 galardonados.
 
 | Año | Galardonado | Biografía | Marcas | Expediente | Marcas |
 |---:|---|---|---:|---|---:|
@@ -157,3 +157,19 @@ Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **n
 | 1929 | Sir Frederick Hopkins | [biografía](../biografias/1920s/sir-frederick-hopkins.md) | 3 | [expediente](../premios/medicina/1929/sir-frederick-hopkins/README.md) | 5 |
 | 1929 | Frank B. Kellogg | [biografía](../biografias/1920s/frank-b-kellogg.md) | 1 | [expediente](../premios/paz/1929/frank-b-kellogg/README.md) | 5 |
 | 1929 | Thomas Mann | [biografía](../biografias/1920s/thomas-mann.md) | 6 | [expediente](../premios/literatura/1929/thomas-mann/README.md) | 4 |
+| 1930 | Sir Chandrasekhara Venkata Raman | [biografía](../biografias/1930s/sir-chandrasekhara-venkata-raman.md) | 6 | [expediente](../premios/fisica/1930/sir-chandrasekhara-venkata-raman/README.md) | 7 |
+| 1930 | Hans Fischer | [biografía](../biografias/1930s/hans-fischer.md) | 4 | [expediente](../premios/quimica/1930/hans-fischer/README.md) | 4 |
+| 1930 | Karl Landsteiner | [biografía](../biografias/1930s/karl-landsteiner.md) | 2 | [expediente](../premios/medicina/1930/karl-landsteiner/README.md) | 4 |
+| 1930 | Nathan Söderblom | [biografía](../biografias/1930s/nathan-soderblom.md) | 3 | [expediente](../premios/paz/1930/nathan-soderblom/README.md) | 4 |
+| 1930 | Sinclair Lewis | [biografía](../biografias/1930s/sinclair-lewis.md) | 2 | [expediente](../premios/literatura/1930/sinclair-lewis/README.md) | 8 |
+| 1931 | Carl Bosch | [biografía](../biografias/1930s/carl-bosch.md) | 4 | [expediente](../premios/quimica/1931/carl-bosch/README.md) | 4 |
+| 1931 | Friedrich Bergius | [biografía](../biografias/1930s/friedrich-bergius.md) | 6 | [expediente](../premios/quimica/1931/friedrich-bergius/README.md) | 9 |
+| 1931 | Otto Warburg | [biografía](../biografias/1930s/otto-warburg.md) | 2 | [expediente](../premios/medicina/1931/otto-warburg/README.md) | 3 |
+| 1931 | Jane Addams | [biografía](../biografias/1930s/jane-addams.md) | 4 | [expediente](../premios/paz/1931/jane-addams/README.md) | 3 |
+| 1931 | Nicholas Murray Butler | [biografía](../biografias/1930s/nicholas-murray-butler.md) | 3 | [expediente](../premios/paz/1931/nicholas-murray-butler/README.md) | 3 |
+| 1931 | Erik Axel Karlfeldt | [biografía](../biografias/1930s/erik-axel-karlfeldt.md) | 3 | [expediente](../premios/literatura/1931/erik-axel-karlfeldt/README.md) | 3 |
+| 1932 | Werner Heisenberg | [biografía](../biografias/1930s/werner-heisenberg.md) | 4 | [expediente](../premios/fisica/1932/werner-heisenberg/README.md) | 5 |
+| 1932 | Irving Langmuir | [biografía](../biografias/1930s/irving-langmuir.md) | 1 | [expediente](../premios/quimica/1932/irving-langmuir/README.md) | 5 |
+| 1932 | Sir Charles Sherrington | [biografía](../biografias/1930s/sir-charles-sherrington.md) | 1 | [expediente](../premios/medicina/1932/sir-charles-sherrington/README.md) | 5 |
+| 1932 | Edgar Adrian | [biografía](../biografias/1930s/edgar-adrian.md) | 4 | [expediente](../premios/medicina/1932/edgar-adrian/README.md) | 5 |
+| 1932 | John Galsworthy | [biografía](../biografias/1930s/john-galsworthy.md) | 4 | [expediente](../premios/literatura/1932/john-galsworthy/README.md) | 4 |

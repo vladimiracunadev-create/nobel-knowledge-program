@@ -48,9 +48,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1927](1927/README.md) | Julius Wagner-Jauregg | ✅ |
 | [1928](1928/README.md) | Charles Nicolle | ✅ |
 | [1929](1929/README.md) | Christiaan Eijkman, Sir Frederick Hopkins | ✅ |
-| [1930](1930/README.md) | Karl Landsteiner | ⬜ |
-| [1931](1931/README.md) | Otto Warburg | ⬜ |
-| [1932](1932/README.md) | Sir Charles Sherrington, Edgar Adrian | ⬜ |
+| [1930](1930/README.md) | Karl Landsteiner | ✅ |
+| [1931](1931/README.md) | Otto Warburg | ✅ |
+| [1932](1932/README.md) | Sir Charles Sherrington, Edgar Adrian | ✅ |
 | [1933](1933/README.md) | Thomas H. Morgan | ⬜ |
 | [1934](1934/README.md) | George H. Whipple, George R. Minot, William P. Murphy | ⬜ |
 | [1935](1935/README.md) | Hans Spemann | ⬜ |

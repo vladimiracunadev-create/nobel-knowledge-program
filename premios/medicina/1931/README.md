@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../../../README.md) · [📅 Integración del año 1931](../../../programa/anios/1931.md) · [🗂️ Todos los premios de Fisiología o Medicina](../README.md) · [← 1930](../1930/README.md) · [1932 →](../1932/README.md)
 
-**Estado del expediente:** ⬜ andamiaje (carpetas listas)
+**Estado del expediente:** ✅ desarrollado
 **Fuente oficial:** <https://www.nobelprize.org/prizes/medicine/1931/summary/>
 **Identificador:** `1931-med`
 

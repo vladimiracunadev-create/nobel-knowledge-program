@@ -149,22 +149,22 @@ id,nombre,tipo,primer_premio,ruta,estado,palabras
 320,Sir Frederick Hopkins,persona,1929,biografias/1920s/sir-frederick-hopkins.md,redactada,3545
 494,Frank B. Kellogg,persona,1929,biografias/1920s/frank-b-kellogg.md,redactada,3261
 602,Thomas Mann,persona,1929,biografias/1920s/thomas-mann.md,redactada,3572
-37,Sir Chandrasekhara Venkata Raman,persona,1930,biografias/1930s/sir-chandrasekhara-venkata-raman.md,pendiente,0
-188,Hans Fischer,persona,1930,biografias/1930s/hans-fischer.md,pendiente,0
-321,Karl Landsteiner,persona,1930,biografias/1930s/karl-landsteiner.md,pendiente,0
-495,Nathan Söderblom,persona,1930,biografias/1930s/nathan-soderblom.md,pendiente,0
-603,Sinclair Lewis,persona,1930,biografias/1930s/sinclair-lewis.md,pendiente,0
-189,Carl Bosch,persona,1931,biografias/1930s/carl-bosch.md,pendiente,0
-190,Friedrich Bergius,persona,1931,biografias/1930s/friedrich-bergius.md,pendiente,0
-322,Otto Warburg,persona,1931,biografias/1930s/otto-warburg.md,pendiente,0
-496,Jane Addams,persona,1931,biografias/1930s/jane-addams.md,pendiente,0
-497,Nicholas Murray Butler,persona,1931,biografias/1930s/nicholas-murray-butler.md,pendiente,0
-604,Erik Axel Karlfeldt,persona,1931,biografias/1930s/erik-axel-karlfeldt.md,pendiente,0
-38,Werner Heisenberg,persona,1932,biografias/1930s/werner-heisenberg.md,pendiente,0
-191,Irving Langmuir,persona,1932,biografias/1930s/irving-langmuir.md,pendiente,0
-323,Sir Charles Sherrington,persona,1932,biografias/1930s/sir-charles-sherrington.md,pendiente,0
-324,Edgar Adrian,persona,1932,biografias/1930s/edgar-adrian.md,pendiente,0
-605,John Galsworthy,persona,1932,biografias/1930s/john-galsworthy.md,pendiente,0
+37,Sir Chandrasekhara Venkata Raman,persona,1930,biografias/1930s/sir-chandrasekhara-venkata-raman.md,redactada,3729
+188,Hans Fischer,persona,1930,biografias/1930s/hans-fischer.md,redactada,3520
+321,Karl Landsteiner,persona,1930,biografias/1930s/karl-landsteiner.md,redactada,3383
+495,Nathan Söderblom,persona,1930,biografias/1930s/nathan-soderblom.md,redactada,3471
+603,Sinclair Lewis,persona,1930,biografias/1930s/sinclair-lewis.md,redactada,3434
+189,Carl Bosch,persona,1931,biografias/1930s/carl-bosch.md,redactada,3173
+190,Friedrich Bergius,persona,1931,biografias/1930s/friedrich-bergius.md,redactada,3317
+322,Otto Warburg,persona,1931,biografias/1930s/otto-warburg.md,redactada,3436
+496,Jane Addams,persona,1931,biografias/1930s/jane-addams.md,redactada,3408
+497,Nicholas Murray Butler,persona,1931,biografias/1930s/nicholas-murray-butler.md,redactada,3593
+604,Erik Axel Karlfeldt,persona,1931,biografias/1930s/erik-axel-karlfeldt.md,redactada,3434
+38,Werner Heisenberg,persona,1932,biografias/1930s/werner-heisenberg.md,redactada,3678
+191,Irving Langmuir,persona,1932,biografias/1930s/irving-langmuir.md,redactada,3473
+323,Sir Charles Sherrington,persona,1932,biografias/1930s/sir-charles-sherrington.md,redactada,3424
+324,Edgar Adrian,persona,1932,biografias/1930s/edgar-adrian.md,redactada,3327
+605,John Galsworthy,persona,1932,biografias/1930s/john-galsworthy.md,redactada,3663
 39,Erwin Schrödinger,persona,1933,biografias/1930s/erwin-schrodinger.md,pendiente,0
 40,Paul A.M. Dirac,persona,1933,biografias/1930s/paul-a-m-dirac.md,pendiente,0
 325,Thomas H. Morgan,persona,1933,biografias/1930s/thomas-h-morgan.md,pendiente,0

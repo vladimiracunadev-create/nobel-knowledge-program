@@ -48,8 +48,8 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1927](1927/README.md) | Ferdinand Buisson, Ludwig Quidde | ✅ |
 | [1928](1928/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1929](1929/README.md) | Frank B. Kellogg | ✅ |
-| [1930](1930/README.md) | Nathan Söderblom | ⬜ |
-| [1931](1931/README.md) | Jane Addams, Nicholas Murray Butler | ⬜ |
+| [1930](1930/README.md) | Nathan Söderblom | ✅ |
+| [1931](1931/README.md) | Jane Addams, Nicholas Murray Butler | ✅ |
 | [1932](1932/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1933](1933/README.md) | Sir Norman Angell | ⬜ |
 | [1934](1934/README.md) | Arthur Henderson | ⬜ |

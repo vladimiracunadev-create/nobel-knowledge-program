@@ -48,7 +48,7 @@ No tienes que recorrer 126 años. **[Empieza aquí](docs/EMPIEZA-AQUI.md)**: eli
 
 ## ✅ Qué puedes leer hoy
 
-Hay **150 biografías** (3 200–5 300 palabras) y **151 expedientes de 20 unidades**. El resto de carpetas son andamiaje con la ficha oficial, listo para desarrollarse.
+Hay **166 biografías** (3 200–5 300 palabras) y **167 expedientes de 20 unidades**. El resto de carpetas son andamiaje con la ficha oficial, listo para desarrollarse.
 
 <!-- tabla:inicio -->
 | Año | Premio | Galardonado | Nació en | Nacionalidad | Edad | Biografía | Expediente (20 unidades) |
@@ -204,11 +204,27 @@ Hay **150 biografías** (3 200–5 300 palabras) y **151 expedientes de 20 unida
 | 1929 | 🧬 Medicina | Sir Frederick Hopkins | 🇬🇧 Reino Unido | 🇬🇧 Reino Unido | 68 | [leer](biografias/1920s/sir-frederick-hopkins.md) | [abrir](premios/medicina/1929/sir-frederick-hopkins/README.md) |
 | 1929 | 📖 Literatura | Thomas Mann | 🇩🇪 Alemania | 🇩🇪 Alemania · 🇨🇿 Chequia · 🇺🇸 Estados Unidos | 54 | [leer](biografias/1920s/thomas-mann.md) | [abrir](premios/literatura/1929/thomas-mann/README.md) |
 | 1929 | 🕊️ Paz | Frank B. Kellogg | 🇺🇸 Estados Unidos | 🇺🇸 Estados Unidos | 72 | [leer](biografias/1920s/frank-b-kellogg.md) | [abrir](premios/paz/1929/frank-b-kellogg/README.md) |
+| 1930 | ⚛️ Física | Sir Chandrasekhara Venkata Raman | 🇮🇳 India | 🇮🇳 India | 42 | [leer](biografias/1930s/sir-chandrasekhara-venkata-raman.md) | [abrir](premios/fisica/1930/sir-chandrasekhara-venkata-raman/README.md) |
+| 1930 | 🧪 Química | Hans Fischer | 🇩🇪 Alemania | 🇩🇪 Alemania | 49 | [leer](biografias/1930s/hans-fischer.md) | [abrir](premios/quimica/1930/hans-fischer/README.md) |
+| 1930 | 🧬 Medicina | Karl Landsteiner | 🇦🇹 Austria <sub>(entonces Imperio austríaco)</sub> | 🇦🇹 Austria · 🇺🇸 Estados Unidos | 62 | [leer](biografias/1930s/karl-landsteiner.md) | [abrir](premios/medicina/1930/karl-landsteiner/README.md) |
+| 1930 | 📖 Literatura | Sinclair Lewis | 🇺🇸 Estados Unidos | 🇺🇸 Estados Unidos | 45 | [leer](biografias/1930s/sinclair-lewis.md) | [abrir](premios/literatura/1930/sinclair-lewis/README.md) |
+| 1930 | 🕊️ Paz | Nathan Söderblom | 🇸🇪 Suecia | 🇸🇪 Suecia | 64 | [leer](biografias/1930s/nathan-soderblom.md) | [abrir](premios/paz/1930/nathan-soderblom/README.md) |
+| 1931 | 🧪 Química | Carl Bosch | 🇩🇪 Alemania | 🇩🇪 Alemania | 57 | [leer](biografias/1930s/carl-bosch.md) | [abrir](premios/quimica/1931/carl-bosch/README.md) |
+| 1931 | 🧪 Química | Friedrich Bergius | 🇵🇱 Polonia <sub>(entonces Alemania)</sub> | 🇩🇪 Alemania | 47 | [leer](biografias/1930s/friedrich-bergius.md) | [abrir](premios/quimica/1931/friedrich-bergius/README.md) |
+| 1931 | 🧬 Medicina | Otto Warburg | 🇩🇪 Alemania | 🇩🇪 Alemania | 48 | [leer](biografias/1930s/otto-warburg.md) | [abrir](premios/medicina/1931/otto-warburg/README.md) |
+| 1931 | 📖 Literatura | Erik Axel Karlfeldt | 🇸🇪 Suecia | 🇸🇪 Suecia | 67 | [leer](biografias/1930s/erik-axel-karlfeldt.md) | [abrir](premios/literatura/1931/erik-axel-karlfeldt/README.md) |
+| 1931 | 🕊️ Paz | Jane Addams | 🇺🇸 Estados Unidos | 🇺🇸 Estados Unidos | 71 | [leer](biografias/1930s/jane-addams.md) | [abrir](premios/paz/1931/jane-addams/README.md) |
+| 1931 | 🕊️ Paz | Nicholas Murray Butler | 🇺🇸 Estados Unidos | 🇺🇸 Estados Unidos | 69 | [leer](biografias/1930s/nicholas-murray-butler.md) | [abrir](premios/paz/1931/nicholas-murray-butler/README.md) |
+| 1932 | ⚛️ Física | Werner Heisenberg | 🇩🇪 Alemania | 🇩🇪 Alemania | 31 | [leer](biografias/1930s/werner-heisenberg.md) | [abrir](premios/fisica/1932/werner-heisenberg/README.md) |
+| 1932 | 🧪 Química | Irving Langmuir | 🇺🇸 Estados Unidos | 🇺🇸 Estados Unidos | 51 | [leer](biografias/1930s/irving-langmuir.md) | [abrir](premios/quimica/1932/irving-langmuir/README.md) |
+| 1932 | 🧬 Medicina | Sir Charles Sherrington | 🇬🇧 Reino Unido | 🇬🇧 Reino Unido | 75 | [leer](biografias/1930s/sir-charles-sherrington.md) | [abrir](premios/medicina/1932/sir-charles-sherrington/README.md) |
+| 1932 | 🧬 Medicina | Edgar Adrian | 🇬🇧 Reino Unido | 🇬🇧 Reino Unido | 43 | [leer](biografias/1930s/edgar-adrian.md) | [abrir](premios/medicina/1932/edgar-adrian/README.md) |
+| 1932 | 📖 Literatura | John Galsworthy | 🇬🇧 Reino Unido | 🇬🇧 Reino Unido | 65 | [leer](biografias/1930s/john-galsworthy.md) | [abrir](premios/literatura/1932/john-galsworthy/README.md) |
 
 **Cómo leerla:** «Nació en» usa las fronteras actuales (y entre paréntesis, el Estado de entonces); la nacionalidad es la que tenía al recibir el premio y está [curada a mano](data/curado/README.md), pendiente de verificación externa; la edad es la cumplida el 10 de diciembre del año del premio.
 <!-- tabla:fin -->
 
-Síntesis de cada año: [1901](programa/anios/1901.md) · [1902](programa/anios/1902.md) · [1903](programa/anios/1903.md) · [1904](programa/anios/1904.md) · [1905](programa/anios/1905.md) · [1906](programa/anios/1906.md) · [1907](programa/anios/1907.md) · [1908](programa/anios/1908.md) · [1909](programa/anios/1909.md) · [1910](programa/anios/1910.md) · [1911](programa/anios/1911.md) · [1912](programa/anios/1912.md) · [1913](programa/anios/1913.md) · [1914](programa/anios/1914.md) · [1915](programa/anios/1915.md) · [1916](programa/anios/1916.md) · [1917](programa/anios/1917.md) · [1918](programa/anios/1918.md) · [1919](programa/anios/1919.md) · [1920](programa/anios/1920.md) · [1921](programa/anios/1921.md) · [1922](programa/anios/1922.md) · [1923](programa/anios/1923.md) · [1924](programa/anios/1924.md) · [1925](programa/anios/1925.md) · [1926](programa/anios/1926.md) · [1927](programa/anios/1927.md) · [1928](programa/anios/1928.md) · [1929](programa/anios/1929.md). Todo está pendiente de revisión externa.
+Síntesis de cada año: [1901](programa/anios/1901.md) · [1902](programa/anios/1902.md) · [1903](programa/anios/1903.md) · [1904](programa/anios/1904.md) · [1905](programa/anios/1905.md) · [1906](programa/anios/1906.md) · [1907](programa/anios/1907.md) · [1908](programa/anios/1908.md) · [1909](programa/anios/1909.md) · [1910](programa/anios/1910.md) · [1911](programa/anios/1911.md) · [1912](programa/anios/1912.md) · [1913](programa/anios/1913.md) · [1914](programa/anios/1914.md) · [1915](programa/anios/1915.md) · [1916](programa/anios/1916.md) · [1917](programa/anios/1917.md) · [1918](programa/anios/1918.md) · [1919](programa/anios/1919.md) · [1920](programa/anios/1920.md) · [1921](programa/anios/1921.md) · [1922](programa/anios/1922.md) · [1923](programa/anios/1923.md) · [1924](programa/anios/1924.md) · [1925](programa/anios/1925.md) · [1926](programa/anios/1926.md) · [1927](programa/anios/1927.md) · [1928](programa/anios/1928.md) · [1929](programa/anios/1929.md) · [1930](programa/anios/1930.md) · [1931](programa/anios/1931.md) · [1932](programa/anios/1932.md). Todo está pendiente de revisión externa.
 
 ## 🎯 Objetivo del programa
 
@@ -224,9 +240,9 @@ Para lograrlo, el programa estudia **cada caso a fondo** (un expediente de 20 un
 | Carpeta y ficha oficial por edición | ✅ | 688 (`premios/<disciplina>/<año>/`) |
 | Espacio por galardonado con mapa de 20 unidades | ✅ | 1 036 (`premios/<disciplina>/<año>/<galardonado>/`) |
 | Programa de integración por año, década y conexiones | ✅ | 126 años · 13 décadas · 4 índices de conexiones |
-| Biografía por galardonado (3 000+ palabras), con enlaces de ida y vuelta al expediente | 🟡 | 1 028 fichas con estructura y línea de vida · **150 redactadas** (Einstein y 1901–1929; 3 200–5 300 palabras cada una) |
+| Biografía por galardonado (3 000+ palabras), con enlaces de ida y vuelta al expediente | 🟡 | 1 028 fichas con estructura y línea de vida · **166 redactadas** (Einstein y 1901–1932; 3 200–5 300 palabras cada una) |
 | Sitio web, diagramas SVG y CI | ✅ | GitHub Pages · 1 215 diagramas (línea de vida, años, décadas, páginas) · validación automática |
-| **Expedientes de 20 unidades desarrollados** | 🟡 | **151 de 1 036** (todos los galardonados de 1901 a 1929) |
+| **Expedientes de 20 unidades desarrollados** | 🟡 | **167 de 1 036** (todos los galardonados de 1901 a 1932) |
 | Revisión externa por especialistas | ⬜ | 0 |
 
 > **Honestidad editorial.** Que exista una carpeta con su ficha oficial **no** significa que el premio esté explicado en profundidad: eso ocurre cuando se escriben las 20 unidades. La cobertura documental (estructura) y la completitud pedagógica (contenido) se miden por separado.
@@ -271,7 +287,7 @@ Antes de estudiar una obra, se estudia a quien la hizo. Cada galardonado tiene u
 
 **Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y, junto al nombre del premio, la edad con que se recibieron. Aquí se ve que Einstein recibió el Nobel de Física (año 1921) a los 42 años, diecisiete años después de los trabajos de 1905 que lo originaron.
 
-Estado: **150 de 1 028 redactadas**. Reglas y estructura en la [guía de biografías](docs/BIOGRAFIAS.md); avance en [`biografias.csv`](data/catalog/biografias.csv).
+Estado: **166 de 1 028 redactadas**. Reglas y estructura en la [guía de biografías](docs/BIOGRAFIAS.md); avance en [`biografias.csv`](data/catalog/biografias.csv).
 
 ## 1. Propósito y principios
 

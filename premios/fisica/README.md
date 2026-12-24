@@ -32,9 +32,9 @@
 | [1927](1927/README.md) | Arthur H. Compton, C.T.R. Wilson | ✅ |
 | [1928](1928/README.md) | Owen Willans Richardson | ✅ |
 | [1929](1929/README.md) | Louis de Broglie | ✅ |
-| [1930](1930/README.md) | Sir Chandrasekhara Venkata Raman | ⬜ |
+| [1930](1930/README.md) | Sir Chandrasekhara Venkata Raman | ✅ |
 | [1931](1931/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
-| [1932](1932/README.md) | Werner Heisenberg | ⬜ |
+| [1932](1932/README.md) | Werner Heisenberg | ✅ |
 | [1933](1933/README.md) | Erwin Schrödinger, Paul A.M. Dirac | ⬜ |
 | [1934](1934/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1935](1935/README.md) | James Chadwick | ⬜ |

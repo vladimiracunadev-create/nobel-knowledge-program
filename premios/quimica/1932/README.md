@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../../../README.md) · [📅 Integración del año 1932](../../../programa/anios/1932.md) · [🗂️ Todos los premios de Química](../README.md) · [← 1931](../1931/README.md) · [1933 →](../1933/README.md)
 
-**Estado del expediente:** ⬜ andamiaje (carpetas listas)
+**Estado del expediente:** ✅ desarrollado
 **Fuente oficial:** <https://www.nobelprize.org/prizes/chemistry/1932/summary/>
 **Identificador:** `1932-chem`
 
