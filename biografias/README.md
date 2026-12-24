@@ -5,7 +5,7 @@
 
 Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de desarrollar su expediente Nobel. Cada expediente enlaza a la biografía y la biografía a sus expedientes.
 
-**166 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
+**182 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
 
 ## ✅ Lo que ya puedes leer
 
@@ -177,6 +177,22 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | 1932 | Fisiología o Medicina | [Sir Charles Sherrington](1930s/sir-charles-sherrington.md) | 3,424 | [Expediente de 20 unidades](../premios/medicina/1932/sir-charles-sherrington/README.md) |
 | 1932 | Fisiología o Medicina | [Edgar Adrian](1930s/edgar-adrian.md) | 3,327 | [Expediente de 20 unidades](../premios/medicina/1932/edgar-adrian/README.md) |
 | 1932 | Literatura | [John Galsworthy](1930s/john-galsworthy.md) | 3,663 | [Expediente de 20 unidades](../premios/literatura/1932/john-galsworthy/README.md) |
+| 1933 | Física | [Erwin Schrödinger](1930s/erwin-schrodinger.md) | 3,821 | [Expediente de 20 unidades](../premios/fisica/1933/erwin-schrodinger/README.md) |
+| 1933 | Física | [Paul A.M. Dirac](1930s/paul-a-m-dirac.md) | 3,416 | [Expediente de 20 unidades](../premios/fisica/1933/paul-a-m-dirac/README.md) |
+| 1933 | Fisiología o Medicina | [Thomas H. Morgan](1930s/thomas-h-morgan.md) | 3,718 | [Expediente de 20 unidades](../premios/medicina/1933/thomas-h-morgan/README.md) |
+| 1933 | Paz | [Sir Norman Angell](1930s/sir-norman-angell.md) | 3,297 | [Expediente de 20 unidades](../premios/paz/1933/sir-norman-angell/README.md) |
+| 1933 | Literatura | [Ivan Bunin](1930s/ivan-bunin.md) | 3,381 | [Expediente de 20 unidades](../premios/literatura/1933/ivan-bunin/README.md) |
+| 1934 | Química | [Harold C. Urey](1930s/harold-c-urey.md) | 3,574 | [Expediente de 20 unidades](../premios/quimica/1934/harold-c-urey/README.md) |
+| 1934 | Fisiología o Medicina | [George H. Whipple](1930s/george-h-whipple.md) | 3,376 | [Expediente de 20 unidades](../premios/medicina/1934/george-h-whipple/README.md) |
+| 1934 | Fisiología o Medicina | [George R. Minot](1930s/george-r-minot.md) | 3,350 | [Expediente de 20 unidades](../premios/medicina/1934/george-r-minot/README.md) |
+| 1934 | Fisiología o Medicina | [William P. Murphy](1930s/william-p-murphy.md) | 3,233 | [Expediente de 20 unidades](../premios/medicina/1934/william-p-murphy/README.md) |
+| 1934 | Paz | [Arthur Henderson](1930s/arthur-henderson.md) | 3,637 | [Expediente de 20 unidades](../premios/paz/1934/arthur-henderson/README.md) |
+| 1934 | Literatura | [Luigi Pirandello](1930s/luigi-pirandello.md) | 3,914 | [Expediente de 20 unidades](../premios/literatura/1934/luigi-pirandello/README.md) |
+| 1935 | Física | [James Chadwick](1930s/james-chadwick.md) | 3,500 | [Expediente de 20 unidades](../premios/fisica/1935/james-chadwick/README.md) |
+| 1935 | Química | [Frédéric Joliot](1930s/frederic-joliot.md) | 3,316 | [Expediente de 20 unidades](../premios/quimica/1935/frederic-joliot/README.md) |
+| 1935 | Química | [Irène Joliot-Curie](1930s/irene-joliot-curie.md) | 3,341 | [Expediente de 20 unidades](../premios/quimica/1935/irene-joliot-curie/README.md) |
+| 1935 | Fisiología o Medicina | [Hans Spemann](1930s/hans-spemann.md) | 3,289 | [Expediente de 20 unidades](../premios/medicina/1935/hans-spemann/README.md) |
+| 1935 | Paz | [Carl von Ossietzky](1930s/carl-von-ossietzky.md) | 4,125 | [Expediente de 20 unidades](../premios/paz/1935/carl-von-ossietzky/README.md) |
 
 ## Todas las décadas
 
@@ -185,7 +201,7 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | [1900s](1900s/README.md) | 57 | 57 |
 | [1910s](1910s/README.md) | 39 | 39 |
 | [1920s](1920s/README.md) | 54 | 54 |
-| [1930s](1930s/README.md) | 56 | 16 |
+| [1930s](1930s/README.md) | 56 | 32 |
 | [1940s](1940s/README.md) | 42 | 0 |
 | [1950s](1950s/README.md) | 72 | 0 |
 | [1960s](1960s/README.md) | 77 | 0 |

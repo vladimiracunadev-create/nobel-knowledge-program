@@ -35,9 +35,9 @@
 | [1930](1930/README.md) | Sir Chandrasekhara Venkata Raman | ✅ |
 | [1931](1931/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1932](1932/README.md) | Werner Heisenberg | ✅ |
-| [1933](1933/README.md) | Erwin Schrödinger, Paul A.M. Dirac | ⬜ |
+| [1933](1933/README.md) | Erwin Schrödinger, Paul A.M. Dirac | ✅ |
 | [1934](1934/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
-| [1935](1935/README.md) | James Chadwick | ⬜ |
+| [1935](1935/README.md) | James Chadwick | ✅ |
 | [1936](1936/README.md) | Victor F. Hess, Carl D. Anderson | ⬜ |
 | [1937](1937/README.md) | Clinton Davisson, George Paget Thomson | ⬜ |
 | [1938](1938/README.md) | Enrico Fermi | ⬜ |

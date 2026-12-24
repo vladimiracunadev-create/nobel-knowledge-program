@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../../../README.md) · [📅 Integración del año 1933](../../../programa/anios/1933.md) · [🗂️ Todos los premios de Paz](../README.md) · [← 1932](../1932/README.md) · [1934 →](../1934/README.md)
 
-**Estado del expediente:** ⬜ andamiaje (carpetas listas)
+**Estado del expediente:** ✅ desarrollado
 **Fuente oficial:** <https://www.nobelprize.org/prizes/peace/1933/summary/>
 **Identificador:** `1933-pea`
 

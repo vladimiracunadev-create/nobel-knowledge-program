@@ -51,8 +51,8 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1930](1930/README.md) | Sinclair Lewis | ✅ |
 | [1931](1931/README.md) | Erik Axel Karlfeldt | ✅ |
 | [1932](1932/README.md) | John Galsworthy | ✅ |
-| [1933](1933/README.md) | Ivan Bunin | ⬜ |
-| [1934](1934/README.md) | Luigi Pirandello | ⬜ |
+| [1933](1933/README.md) | Ivan Bunin | ✅ |
+| [1934](1934/README.md) | Luigi Pirandello | ✅ |
 | [1935](1935/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1936](1936/README.md) | Eugene O'Neill | ⬜ |
 | [1937](1937/README.md) | Roger Martin du Gard | ⬜ |

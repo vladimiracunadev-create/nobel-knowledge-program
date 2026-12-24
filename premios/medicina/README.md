@@ -51,9 +51,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1930](1930/README.md) | Karl Landsteiner | ✅ |
 | [1931](1931/README.md) | Otto Warburg | ✅ |
 | [1932](1932/README.md) | Sir Charles Sherrington, Edgar Adrian | ✅ |
-| [1933](1933/README.md) | Thomas H. Morgan | ⬜ |
-| [1934](1934/README.md) | George H. Whipple, George R. Minot, William P. Murphy | ⬜ |
-| [1935](1935/README.md) | Hans Spemann | ⬜ |
+| [1933](1933/README.md) | Thomas H. Morgan | ✅ |
+| [1934](1934/README.md) | George H. Whipple, George R. Minot, William P. Murphy | ✅ |
+| [1935](1935/README.md) | Hans Spemann | ✅ |
 | [1936](1936/README.md) | Sir Henry Dale, Otto Loewi | ⬜ |
 | [1937](1937/README.md) | Albert Szent-Györgyi | ⬜ |
 | [1938](1938/README.md) | Corneille Heymans | ⬜ |

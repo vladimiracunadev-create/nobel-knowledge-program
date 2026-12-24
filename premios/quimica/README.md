@@ -52,8 +52,8 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1931](1931/README.md) | Carl Bosch, Friedrich Bergius | ✅ |
 | [1932](1932/README.md) | Irving Langmuir | ✅ |
 | [1933](1933/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
-| [1934](1934/README.md) | Harold C. Urey | ⬜ |
-| [1935](1935/README.md) | Frédéric Joliot, Irène Joliot-Curie | ⬜ |
+| [1934](1934/README.md) | Harold C. Urey | ✅ |
+| [1935](1935/README.md) | Frédéric Joliot, Irène Joliot-Curie | ✅ |
 | [1936](1936/README.md) | Peter Debye | ⬜ |
 | [1937](1937/README.md) | Norman Haworth, Paul Karrer | ⬜ |
 | [1938](1938/README.md) | Richard Kuhn | ⬜ |

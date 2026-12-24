@@ -23,22 +23,22 @@
 | [Sir Charles Sherrington](sir-charles-sherrington.md) | Fisiología o Medicina 1932 | ✅ | 3424 |
 | [Edgar Adrian](edgar-adrian.md) | Fisiología o Medicina 1932 | ✅ | 3327 |
 | [John Galsworthy](john-galsworthy.md) | Literatura 1932 | ✅ | 3663 |
-| [Erwin Schrödinger](erwin-schrodinger.md) | Física 1933 | ⬜ | — |
-| [Paul A.M. Dirac](paul-a-m-dirac.md) | Física 1933 | ⬜ | — |
-| [Thomas H. Morgan](thomas-h-morgan.md) | Fisiología o Medicina 1933 | ⬜ | — |
-| [Sir Norman Angell](sir-norman-angell.md) | Paz 1933 | ⬜ | — |
-| [Ivan Bunin](ivan-bunin.md) | Literatura 1933 | ⬜ | — |
-| [Harold C. Urey](harold-c-urey.md) | Química 1934 | ⬜ | — |
-| [George H. Whipple](george-h-whipple.md) | Fisiología o Medicina 1934 | ⬜ | — |
-| [George R. Minot](george-r-minot.md) | Fisiología o Medicina 1934 | ⬜ | — |
-| [William P. Murphy](william-p-murphy.md) | Fisiología o Medicina 1934 | ⬜ | — |
-| [Arthur Henderson](arthur-henderson.md) | Paz 1934 | ⬜ | — |
-| [Luigi Pirandello](luigi-pirandello.md) | Literatura 1934 | ⬜ | — |
-| [James Chadwick](james-chadwick.md) | Física 1935 | ⬜ | — |
-| [Frédéric Joliot](frederic-joliot.md) | Química 1935 | ⬜ | — |
-| [Irène Joliot-Curie](irene-joliot-curie.md) | Química 1935 | ⬜ | — |
-| [Hans Spemann](hans-spemann.md) | Fisiología o Medicina 1935 | ⬜ | — |
-| [Carl von Ossietzky](carl-von-ossietzky.md) | Paz 1935 | ⬜ | — |
+| [Erwin Schrödinger](erwin-schrodinger.md) | Física 1933 | ✅ | 3821 |
+| [Paul A.M. Dirac](paul-a-m-dirac.md) | Física 1933 | ✅ | 3416 |
+| [Thomas H. Morgan](thomas-h-morgan.md) | Fisiología o Medicina 1933 | ✅ | 3718 |
+| [Sir Norman Angell](sir-norman-angell.md) | Paz 1933 | ✅ | 3297 |
+| [Ivan Bunin](ivan-bunin.md) | Literatura 1933 | ✅ | 3381 |
+| [Harold C. Urey](harold-c-urey.md) | Química 1934 | ✅ | 3574 |
+| [George H. Whipple](george-h-whipple.md) | Fisiología o Medicina 1934 | ✅ | 3376 |
+| [George R. Minot](george-r-minot.md) | Fisiología o Medicina 1934 | ✅ | 3350 |
+| [William P. Murphy](william-p-murphy.md) | Fisiología o Medicina 1934 | ✅ | 3233 |
+| [Arthur Henderson](arthur-henderson.md) | Paz 1934 | ✅ | 3637 |
+| [Luigi Pirandello](luigi-pirandello.md) | Literatura 1934 | ✅ | 3914 |
+| [James Chadwick](james-chadwick.md) | Física 1935 | ✅ | 3500 |
+| [Frédéric Joliot](frederic-joliot.md) | Química 1935 | ✅ | 3316 |
+| [Irène Joliot-Curie](irene-joliot-curie.md) | Química 1935 | ✅ | 3341 |
+| [Hans Spemann](hans-spemann.md) | Fisiología o Medicina 1935 | ✅ | 3289 |
+| [Carl von Ossietzky](carl-von-ossietzky.md) | Paz 1935 | ✅ | 4125 |
 | [Victor F. Hess](victor-f-hess.md) | Física 1936 | ⬜ | — |
 | [Carl D. Anderson](carl-d-anderson.md) | Física 1936 | ⬜ | — |
 | [Peter Debye](peter-debye.md) | Química 1936 | ⬜ | — |

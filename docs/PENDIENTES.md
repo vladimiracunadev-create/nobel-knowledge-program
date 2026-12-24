@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../README.md) · [Revisión externa](REVISION_EXTERNA.md) · [Estándares de evidencia](ESTANDARES_DE_EVIDENCIA.md)
 
-Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **2353** marcas en 166 galardonados.
+Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **2480** marcas en 182 galardonados.
 
 | Año | Galardonado | Biografía | Marcas | Expediente | Marcas |
 |---:|---|---|---:|---|---:|
@@ -173,3 +173,19 @@ Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **n
 | 1932 | Sir Charles Sherrington | [biografía](../biografias/1930s/sir-charles-sherrington.md) | 1 | [expediente](../premios/medicina/1932/sir-charles-sherrington/README.md) | 5 |
 | 1932 | Edgar Adrian | [biografía](../biografias/1930s/edgar-adrian.md) | 4 | [expediente](../premios/medicina/1932/edgar-adrian/README.md) | 5 |
 | 1932 | John Galsworthy | [biografía](../biografias/1930s/john-galsworthy.md) | 4 | [expediente](../premios/literatura/1932/john-galsworthy/README.md) | 4 |
+| 1933 | Erwin Schrödinger | [biografía](../biografias/1930s/erwin-schrodinger.md) | 3 | [expediente](../premios/fisica/1933/erwin-schrodinger/README.md) | 4 |
+| 1933 | Paul A.M. Dirac | [biografía](../biografias/1930s/paul-a-m-dirac.md) | 1 | [expediente](../premios/fisica/1933/paul-a-m-dirac/README.md) | 3 |
+| 1933 | Thomas H. Morgan | [biografía](../biografias/1930s/thomas-h-morgan.md) | 2 | [expediente](../premios/medicina/1933/thomas-h-morgan/README.md) | 5 |
+| 1933 | Sir Norman Angell | [biografía](../biografias/1930s/sir-norman-angell.md) | 5 | [expediente](../premios/paz/1933/sir-norman-angell/README.md) | 5 |
+| 1933 | Ivan Bunin | [biografía](../biografias/1930s/ivan-bunin.md) | 1 | [expediente](../premios/literatura/1933/ivan-bunin/README.md) | 2 |
+| 1934 | Harold C. Urey | [biografía](../biografias/1930s/harold-c-urey.md) | 2 | [expediente](../premios/quimica/1934/harold-c-urey/README.md) | 3 |
+| 1934 | George H. Whipple | [biografía](../biografias/1930s/george-h-whipple.md) | 3 | [expediente](../premios/medicina/1934/george-h-whipple/README.md) | 6 |
+| 1934 | George R. Minot | [biografía](../biografias/1930s/george-r-minot.md) | 2 | [expediente](../premios/medicina/1934/george-r-minot/README.md) | 6 |
+| 1934 | William P. Murphy | [biografía](../biografias/1930s/william-p-murphy.md) | 3 | [expediente](../premios/medicina/1934/william-p-murphy/README.md) | 5 |
+| 1934 | Arthur Henderson | [biografía](../biografias/1930s/arthur-henderson.md) | 5 | [expediente](../premios/paz/1934/arthur-henderson/README.md) | 6 |
+| 1934 | Luigi Pirandello | [biografía](../biografias/1930s/luigi-pirandello.md) | 1 | [expediente](../premios/literatura/1934/luigi-pirandello/README.md) | 3 |
+| 1935 | James Chadwick | [biografía](../biografias/1930s/james-chadwick.md) | 3 | [expediente](../premios/fisica/1935/james-chadwick/README.md) | 6 |
+| 1935 | Frédéric Joliot | [biografía](../biografias/1930s/frederic-joliot.md) | 4 | [expediente](../premios/quimica/1935/frederic-joliot/README.md) | 4 |
+| 1935 | Irène Joliot-Curie | [biografía](../biografias/1930s/irene-joliot-curie.md) | 4 | [expediente](../premios/quimica/1935/irene-joliot-curie/README.md) | 6 |
+| 1935 | Hans Spemann | [biografía](../biografias/1930s/hans-spemann.md) | 8 | [expediente](../premios/medicina/1935/hans-spemann/README.md) | 10 |
+| 1935 | Carl von Ossietzky | [biografía](../biografias/1930s/carl-von-ossietzky.md) | 2 | [expediente](../premios/paz/1935/carl-von-ossietzky/README.md) | 4 |

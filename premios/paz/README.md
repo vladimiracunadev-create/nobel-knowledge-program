@@ -51,9 +51,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1930](1930/README.md) | Nathan Söderblom | ✅ |
 | [1931](1931/README.md) | Jane Addams, Nicholas Murray Butler | ✅ |
 | [1932](1932/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
-| [1933](1933/README.md) | Sir Norman Angell | ⬜ |
-| [1934](1934/README.md) | Arthur Henderson | ⬜ |
-| [1935](1935/README.md) | Carl von Ossietzky | ⬜ |
+| [1933](1933/README.md) | Sir Norman Angell | ✅ |
+| [1934](1934/README.md) | Arthur Henderson | ✅ |
+| [1935](1935/README.md) | Carl von Ossietzky | ✅ |
 | [1936](1936/README.md) | Carlos Saavedra Lamas | ⬜ |
 | [1937](1937/README.md) | Robert Cecil, Viscount Cecil of Chelwood | ⬜ |
 | [1938](1938/README.md) | Nansen International Office for Refugees | ⬜ |
