@@ -53,9 +53,9 @@
 | [1948](1948/README.md) | Patrick M.S. Blackett | ✅ |
 | [1949](1949/README.md) | Hideki Yukawa | ✅ |
 | [1950](1950/README.md) | Cecil Powell | ✅ |
-| [1951](1951/README.md) | John Cockcroft, Ernest T.S. Walton | ⬜ |
-| [1952](1952/README.md) | Felix Bloch, E. M. Purcell | ⬜ |
-| [1953](1953/README.md) | Frits Zernike | ⬜ |
+| [1951](1951/README.md) | John Cockcroft, Ernest T.S. Walton | ✅ |
+| [1952](1952/README.md) | Felix Bloch, E. M. Purcell | ✅ |
+| [1953](1953/README.md) | Frits Zernike | ✅ |
 | [1954](1954/README.md) | Max Born, Walther Bothe | ⬜ |
 | [1955](1955/README.md) | Willis E. Lamb, Polykarp Kusch | ⬜ |
 | [1956](1956/README.md) | William B. Shockley, John Bardeen, Walter H. Brattain | ⬜ |

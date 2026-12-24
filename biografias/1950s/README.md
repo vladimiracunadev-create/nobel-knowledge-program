@@ -15,26 +15,26 @@
 | [Philip S. Hench](philip-s-hench.md) | Fisiología o Medicina 1950 | ✅ | 3529 |
 | [Ralph Bunche](ralph-bunche.md) | Paz 1950 | ✅ | 3341 |
 | [Bertrand Russell](bertrand-russell.md) | Literatura 1950 | ✅ | 3630 |
-| [John Cockcroft](john-cockcroft.md) | Física 1951 | ⬜ | — |
-| [Ernest T.S. Walton](ernest-t-s-walton.md) | Física 1951 | ⬜ | — |
-| [Edwin M. McMillan](edwin-m-mcmillan.md) | Química 1951 | ⬜ | — |
-| [Glenn T. Seaborg](glenn-t-seaborg.md) | Química 1951 | ⬜ | — |
-| [Max Theiler](max-theiler.md) | Fisiología o Medicina 1951 | ⬜ | — |
-| [Léon Jouhaux](leon-jouhaux.md) | Paz 1951 | ⬜ | — |
-| [Pär Lagerkvist](par-lagerkvist.md) | Literatura 1951 | ⬜ | — |
-| [Felix Bloch](felix-bloch.md) | Física 1952 | ⬜ | — |
-| [E. M. Purcell](e-m-purcell.md) | Física 1952 | ⬜ | — |
-| [Archer J.P. Martin](archer-j-p-martin.md) | Química 1952 | ⬜ | — |
-| [Richard L.M. Synge](richard-l-m-synge.md) | Química 1952 | ⬜ | — |
-| [Selman A. Waksman](selman-a-waksman.md) | Fisiología o Medicina 1952 | ⬜ | — |
-| [Albert Schweitzer](albert-schweitzer.md) | Paz 1952 | ⬜ | — |
-| [François Mauriac](francois-mauriac.md) | Literatura 1952 | ⬜ | — |
-| [Frits Zernike](frits-zernike.md) | Física 1953 | ⬜ | — |
-| [Hermann Staudinger](hermann-staudinger.md) | Química 1953 | ⬜ | — |
-| [Hans Krebs](hans-krebs.md) | Fisiología o Medicina 1953 | ⬜ | — |
-| [Fritz Lipmann](fritz-lipmann.md) | Fisiología o Medicina 1953 | ⬜ | — |
-| [George C. Marshall](george-c-marshall.md) | Paz 1953 | ⬜ | — |
-| [Winston Churchill](winston-churchill.md) | Literatura 1953 | ⬜ | — |
+| [John Cockcroft](john-cockcroft.md) | Física 1951 | ✅ | 3605 |
+| [Ernest T.S. Walton](ernest-t-s-walton.md) | Física 1951 | ✅ | 3307 |
+| [Edwin M. McMillan](edwin-m-mcmillan.md) | Química 1951 | ✅ | 3991 |
+| [Glenn T. Seaborg](glenn-t-seaborg.md) | Química 1951 | ✅ | 3588 |
+| [Max Theiler](max-theiler.md) | Fisiología o Medicina 1951 | ✅ | 3356 |
+| [Léon Jouhaux](leon-jouhaux.md) | Paz 1951 | ✅ | 3617 |
+| [Pär Lagerkvist](par-lagerkvist.md) | Literatura 1951 | ✅ | 3717 |
+| [Felix Bloch](felix-bloch.md) | Física 1952 | ✅ | 3412 |
+| [E. M. Purcell](e-m-purcell.md) | Física 1952 | ✅ | 3971 |
+| [Archer J.P. Martin](archer-j-p-martin.md) | Química 1952 | ✅ | 3572 |
+| [Richard L.M. Synge](richard-l-m-synge.md) | Química 1952 | ✅ | 3290 |
+| [Selman A. Waksman](selman-a-waksman.md) | Fisiología o Medicina 1952 | ✅ | 3241 |
+| [Albert Schweitzer](albert-schweitzer.md) | Paz 1952 | ✅ | 3392 |
+| [François Mauriac](francois-mauriac.md) | Literatura 1952 | ✅ | 3631 |
+| [Frits Zernike](frits-zernike.md) | Física 1953 | ✅ | 3815 |
+| [Hermann Staudinger](hermann-staudinger.md) | Química 1953 | ✅ | 3708 |
+| [Hans Krebs](hans-krebs.md) | Fisiología o Medicina 1953 | ✅ | 3442 |
+| [Fritz Lipmann](fritz-lipmann.md) | Fisiología o Medicina 1953 | ✅ | 3383 |
+| [George C. Marshall](george-c-marshall.md) | Paz 1953 | ✅ | 3541 |
+| [Winston Churchill](winston-churchill.md) | Literatura 1953 | ✅ | 3371 |
 | [Max Born](max-born.md) | Física 1954 | ⬜ | — |
 | [Walther Bothe](walther-bothe.md) | Física 1954 | ⬜ | — |
 | [Linus Pauling](linus-pauling.md) | Química 1954, Paz 1962 | ⬜ | — |

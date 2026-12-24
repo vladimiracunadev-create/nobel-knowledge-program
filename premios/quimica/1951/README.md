@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../../../README.md) · [📅 Integración del año 1951](../../../programa/anios/1951.md) · [🗂️ Todos los premios de Química](../README.md) · [← 1950](../1950/README.md) · [1952 →](../1952/README.md)
 
-**Estado del expediente:** ⬜ andamiaje (carpetas listas)
+**Estado del expediente:** ✅ desarrollado
 **Fuente oficial:** <https://www.nobelprize.org/prizes/chemistry/1951/summary/>
 **Identificador:** `1951-chem`
 

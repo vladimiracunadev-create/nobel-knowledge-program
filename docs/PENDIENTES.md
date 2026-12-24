@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../README.md) · [Revisión externa](REVISION_EXTERNA.md) · [Estándares de evidencia](ESTANDARES_DE_EVIDENCIA.md)
 
-Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **3096** marcas en 255 galardonados.
+Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **3284** marcas en 275 galardonados.
 
 | Año | Galardonado | Biografía | Marcas | Expediente | Marcas |
 |---:|---|---|---:|---|---:|
@@ -262,3 +262,23 @@ Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **n
 | 1950 | Philip S. Hench | [biografía](../biografias/1950s/philip-s-hench.md) | 6 | [expediente](../premios/medicina/1950/philip-s-hench/README.md) | 10 |
 | 1950 | Ralph Bunche | [biografía](../biografias/1950s/ralph-bunche.md) | 5 | [expediente](../premios/paz/1950/ralph-bunche/README.md) | 4 |
 | 1950 | Bertrand Russell | [biografía](../biografias/1950s/bertrand-russell.md) | 4 | [expediente](../premios/literatura/1950/bertrand-russell/README.md) | 4 |
+| 1951 | John Cockcroft | [biografía](../biografias/1950s/john-cockcroft.md) | 4 | [expediente](../premios/fisica/1951/john-cockcroft/README.md) | 5 |
+| 1951 | Ernest T.S. Walton | [biografía](../biografias/1950s/ernest-t-s-walton.md) | 4 | [expediente](../premios/fisica/1951/ernest-t-s-walton/README.md) | 5 |
+| 1951 | Edwin M. McMillan | [biografía](../biografias/1950s/edwin-m-mcmillan.md) | 8 | [expediente](../premios/quimica/1951/edwin-m-mcmillan/README.md) | 7 |
+| 1951 | Glenn T. Seaborg | [biografía](../biografias/1950s/glenn-t-seaborg.md) | 7 | [expediente](../premios/quimica/1951/glenn-t-seaborg/README.md) | 7 |
+| 1951 | Max Theiler | [biografía](../biografias/1950s/max-theiler.md) | 7 | [expediente](../premios/medicina/1951/max-theiler/README.md) | 5 |
+| 1951 | Léon Jouhaux | [biografía](../biografias/1950s/leon-jouhaux.md) | 6 | [expediente](../premios/paz/1951/leon-jouhaux/README.md) | 0 |
+| 1951 | Pär Lagerkvist | [biografía](../biografias/1950s/par-lagerkvist.md) | 8 | [expediente](../premios/literatura/1951/par-lagerkvist/README.md) | 6 |
+| 1952 | Felix Bloch | [biografía](../biografias/1950s/felix-bloch.md) | 2 | [expediente](../premios/fisica/1952/felix-bloch/README.md) | 7 |
+| 1952 | E. M. Purcell | [biografía](../biografias/1950s/e-m-purcell.md) | 3 | [expediente](../premios/fisica/1952/e-m-purcell/README.md) | 7 |
+| 1952 | Archer J.P. Martin | [biografía](../biografias/1950s/archer-j-p-martin.md) | 2 | [expediente](../premios/quimica/1952/archer-j-p-martin/README.md) | 2 |
+| 1952 | Richard L.M. Synge | [biografía](../biografias/1950s/richard-l-m-synge.md) | 4 | [expediente](../premios/quimica/1952/richard-l-m-synge/README.md) | 3 |
+| 1952 | Selman A. Waksman | [biografía](../biografias/1950s/selman-a-waksman.md) | 6 | [expediente](../premios/medicina/1952/selman-a-waksman/README.md) | 8 |
+| 1952 | Albert Schweitzer | [biografía](../biografias/1950s/albert-schweitzer.md) | 6 | [expediente](../premios/paz/1952/albert-schweitzer/README.md) | 2 |
+| 1952 | François Mauriac | [biografía](../biografias/1950s/francois-mauriac.md) | 3 | [expediente](../premios/literatura/1952/francois-mauriac/README.md) | 2 |
+| 1953 | Frits Zernike | [biografía](../biografias/1950s/frits-zernike.md) | 4 | [expediente](../premios/fisica/1953/frits-zernike/README.md) | 5 |
+| 1953 | Hermann Staudinger | [biografía](../biografias/1950s/hermann-staudinger.md) | 4 | [expediente](../premios/quimica/1953/hermann-staudinger/README.md) | 1 |
+| 1953 | Hans Krebs | [biografía](../biografias/1950s/hans-krebs.md) | 3 | [expediente](../premios/medicina/1953/hans-krebs/README.md) | 4 |
+| 1953 | Fritz Lipmann | [biografía](../biografias/1950s/fritz-lipmann.md) | 4 | [expediente](../premios/medicina/1953/fritz-lipmann/README.md) | 5 |
+| 1953 | George C. Marshall | [biografía](../biografias/1950s/george-c-marshall.md) | 7 | [expediente](../premios/paz/1953/george-c-marshall/README.md) | 5 |
+| 1953 | Winston Churchill | [biografía](../biografias/1950s/winston-churchill.md) | 4 | [expediente](../premios/literatura/1953/winston-churchill/README.md) | 6 |

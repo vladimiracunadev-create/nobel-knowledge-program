@@ -69,9 +69,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1948](1948/README.md) | Arne Tiselius | ✅ |
 | [1949](1949/README.md) | William F. Giauque | ✅ |
 | [1950](1950/README.md) | Otto Diels, Kurt Alder | ✅ |
-| [1951](1951/README.md) | Edwin M. McMillan, Glenn T. Seaborg | ⬜ |
-| [1952](1952/README.md) | Archer J.P. Martin, Richard L.M. Synge | ⬜ |
-| [1953](1953/README.md) | Hermann Staudinger | ⬜ |
+| [1951](1951/README.md) | Edwin M. McMillan, Glenn T. Seaborg | ✅ |
+| [1952](1952/README.md) | Archer J.P. Martin, Richard L.M. Synge | ✅ |
+| [1953](1953/README.md) | Hermann Staudinger | ✅ |
 | [1954](1954/README.md) | Linus Pauling | ⬜ |
 | [1955](1955/README.md) | Vincent du Vigneaud | ⬜ |
 | [1956](1956/README.md) | Sir Cyril Hinshelwood, Nikolay Semenov | ⬜ |

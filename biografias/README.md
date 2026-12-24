@@ -5,7 +5,7 @@
 
 Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de desarrollar su expediente Nobel. Cada expediente enlaza a la biografía y la biografía a sus expedientes.
 
-**255 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
+**275 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
 
 ## ✅ Lo que ya puedes leer
 
@@ -266,6 +266,26 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | 1950 | Fisiología o Medicina | [Philip S. Hench](1950s/philip-s-hench.md) | 3,529 | [Expediente de 20 unidades](../premios/medicina/1950/philip-s-hench/README.md) |
 | 1950 | Paz | [Ralph Bunche](1950s/ralph-bunche.md) | 3,341 | [Expediente de 20 unidades](../premios/paz/1950/ralph-bunche/README.md) |
 | 1950 | Literatura | [Bertrand Russell](1950s/bertrand-russell.md) | 3,630 | [Expediente de 20 unidades](../premios/literatura/1950/bertrand-russell/README.md) |
+| 1951 | Física | [John Cockcroft](1950s/john-cockcroft.md) | 3,605 | [Expediente de 20 unidades](../premios/fisica/1951/john-cockcroft/README.md) |
+| 1951 | Física | [Ernest T.S. Walton](1950s/ernest-t-s-walton.md) | 3,307 | [Expediente de 20 unidades](../premios/fisica/1951/ernest-t-s-walton/README.md) |
+| 1951 | Química | [Edwin M. McMillan](1950s/edwin-m-mcmillan.md) | 3,991 | [Expediente de 20 unidades](../premios/quimica/1951/edwin-m-mcmillan/README.md) |
+| 1951 | Química | [Glenn T. Seaborg](1950s/glenn-t-seaborg.md) | 3,588 | [Expediente de 20 unidades](../premios/quimica/1951/glenn-t-seaborg/README.md) |
+| 1951 | Fisiología o Medicina | [Max Theiler](1950s/max-theiler.md) | 3,356 | [Expediente de 20 unidades](../premios/medicina/1951/max-theiler/README.md) |
+| 1951 | Paz | [Léon Jouhaux](1950s/leon-jouhaux.md) | 3,617 | [Expediente de 20 unidades](../premios/paz/1951/leon-jouhaux/README.md) |
+| 1951 | Literatura | [Pär Lagerkvist](1950s/par-lagerkvist.md) | 3,717 | [Expediente de 20 unidades](../premios/literatura/1951/par-lagerkvist/README.md) |
+| 1952 | Física | [Felix Bloch](1950s/felix-bloch.md) | 3,412 | [Expediente de 20 unidades](../premios/fisica/1952/felix-bloch/README.md) |
+| 1952 | Física | [E. M. Purcell](1950s/e-m-purcell.md) | 3,971 | [Expediente de 20 unidades](../premios/fisica/1952/e-m-purcell/README.md) |
+| 1952 | Química | [Archer J.P. Martin](1950s/archer-j-p-martin.md) | 3,572 | [Expediente de 20 unidades](../premios/quimica/1952/archer-j-p-martin/README.md) |
+| 1952 | Química | [Richard L.M. Synge](1950s/richard-l-m-synge.md) | 3,290 | [Expediente de 20 unidades](../premios/quimica/1952/richard-l-m-synge/README.md) |
+| 1952 | Fisiología o Medicina | [Selman A. Waksman](1950s/selman-a-waksman.md) | 3,241 | [Expediente de 20 unidades](../premios/medicina/1952/selman-a-waksman/README.md) |
+| 1952 | Paz | [Albert Schweitzer](1950s/albert-schweitzer.md) | 3,392 | [Expediente de 20 unidades](../premios/paz/1952/albert-schweitzer/README.md) |
+| 1952 | Literatura | [François Mauriac](1950s/francois-mauriac.md) | 3,631 | [Expediente de 20 unidades](../premios/literatura/1952/francois-mauriac/README.md) |
+| 1953 | Física | [Frits Zernike](1950s/frits-zernike.md) | 3,815 | [Expediente de 20 unidades](../premios/fisica/1953/frits-zernike/README.md) |
+| 1953 | Química | [Hermann Staudinger](1950s/hermann-staudinger.md) | 3,708 | [Expediente de 20 unidades](../premios/quimica/1953/hermann-staudinger/README.md) |
+| 1953 | Fisiología o Medicina | [Hans Krebs](1950s/hans-krebs.md) | 3,442 | [Expediente de 20 unidades](../premios/medicina/1953/hans-krebs/README.md) |
+| 1953 | Fisiología o Medicina | [Fritz Lipmann](1950s/fritz-lipmann.md) | 3,383 | [Expediente de 20 unidades](../premios/medicina/1953/fritz-lipmann/README.md) |
+| 1953 | Paz | [George C. Marshall](1950s/george-c-marshall.md) | 3,541 | [Expediente de 20 unidades](../premios/paz/1953/george-c-marshall/README.md) |
+| 1953 | Literatura | [Winston Churchill](1950s/winston-churchill.md) | 3,371 | [Expediente de 20 unidades](../premios/literatura/1953/winston-churchill/README.md) |
 
 ## Todas las décadas
 
@@ -276,7 +296,7 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | [1920s](1920s/README.md) | 54 | 54 |
 | [1930s](1930s/README.md) | 56 | 56 |
 | [1940s](1940s/README.md) | 42 | 41 |
-| [1950s](1950s/README.md) | 72 | 8 |
+| [1950s](1950s/README.md) | 72 | 28 |
 | [1960s](1960s/README.md) | 77 | 0 |
 | [1970s](1970s/README.md) | 103 | 0 |
 | [1980s](1980s/README.md) | 95 | 0 |

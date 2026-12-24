@@ -69,9 +69,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1948](1948/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1949](1949/README.md) | Lord Boyd Orr | ✅ |
 | [1950](1950/README.md) | Ralph Bunche | ✅ |
-| [1951](1951/README.md) | Léon Jouhaux | ⬜ |
-| [1952](1952/README.md) | Albert Schweitzer | ⬜ |
-| [1953](1953/README.md) | George C. Marshall | ⬜ |
+| [1951](1951/README.md) | Léon Jouhaux | ✅ |
+| [1952](1952/README.md) | Albert Schweitzer | ✅ |
+| [1953](1953/README.md) | George C. Marshall | ✅ |
 | [1954](1954/README.md) | Office of the United Nations High Commissioner for Refugees | ⬜ |
 | [1955](1955/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1956](1956/README.md) | _sin galardonados en el registro oficial_ | ⚪ |

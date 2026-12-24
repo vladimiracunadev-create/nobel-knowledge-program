@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../../../README.md) · [📅 Integración del año 1952](../../../programa/anios/1952.md) · [🗂️ Todos los premios de Paz](../README.md) · [← 1951](../1951/README.md) · [1953 →](../1953/README.md)
 
-**Estado del expediente:** ⬜ andamiaje (carpetas listas)
+**Estado del expediente:** ✅ desarrollado
 **Fuente oficial:** <https://www.nobelprize.org/prizes/peace/1952/summary/>
 **Identificador:** `1952-pea`
 

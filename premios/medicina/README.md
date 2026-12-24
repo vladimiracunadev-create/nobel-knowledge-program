@@ -69,9 +69,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1948](1948/README.md) | Paul Müller | ✅ |
 | [1949](1949/README.md) | Walter Hess, Egas Moniz | ✅ |
 | [1950](1950/README.md) | Edward C. Kendall, Tadeus Reichstein, Philip S. Hench | ✅ |
-| [1951](1951/README.md) | Max Theiler | ⬜ |
-| [1952](1952/README.md) | Selman A. Waksman | ⬜ |
-| [1953](1953/README.md) | Hans Krebs, Fritz Lipmann | ⬜ |
+| [1951](1951/README.md) | Max Theiler | ✅ |
+| [1952](1952/README.md) | Selman A. Waksman | ✅ |
+| [1953](1953/README.md) | Hans Krebs, Fritz Lipmann | ✅ |
 | [1954](1954/README.md) | John F. Enders, Thomas H. Weller, Frederick C. Robbins | ⬜ |
 | [1955](1955/README.md) | Hugo Theorell | ⬜ |
 | [1956](1956/README.md) | André F. Cournand, Werner Forssmann, Dickinson W. Richards | ⬜ |
