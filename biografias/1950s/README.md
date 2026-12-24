@@ -7,14 +7,14 @@
 
 | Galardonado | Premios | Estado | Palabras |
 |---|---|:---:|---:|
-| [Cecil Powell](cecil-powell.md) | Física 1950 | ⬜ | — |
-| [Otto Diels](otto-diels.md) | Química 1950 | ⬜ | — |
-| [Kurt Alder](kurt-alder.md) | Química 1950 | ⬜ | — |
-| [Edward C. Kendall](edward-c-kendall.md) | Fisiología o Medicina 1950 | ⬜ | — |
-| [Tadeus Reichstein](tadeus-reichstein.md) | Fisiología o Medicina 1950 | ⬜ | — |
-| [Philip S. Hench](philip-s-hench.md) | Fisiología o Medicina 1950 | ⬜ | — |
-| [Ralph Bunche](ralph-bunche.md) | Paz 1950 | ⬜ | — |
-| [Bertrand Russell](bertrand-russell.md) | Literatura 1950 | ⬜ | — |
+| [Cecil Powell](cecil-powell.md) | Física 1950 | ✅ | 3638 |
+| [Otto Diels](otto-diels.md) | Química 1950 | ✅ | 3475 |
+| [Kurt Alder](kurt-alder.md) | Química 1950 | ✅ | 3384 |
+| [Edward C. Kendall](edward-c-kendall.md) | Fisiología o Medicina 1950 | ✅ | 3689 |
+| [Tadeus Reichstein](tadeus-reichstein.md) | Fisiología o Medicina 1950 | ✅ | 3254 |
+| [Philip S. Hench](philip-s-hench.md) | Fisiología o Medicina 1950 | ✅ | 3529 |
+| [Ralph Bunche](ralph-bunche.md) | Paz 1950 | ✅ | 3341 |
+| [Bertrand Russell](bertrand-russell.md) | Literatura 1950 | ✅ | 3630 |
 | [John Cockcroft](john-cockcroft.md) | Física 1951 | ⬜ | — |
 | [Ernest T.S. Walton](ernest-t-s-walton.md) | Física 1951 | ⬜ | — |
 | [Edwin M. McMillan](edwin-m-mcmillan.md) | Química 1951 | ⬜ | — |

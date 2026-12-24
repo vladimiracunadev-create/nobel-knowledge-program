@@ -50,9 +50,9 @@
 | [1945](1945/README.md) | Wolfgang Pauli | ✅ |
 | [1946](1946/README.md) | Percy W. Bridgman | ✅ |
 | [1947](1947/README.md) | Edward V. Appleton | ✅ |
-| [1948](1948/README.md) | Patrick M.S. Blackett | ⬜ |
-| [1949](1949/README.md) | Hideki Yukawa | ⬜ |
-| [1950](1950/README.md) | Cecil Powell | ⬜ |
+| [1948](1948/README.md) | Patrick M.S. Blackett | ✅ |
+| [1949](1949/README.md) | Hideki Yukawa | ✅ |
+| [1950](1950/README.md) | Cecil Powell | ✅ |
 | [1951](1951/README.md) | John Cockcroft, Ernest T.S. Walton | ⬜ |
 | [1952](1952/README.md) | Felix Bloch, E. M. Purcell | ⬜ |
 | [1953](1953/README.md) | Frits Zernike | ⬜ |

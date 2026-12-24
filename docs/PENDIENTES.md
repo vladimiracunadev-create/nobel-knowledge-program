@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../README.md) · [Revisión externa](REVISION_EXTERNA.md) · [Estándares de evidencia](ESTANDARES_DE_EVIDENCIA.md)
 
-Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **2915** marcas en 237 galardonados.
+Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **3096** marcas en 255 galardonados.
 
 | Año | Galardonado | Biografía | Marcas | Expediente | Marcas |
 |---:|---|---|---:|---|---:|
@@ -244,3 +244,21 @@ Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **n
 | 1947 | Friends Service Council | [biografía](../biografias/1940s/friends-service-council.md) | 2 | [expediente](../premios/paz/1947/friends-service-council/README.md) | 4 |
 | 1947 | American Friends Service Committee | [biografía](../biografias/1940s/american-friends-service-committee.md) | 2 | [expediente](../premios/paz/1947/american-friends-service-committee/README.md) | 1 |
 | 1947 | André Gide | [biografía](../biografias/1940s/andre-gide.md) | 4 | [expediente](../premios/literatura/1947/andre-gide/README.md) | 3 |
+| 1948 | Patrick M.S. Blackett | [biografía](../biografias/1940s/patrick-m-s-blackett.md) | 1 | [expediente](../premios/fisica/1948/patrick-m-s-blackett/README.md) | 4 |
+| 1948 | Arne Tiselius | [biografía](../biografias/1940s/arne-tiselius.md) | 2 | [expediente](../premios/quimica/1948/arne-tiselius/README.md) | 3 |
+| 1948 | Paul Müller | [biografía](../biografias/1940s/paul-muller.md) | 8 | [expediente](../premios/medicina/1948/paul-muller/README.md) | 7 |
+| 1948 | T.S. Eliot | [biografía](../biografias/1940s/t-s-eliot.md) | 4 | [expediente](../premios/literatura/1948/t-s-eliot/README.md) | 5 |
+| 1949 | Hideki Yukawa | [biografía](../biografias/1940s/hideki-yukawa.md) | 7 | [expediente](../premios/fisica/1949/hideki-yukawa/README.md) | 5 |
+| 1949 | William F. Giauque | [biografía](../biografias/1940s/william-f-giauque.md) | 3 | [expediente](../premios/quimica/1949/william-f-giauque/README.md) | 7 |
+| 1949 | Walter Hess | [biografía](../biografias/1940s/walter-hess.md) | 4 | [expediente](../premios/medicina/1949/walter-hess/README.md) | 5 |
+| 1949 | Egas Moniz | [biografía](../biografias/1940s/egas-moniz.md) | 9 | [expediente](../premios/medicina/1949/egas-moniz/README.md) | 8 |
+| 1949 | Lord Boyd Orr | [biografía](../biografias/1940s/lord-boyd-orr.md) | 1 | [expediente](../premios/paz/1949/lord-boyd-orr/README.md) | 4 |
+| 1949 | William Faulkner | [biografía](../biografias/1940s/william-faulkner.md) | 6 | [expediente](../premios/literatura/1949/william-faulkner/README.md) | 4 |
+| 1950 | Cecil Powell | [biografía](../biografias/1950s/cecil-powell.md) | 7 | [expediente](../premios/fisica/1950/cecil-powell/README.md) | 9 |
+| 1950 | Otto Diels | [biografía](../biografias/1950s/otto-diels.md) | 6 | [expediente](../premios/quimica/1950/otto-diels/README.md) | 4 |
+| 1950 | Kurt Alder | [biografía](../biografias/1950s/kurt-alder.md) | 6 | [expediente](../premios/quimica/1950/kurt-alder/README.md) | 3 |
+| 1950 | Edward C. Kendall | [biografía](../biografias/1950s/edward-c-kendall.md) | 1 | [expediente](../premios/medicina/1950/edward-c-kendall/README.md) | 7 |
+| 1950 | Tadeus Reichstein | [biografía](../biografias/1950s/tadeus-reichstein.md) | 2 | [expediente](../premios/medicina/1950/tadeus-reichstein/README.md) | 6 |
+| 1950 | Philip S. Hench | [biografía](../biografias/1950s/philip-s-hench.md) | 6 | [expediente](../premios/medicina/1950/philip-s-hench/README.md) | 10 |
+| 1950 | Ralph Bunche | [biografía](../biografias/1950s/ralph-bunche.md) | 5 | [expediente](../premios/paz/1950/ralph-bunche/README.md) | 4 |
+| 1950 | Bertrand Russell | [biografía](../biografias/1950s/bertrand-russell.md) | 4 | [expediente](../premios/literatura/1950/bertrand-russell/README.md) | 4 |

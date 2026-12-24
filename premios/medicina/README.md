@@ -66,9 +66,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1945](1945/README.md) | Sir Alexander Fleming, Ernst B. Chain, Sir Howard Florey | ✅ |
 | [1946](1946/README.md) | Hermann J. Muller | ✅ |
 | [1947](1947/README.md) | Carl Cori, Gerty Cori, Bernardo Houssay | ✅ |
-| [1948](1948/README.md) | Paul Müller | ⬜ |
-| [1949](1949/README.md) | Walter Hess, Egas Moniz | ⬜ |
-| [1950](1950/README.md) | Edward C. Kendall, Tadeus Reichstein, Philip S. Hench | ⬜ |
+| [1948](1948/README.md) | Paul Müller | ✅ |
+| [1949](1949/README.md) | Walter Hess, Egas Moniz | ✅ |
+| [1950](1950/README.md) | Edward C. Kendall, Tadeus Reichstein, Philip S. Hench | ✅ |
 | [1951](1951/README.md) | Max Theiler | ⬜ |
 | [1952](1952/README.md) | Selman A. Waksman | ⬜ |
 | [1953](1953/README.md) | Hans Krebs, Fritz Lipmann | ⬜ |

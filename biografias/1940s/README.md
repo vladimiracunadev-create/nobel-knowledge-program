@@ -39,13 +39,13 @@
 | [Friends Service Council](friends-service-council.md) | Paz 1947 | ✅ | 3426 |
 | [American Friends Service Committee](american-friends-service-committee.md) | Paz 1947 | ✅ | 3629 |
 | [André Gide](andre-gide.md) | Literatura 1947 | ✅ | 3357 |
-| [Patrick M.S. Blackett](patrick-m-s-blackett.md) | Física 1948 | ⬜ | — |
-| [Arne Tiselius](arne-tiselius.md) | Química 1948 | ⬜ | — |
-| [Paul Müller](paul-muller.md) | Fisiología o Medicina 1948 | ⬜ | — |
-| [T.S. Eliot](t-s-eliot.md) | Literatura 1948 | ⬜ | — |
-| [Hideki Yukawa](hideki-yukawa.md) | Física 1949 | ⬜ | — |
-| [William F. Giauque](william-f-giauque.md) | Química 1949 | ⬜ | — |
-| [Walter Hess](walter-hess.md) | Fisiología o Medicina 1949 | ⬜ | — |
-| [Egas Moniz](egas-moniz.md) | Fisiología o Medicina 1949 | ⬜ | — |
-| [Lord Boyd Orr](lord-boyd-orr.md) | Paz 1949 | ⬜ | — |
-| [William Faulkner](william-faulkner.md) | Literatura 1949 | ⬜ | — |
+| [Patrick M.S. Blackett](patrick-m-s-blackett.md) | Física 1948 | ✅ | 3513 |
+| [Arne Tiselius](arne-tiselius.md) | Química 1948 | ✅ | 3403 |
+| [Paul Müller](paul-muller.md) | Fisiología o Medicina 1948 | ✅ | 3335 |
+| [T.S. Eliot](t-s-eliot.md) | Literatura 1948 | ✅ | 3926 |
+| [Hideki Yukawa](hideki-yukawa.md) | Física 1949 | ✅ | 3822 |
+| [William F. Giauque](william-f-giauque.md) | Química 1949 | ✅ | 3992 |
+| [Walter Hess](walter-hess.md) | Fisiología o Medicina 1949 | ✅ | 3353 |
+| [Egas Moniz](egas-moniz.md) | Fisiología o Medicina 1949 | ✅ | 3326 |
+| [Lord Boyd Orr](lord-boyd-orr.md) | Paz 1949 | ✅ | 3327 |
+| [William Faulkner](william-faulkner.md) | Literatura 1949 | ✅ | 3455 |

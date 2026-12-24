@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../../../README.md) · [📅 Integración del año 1948](../../../programa/anios/1948.md) · [🗂️ Todos los premios de Fisiología o Medicina](../README.md) · [← 1947](../1947/README.md) · [1949 →](../1949/README.md)
 
-**Estado del expediente:** ⬜ andamiaje (carpetas listas)
+**Estado del expediente:** ✅ desarrollado
 **Fuente oficial:** <https://www.nobelprize.org/prizes/medicine/1948/summary/>
 **Identificador:** `1948-med`
 

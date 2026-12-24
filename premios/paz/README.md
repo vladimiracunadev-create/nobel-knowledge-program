@@ -67,8 +67,8 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1946](1946/README.md) | Emily Greene Balch, John R. Mott | ✅ |
 | [1947](1947/README.md) | Friends Service Council, American Friends Service Committee | ✅ |
 | [1948](1948/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
-| [1949](1949/README.md) | Lord Boyd Orr | ⬜ |
-| [1950](1950/README.md) | Ralph Bunche | ⬜ |
+| [1949](1949/README.md) | Lord Boyd Orr | ✅ |
+| [1950](1950/README.md) | Ralph Bunche | ✅ |
 | [1951](1951/README.md) | Léon Jouhaux | ⬜ |
 | [1952](1952/README.md) | Albert Schweitzer | ⬜ |
 | [1953](1953/README.md) | George C. Marshall | ⬜ |

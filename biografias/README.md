@@ -5,7 +5,7 @@
 
 Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de desarrollar su expediente Nobel. Cada expediente enlaza a la biografía y la biografía a sus expedientes.
 
-**237 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
+**255 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
 
 ## ✅ Lo que ya puedes leer
 
@@ -248,6 +248,24 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | 1947 | Paz | [Friends Service Council](1940s/friends-service-council.md) | 3,426 | [Expediente de 20 unidades](../premios/paz/1947/friends-service-council/README.md) |
 | 1947 | Paz | [American Friends Service Committee](1940s/american-friends-service-committee.md) | 3,629 | [Expediente de 20 unidades](../premios/paz/1947/american-friends-service-committee/README.md) |
 | 1947 | Literatura | [André Gide](1940s/andre-gide.md) | 3,357 | [Expediente de 20 unidades](../premios/literatura/1947/andre-gide/README.md) |
+| 1948 | Física | [Patrick M.S. Blackett](1940s/patrick-m-s-blackett.md) | 3,513 | [Expediente de 20 unidades](../premios/fisica/1948/patrick-m-s-blackett/README.md) |
+| 1948 | Química | [Arne Tiselius](1940s/arne-tiselius.md) | 3,403 | [Expediente de 20 unidades](../premios/quimica/1948/arne-tiselius/README.md) |
+| 1948 | Fisiología o Medicina | [Paul Müller](1940s/paul-muller.md) | 3,335 | [Expediente de 20 unidades](../premios/medicina/1948/paul-muller/README.md) |
+| 1948 | Literatura | [T.S. Eliot](1940s/t-s-eliot.md) | 3,926 | [Expediente de 20 unidades](../premios/literatura/1948/t-s-eliot/README.md) |
+| 1949 | Física | [Hideki Yukawa](1940s/hideki-yukawa.md) | 3,822 | [Expediente de 20 unidades](../premios/fisica/1949/hideki-yukawa/README.md) |
+| 1949 | Química | [William F. Giauque](1940s/william-f-giauque.md) | 3,992 | [Expediente de 20 unidades](../premios/quimica/1949/william-f-giauque/README.md) |
+| 1949 | Fisiología o Medicina | [Walter Hess](1940s/walter-hess.md) | 3,353 | [Expediente de 20 unidades](../premios/medicina/1949/walter-hess/README.md) |
+| 1949 | Fisiología o Medicina | [Egas Moniz](1940s/egas-moniz.md) | 3,326 | [Expediente de 20 unidades](../premios/medicina/1949/egas-moniz/README.md) |
+| 1949 | Paz | [Lord Boyd Orr](1940s/lord-boyd-orr.md) | 3,327 | [Expediente de 20 unidades](../premios/paz/1949/lord-boyd-orr/README.md) |
+| 1949 | Literatura | [William Faulkner](1940s/william-faulkner.md) | 3,455 | [Expediente de 20 unidades](../premios/literatura/1949/william-faulkner/README.md) |
+| 1950 | Física | [Cecil Powell](1950s/cecil-powell.md) | 3,638 | [Expediente de 20 unidades](../premios/fisica/1950/cecil-powell/README.md) |
+| 1950 | Química | [Otto Diels](1950s/otto-diels.md) | 3,475 | [Expediente de 20 unidades](../premios/quimica/1950/otto-diels/README.md) |
+| 1950 | Química | [Kurt Alder](1950s/kurt-alder.md) | 3,384 | [Expediente de 20 unidades](../premios/quimica/1950/kurt-alder/README.md) |
+| 1950 | Fisiología o Medicina | [Edward C. Kendall](1950s/edward-c-kendall.md) | 3,689 | [Expediente de 20 unidades](../premios/medicina/1950/edward-c-kendall/README.md) |
+| 1950 | Fisiología o Medicina | [Tadeus Reichstein](1950s/tadeus-reichstein.md) | 3,254 | [Expediente de 20 unidades](../premios/medicina/1950/tadeus-reichstein/README.md) |
+| 1950 | Fisiología o Medicina | [Philip S. Hench](1950s/philip-s-hench.md) | 3,529 | [Expediente de 20 unidades](../premios/medicina/1950/philip-s-hench/README.md) |
+| 1950 | Paz | [Ralph Bunche](1950s/ralph-bunche.md) | 3,341 | [Expediente de 20 unidades](../premios/paz/1950/ralph-bunche/README.md) |
+| 1950 | Literatura | [Bertrand Russell](1950s/bertrand-russell.md) | 3,630 | [Expediente de 20 unidades](../premios/literatura/1950/bertrand-russell/README.md) |
 
 ## Todas las décadas
 
@@ -257,8 +275,8 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | [1910s](1910s/README.md) | 39 | 39 |
 | [1920s](1920s/README.md) | 54 | 54 |
 | [1930s](1930s/README.md) | 56 | 56 |
-| [1940s](1940s/README.md) | 42 | 31 |
-| [1950s](1950s/README.md) | 72 | 0 |
+| [1940s](1940s/README.md) | 42 | 41 |
+| [1950s](1950s/README.md) | 72 | 8 |
 | [1960s](1960s/README.md) | 77 | 0 |
 | [1970s](1970s/README.md) | 103 | 0 |
 | [1980s](1980s/README.md) | 95 | 0 |

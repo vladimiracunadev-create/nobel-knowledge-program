@@ -48,7 +48,7 @@ No tienes que recorrer 126 años. **[Empieza aquí](docs/EMPIEZA-AQUI.md)**: eli
 
 ## ✅ Qué puedes leer hoy
 
-Hay **237 biografías** (3 200–5 300 palabras) y **239 expedientes de 20 unidades**. El resto de carpetas son andamiaje con la ficha oficial, listo para desarrollarse.
+Hay **255 biografías** (3 200–5 300 palabras) y **257 expedientes de 20 unidades**. El resto de carpetas son andamiaje con la ficha oficial, listo para desarrollarse.
 
 <!-- tabla:inicio -->
 | Año | Premio | Galardonado | Nació en | Nacionalidad | Edad | Biografía | Expediente (20 unidades) |
@@ -292,11 +292,29 @@ Hay **237 biografías** (3 200–5 300 palabras) y **239 expedientes de 20 unida
 | 1947 | 📖 Literatura | André Gide | 🇫🇷 Francia | 🇫🇷 Francia | 78 | [leer](biografias/1940s/andre-gide.md) | [abrir](premios/literatura/1947/andre-gide/README.md) |
 | 1947 | 🕊️ Paz | Friends Service Council | — (organización) | — | — | [leer](biografias/1940s/friends-service-council.md) | [abrir](premios/paz/1947/friends-service-council/README.md) |
 | 1947 | 🕊️ Paz | American Friends Service Committee | — (organización) | — | — | [leer](biografias/1940s/american-friends-service-committee.md) | [abrir](premios/paz/1947/american-friends-service-committee/README.md) |
+| 1948 | ⚛️ Física | Patrick M.S. Blackett | 🇬🇧 Reino Unido | 🇬🇧 Reino Unido | 51 | [leer](biografias/1940s/patrick-m-s-blackett.md) | [abrir](premios/fisica/1948/patrick-m-s-blackett/README.md) |
+| 1948 | 🧪 Química | Arne Tiselius | 🇸🇪 Suecia | 🇸🇪 Suecia | 46 | [leer](biografias/1940s/arne-tiselius.md) | [abrir](premios/quimica/1948/arne-tiselius/README.md) |
+| 1948 | 🧬 Medicina | Paul Müller | 🇨🇭 Suiza | 🇨🇭 Suiza | 49 | [leer](biografias/1940s/paul-muller.md) | [abrir](premios/medicina/1948/paul-muller/README.md) |
+| 1948 | 📖 Literatura | T.S. Eliot | 🇺🇸 Estados Unidos | 🇬🇧 Reino Unido | 60 | [leer](biografias/1940s/t-s-eliot.md) | [abrir](premios/literatura/1948/t-s-eliot/README.md) |
+| 1949 | ⚛️ Física | Hideki Yukawa | 🇯🇵 Japón | 🇯🇵 Japón | 42 | [leer](biografias/1940s/hideki-yukawa.md) | [abrir](premios/fisica/1949/hideki-yukawa/README.md) |
+| 1949 | 🧪 Química | William F. Giauque | 🇨🇦 Canadá | 🇺🇸 Estados Unidos | 54 | [leer](biografias/1940s/william-f-giauque.md) | [abrir](premios/quimica/1949/william-f-giauque/README.md) |
+| 1949 | 🧬 Medicina | Walter Hess | 🇨🇭 Suiza | 🇨🇭 Suiza | 68 | [leer](biografias/1940s/walter-hess.md) | [abrir](premios/medicina/1949/walter-hess/README.md) |
+| 1949 | 🧬 Medicina | Egas Moniz | 🇵🇹 Portugal | 🇵🇹 Portugal | 75 | [leer](biografias/1940s/egas-moniz.md) | [abrir](premios/medicina/1949/egas-moniz/README.md) |
+| 1949 | 📖 Literatura | William Faulkner | 🇺🇸 Estados Unidos | 🇺🇸 Estados Unidos | 52 | [leer](biografias/1940s/william-faulkner.md) | [abrir](premios/literatura/1949/william-faulkner/README.md) |
+| 1949 | 🕊️ Paz | Lord Boyd Orr | 🇬🇧 Reino Unido | 🇬🇧 Reino Unido | 69 | [leer](biografias/1940s/lord-boyd-orr.md) | [abrir](premios/paz/1949/lord-boyd-orr/README.md) |
+| 1950 | ⚛️ Física | Cecil Powell | 🇬🇧 Reino Unido | 🇬🇧 Reino Unido | 47 | [leer](biografias/1950s/cecil-powell.md) | [abrir](premios/fisica/1950/cecil-powell/README.md) |
+| 1950 | 🧪 Química | Otto Diels | 🇩🇪 Alemania | 🇩🇪 Alemania | 74 | [leer](biografias/1950s/otto-diels.md) | [abrir](premios/quimica/1950/otto-diels/README.md) |
+| 1950 | 🧪 Química | Kurt Alder | 🇵🇱 Polonia <sub>(entonces Prusia)</sub> | 🇩🇪 Alemania | 48 | [leer](biografias/1950s/kurt-alder.md) | [abrir](premios/quimica/1950/kurt-alder/README.md) |
+| 1950 | 🧬 Medicina | Edward C. Kendall | 🇺🇸 Estados Unidos | 🇺🇸 Estados Unidos | 64 | [leer](biografias/1950s/edward-c-kendall.md) | [abrir](premios/medicina/1950/edward-c-kendall/README.md) |
+| 1950 | 🧬 Medicina | Tadeus Reichstein | 🇵🇱 Polonia | 🇨🇭 Suiza | 53 | [leer](biografias/1950s/tadeus-reichstein.md) | [abrir](premios/medicina/1950/tadeus-reichstein/README.md) |
+| 1950 | 🧬 Medicina | Philip S. Hench | 🇺🇸 Estados Unidos | 🇺🇸 Estados Unidos | 54 | [leer](biografias/1950s/philip-s-hench.md) | [abrir](premios/medicina/1950/philip-s-hench/README.md) |
+| 1950 | 📖 Literatura | Bertrand Russell | 🇬🇧 Reino Unido | 🇬🇧 Reino Unido | 78 | [leer](biografias/1950s/bertrand-russell.md) | [abrir](premios/literatura/1950/bertrand-russell/README.md) |
+| 1950 | 🕊️ Paz | Ralph Bunche | 🇺🇸 Estados Unidos | 🇺🇸 Estados Unidos | 46 | [leer](biografias/1950s/ralph-bunche.md) | [abrir](premios/paz/1950/ralph-bunche/README.md) |
 
 **Cómo leerla:** «Nació en» usa las fronteras actuales (y entre paréntesis, el Estado de entonces); la nacionalidad es la que tenía al recibir el premio y está [curada a mano](data/curado/README.md), pendiente de verificación externa; la edad es la cumplida el 10 de diciembre del año del premio.
 <!-- tabla:fin -->
 
-Síntesis de cada año: [1901](programa/anios/1901.md) · [1902](programa/anios/1902.md) · [1903](programa/anios/1903.md) · [1904](programa/anios/1904.md) · [1905](programa/anios/1905.md) · [1906](programa/anios/1906.md) · [1907](programa/anios/1907.md) · [1908](programa/anios/1908.md) · [1909](programa/anios/1909.md) · [1910](programa/anios/1910.md) · [1911](programa/anios/1911.md) · [1912](programa/anios/1912.md) · [1913](programa/anios/1913.md) · [1914](programa/anios/1914.md) · [1915](programa/anios/1915.md) · [1916](programa/anios/1916.md) · [1917](programa/anios/1917.md) · [1918](programa/anios/1918.md) · [1919](programa/anios/1919.md) · [1920](programa/anios/1920.md) · [1921](programa/anios/1921.md) · [1922](programa/anios/1922.md) · [1923](programa/anios/1923.md) · [1924](programa/anios/1924.md) · [1925](programa/anios/1925.md) · [1926](programa/anios/1926.md) · [1927](programa/anios/1927.md) · [1928](programa/anios/1928.md) · [1929](programa/anios/1929.md) · [1930](programa/anios/1930.md) · [1931](programa/anios/1931.md) · [1932](programa/anios/1932.md) · [1933](programa/anios/1933.md) · [1934](programa/anios/1934.md) · [1935](programa/anios/1935.md) · [1936](programa/anios/1936.md) · [1937](programa/anios/1937.md) · [1938](programa/anios/1938.md) · [1939](programa/anios/1939.md) · [1940](programa/anios/1940.md) · [1941](programa/anios/1941.md) · [1942](programa/anios/1942.md) · [1943](programa/anios/1943.md) · [1944](programa/anios/1944.md) · [1945](programa/anios/1945.md) · [1946](programa/anios/1946.md) · [1947](programa/anios/1947.md). Todo está pendiente de revisión externa.
+Síntesis de cada año: [1901](programa/anios/1901.md) · [1902](programa/anios/1902.md) · [1903](programa/anios/1903.md) · [1904](programa/anios/1904.md) · [1905](programa/anios/1905.md) · [1906](programa/anios/1906.md) · [1907](programa/anios/1907.md) · [1908](programa/anios/1908.md) · [1909](programa/anios/1909.md) · [1910](programa/anios/1910.md) · [1911](programa/anios/1911.md) · [1912](programa/anios/1912.md) · [1913](programa/anios/1913.md) · [1914](programa/anios/1914.md) · [1915](programa/anios/1915.md) · [1916](programa/anios/1916.md) · [1917](programa/anios/1917.md) · [1918](programa/anios/1918.md) · [1919](programa/anios/1919.md) · [1920](programa/anios/1920.md) · [1921](programa/anios/1921.md) · [1922](programa/anios/1922.md) · [1923](programa/anios/1923.md) · [1924](programa/anios/1924.md) · [1925](programa/anios/1925.md) · [1926](programa/anios/1926.md) · [1927](programa/anios/1927.md) · [1928](programa/anios/1928.md) · [1929](programa/anios/1929.md) · [1930](programa/anios/1930.md) · [1931](programa/anios/1931.md) · [1932](programa/anios/1932.md) · [1933](programa/anios/1933.md) · [1934](programa/anios/1934.md) · [1935](programa/anios/1935.md) · [1936](programa/anios/1936.md) · [1937](programa/anios/1937.md) · [1938](programa/anios/1938.md) · [1939](programa/anios/1939.md) · [1940](programa/anios/1940.md) · [1941](programa/anios/1941.md) · [1942](programa/anios/1942.md) · [1943](programa/anios/1943.md) · [1944](programa/anios/1944.md) · [1945](programa/anios/1945.md) · [1946](programa/anios/1946.md) · [1947](programa/anios/1947.md) · [1948](programa/anios/1948.md) · [1949](programa/anios/1949.md) · [1950](programa/anios/1950.md). Todo está pendiente de revisión externa.
 
 ## 🎯 Objetivo del programa
 
@@ -312,9 +330,9 @@ Para lograrlo, el programa estudia **cada caso a fondo** (un expediente de 20 un
 | Carpeta y ficha oficial por edición | ✅ | 688 (`premios/<disciplina>/<año>/`) |
 | Espacio por galardonado con mapa de 20 unidades | ✅ | 1 036 (`premios/<disciplina>/<año>/<galardonado>/`) |
 | Programa de integración por año, década y conexiones | ✅ | 126 años · 13 décadas · 4 índices de conexiones |
-| Biografía por galardonado (3 000+ palabras), con enlaces de ida y vuelta al expediente | 🟡 | 1 028 fichas con estructura y línea de vida · **237 redactadas** (Einstein y 1901–1947, salvo Wendell M. Stanley; 3 200–5 300 palabras cada una) |
+| Biografía por galardonado (3 000+ palabras), con enlaces de ida y vuelta al expediente | 🟡 | 1 028 fichas con estructura y línea de vida · **255 redactadas** (Einstein y 1901–1950, salvo Wendell M. Stanley; 3 200–5 300 palabras cada una) |
 | Sitio web, diagramas SVG y CI | ✅ | GitHub Pages · 1 215 diagramas (línea de vida, años, décadas, páginas) · validación automática |
-| **Expedientes de 20 unidades desarrollados** | 🟡 | **239 de 1 036** (galardonados de 1901 a 1947, salvo Wendell M. Stanley) |
+| **Expedientes de 20 unidades desarrollados** | 🟡 | **257 de 1 036** (galardonados de 1901 a 1950, salvo Wendell M. Stanley) |
 | Revisión externa por especialistas | ⬜ | 0 |
 
 > **Honestidad editorial.** Que exista una carpeta con su ficha oficial **no** significa que el premio esté explicado en profundidad: eso ocurre cuando se escriben las 20 unidades. La cobertura documental (estructura) y la completitud pedagógica (contenido) se miden por separado.
@@ -359,7 +377,7 @@ Antes de estudiar una obra, se estudia a quien la hizo. Cada galardonado tiene u
 
 **Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y, junto al nombre del premio, la edad con que se recibieron. Aquí se ve que Einstein recibió el Nobel de Física (año 1921) a los 42 años, diecisiete años después de los trabajos de 1905 que lo originaron.
 
-Estado: **237 de 1 028 redactadas**. Reglas y estructura en la [guía de biografías](docs/BIOGRAFIAS.md); avance en [`biografias.csv`](data/catalog/biografias.csv).
+Estado: **255 de 1 028 redactadas**. Reglas y estructura en la [guía de biografías](docs/BIOGRAFIAS.md); avance en [`biografias.csv`](data/catalog/biografias.csv).
 
 ## 1. Propósito y principios
 
