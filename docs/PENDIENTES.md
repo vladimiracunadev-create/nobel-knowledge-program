@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../README.md) · [Revisión externa](REVISION_EXTERNA.md) · [Estándares de evidencia](ESTANDARES_DE_EVIDENCIA.md)
 
-Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **2622** marcas en 201 galardonados.
+Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **2670** marcas en 206 galardonados.
 
 | Año | Galardonado | Biografía | Marcas | Expediente | Marcas |
 |---:|---|---|---:|---|---:|
@@ -208,3 +208,8 @@ Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **n
 | 1938 | Corneille Heymans | [biografía](../biografias/1930s/corneille-heymans.md) | 4 | [expediente](../premios/medicina/1938/corneille-heymans/README.md) | 7 |
 | 1938 | Nansen International Office for Refugees | [biografía](../biografias/1930s/nansen-international-office-for-refugees.md) | 4 | [expediente](../premios/paz/1938/nansen-international-office-for-refugees/README.md) | 3 |
 | 1938 | Pearl Buck | [biografía](../biografias/1930s/pearl-buck.md) | 1 | [expediente](../premios/literatura/1938/pearl-buck/README.md) | 5 |
+| 1939 | Ernest Lawrence | [biografía](../biografias/1930s/ernest-lawrence.md) | 8 | [expediente](../premios/fisica/1939/ernest-lawrence/README.md) | 6 |
+| 1939 | Adolf Butenandt | [biografía](../biografias/1930s/adolf-butenandt.md) | 4 | [expediente](../premios/quimica/1939/adolf-butenandt/README.md) | 6 |
+| 1939 | Leopold Ruzicka | [biografía](../biografias/1930s/leopold-ruzicka.md) | 4 | [expediente](../premios/quimica/1939/leopold-ruzicka/README.md) | 4 |
+| 1939 | Gerhard Domagk | [biografía](../biografias/1930s/gerhard-domagk.md) | 6 | [expediente](../premios/medicina/1939/gerhard-domagk/README.md) | 5 |
+| 1939 | Frans Eemil Sillanpää | [biografía](../biografias/1930s/frans-eemil-sillanpaa.md) | 1 | [expediente](../premios/literatura/1939/frans-eemil-sillanpaa/README.md) | 4 |

@@ -57,7 +57,7 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1936](1936/README.md) | Eugene O'Neill | ✅ |
 | [1937](1937/README.md) | Roger Martin du Gard | ✅ |
 | [1938](1938/README.md) | Pearl Buck | ✅ |
-| [1939](1939/README.md) | Frans Eemil Sillanpää | ⬜ |
+| [1939](1939/README.md) | Frans Eemil Sillanpää | ✅ |
 | [1940](1940/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1941](1941/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1942](1942/README.md) | _sin galardonados en el registro oficial_ | ⚪ |

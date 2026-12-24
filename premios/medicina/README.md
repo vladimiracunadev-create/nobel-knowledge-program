@@ -57,7 +57,7 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1936](1936/README.md) | Sir Henry Dale, Otto Loewi | ✅ |
 | [1937](1937/README.md) | Albert Szent-Györgyi | ✅ |
 | [1938](1938/README.md) | Corneille Heymans | ✅ |
-| [1939](1939/README.md) | Gerhard Domagk | ⬜ |
+| [1939](1939/README.md) | Gerhard Domagk | ✅ |
 | [1940](1940/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1941](1941/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1942](1942/README.md) | _sin galardonados en el registro oficial_ | ⚪ |

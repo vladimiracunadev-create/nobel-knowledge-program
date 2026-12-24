@@ -189,10 +189,10 @@ anio,categoria,id,estado,expediente,ruta,fuente
 1938,med,1938-med,otorgado,desarrollado,premios/medicina/1938/,https://www.nobelprize.org/prizes/medicine/1938/summary/
 1938,lit,1938-lit,otorgado,desarrollado,premios/literatura/1938/,https://www.nobelprize.org/prizes/literature/1938/summary/
 1938,pea,1938-pea,otorgado,desarrollado,premios/paz/1938/,https://www.nobelprize.org/prizes/peace/1938/summary/
-1939,phy,1939-phy,otorgado,andamiaje,premios/fisica/1939/,https://www.nobelprize.org/prizes/physics/1939/summary/
-1939,chem,1939-chem,otorgado,andamiaje,premios/quimica/1939/,https://www.nobelprize.org/prizes/chemistry/1939/summary/
-1939,med,1939-med,otorgado,andamiaje,premios/medicina/1939/,https://www.nobelprize.org/prizes/medicine/1939/summary/
-1939,lit,1939-lit,otorgado,andamiaje,premios/literatura/1939/,https://www.nobelprize.org/prizes/literature/1939/summary/
+1939,phy,1939-phy,otorgado,desarrollado,premios/fisica/1939/,https://www.nobelprize.org/prizes/physics/1939/summary/
+1939,chem,1939-chem,otorgado,desarrollado,premios/quimica/1939/,https://www.nobelprize.org/prizes/chemistry/1939/summary/
+1939,med,1939-med,otorgado,desarrollado,premios/medicina/1939/,https://www.nobelprize.org/prizes/medicine/1939/summary/
+1939,lit,1939-lit,otorgado,desarrollado,premios/literatura/1939/,https://www.nobelprize.org/prizes/literature/1939/summary/
 1939,pea,1939-pea,sin_laureados_en_registro,sin_laureados,premios/paz/1939/,https://www.nobelprize.org/prizes/peace/1939/summary/
 1940,phy,1940-phy,sin_laureados_en_registro,sin_laureados,premios/fisica/1940/,https://www.nobelprize.org/prizes/physics/1940/summary/
 1940,chem,1940-chem,sin_laureados_en_registro,sin_laureados,premios/quimica/1940/,https://www.nobelprize.org/prizes/chemistry/1940/summary/

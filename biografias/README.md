@@ -5,7 +5,7 @@
 
 Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de desarrollar su expediente Nobel. Cada expediente enlaza a la biografía y la biografía a sus expedientes.
 
-**201 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
+**206 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
 
 ## ✅ Lo que ya puedes leer
 
@@ -212,6 +212,11 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | 1938 | Fisiología o Medicina | [Corneille Heymans](1930s/corneille-heymans.md) | 3,361 | [Expediente de 20 unidades](../premios/medicina/1938/corneille-heymans/README.md) |
 | 1938 | Paz | [Nansen International Office for Refugees](1930s/nansen-international-office-for-refugees.md) | 3,363 | [Expediente de 20 unidades](../premios/paz/1938/nansen-international-office-for-refugees/README.md) |
 | 1938 | Literatura | [Pearl Buck](1930s/pearl-buck.md) | 3,648 | [Expediente de 20 unidades](../premios/literatura/1938/pearl-buck/README.md) |
+| 1939 | Física | [Ernest Lawrence](1930s/ernest-lawrence.md) | 3,979 | [Expediente de 20 unidades](../premios/fisica/1939/ernest-lawrence/README.md) |
+| 1939 | Química | [Adolf Butenandt](1930s/adolf-butenandt.md) | 3,413 | [Expediente de 20 unidades](../premios/quimica/1939/adolf-butenandt/README.md) |
+| 1939 | Química | [Leopold Ruzicka](1930s/leopold-ruzicka.md) | 3,617 | [Expediente de 20 unidades](../premios/quimica/1939/leopold-ruzicka/README.md) |
+| 1939 | Fisiología o Medicina | [Gerhard Domagk](1930s/gerhard-domagk.md) | 3,709 | [Expediente de 20 unidades](../premios/medicina/1939/gerhard-domagk/README.md) |
+| 1939 | Literatura | [Frans Eemil Sillanpää](1930s/frans-eemil-sillanpaa.md) | 3,562 | [Expediente de 20 unidades](../premios/literatura/1939/frans-eemil-sillanpaa/README.md) |
 
 ## Todas las décadas
 
@@ -220,7 +225,7 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | [1900s](1900s/README.md) | 57 | 57 |
 | [1910s](1910s/README.md) | 39 | 39 |
 | [1920s](1920s/README.md) | 54 | 54 |
-| [1930s](1930s/README.md) | 56 | 51 |
+| [1930s](1930s/README.md) | 56 | 56 |
 | [1940s](1940s/README.md) | 42 | 0 |
 | [1950s](1950s/README.md) | 72 | 0 |
 | [1960s](1960s/README.md) | 77 | 0 |

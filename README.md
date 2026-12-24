@@ -48,7 +48,7 @@ No tienes que recorrer 126 años. **[Empieza aquí](docs/EMPIEZA-AQUI.md)**: eli
 
 ## ✅ Qué puedes leer hoy
 
-Hay **201 biografías** (3 200–5 300 palabras) y **202 expedientes de 20 unidades**. El resto de carpetas son andamiaje con la ficha oficial, listo para desarrollarse.
+Hay **206 biografías** (3 200–5 300 palabras) y **207 expedientes de 20 unidades**. El resto de carpetas son andamiaje con la ficha oficial, listo para desarrollarse.
 
 <!-- tabla:inicio -->
 | Año | Premio | Galardonado | Nació en | Nacionalidad | Edad | Biografía | Expediente (20 unidades) |
@@ -255,11 +255,16 @@ Hay **201 biografías** (3 200–5 300 palabras) y **202 expedientes de 20 unida
 | 1938 | 🧬 Medicina | Corneille Heymans | 🇧🇪 Bélgica | 🇧🇪 Bélgica | 46 | [leer](biografias/1930s/corneille-heymans.md) | [abrir](premios/medicina/1938/corneille-heymans/README.md) |
 | 1938 | 📖 Literatura | Pearl Buck | 🇺🇸 Estados Unidos | 🇺🇸 Estados Unidos | 46 | [leer](biografias/1930s/pearl-buck.md) | [abrir](premios/literatura/1938/pearl-buck/README.md) |
 | 1938 | 🕊️ Paz | Nansen International Office for Refugees | — (organización) | — | — | [leer](biografias/1930s/nansen-international-office-for-refugees.md) | [abrir](premios/paz/1938/nansen-international-office-for-refugees/README.md) |
+| 1939 | ⚛️ Física | Ernest Lawrence | 🇺🇸 Estados Unidos | 🇺🇸 Estados Unidos | 38 | [leer](biografias/1930s/ernest-lawrence.md) | [abrir](premios/fisica/1939/ernest-lawrence/README.md) |
+| 1939 | 🧪 Química | Adolf Butenandt | 🇩🇪 Alemania | 🇩🇪 Alemania | 36 | [leer](biografias/1930s/adolf-butenandt.md) | [abrir](premios/quimica/1939/adolf-butenandt/README.md) |
+| 1939 | 🧪 Química | Leopold Ruzicka | 🇭🇷 Croacia <sub>(entonces Austria-Hungría)</sub> | 🇨🇭 Suiza | 52 | [leer](biografias/1930s/leopold-ruzicka.md) | [abrir](premios/quimica/1939/leopold-ruzicka/README.md) |
+| 1939 | 🧬 Medicina | Gerhard Domagk | 🇵🇱 Polonia <sub>(entonces Alemania)</sub> | 🇩🇪 Alemania | 44 | [leer](biografias/1930s/gerhard-domagk.md) | [abrir](premios/medicina/1939/gerhard-domagk/README.md) |
+| 1939 | 📖 Literatura | Frans Eemil Sillanpää | 🇫🇮 Finlandia <sub>(entonces Imperio ruso)</sub> | 🇫🇮 Finlandia | 51 | [leer](biografias/1930s/frans-eemil-sillanpaa.md) | [abrir](premios/literatura/1939/frans-eemil-sillanpaa/README.md) |
 
 **Cómo leerla:** «Nació en» usa las fronteras actuales (y entre paréntesis, el Estado de entonces); la nacionalidad es la que tenía al recibir el premio y está [curada a mano](data/curado/README.md), pendiente de verificación externa; la edad es la cumplida el 10 de diciembre del año del premio.
 <!-- tabla:fin -->
 
-Síntesis de cada año: [1901](programa/anios/1901.md) · [1902](programa/anios/1902.md) · [1903](programa/anios/1903.md) · [1904](programa/anios/1904.md) · [1905](programa/anios/1905.md) · [1906](programa/anios/1906.md) · [1907](programa/anios/1907.md) · [1908](programa/anios/1908.md) · [1909](programa/anios/1909.md) · [1910](programa/anios/1910.md) · [1911](programa/anios/1911.md) · [1912](programa/anios/1912.md) · [1913](programa/anios/1913.md) · [1914](programa/anios/1914.md) · [1915](programa/anios/1915.md) · [1916](programa/anios/1916.md) · [1917](programa/anios/1917.md) · [1918](programa/anios/1918.md) · [1919](programa/anios/1919.md) · [1920](programa/anios/1920.md) · [1921](programa/anios/1921.md) · [1922](programa/anios/1922.md) · [1923](programa/anios/1923.md) · [1924](programa/anios/1924.md) · [1925](programa/anios/1925.md) · [1926](programa/anios/1926.md) · [1927](programa/anios/1927.md) · [1928](programa/anios/1928.md) · [1929](programa/anios/1929.md) · [1930](programa/anios/1930.md) · [1931](programa/anios/1931.md) · [1932](programa/anios/1932.md) · [1933](programa/anios/1933.md) · [1934](programa/anios/1934.md) · [1935](programa/anios/1935.md) · [1936](programa/anios/1936.md) · [1937](programa/anios/1937.md) · [1938](programa/anios/1938.md). Todo está pendiente de revisión externa.
+Síntesis de cada año: [1901](programa/anios/1901.md) · [1902](programa/anios/1902.md) · [1903](programa/anios/1903.md) · [1904](programa/anios/1904.md) · [1905](programa/anios/1905.md) · [1906](programa/anios/1906.md) · [1907](programa/anios/1907.md) · [1908](programa/anios/1908.md) · [1909](programa/anios/1909.md) · [1910](programa/anios/1910.md) · [1911](programa/anios/1911.md) · [1912](programa/anios/1912.md) · [1913](programa/anios/1913.md) · [1914](programa/anios/1914.md) · [1915](programa/anios/1915.md) · [1916](programa/anios/1916.md) · [1917](programa/anios/1917.md) · [1918](programa/anios/1918.md) · [1919](programa/anios/1919.md) · [1920](programa/anios/1920.md) · [1921](programa/anios/1921.md) · [1922](programa/anios/1922.md) · [1923](programa/anios/1923.md) · [1924](programa/anios/1924.md) · [1925](programa/anios/1925.md) · [1926](programa/anios/1926.md) · [1927](programa/anios/1927.md) · [1928](programa/anios/1928.md) · [1929](programa/anios/1929.md) · [1930](programa/anios/1930.md) · [1931](programa/anios/1931.md) · [1932](programa/anios/1932.md) · [1933](programa/anios/1933.md) · [1934](programa/anios/1934.md) · [1935](programa/anios/1935.md) · [1936](programa/anios/1936.md) · [1937](programa/anios/1937.md) · [1938](programa/anios/1938.md) · [1939](programa/anios/1939.md) · [1940](programa/anios/1940.md) · [1941](programa/anios/1941.md). Todo está pendiente de revisión externa.
 
 ## 🎯 Objetivo del programa
 
@@ -275,9 +280,9 @@ Para lograrlo, el programa estudia **cada caso a fondo** (un expediente de 20 un
 | Carpeta y ficha oficial por edición | ✅ | 688 (`premios/<disciplina>/<año>/`) |
 | Espacio por galardonado con mapa de 20 unidades | ✅ | 1 036 (`premios/<disciplina>/<año>/<galardonado>/`) |
 | Programa de integración por año, década y conexiones | ✅ | 126 años · 13 décadas · 4 índices de conexiones |
-| Biografía por galardonado (3 000+ palabras), con enlaces de ida y vuelta al expediente | 🟡 | 1 028 fichas con estructura y línea de vida · **201 redactadas** (Einstein y 1901–1938; 3 200–5 300 palabras cada una) |
+| Biografía por galardonado (3 000+ palabras), con enlaces de ida y vuelta al expediente | 🟡 | 1 028 fichas con estructura y línea de vida · **206 redactadas** (Einstein y 1901–1939; 3 200–5 300 palabras cada una) |
 | Sitio web, diagramas SVG y CI | ✅ | GitHub Pages · 1 215 diagramas (línea de vida, años, décadas, páginas) · validación automática |
-| **Expedientes de 20 unidades desarrollados** | 🟡 | **202 de 1 036** (todos los galardonados de 1901 a 1938) |
+| **Expedientes de 20 unidades desarrollados** | 🟡 | **207 de 1 036** (todos los galardonados de 1901 a 1939) |
 | Revisión externa por especialistas | ⬜ | 0 |
 
 > **Honestidad editorial.** Que exista una carpeta con su ficha oficial **no** significa que el premio esté explicado en profundidad: eso ocurre cuando se escriben las 20 unidades. La cobertura documental (estructura) y la completitud pedagógica (contenido) se miden por separado.
@@ -322,7 +327,7 @@ Antes de estudiar una obra, se estudia a quien la hizo. Cada galardonado tiene u
 
 **Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y, junto al nombre del premio, la edad con que se recibieron. Aquí se ve que Einstein recibió el Nobel de Física (año 1921) a los 42 años, diecisiete años después de los trabajos de 1905 que lo originaron.
 
-Estado: **201 de 1 028 redactadas**. Reglas y estructura en la [guía de biografías](docs/BIOGRAFIAS.md); avance en [`biografias.csv`](data/catalog/biografias.csv).
+Estado: **206 de 1 028 redactadas**. Reglas y estructura en la [guía de biografías](docs/BIOGRAFIAS.md); avance en [`biografias.csv`](data/catalog/biografias.csv).
 
 ## 1. Propósito y principios
 

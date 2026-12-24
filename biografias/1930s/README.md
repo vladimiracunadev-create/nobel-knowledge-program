@@ -58,8 +58,8 @@
 | [Corneille Heymans](corneille-heymans.md) | Fisiología o Medicina 1938 | ✅ | 3361 |
 | [Nansen International Office for Refugees](nansen-international-office-for-refugees.md) | Paz 1938 | ✅ | 3363 |
 | [Pearl Buck](pearl-buck.md) | Literatura 1938 | ✅ | 3648 |
-| [Ernest Lawrence](ernest-lawrence.md) | Física 1939 | ⬜ | — |
-| [Adolf Butenandt](adolf-butenandt.md) | Química 1939 | ⬜ | — |
-| [Leopold Ruzicka](leopold-ruzicka.md) | Química 1939 | ⬜ | — |
-| [Gerhard Domagk](gerhard-domagk.md) | Fisiología o Medicina 1939 | ⬜ | — |
-| [Frans Eemil Sillanpää](frans-eemil-sillanpaa.md) | Literatura 1939 | ⬜ | — |
+| [Ernest Lawrence](ernest-lawrence.md) | Física 1939 | ✅ | 3979 |
+| [Adolf Butenandt](adolf-butenandt.md) | Química 1939 | ✅ | 3413 |
+| [Leopold Ruzicka](leopold-ruzicka.md) | Química 1939 | ✅ | 3617 |
+| [Gerhard Domagk](gerhard-domagk.md) | Fisiología o Medicina 1939 | ✅ | 3709 |
+| [Frans Eemil Sillanpää](frans-eemil-sillanpaa.md) | Literatura 1939 | ✅ | 3562 |
