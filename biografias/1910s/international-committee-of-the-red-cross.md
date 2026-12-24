@@ -83,6 +83,14 @@ En el plano jurídico, los Estados firmaron en 1925 un protocolo que prohibía e
 
 La Liga de Sociedades, impulsada en 1919 por el estadounidense Henry Davison, que consideraba provinciano al viejo comité, abrió una etapa de rivalidad. El reparto de tareas entre ambos tardó décadas en quedar fijado: el acuerdo de Sevilla de 1997 atribuyó a la federación las emergencias ajenas a los conflictos armados.
 
+### 1939-1945: la guerra total
+
+La segunda gran prueba llegó con medios que el comité ya conocía y con una escala mucho mayor. El 2 de septiembre de 1939 propuso a los beligerantes un plan sobre prisioneros, internados civiles, canje de heridos y protección de la población, y el 14 reabrió la Agencia Central de Prisioneros de Guerra. Las fuentes dan cifras distintas para su fichero (unos 25 millones de fichas de identidad en una, unos 45 millones en otra) y coinciden en torno a 120 millones de mensajes. Al final de la guerra había 179 delegados, que visitaron campos de prisioneros en 41 países.
+
+El socorro material fue la operación más voluminosa: paquetes y suministros atravesaban bloqueos en barcos señalados con los emblemas y en ferrocarril, y una Comisión Mixta de Socorro (1939-1946), creada con las sociedades nacionales, atendió a civiles, con un dispositivo específico para el hambre de la Grecia ocupada. Los límites fueron grandes: la Unión Soviética y Japón no estaban obligados por el Convenio de 1929, el comité nunca visitó a los prisioneros soviéticos en Alemania ni a los alemanes en la URSS, y en los campos japoneses apenas entró. El médico Marcel Junod, delegado en Berlín desde 1939, terminó la guerra en Japón y el 8 de septiembre de 1945 llegó a Hiroshima con socorros.
+
+Ante los perseguidos por el nazismo, la institución actuó poco y tarde; se trata en [Controversias y límites](#controversias-y-límites) y con detalle en el [expediente de 1944](../../premios/paz/1944/international-committee-of-the-red-cross/README.md).
+
 ## La obra explicada con claridad
 
 ### El problema de una familia en 1914
@@ -160,6 +168,8 @@ La ayuda fue limitada. A partir de 1943 se enviaron paquetes a detenidos de camp
 
 Para el lector de este expediente conviene subrayar dos cosas. Primero, el Nobel de 1944 se entregó en 1945 a una institución cuyo comportamiento frente al Holocausto se juzga hoy muy severamente. Segundo, el método de 1917 (discreción, reciprocidad, trabajo con quien detiene) tiene un coste cuando quien detiene está cometiendo un crimen contra quienes no tienen ningún Estado que responda por ellos.
 
+**Otras críticas de la guerra.** El 23 de junio de 1944 el delegado Maurice Rossel visitó el gueto de Theresienstadt bajo control de las SS y redactó un informe favorable sobre un lugar preparado para engañar; es uno de los episodios que más se le reprochan, y el informe de 1946 del CICR sobre los campos lo omitió ([CICR, *Cross-files*](https://blogs.icrc.org/cross-files/theresienstadt-1944/)). Sobre la decisión de octubre de 1942, [Arolsen Archives](https://arolsen-archives.org/en/news/the-powerlessness-of-the-icrc-during-the-nazi-period/) afirma, citando a Favez, que 21 de 23 miembros apoyaban el llamamiento y el presidente los frenó (`⚠️ pendiente de verificación` en las actas o en el libro). El historiador del CICR [François Bugnion](https://www.icrc.org/en/article/dialogue-past-icrc-and-nazi-death-camps) reprocha sobre todo la timidez de las gestiones reservadas. Tras la guerra, documentos de viaje del CICR, pensados para personas sin papeles, fueron usados por criminales nazis; Adolf Eichmann llegó a Argentina en 1950 con uno expedido a nombre falso, un abuso que la institución ha lamentado ([JTA](https://www.jta.org/archive/the-international-red-cross-issued-travel-documents-after)).
+
 ### Neutralidad y silencio después
 
 La tensión no desapareció. El CICR prefiere negociar en privado, y eso le da acceso, pero a veces se le reprocha callar. Rompió su reserva para denunciar el genocidio de Ruanda en 1994 y reconoció en 1995 que su capacidad de influir en la tragedia de Srebrenica fue muy limitada. Se le critica además una composición exclusivamente suiza y la dependencia de donantes occidentales.
@@ -211,6 +221,8 @@ La tercera es una **lección sobre los límites de la neutralidad**. La misma di
 - Daniel Palmieri, [The ICRC and the First World War](https://www.icrc.org/en/document/international-committee-red-cross-first-world-war-0) (CICR).
 - CICR, blog *Cross-files*: [El CICR en la Primera Guerra Mundial](https://blogs.icrc.org/cross-files/the-icrc-during-world-war-i/) y [represalias](https://blogs.icrc.org/cross-files/reprisals-first-world-war/).
 - CICR, [The ICRC in World War Two: the Holocaust](https://www.icrc.org/en/document/icrc-wwii-holocaust).
+- CICR, *Cross-files*: [Segunda Guerra Mundial](https://blogs.icrc.org/cross-files/the-icrc-during-world-war-ii/) y [Theresienstadt 1944](https://blogs.icrc.org/cross-files/theresienstadt-1944/); F. Bugnion, [diálogo con el pasado](https://www.icrc.org/en/article/dialogue-past-icrc-and-nazi-death-camps).
+- Arolsen Archives, [la impotencia del CICR en el periodo nazi](https://arolsen-archives.org/en/news/the-powerlessness-of-the-icrc-during-the-nazi-period/); Wikipedia, [Marcel Junod](https://en.wikipedia.org/wiki/Marcel_Junod).
 - Jean-Claude Favez, *Une mission impossible?* (1988; edición inglesa *The Red Cross and the Holocaust*, Cambridge University Press, 1999). No leído; se cita por lo que de él dicen las fuentes consultadas.
 - [NobelPrize.org, 1917](https://www.nobelprize.org/prizes/peace/1917/summary/), [1944](https://www.nobelprize.org/prizes/peace/1944/red-cross/facts/) y [1963](https://www.nobelprize.org/prizes/peace/1963/red-cross/facts/) (solo fragmentos vía buscador).
 - Wikipedia: CICR en [inglés](https://en.wikipedia.org/wiki/International_Committee_of_the_Red_Cross) y [francés](https://fr.wikipedia.org/wiki/Comit%C3%A9_international_de_la_Croix-Rouge); [Agencia](https://fr.wikipedia.org/wiki/Agence_internationale_des_prisonniers_de_guerre); [Ador](https://en.wikipedia.org/wiki/Gustave_Ador), [Moynier](https://en.wikipedia.org/wiki/Gustave_Moynier), [Frick-Cramer](https://en.wikipedia.org/wiki/Marguerite_Frick-Cramer), [Dunant](https://en.wikipedia.org/wiki/Henry_Dunant).
