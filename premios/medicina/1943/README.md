@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../../../README.md) · [📅 Integración del año 1943](../../../programa/anios/1943.md) · [🗂️ Todos los premios de Fisiología o Medicina](../README.md) · [← 1942](../1942/README.md) · [1944 →](../1944/README.md)
 
-**Estado del expediente:** ⬜ andamiaje (carpetas listas)
+**Estado del expediente:** ✅ desarrollado
 **Fuente oficial:** <https://www.nobelprize.org/prizes/medicine/1943/summary/>
 **Identificador:** `1943-med`
 

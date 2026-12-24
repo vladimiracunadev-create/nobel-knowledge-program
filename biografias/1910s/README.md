@@ -37,7 +37,7 @@
 | [Romain Rolland](romain-rolland.md) | Literatura 1915 | ✅ | 3298 |
 | [Verner von Heidenstam](verner-von-heidenstam.md) | Literatura 1916 | ✅ | 3736 |
 | [Charles Glover Barkla](charles-glover-barkla.md) | Física 1917 | ✅ | 3484 |
-| [International Committee of the Red Cross](international-committee-of-the-red-cross.md) | Paz 1917, Paz 1944, Paz 1963 | ✅ | 3832 |
+| [International Committee of the Red Cross](international-committee-of-the-red-cross.md) | Paz 1917, Paz 1944, Paz 1963 | ✅ | 4227 |
 | [Karl Gjellerup](karl-gjellerup.md) | Literatura 1917 | ✅ | 3538 |
 | [Henrik Pontoppidan](henrik-pontoppidan.md) | Literatura 1917 | ✅ | 3378 |
 | [Max Planck](max-planck.md) | Física 1918 | ✅ | 4185 |

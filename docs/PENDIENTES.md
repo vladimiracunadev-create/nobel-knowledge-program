@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../README.md) · [Revisión externa](REVISION_EXTERNA.md) · [Estándares de evidencia](ESTANDARES_DE_EVIDENCIA.md)
 
-Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **2670** marcas en 206 galardonados.
+Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **2755** marcas en 215 galardonados.
 
 | Año | Galardonado | Biografía | Marcas | Expediente | Marcas |
 |---:|---|---|---:|---|---:|
@@ -94,7 +94,7 @@ Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **n
 | 1915 | Romain Rolland | [biografía](../biografias/1910s/romain-rolland.md) | 6 | [expediente](../premios/literatura/1915/romain-rolland/README.md) | 1 |
 | 1916 | Verner von Heidenstam | [biografía](../biografias/1910s/verner-von-heidenstam.md) | 6 | [expediente](../premios/literatura/1916/verner-von-heidenstam/README.md) | 0 |
 | 1917 | Charles Glover Barkla | [biografía](../biografias/1910s/charles-glover-barkla.md) | 1 | [expediente](../premios/fisica/1917/charles-glover-barkla/README.md) | 2 |
-| 1917 | International Committee of the Red Cross | [biografía](../biografias/1910s/international-committee-of-the-red-cross.md) | 4 | [expediente](../premios/paz/1917/international-committee-of-the-red-cross/README.md) | 5 |
+| 1917 | International Committee of the Red Cross | [biografía](../biografias/1910s/international-committee-of-the-red-cross.md) | 5 | [expediente](../premios/paz/1917/international-committee-of-the-red-cross/README.md) | 5 |
 | 1917 | Karl Gjellerup | [biografía](../biografias/1910s/karl-gjellerup.md) | 4 | [expediente](../premios/literatura/1917/karl-gjellerup/README.md) | 5 |
 | 1917 | Henrik Pontoppidan | [biografía](../biografias/1910s/henrik-pontoppidan.md) | 4 | [expediente](../premios/literatura/1917/henrik-pontoppidan/README.md) | 2 |
 | 1918 | Max Planck | [biografía](../biografias/1910s/max-planck.md) | 3 | [expediente](../premios/fisica/1918/max-planck/README.md) | 3 |
@@ -213,3 +213,12 @@ Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **n
 | 1939 | Leopold Ruzicka | [biografía](../biografias/1930s/leopold-ruzicka.md) | 4 | [expediente](../premios/quimica/1939/leopold-ruzicka/README.md) | 4 |
 | 1939 | Gerhard Domagk | [biografía](../biografias/1930s/gerhard-domagk.md) | 6 | [expediente](../premios/medicina/1939/gerhard-domagk/README.md) | 5 |
 | 1939 | Frans Eemil Sillanpää | [biografía](../biografias/1930s/frans-eemil-sillanpaa.md) | 1 | [expediente](../premios/literatura/1939/frans-eemil-sillanpaa/README.md) | 4 |
+| 1943 | Otto Stern | [biografía](../biografias/1940s/otto-stern.md) | 2 | [expediente](../premios/fisica/1943/otto-stern/README.md) | 7 |
+| 1943 | George de Hevesy | [biografía](../biografias/1940s/george-de-hevesy.md) | 4 | [expediente](../premios/quimica/1943/george-de-hevesy/README.md) | 4 |
+| 1943 | Henrik Dam | [biografía](../biografias/1940s/henrik-dam.md) | 5 | [expediente](../premios/medicina/1943/henrik-dam/README.md) | 8 |
+| 1943 | Edward A. Doisy | [biografía](../biografias/1940s/edward-a-doisy.md) | 4 | [expediente](../premios/medicina/1943/edward-a-doisy/README.md) | 3 |
+| 1944 | Isidor Isaac Rabi | [biografía](../biografias/1940s/isidor-isaac-rabi.md) | 6 | [expediente](../premios/fisica/1944/isidor-isaac-rabi/README.md) | 4 |
+| 1944 | Otto Hahn | [biografía](../biografias/1940s/otto-hahn.md) | 6 | [expediente](../premios/quimica/1944/otto-hahn/README.md) | 4 |
+| 1944 | Joseph Erlanger | [biografía](../biografias/1940s/joseph-erlanger.md) | 2 | [expediente](../premios/medicina/1944/joseph-erlanger/README.md) | 10 |
+| 1944 | Herbert S. Gasser | [biografía](../biografias/1940s/herbert-s-gasser.md) | 3 | [expediente](../premios/medicina/1944/herbert-s-gasser/README.md) | 7 |
+| 1944 | Johannes V. Jensen | [biografía](../biografias/1940s/johannes-v-jensen.md) | 3 | [expediente](../premios/literatura/1944/johannes-v-jensen/README.md) | 2 |

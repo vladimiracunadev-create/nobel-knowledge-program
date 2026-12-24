@@ -45,8 +45,8 @@
 | [1940](1940/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1941](1941/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1942](1942/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
-| [1943](1943/README.md) | Otto Stern | ⬜ |
-| [1944](1944/README.md) | Isidor Isaac Rabi | ⬜ |
+| [1943](1943/README.md) | Otto Stern | ✅ |
+| [1944](1944/README.md) | Isidor Isaac Rabi | ✅ |
 | [1945](1945/README.md) | Wolfgang Pauli | ⬜ |
 | [1946](1946/README.md) | Percy W. Bridgman | ⬜ |
 | [1947](1947/README.md) | Edward V. Appleton | ⬜ |

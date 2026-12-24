@@ -61,8 +61,8 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1940](1940/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1941](1941/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1942](1942/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
-| [1943](1943/README.md) | George de Hevesy | ⬜ |
-| [1944](1944/README.md) | Otto Hahn | ⬜ |
+| [1943](1943/README.md) | George de Hevesy | ✅ |
+| [1944](1944/README.md) | Otto Hahn | ✅ |
 | [1945](1945/README.md) | Artturi Virtanen | ⬜ |
 | [1946](1946/README.md) | James B. Sumner, John H. Northrop, Wendell M. Stanley | ⬜ |
 | [1947](1947/README.md) | Sir Robert Robinson | ⬜ |

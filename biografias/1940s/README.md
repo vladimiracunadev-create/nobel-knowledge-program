@@ -7,15 +7,15 @@
 
 | Galardonado | Premios | Estado | Palabras |
 |---|---|:---:|---:|
-| [Otto Stern](otto-stern.md) | Física 1943 | ⬜ | — |
-| [George de Hevesy](george-de-hevesy.md) | Química 1943 | ⬜ | — |
-| [Henrik Dam](henrik-dam.md) | Fisiología o Medicina 1943 | ⬜ | — |
-| [Edward A. Doisy](edward-a-doisy.md) | Fisiología o Medicina 1943 | ⬜ | — |
-| [Isidor Isaac Rabi](isidor-isaac-rabi.md) | Física 1944 | ⬜ | — |
-| [Otto Hahn](otto-hahn.md) | Química 1944 | ⬜ | — |
-| [Joseph Erlanger](joseph-erlanger.md) | Fisiología o Medicina 1944 | ⬜ | — |
-| [Herbert S. Gasser](herbert-s-gasser.md) | Fisiología o Medicina 1944 | ⬜ | — |
-| [Johannes V. Jensen](johannes-v-jensen.md) | Literatura 1944 | ⬜ | — |
+| [Otto Stern](otto-stern.md) | Física 1943 | ✅ | 3312 |
+| [George de Hevesy](george-de-hevesy.md) | Química 1943 | ✅ | 3334 |
+| [Henrik Dam](henrik-dam.md) | Fisiología o Medicina 1943 | ✅ | 3328 |
+| [Edward A. Doisy](edward-a-doisy.md) | Fisiología o Medicina 1943 | ✅ | 3532 |
+| [Isidor Isaac Rabi](isidor-isaac-rabi.md) | Física 1944 | ✅ | 3596 |
+| [Otto Hahn](otto-hahn.md) | Química 1944 | ✅ | 3316 |
+| [Joseph Erlanger](joseph-erlanger.md) | Fisiología o Medicina 1944 | ✅ | 3266 |
+| [Herbert S. Gasser](herbert-s-gasser.md) | Fisiología o Medicina 1944 | ✅ | 3500 |
+| [Johannes V. Jensen](johannes-v-jensen.md) | Literatura 1944 | ✅ | 3712 |
 | [Wolfgang Pauli](wolfgang-pauli.md) | Física 1945 | ⬜ | — |
 | [Artturi Virtanen](artturi-virtanen.md) | Química 1945 | ⬜ | — |
 | [Sir Alexander Fleming](sir-alexander-fleming.md) | Fisiología o Medicina 1945 | ⬜ | — |

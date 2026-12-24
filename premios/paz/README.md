@@ -62,7 +62,7 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1941](1941/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1942](1942/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1943](1943/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
-| [1944](1944/README.md) | International Committee of the Red Cross | ⬜ |
+| [1944](1944/README.md) | International Committee of the Red Cross | ✅ |
 | [1945](1945/README.md) | Cordell Hull | ⬜ |
 | [1946](1946/README.md) | Emily Greene Balch, John R. Mott | ⬜ |
 | [1947](1947/README.md) | Friends Service Council, American Friends Service Committee | ⬜ |

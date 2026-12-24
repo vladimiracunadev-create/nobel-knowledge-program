@@ -86,7 +86,7 @@ id,nombre,tipo,primer_premio,ruta,estado,palabras
 584,Romain Rolland,persona,1915,biografias/1910s/romain-rolland.md,redactada,3298
 585,Verner von Heidenstam,persona,1916,biografias/1910s/verner-von-heidenstam.md,redactada,3736
 22,Charles Glover Barkla,persona,1917,biografias/1910s/charles-glover-barkla.md,redactada,3484
-482,International Committee of the Red Cross,organizacion,1917,biografias/1910s/international-committee-of-the-red-cross.md,redactada,3832
+482,International Committee of the Red Cross,organizacion,1917,biografias/1910s/international-committee-of-the-red-cross.md,redactada,4227
 586,Karl Gjellerup,persona,1917,biografias/1910s/karl-gjellerup.md,redactada,3538
 587,Henrik Pontoppidan,persona,1917,biografias/1910s/henrik-pontoppidan.md,redactada,3378
 23,Max Planck,persona,1918,biografias/1910s/max-planck.md,redactada,4185
@@ -205,15 +205,15 @@ id,nombre,tipo,primer_premio,ruta,estado,palabras
 200,Leopold Ruzicka,persona,1939,biografias/1930s/leopold-ruzicka.md,redactada,3617
 334,Gerhard Domagk,persona,1939,biografias/1930s/gerhard-domagk.md,redactada,3709
 613,Frans Eemil Sillanpää,persona,1939,biografias/1930s/frans-eemil-sillanpaa.md,redactada,3562
-48,Otto Stern,persona,1943,biografias/1940s/otto-stern.md,pendiente,0
-201,George de Hevesy,persona,1943,biografias/1940s/george-de-hevesy.md,pendiente,0
-335,Henrik Dam,persona,1943,biografias/1940s/henrik-dam.md,pendiente,0
-336,Edward A. Doisy,persona,1943,biografias/1940s/edward-a-doisy.md,pendiente,0
-49,Isidor Isaac Rabi,persona,1944,biografias/1940s/isidor-isaac-rabi.md,pendiente,0
-202,Otto Hahn,persona,1944,biografias/1940s/otto-hahn.md,pendiente,0
-337,Joseph Erlanger,persona,1944,biografias/1940s/joseph-erlanger.md,pendiente,0
-338,Herbert S. Gasser,persona,1944,biografias/1940s/herbert-s-gasser.md,pendiente,0
-614,Johannes V. Jensen,persona,1944,biografias/1940s/johannes-v-jensen.md,pendiente,0
+48,Otto Stern,persona,1943,biografias/1940s/otto-stern.md,redactada,3312
+201,George de Hevesy,persona,1943,biografias/1940s/george-de-hevesy.md,redactada,3334
+335,Henrik Dam,persona,1943,biografias/1940s/henrik-dam.md,redactada,3328
+336,Edward A. Doisy,persona,1943,biografias/1940s/edward-a-doisy.md,redactada,3532
+49,Isidor Isaac Rabi,persona,1944,biografias/1940s/isidor-isaac-rabi.md,redactada,3596
+202,Otto Hahn,persona,1944,biografias/1940s/otto-hahn.md,redactada,3316
+337,Joseph Erlanger,persona,1944,biografias/1940s/joseph-erlanger.md,redactada,3266
+338,Herbert S. Gasser,persona,1944,biografias/1940s/herbert-s-gasser.md,redactada,3500
+614,Johannes V. Jensen,persona,1944,biografias/1940s/johannes-v-jensen.md,redactada,3712
 50,Wolfgang Pauli,persona,1945,biografias/1940s/wolfgang-pauli.md,pendiente,0
 203,Artturi Virtanen,persona,1945,biografias/1940s/artturi-virtanen.md,pendiente,0
 339,Sir Alexander Fleming,persona,1945,biografias/1940s/sir-alexander-fleming.md,pendiente,0

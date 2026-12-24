@@ -62,7 +62,7 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1941](1941/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1942](1942/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1943](1943/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
-| [1944](1944/README.md) | Johannes V. Jensen | ⬜ |
+| [1944](1944/README.md) | Johannes V. Jensen | ✅ |
 | [1945](1945/README.md) | Gabriela Mistral | ⬜ |
 | [1946](1946/README.md) | Hermann Hesse | ⬜ |
 | [1947](1947/README.md) | André Gide | ⬜ |

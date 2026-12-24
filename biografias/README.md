@@ -5,7 +5,7 @@
 
 Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de desarrollar su expediente Nobel. Cada expediente enlaza a la biografía y la biografía a sus expedientes.
 
-**206 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
+**215 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
 
 ## ✅ Lo que ya puedes leer
 
@@ -98,7 +98,7 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | 1915 | Literatura | [Romain Rolland](1910s/romain-rolland.md) | 3,298 | [Expediente de 20 unidades](../premios/literatura/1915/romain-rolland/README.md) |
 | 1916 | Literatura | [Verner von Heidenstam](1910s/verner-von-heidenstam.md) | 3,736 | [Expediente de 20 unidades](../premios/literatura/1916/verner-von-heidenstam/README.md) |
 | 1917 | Física | [Charles Glover Barkla](1910s/charles-glover-barkla.md) | 3,484 | [Expediente de 20 unidades](../premios/fisica/1917/charles-glover-barkla/README.md) |
-| 1917 | Paz | [International Committee of the Red Cross](1910s/international-committee-of-the-red-cross.md) | 3,832 | [Expediente de 20 unidades](../premios/paz/1917/international-committee-of-the-red-cross/README.md) |
+| 1917 | Paz | [International Committee of the Red Cross](1910s/international-committee-of-the-red-cross.md) | 4,227 | [Expediente de 20 unidades](../premios/paz/1917/international-committee-of-the-red-cross/README.md) |
 | 1917 | Literatura | [Karl Gjellerup](1910s/karl-gjellerup.md) | 3,538 | [Expediente de 20 unidades](../premios/literatura/1917/karl-gjellerup/README.md) |
 | 1917 | Literatura | [Henrik Pontoppidan](1910s/henrik-pontoppidan.md) | 3,378 | [Expediente de 20 unidades](../premios/literatura/1917/henrik-pontoppidan/README.md) |
 | 1918 | Física | [Max Planck](1910s/max-planck.md) | 4,185 | [Expediente de 20 unidades](../premios/fisica/1918/max-planck/README.md) |
@@ -217,6 +217,15 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | 1939 | Química | [Leopold Ruzicka](1930s/leopold-ruzicka.md) | 3,617 | [Expediente de 20 unidades](../premios/quimica/1939/leopold-ruzicka/README.md) |
 | 1939 | Fisiología o Medicina | [Gerhard Domagk](1930s/gerhard-domagk.md) | 3,709 | [Expediente de 20 unidades](../premios/medicina/1939/gerhard-domagk/README.md) |
 | 1939 | Literatura | [Frans Eemil Sillanpää](1930s/frans-eemil-sillanpaa.md) | 3,562 | [Expediente de 20 unidades](../premios/literatura/1939/frans-eemil-sillanpaa/README.md) |
+| 1943 | Física | [Otto Stern](1940s/otto-stern.md) | 3,312 | [Expediente de 20 unidades](../premios/fisica/1943/otto-stern/README.md) |
+| 1943 | Química | [George de Hevesy](1940s/george-de-hevesy.md) | 3,334 | [Expediente de 20 unidades](../premios/quimica/1943/george-de-hevesy/README.md) |
+| 1943 | Fisiología o Medicina | [Henrik Dam](1940s/henrik-dam.md) | 3,328 | [Expediente de 20 unidades](../premios/medicina/1943/henrik-dam/README.md) |
+| 1943 | Fisiología o Medicina | [Edward A. Doisy](1940s/edward-a-doisy.md) | 3,532 | [Expediente de 20 unidades](../premios/medicina/1943/edward-a-doisy/README.md) |
+| 1944 | Física | [Isidor Isaac Rabi](1940s/isidor-isaac-rabi.md) | 3,596 | [Expediente de 20 unidades](../premios/fisica/1944/isidor-isaac-rabi/README.md) |
+| 1944 | Química | [Otto Hahn](1940s/otto-hahn.md) | 3,316 | [Expediente de 20 unidades](../premios/quimica/1944/otto-hahn/README.md) |
+| 1944 | Fisiología o Medicina | [Joseph Erlanger](1940s/joseph-erlanger.md) | 3,266 | [Expediente de 20 unidades](../premios/medicina/1944/joseph-erlanger/README.md) |
+| 1944 | Fisiología o Medicina | [Herbert S. Gasser](1940s/herbert-s-gasser.md) | 3,500 | [Expediente de 20 unidades](../premios/medicina/1944/herbert-s-gasser/README.md) |
+| 1944 | Literatura | [Johannes V. Jensen](1940s/johannes-v-jensen.md) | 3,712 | [Expediente de 20 unidades](../premios/literatura/1944/johannes-v-jensen/README.md) |
 
 ## Todas las décadas
 
@@ -226,7 +235,7 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | [1910s](1910s/README.md) | 39 | 39 |
 | [1920s](1920s/README.md) | 54 | 54 |
 | [1930s](1930s/README.md) | 56 | 56 |
-| [1940s](1940s/README.md) | 42 | 0 |
+| [1940s](1940s/README.md) | 42 | 9 |
 | [1950s](1950s/README.md) | 72 | 0 |
 | [1960s](1960s/README.md) | 77 | 0 |
 | [1970s](1970s/README.md) | 103 | 0 |
