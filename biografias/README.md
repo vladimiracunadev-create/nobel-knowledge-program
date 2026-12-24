@@ -5,7 +5,7 @@
 
 Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de desarrollar su expediente Nobel. Cada expediente enlaza a la biografía y la biografía a sus expedientes.
 
-**275 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
+**297 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
 
 ## ✅ Lo que ya puedes leer
 
@@ -286,6 +286,28 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | 1953 | Fisiología o Medicina | [Fritz Lipmann](1950s/fritz-lipmann.md) | 3,383 | [Expediente de 20 unidades](../premios/medicina/1953/fritz-lipmann/README.md) |
 | 1953 | Paz | [George C. Marshall](1950s/george-c-marshall.md) | 3,541 | [Expediente de 20 unidades](../premios/paz/1953/george-c-marshall/README.md) |
 | 1953 | Literatura | [Winston Churchill](1950s/winston-churchill.md) | 3,371 | [Expediente de 20 unidades](../premios/literatura/1953/winston-churchill/README.md) |
+| 1954 | Física | [Max Born](1950s/max-born.md) | 3,434 | [Expediente de 20 unidades](../premios/fisica/1954/max-born/README.md) |
+| 1954 | Física | [Walther Bothe](1950s/walther-bothe.md) | 3,456 | [Expediente de 20 unidades](../premios/fisica/1954/walther-bothe/README.md) |
+| 1954 | Química | [Linus Pauling](1950s/linus-pauling.md) | 3,727 | [Expediente de 20 unidades](../premios/quimica/1954/linus-pauling/README.md) |
+| 1954 | Fisiología o Medicina | [John F. Enders](1950s/john-f-enders.md) | 3,259 | [Expediente de 20 unidades](../premios/medicina/1954/john-f-enders/README.md) |
+| 1954 | Fisiología o Medicina | [Thomas H. Weller](1950s/thomas-h-weller.md) | 3,267 | [Expediente de 20 unidades](../premios/medicina/1954/thomas-h-weller/README.md) |
+| 1954 | Fisiología o Medicina | [Frederick C. Robbins](1950s/frederick-c-robbins.md) | 3,766 | [Expediente de 20 unidades](../premios/medicina/1954/frederick-c-robbins/README.md) |
+| 1954 | Paz | [Office of the United Nations High Commissioner for Refugees](1950s/office-of-the-united-nations-high-commissioner-for-refugees.md) | 3,282 | [Expediente de 20 unidades](../premios/paz/1954/office-of-the-united-nations-high-commissioner-for-refugees/README.md) |
+| 1954 | Literatura | [Ernest Hemingway](1950s/ernest-hemingway.md) | 3,440 | [Expediente de 20 unidades](../premios/literatura/1954/ernest-hemingway/README.md) |
+| 1955 | Física | [Willis E. Lamb](1950s/willis-e-lamb.md) | 3,932 | [Expediente de 20 unidades](../premios/fisica/1955/willis-e-lamb/README.md) |
+| 1955 | Física | [Polykarp Kusch](1950s/polykarp-kusch.md) | 3,228 | [Expediente de 20 unidades](../premios/fisica/1955/polykarp-kusch/README.md) |
+| 1955 | Química | [Vincent du Vigneaud](1950s/vincent-du-vigneaud.md) | 3,392 | [Expediente de 20 unidades](../premios/quimica/1955/vincent-du-vigneaud/README.md) |
+| 1955 | Fisiología o Medicina | [Hugo Theorell](1950s/hugo-theorell.md) | 3,238 | [Expediente de 20 unidades](../premios/medicina/1955/hugo-theorell/README.md) |
+| 1955 | Literatura | [Halldór Laxness](1950s/halldor-laxness.md) | 3,336 | [Expediente de 20 unidades](../premios/literatura/1955/halldor-laxness/README.md) |
+| 1956 | Física | [William B. Shockley](1950s/william-b-shockley.md) | 3,311 | [Expediente de 20 unidades](../premios/fisica/1956/william-b-shockley/README.md) |
+| 1956 | Física | [John Bardeen](1950s/john-bardeen.md) | 3,504 | [Expediente de 20 unidades](../premios/fisica/1956/john-bardeen/README.md) |
+| 1956 | Física | [Walter H. Brattain](1950s/walter-h-brattain.md) | 3,395 | [Expediente de 20 unidades](../premios/fisica/1956/walter-h-brattain/README.md) |
+| 1956 | Química | [Sir Cyril Hinshelwood](1950s/sir-cyril-hinshelwood.md) | 3,344 | [Expediente de 20 unidades](../premios/quimica/1956/sir-cyril-hinshelwood/README.md) |
+| 1956 | Química | [Nikolay Semenov](1950s/nikolay-semenov.md) | 3,474 | [Expediente de 20 unidades](../premios/quimica/1956/nikolay-semenov/README.md) |
+| 1956 | Fisiología o Medicina | [André F. Cournand](1950s/andre-f-cournand.md) | 3,455 | [Expediente de 20 unidades](../premios/medicina/1956/andre-f-cournand/README.md) |
+| 1956 | Fisiología o Medicina | [Werner Forssmann](1950s/werner-forssmann.md) | 3,451 | [Expediente de 20 unidades](../premios/medicina/1956/werner-forssmann/README.md) |
+| 1956 | Fisiología o Medicina | [Dickinson W. Richards](1950s/dickinson-w-richards.md) | 3,817 | [Expediente de 20 unidades](../premios/medicina/1956/dickinson-w-richards/README.md) |
+| 1956 | Literatura | [Juan Ramón Jiménez](1950s/juan-ramon-jimenez.md) | 3,446 | [Expediente de 20 unidades](../premios/literatura/1956/juan-ramon-jimenez/README.md) |
 
 ## Todas las décadas
 
@@ -296,7 +318,7 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | [1920s](1920s/README.md) | 54 | 54 |
 | [1930s](1930s/README.md) | 56 | 56 |
 | [1940s](1940s/README.md) | 42 | 41 |
-| [1950s](1950s/README.md) | 72 | 28 |
+| [1950s](1950s/README.md) | 72 | 50 |
 | [1960s](1960s/README.md) | 77 | 0 |
 | [1970s](1970s/README.md) | 103 | 0 |
 | [1980s](1980s/README.md) | 95 | 0 |

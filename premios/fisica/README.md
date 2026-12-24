@@ -56,9 +56,9 @@
 | [1951](1951/README.md) | John Cockcroft, Ernest T.S. Walton | ✅ |
 | [1952](1952/README.md) | Felix Bloch, E. M. Purcell | ✅ |
 | [1953](1953/README.md) | Frits Zernike | ✅ |
-| [1954](1954/README.md) | Max Born, Walther Bothe | ⬜ |
-| [1955](1955/README.md) | Willis E. Lamb, Polykarp Kusch | ⬜ |
-| [1956](1956/README.md) | William B. Shockley, John Bardeen, Walter H. Brattain | ⬜ |
+| [1954](1954/README.md) | Max Born, Walther Bothe | ✅ |
+| [1955](1955/README.md) | Willis E. Lamb, Polykarp Kusch | ✅ |
+| [1956](1956/README.md) | William B. Shockley, John Bardeen, Walter H. Brattain | ✅ |
 | [1957](1957/README.md) | Chen Ning Yang, Tsung-Dao Lee | ⬜ |
 | [1958](1958/README.md) | Pavel A. Cherenkov, Il´ja M. Frank, Igor Y. Tamm | ⬜ |
 | [1959](1959/README.md) | Emilio Segrè, Owen Chamberlain | ⬜ |

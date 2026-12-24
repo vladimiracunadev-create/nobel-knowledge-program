@@ -72,9 +72,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1951](1951/README.md) | Max Theiler | ✅ |
 | [1952](1952/README.md) | Selman A. Waksman | ✅ |
 | [1953](1953/README.md) | Hans Krebs, Fritz Lipmann | ✅ |
-| [1954](1954/README.md) | John F. Enders, Thomas H. Weller, Frederick C. Robbins | ⬜ |
-| [1955](1955/README.md) | Hugo Theorell | ⬜ |
-| [1956](1956/README.md) | André F. Cournand, Werner Forssmann, Dickinson W. Richards | ⬜ |
+| [1954](1954/README.md) | John F. Enders, Thomas H. Weller, Frederick C. Robbins | ✅ |
+| [1955](1955/README.md) | Hugo Theorell | ✅ |
+| [1956](1956/README.md) | André F. Cournand, Werner Forssmann, Dickinson W. Richards | ✅ |
 | [1957](1957/README.md) | Daniel Bovet | ⬜ |
 | [1958](1958/README.md) | George Beadle, Edward Tatum, Joshua Lederberg | ⬜ |
 | [1959](1959/README.md) | Severo Ochoa, Arthur Kornberg | ⬜ |

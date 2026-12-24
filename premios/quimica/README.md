@@ -72,9 +72,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1951](1951/README.md) | Edwin M. McMillan, Glenn T. Seaborg | ✅ |
 | [1952](1952/README.md) | Archer J.P. Martin, Richard L.M. Synge | ✅ |
 | [1953](1953/README.md) | Hermann Staudinger | ✅ |
-| [1954](1954/README.md) | Linus Pauling | ⬜ |
-| [1955](1955/README.md) | Vincent du Vigneaud | ⬜ |
-| [1956](1956/README.md) | Sir Cyril Hinshelwood, Nikolay Semenov | ⬜ |
+| [1954](1954/README.md) | Linus Pauling | ✅ |
+| [1955](1955/README.md) | Vincent du Vigneaud | ✅ |
+| [1956](1956/README.md) | Sir Cyril Hinshelwood, Nikolay Semenov | ✅ |
 | [1957](1957/README.md) | Lord Todd | ⬜ |
 | [1958](1958/README.md) | Frederick Sanger | ⬜ |
 | [1959](1959/README.md) | Jaroslav Heyrovsky | ⬜ |

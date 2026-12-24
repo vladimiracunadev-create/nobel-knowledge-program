@@ -35,28 +35,28 @@
 | [Fritz Lipmann](fritz-lipmann.md) | Fisiología o Medicina 1953 | ✅ | 3383 |
 | [George C. Marshall](george-c-marshall.md) | Paz 1953 | ✅ | 3541 |
 | [Winston Churchill](winston-churchill.md) | Literatura 1953 | ✅ | 3371 |
-| [Max Born](max-born.md) | Física 1954 | ⬜ | — |
-| [Walther Bothe](walther-bothe.md) | Física 1954 | ⬜ | — |
-| [Linus Pauling](linus-pauling.md) | Química 1954, Paz 1962 | ⬜ | — |
-| [John F. Enders](john-f-enders.md) | Fisiología o Medicina 1954 | ⬜ | — |
-| [Thomas H. Weller](thomas-h-weller.md) | Fisiología o Medicina 1954 | ⬜ | — |
-| [Frederick C. Robbins](frederick-c-robbins.md) | Fisiología o Medicina 1954 | ⬜ | — |
-| [Office of the United Nations High Commissioner for Refugees](office-of-the-united-nations-high-commissioner-for-refugees.md) | Paz 1954, Paz 1981 | ⬜ | — |
-| [Ernest Hemingway](ernest-hemingway.md) | Literatura 1954 | ⬜ | — |
-| [Willis E. Lamb](willis-e-lamb.md) | Física 1955 | ⬜ | — |
-| [Polykarp Kusch](polykarp-kusch.md) | Física 1955 | ⬜ | — |
-| [Vincent du Vigneaud](vincent-du-vigneaud.md) | Química 1955 | ⬜ | — |
-| [Hugo Theorell](hugo-theorell.md) | Fisiología o Medicina 1955 | ⬜ | — |
-| [Halldór Laxness](halldor-laxness.md) | Literatura 1955 | ⬜ | — |
-| [William B. Shockley](william-b-shockley.md) | Física 1956 | ⬜ | — |
-| [John Bardeen](john-bardeen.md) | Física 1956, Física 1972 | ⬜ | — |
-| [Walter H. Brattain](walter-h-brattain.md) | Física 1956 | ⬜ | — |
-| [Sir Cyril Hinshelwood](sir-cyril-hinshelwood.md) | Química 1956 | ⬜ | — |
-| [Nikolay Semenov](nikolay-semenov.md) | Química 1956 | ⬜ | — |
-| [André F. Cournand](andre-f-cournand.md) | Fisiología o Medicina 1956 | ⬜ | — |
-| [Werner Forssmann](werner-forssmann.md) | Fisiología o Medicina 1956 | ⬜ | — |
-| [Dickinson W. Richards](dickinson-w-richards.md) | Fisiología o Medicina 1956 | ⬜ | — |
-| [Juan Ramón Jiménez](juan-ramon-jimenez.md) | Literatura 1956 | ⬜ | — |
+| [Max Born](max-born.md) | Física 1954 | ✅ | 3434 |
+| [Walther Bothe](walther-bothe.md) | Física 1954 | ✅ | 3456 |
+| [Linus Pauling](linus-pauling.md) | Química 1954, Paz 1962 | ✅ | 3727 |
+| [John F. Enders](john-f-enders.md) | Fisiología o Medicina 1954 | ✅ | 3259 |
+| [Thomas H. Weller](thomas-h-weller.md) | Fisiología o Medicina 1954 | ✅ | 3267 |
+| [Frederick C. Robbins](frederick-c-robbins.md) | Fisiología o Medicina 1954 | ✅ | 3766 |
+| [Office of the United Nations High Commissioner for Refugees](office-of-the-united-nations-high-commissioner-for-refugees.md) | Paz 1954, Paz 1981 | ✅ | 3282 |
+| [Ernest Hemingway](ernest-hemingway.md) | Literatura 1954 | ✅ | 3440 |
+| [Willis E. Lamb](willis-e-lamb.md) | Física 1955 | ✅ | 3932 |
+| [Polykarp Kusch](polykarp-kusch.md) | Física 1955 | ✅ | 3228 |
+| [Vincent du Vigneaud](vincent-du-vigneaud.md) | Química 1955 | ✅ | 3392 |
+| [Hugo Theorell](hugo-theorell.md) | Fisiología o Medicina 1955 | ✅ | 3238 |
+| [Halldór Laxness](halldor-laxness.md) | Literatura 1955 | ✅ | 3336 |
+| [William B. Shockley](william-b-shockley.md) | Física 1956 | ✅ | 3311 |
+| [John Bardeen](john-bardeen.md) | Física 1956, Física 1972 | ✅ | 3504 |
+| [Walter H. Brattain](walter-h-brattain.md) | Física 1956 | ✅ | 3395 |
+| [Sir Cyril Hinshelwood](sir-cyril-hinshelwood.md) | Química 1956 | ✅ | 3344 |
+| [Nikolay Semenov](nikolay-semenov.md) | Química 1956 | ✅ | 3474 |
+| [André F. Cournand](andre-f-cournand.md) | Fisiología o Medicina 1956 | ✅ | 3455 |
+| [Werner Forssmann](werner-forssmann.md) | Fisiología o Medicina 1956 | ✅ | 3451 |
+| [Dickinson W. Richards](dickinson-w-richards.md) | Fisiología o Medicina 1956 | ✅ | 3817 |
+| [Juan Ramón Jiménez](juan-ramon-jimenez.md) | Literatura 1956 | ✅ | 3446 |
 | [Chen Ning Yang](chen-ning-yang.md) | Física 1957 | ⬜ | — |
 | [Tsung-Dao Lee](tsung-dao-lee.md) | Física 1957 | ⬜ | — |
 | [Lord Todd](lord-todd.md) | Química 1957 | ⬜ | — |

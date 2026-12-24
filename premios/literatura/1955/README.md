@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../../../README.md) · [📅 Integración del año 1955](../../../programa/anios/1955.md) · [🗂️ Todos los premios de Literatura](../README.md) · [← 1954](../1954/README.md) · [1956 →](../1956/README.md)
 
-**Estado del expediente:** ⬜ andamiaje (carpetas listas)
+**Estado del expediente:** ✅ desarrollado
 **Fuente oficial:** <https://www.nobelprize.org/prizes/literature/1955/summary/>
 **Identificador:** `1955-lit`
 

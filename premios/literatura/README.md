@@ -72,9 +72,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1951](1951/README.md) | Pär Lagerkvist | ✅ |
 | [1952](1952/README.md) | François Mauriac | ✅ |
 | [1953](1953/README.md) | Winston Churchill | ✅ |
-| [1954](1954/README.md) | Ernest Hemingway | ⬜ |
-| [1955](1955/README.md) | Halldór Laxness | ⬜ |
-| [1956](1956/README.md) | Juan Ramón Jiménez | ⬜ |
+| [1954](1954/README.md) | Ernest Hemingway | ✅ |
+| [1955](1955/README.md) | Halldór Laxness | ✅ |
+| [1956](1956/README.md) | Juan Ramón Jiménez | ✅ |
 | [1957](1957/README.md) | Albert Camus | ⬜ |
 | [1958](1958/README.md) | Boris Pasternak | ⬜ |
 | [1959](1959/README.md) | Salvatore Quasimodo | ⬜ |

@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../README.md) · [Revisión externa](REVISION_EXTERNA.md) · [Estándares de evidencia](ESTANDARES_DE_EVIDENCIA.md)
 
-Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **3284** marcas en 275 galardonados.
+Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **3450** marcas en 297 galardonados.
 
 | Año | Galardonado | Biografía | Marcas | Expediente | Marcas |
 |---:|---|---|---:|---|---:|
@@ -282,3 +282,25 @@ Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **n
 | 1953 | Fritz Lipmann | [biografía](../biografias/1950s/fritz-lipmann.md) | 4 | [expediente](../premios/medicina/1953/fritz-lipmann/README.md) | 5 |
 | 1953 | George C. Marshall | [biografía](../biografias/1950s/george-c-marshall.md) | 7 | [expediente](../premios/paz/1953/george-c-marshall/README.md) | 5 |
 | 1953 | Winston Churchill | [biografía](../biografias/1950s/winston-churchill.md) | 4 | [expediente](../premios/literatura/1953/winston-churchill/README.md) | 6 |
+| 1954 | Max Born | [biografía](../biografias/1950s/max-born.md) | 3 | [expediente](../premios/fisica/1954/max-born/README.md) | 4 |
+| 1954 | Walther Bothe | [biografía](../biografias/1950s/walther-bothe.md) | 4 | [expediente](../premios/fisica/1954/walther-bothe/README.md) | 2 |
+| 1954 | Linus Pauling | [biografía](../biografias/1950s/linus-pauling.md) | 2 | [expediente](../premios/quimica/1954/linus-pauling/README.md) | 3 |
+| 1954 | John F. Enders | [biografía](../biografias/1950s/john-f-enders.md) | 4 | [expediente](../premios/medicina/1954/john-f-enders/README.md) | 5 |
+| 1954 | Thomas H. Weller | [biografía](../biografias/1950s/thomas-h-weller.md) | 4 | [expediente](../premios/medicina/1954/thomas-h-weller/README.md) | 8 |
+| 1954 | Frederick C. Robbins | [biografía](../biografias/1950s/frederick-c-robbins.md) | 4 | [expediente](../premios/medicina/1954/frederick-c-robbins/README.md) | 13 |
+| 1954 | Office of the United Nations High Commissioner for Refugees | [biografía](../biografias/1950s/office-of-the-united-nations-high-commissioner-for-refugees.md) | 4 | [expediente](../premios/paz/1954/office-of-the-united-nations-high-commissioner-for-refugees/README.md) | 3 |
+| 1954 | Ernest Hemingway | [biografía](../biografias/1950s/ernest-hemingway.md) | 1 | [expediente](../premios/literatura/1954/ernest-hemingway/README.md) | 3 |
+| 1955 | Willis E. Lamb | [biografía](../biografias/1950s/willis-e-lamb.md) | 1 | [expediente](../premios/fisica/1955/willis-e-lamb/README.md) | 6 |
+| 1955 | Polykarp Kusch | [biografía](../biografias/1950s/polykarp-kusch.md) | 5 | [expediente](../premios/fisica/1955/polykarp-kusch/README.md) | 7 |
+| 1955 | Vincent du Vigneaud | [biografía](../biografias/1950s/vincent-du-vigneaud.md) | 3 | [expediente](../premios/quimica/1955/vincent-du-vigneaud/README.md) | 5 |
+| 1955 | Hugo Theorell | [biografía](../biografias/1950s/hugo-theorell.md) | 3 | [expediente](../premios/medicina/1955/hugo-theorell/README.md) | 5 |
+| 1955 | Halldór Laxness | [biografía](../biografias/1950s/halldor-laxness.md) | 4 | [expediente](../premios/literatura/1955/halldor-laxness/README.md) | 1 |
+| 1956 | William B. Shockley | [biografía](../biografias/1950s/william-b-shockley.md) | 2 | [expediente](../premios/fisica/1956/william-b-shockley/README.md) | 2 |
+| 1956 | John Bardeen | [biografía](../biografias/1950s/john-bardeen.md) | 2 | [expediente](../premios/fisica/1956/john-bardeen/README.md) | 5 |
+| 1956 | Walter H. Brattain | [biografía](../biografias/1950s/walter-h-brattain.md) | 2 | [expediente](../premios/fisica/1956/walter-h-brattain/README.md) | 3 |
+| 1956 | Sir Cyril Hinshelwood | [biografía](../biografias/1950s/sir-cyril-hinshelwood.md) | 2 | [expediente](../premios/quimica/1956/sir-cyril-hinshelwood/README.md) | 4 |
+| 1956 | Nikolay Semenov | [biografía](../biografias/1950s/nikolay-semenov.md) | 5 | [expediente](../premios/quimica/1956/nikolay-semenov/README.md) | 4 |
+| 1956 | André F. Cournand | [biografía](../biografias/1950s/andre-f-cournand.md) | 3 | [expediente](../premios/medicina/1956/andre-f-cournand/README.md) | 7 |
+| 1956 | Werner Forssmann | [biografía](../biografias/1950s/werner-forssmann.md) | 3 | [expediente](../premios/medicina/1956/werner-forssmann/README.md) | 1 |
+| 1956 | Dickinson W. Richards | [biografía](../biografias/1950s/dickinson-w-richards.md) | 4 | [expediente](../premios/medicina/1956/dickinson-w-richards/README.md) | 6 |
+| 1956 | Juan Ramón Jiménez | [biografía](../biografias/1950s/juan-ramon-jimenez.md) | 2 | [expediente](../premios/literatura/1956/juan-ramon-jimenez/README.md) | 2 |

@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../../../README.md) · [📅 Integración del año 1956](../../../programa/anios/1956.md) · [🗂️ Todos los premios de Química](../README.md) · [← 1955](../1955/README.md) · [1957 →](../1957/README.md)
 
-**Estado del expediente:** ⬜ andamiaje (carpetas listas)
+**Estado del expediente:** ✅ desarrollado
 **Fuente oficial:** <https://www.nobelprize.org/prizes/chemistry/1956/summary/>
 **Identificador:** `1956-chem`
 

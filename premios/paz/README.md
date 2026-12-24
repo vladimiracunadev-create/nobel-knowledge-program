@@ -72,7 +72,7 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1951](1951/README.md) | Léon Jouhaux | ✅ |
 | [1952](1952/README.md) | Albert Schweitzer | ✅ |
 | [1953](1953/README.md) | George C. Marshall | ✅ |
-| [1954](1954/README.md) | Office of the United Nations High Commissioner for Refugees | ⬜ |
+| [1954](1954/README.md) | Office of the United Nations High Commissioner for Refugees | ✅ |
 | [1955](1955/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1956](1956/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1957](1957/README.md) | Lester Bowles Pearson | ⬜ |
