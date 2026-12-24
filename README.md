@@ -48,7 +48,7 @@ No tienes que recorrer 126 años. **[Empieza aquí](docs/EMPIEZA-AQUI.md)**: eli
 
 ## ✅ Qué puedes leer hoy
 
-Hay **182 biografías** (3 200–5 300 palabras) y **183 expedientes de 20 unidades**. El resto de carpetas son andamiaje con la ficha oficial, listo para desarrollarse.
+Hay **201 biografías** (3 200–5 300 palabras) y **202 expedientes de 20 unidades**. El resto de carpetas son andamiaje con la ficha oficial, listo para desarrollarse.
 
 <!-- tabla:inicio -->
 | Año | Premio | Galardonado | Nació en | Nacionalidad | Edad | Biografía | Expediente (20 unidades) |
@@ -236,11 +236,30 @@ Hay **182 biografías** (3 200–5 300 palabras) y **183 expedientes de 20 unida
 | 1935 | 🧪 Química | Irène Joliot-Curie | 🇫🇷 Francia | 🇫🇷 Francia | 38 | [leer](biografias/1930s/irene-joliot-curie.md) | [abrir](premios/quimica/1935/irene-joliot-curie/README.md) |
 | 1935 | 🧬 Medicina | Hans Spemann | 🇩🇪 Alemania <sub>(entonces Wurtemberg)</sub> | 🇩🇪 Alemania | 66 | [leer](biografias/1930s/hans-spemann.md) | [abrir](premios/medicina/1935/hans-spemann/README.md) |
 | 1935 | 🕊️ Paz | Carl von Ossietzky | 🇩🇪 Alemania | 🇩🇪 Alemania | 46 | [leer](biografias/1930s/carl-von-ossietzky.md) | [abrir](premios/paz/1935/carl-von-ossietzky/README.md) |
+| 1936 | ⚛️ Física | Victor F. Hess | 🇦🇹 Austria | 🇦🇹 Austria | 53 | [leer](biografias/1930s/victor-f-hess.md) | [abrir](premios/fisica/1936/victor-f-hess/README.md) |
+| 1936 | ⚛️ Física | Carl D. Anderson | 🇺🇸 Estados Unidos | 🇺🇸 Estados Unidos | 31 | [leer](biografias/1930s/carl-d-anderson.md) | [abrir](premios/fisica/1936/carl-d-anderson/README.md) |
+| 1936 | 🧪 Química | Peter Debye | 🇳🇱 Países Bajos | 🇳🇱 Países Bajos | 52 | [leer](biografias/1930s/peter-debye.md) | [abrir](premios/quimica/1936/peter-debye/README.md) |
+| 1936 | 🧬 Medicina | Sir Henry Dale | 🇬🇧 Reino Unido | 🇬🇧 Reino Unido | 61 | [leer](biografias/1930s/sir-henry-dale.md) | [abrir](premios/medicina/1936/sir-henry-dale/README.md) |
+| 1936 | 🧬 Medicina | Otto Loewi | 🇩🇪 Alemania | 🇦🇹 Austria · 🇩🇪 Alemania | 63 | [leer](biografias/1930s/otto-loewi.md) | [abrir](premios/medicina/1936/otto-loewi/README.md) |
+| 1936 | 📖 Literatura | Eugene O'Neill | 🇺🇸 Estados Unidos | 🇺🇸 Estados Unidos | 48 | [leer](biografias/1930s/eugene-o-neill.md) | [abrir](premios/literatura/1936/eugene-o-neill/README.md) |
+| 1936 | 🕊️ Paz | Carlos Saavedra Lamas | 🇦🇷 Argentina | 🇦🇷 Argentina | 58 | [leer](biografias/1930s/carlos-saavedra-lamas.md) | [abrir](premios/paz/1936/carlos-saavedra-lamas/README.md) |
+| 1937 | ⚛️ Física | Clinton Davisson | 🇺🇸 Estados Unidos | 🇺🇸 Estados Unidos | 56 | [leer](biografias/1930s/clinton-davisson.md) | [abrir](premios/fisica/1937/clinton-davisson/README.md) |
+| 1937 | ⚛️ Física | George Paget Thomson | 🇬🇧 Reino Unido | 🇬🇧 Reino Unido | 45 | [leer](biografias/1930s/george-paget-thomson.md) | [abrir](premios/fisica/1937/george-paget-thomson/README.md) |
+| 1937 | 🧪 Química | Norman Haworth | 🇬🇧 Reino Unido | 🇬🇧 Reino Unido | 54 | [leer](biografias/1930s/norman-haworth.md) | [abrir](premios/quimica/1937/norman-haworth/README.md) |
+| 1937 | 🧪 Química | Paul Karrer | 🇷🇺 Rusia | 🇨🇭 Suiza | 48 | [leer](biografias/1930s/paul-karrer.md) | [abrir](premios/quimica/1937/paul-karrer/README.md) |
+| 1937 | 🧬 Medicina | Albert Szent-Györgyi | 🇭🇺 Hungría <sub>(entonces Austria-Hungría)</sub> | 🇭🇺 Hungría | 44 | [leer](biografias/1930s/albert-szent-gyorgyi.md) | [abrir](premios/medicina/1937/albert-szent-gyorgyi/README.md) |
+| 1937 | 📖 Literatura | Roger Martin du Gard | 🇫🇷 Francia | 🇫🇷 Francia | 56 | [leer](biografias/1930s/roger-martin-du-gard.md) | [abrir](premios/literatura/1937/roger-martin-du-gard/README.md) |
+| 1937 | 🕊️ Paz | Robert Cecil, Viscount Cecil of Chelwood | 🇬🇧 Reino Unido | 🇬🇧 Reino Unido | 73 | [leer](biografias/1930s/robert-cecil-viscount-cecil-of-chelwood.md) | [abrir](premios/paz/1937/robert-cecil-viscount-cecil-of-chelwood/README.md) |
+| 1938 | ⚛️ Física | Enrico Fermi | 🇮🇹 Italia | 🇮🇹 Italia | 37 | [leer](biografias/1930s/enrico-fermi.md) | [abrir](premios/fisica/1938/enrico-fermi/README.md) |
+| 1938 | 🧪 Química | Richard Kuhn | 🇦🇹 Austria <sub>(entonces Austria-Hungría)</sub> | 🇩🇪 Alemania | 38 | [leer](biografias/1930s/richard-kuhn.md) | [abrir](premios/quimica/1938/richard-kuhn/README.md) |
+| 1938 | 🧬 Medicina | Corneille Heymans | 🇧🇪 Bélgica | 🇧🇪 Bélgica | 46 | [leer](biografias/1930s/corneille-heymans.md) | [abrir](premios/medicina/1938/corneille-heymans/README.md) |
+| 1938 | 📖 Literatura | Pearl Buck | 🇺🇸 Estados Unidos | 🇺🇸 Estados Unidos | 46 | [leer](biografias/1930s/pearl-buck.md) | [abrir](premios/literatura/1938/pearl-buck/README.md) |
+| 1938 | 🕊️ Paz | Nansen International Office for Refugees | — (organización) | — | — | [leer](biografias/1930s/nansen-international-office-for-refugees.md) | [abrir](premios/paz/1938/nansen-international-office-for-refugees/README.md) |
 
 **Cómo leerla:** «Nació en» usa las fronteras actuales (y entre paréntesis, el Estado de entonces); la nacionalidad es la que tenía al recibir el premio y está [curada a mano](data/curado/README.md), pendiente de verificación externa; la edad es la cumplida el 10 de diciembre del año del premio.
 <!-- tabla:fin -->
 
-Síntesis de cada año: [1901](programa/anios/1901.md) · [1902](programa/anios/1902.md) · [1903](programa/anios/1903.md) · [1904](programa/anios/1904.md) · [1905](programa/anios/1905.md) · [1906](programa/anios/1906.md) · [1907](programa/anios/1907.md) · [1908](programa/anios/1908.md) · [1909](programa/anios/1909.md) · [1910](programa/anios/1910.md) · [1911](programa/anios/1911.md) · [1912](programa/anios/1912.md) · [1913](programa/anios/1913.md) · [1914](programa/anios/1914.md) · [1915](programa/anios/1915.md) · [1916](programa/anios/1916.md) · [1917](programa/anios/1917.md) · [1918](programa/anios/1918.md) · [1919](programa/anios/1919.md) · [1920](programa/anios/1920.md) · [1921](programa/anios/1921.md) · [1922](programa/anios/1922.md) · [1923](programa/anios/1923.md) · [1924](programa/anios/1924.md) · [1925](programa/anios/1925.md) · [1926](programa/anios/1926.md) · [1927](programa/anios/1927.md) · [1928](programa/anios/1928.md) · [1929](programa/anios/1929.md) · [1930](programa/anios/1930.md) · [1931](programa/anios/1931.md) · [1932](programa/anios/1932.md) · [1933](programa/anios/1933.md) · [1934](programa/anios/1934.md) · [1935](programa/anios/1935.md). Todo está pendiente de revisión externa.
+Síntesis de cada año: [1901](programa/anios/1901.md) · [1902](programa/anios/1902.md) · [1903](programa/anios/1903.md) · [1904](programa/anios/1904.md) · [1905](programa/anios/1905.md) · [1906](programa/anios/1906.md) · [1907](programa/anios/1907.md) · [1908](programa/anios/1908.md) · [1909](programa/anios/1909.md) · [1910](programa/anios/1910.md) · [1911](programa/anios/1911.md) · [1912](programa/anios/1912.md) · [1913](programa/anios/1913.md) · [1914](programa/anios/1914.md) · [1915](programa/anios/1915.md) · [1916](programa/anios/1916.md) · [1917](programa/anios/1917.md) · [1918](programa/anios/1918.md) · [1919](programa/anios/1919.md) · [1920](programa/anios/1920.md) · [1921](programa/anios/1921.md) · [1922](programa/anios/1922.md) · [1923](programa/anios/1923.md) · [1924](programa/anios/1924.md) · [1925](programa/anios/1925.md) · [1926](programa/anios/1926.md) · [1927](programa/anios/1927.md) · [1928](programa/anios/1928.md) · [1929](programa/anios/1929.md) · [1930](programa/anios/1930.md) · [1931](programa/anios/1931.md) · [1932](programa/anios/1932.md) · [1933](programa/anios/1933.md) · [1934](programa/anios/1934.md) · [1935](programa/anios/1935.md) · [1936](programa/anios/1936.md) · [1937](programa/anios/1937.md) · [1938](programa/anios/1938.md). Todo está pendiente de revisión externa.
 
 ## 🎯 Objetivo del programa
 
@@ -256,9 +275,9 @@ Para lograrlo, el programa estudia **cada caso a fondo** (un expediente de 20 un
 | Carpeta y ficha oficial por edición | ✅ | 688 (`premios/<disciplina>/<año>/`) |
 | Espacio por galardonado con mapa de 20 unidades | ✅ | 1 036 (`premios/<disciplina>/<año>/<galardonado>/`) |
 | Programa de integración por año, década y conexiones | ✅ | 126 años · 13 décadas · 4 índices de conexiones |
-| Biografía por galardonado (3 000+ palabras), con enlaces de ida y vuelta al expediente | 🟡 | 1 028 fichas con estructura y línea de vida · **182 redactadas** (Einstein y 1901–1935; 3 200–5 300 palabras cada una) |
+| Biografía por galardonado (3 000+ palabras), con enlaces de ida y vuelta al expediente | 🟡 | 1 028 fichas con estructura y línea de vida · **201 redactadas** (Einstein y 1901–1938; 3 200–5 300 palabras cada una) |
 | Sitio web, diagramas SVG y CI | ✅ | GitHub Pages · 1 215 diagramas (línea de vida, años, décadas, páginas) · validación automática |
-| **Expedientes de 20 unidades desarrollados** | 🟡 | **183 de 1 036** (todos los galardonados de 1901 a 1935) |
+| **Expedientes de 20 unidades desarrollados** | 🟡 | **202 de 1 036** (todos los galardonados de 1901 a 1938) |
 | Revisión externa por especialistas | ⬜ | 0 |
 
 > **Honestidad editorial.** Que exista una carpeta con su ficha oficial **no** significa que el premio esté explicado en profundidad: eso ocurre cuando se escriben las 20 unidades. La cobertura documental (estructura) y la completitud pedagógica (contenido) se miden por separado.
@@ -303,7 +322,7 @@ Antes de estudiar una obra, se estudia a quien la hizo. Cada galardonado tiene u
 
 **Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y, junto al nombre del premio, la edad con que se recibieron. Aquí se ve que Einstein recibió el Nobel de Física (año 1921) a los 42 años, diecisiete años después de los trabajos de 1905 que lo originaron.
 
-Estado: **182 de 1 028 redactadas**. Reglas y estructura en la [guía de biografías](docs/BIOGRAFIAS.md); avance en [`biografias.csv`](data/catalog/biografias.csv).
+Estado: **201 de 1 028 redactadas**. Reglas y estructura en la [guía de biografías](docs/BIOGRAFIAS.md); avance en [`biografias.csv`](data/catalog/biografias.csv).
 
 ## 1. Propósito y principios
 

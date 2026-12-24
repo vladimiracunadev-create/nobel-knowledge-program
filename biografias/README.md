@@ -5,7 +5,7 @@
 
 Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de desarrollar su expediente Nobel. Cada expediente enlaza a la biografía y la biografía a sus expedientes.
 
-**182 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
+**201 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
 
 ## ✅ Lo que ya puedes leer
 
@@ -193,6 +193,25 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | 1935 | Química | [Irène Joliot-Curie](1930s/irene-joliot-curie.md) | 3,341 | [Expediente de 20 unidades](../premios/quimica/1935/irene-joliot-curie/README.md) |
 | 1935 | Fisiología o Medicina | [Hans Spemann](1930s/hans-spemann.md) | 3,289 | [Expediente de 20 unidades](../premios/medicina/1935/hans-spemann/README.md) |
 | 1935 | Paz | [Carl von Ossietzky](1930s/carl-von-ossietzky.md) | 4,125 | [Expediente de 20 unidades](../premios/paz/1935/carl-von-ossietzky/README.md) |
+| 1936 | Física | [Victor F. Hess](1930s/victor-f-hess.md) | 3,328 | [Expediente de 20 unidades](../premios/fisica/1936/victor-f-hess/README.md) |
+| 1936 | Física | [Carl D. Anderson](1930s/carl-d-anderson.md) | 3,341 | [Expediente de 20 unidades](../premios/fisica/1936/carl-d-anderson/README.md) |
+| 1936 | Química | [Peter Debye](1930s/peter-debye.md) | 3,905 | [Expediente de 20 unidades](../premios/quimica/1936/peter-debye/README.md) |
+| 1936 | Fisiología o Medicina | [Sir Henry Dale](1930s/sir-henry-dale.md) | 3,259 | [Expediente de 20 unidades](../premios/medicina/1936/sir-henry-dale/README.md) |
+| 1936 | Fisiología o Medicina | [Otto Loewi](1930s/otto-loewi.md) | 3,541 | [Expediente de 20 unidades](../premios/medicina/1936/otto-loewi/README.md) |
+| 1936 | Paz | [Carlos Saavedra Lamas](1930s/carlos-saavedra-lamas.md) | 3,415 | [Expediente de 20 unidades](../premios/paz/1936/carlos-saavedra-lamas/README.md) |
+| 1936 | Literatura | [Eugene O'Neill](1930s/eugene-o-neill.md) | 3,272 | [Expediente de 20 unidades](../premios/literatura/1936/eugene-o-neill/README.md) |
+| 1937 | Física | [Clinton Davisson](1930s/clinton-davisson.md) | 3,559 | [Expediente de 20 unidades](../premios/fisica/1937/clinton-davisson/README.md) |
+| 1937 | Física | [George Paget Thomson](1930s/george-paget-thomson.md) | 3,326 | [Expediente de 20 unidades](../premios/fisica/1937/george-paget-thomson/README.md) |
+| 1937 | Química | [Norman Haworth](1930s/norman-haworth.md) | 3,504 | [Expediente de 20 unidades](../premios/quimica/1937/norman-haworth/README.md) |
+| 1937 | Química | [Paul Karrer](1930s/paul-karrer.md) | 3,314 | [Expediente de 20 unidades](../premios/quimica/1937/paul-karrer/README.md) |
+| 1937 | Fisiología o Medicina | [Albert Szent-Györgyi](1930s/albert-szent-gyorgyi.md) | 3,434 | [Expediente de 20 unidades](../premios/medicina/1937/albert-szent-gyorgyi/README.md) |
+| 1937 | Paz | [Robert Cecil, Viscount Cecil of Chelwood](1930s/robert-cecil-viscount-cecil-of-chelwood.md) | 3,601 | [Expediente de 20 unidades](../premios/paz/1937/robert-cecil-viscount-cecil-of-chelwood/README.md) |
+| 1937 | Literatura | [Roger Martin du Gard](1930s/roger-martin-du-gard.md) | 3,515 | [Expediente de 20 unidades](../premios/literatura/1937/roger-martin-du-gard/README.md) |
+| 1938 | Física | [Enrico Fermi](1930s/enrico-fermi.md) | 3,541 | [Expediente de 20 unidades](../premios/fisica/1938/enrico-fermi/README.md) |
+| 1938 | Química | [Richard Kuhn](1930s/richard-kuhn.md) | 3,499 | [Expediente de 20 unidades](../premios/quimica/1938/richard-kuhn/README.md) |
+| 1938 | Fisiología o Medicina | [Corneille Heymans](1930s/corneille-heymans.md) | 3,361 | [Expediente de 20 unidades](../premios/medicina/1938/corneille-heymans/README.md) |
+| 1938 | Paz | [Nansen International Office for Refugees](1930s/nansen-international-office-for-refugees.md) | 3,363 | [Expediente de 20 unidades](../premios/paz/1938/nansen-international-office-for-refugees/README.md) |
+| 1938 | Literatura | [Pearl Buck](1930s/pearl-buck.md) | 3,648 | [Expediente de 20 unidades](../premios/literatura/1938/pearl-buck/README.md) |
 
 ## Todas las décadas
 
@@ -201,7 +220,7 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | [1900s](1900s/README.md) | 57 | 57 |
 | [1910s](1910s/README.md) | 39 | 39 |
 | [1920s](1920s/README.md) | 54 | 54 |
-| [1930s](1930s/README.md) | 56 | 32 |
+| [1930s](1930s/README.md) | 56 | 51 |
 | [1940s](1940s/README.md) | 42 | 0 |
 | [1950s](1950s/README.md) | 72 | 0 |
 | [1960s](1960s/README.md) | 77 | 0 |

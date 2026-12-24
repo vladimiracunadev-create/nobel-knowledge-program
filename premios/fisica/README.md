@@ -38,9 +38,9 @@
 | [1933](1933/README.md) | Erwin Schrödinger, Paul A.M. Dirac | ✅ |
 | [1934](1934/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1935](1935/README.md) | James Chadwick | ✅ |
-| [1936](1936/README.md) | Victor F. Hess, Carl D. Anderson | ⬜ |
-| [1937](1937/README.md) | Clinton Davisson, George Paget Thomson | ⬜ |
-| [1938](1938/README.md) | Enrico Fermi | ⬜ |
+| [1936](1936/README.md) | Victor F. Hess, Carl D. Anderson | ✅ |
+| [1937](1937/README.md) | Clinton Davisson, George Paget Thomson | ✅ |
+| [1938](1938/README.md) | Enrico Fermi | ✅ |
 | [1939](1939/README.md) | Ernest Lawrence | ⬜ |
 | [1940](1940/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1941](1941/README.md) | _sin galardonados en el registro oficial_ | ⚪ |

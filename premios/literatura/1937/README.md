@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../../../README.md) · [📅 Integración del año 1937](../../../programa/anios/1937.md) · [🗂️ Todos los premios de Literatura](../README.md) · [← 1936](../1936/README.md) · [1938 →](../1938/README.md)
 
-**Estado del expediente:** ⬜ andamiaje (carpetas listas)
+**Estado del expediente:** ✅ desarrollado
 **Fuente oficial:** <https://www.nobelprize.org/prizes/literature/1937/summary/>
 **Identificador:** `1937-lit`
 

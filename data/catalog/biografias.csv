@@ -181,25 +181,25 @@ id,nombre,tipo,primer_premio,ruta,estado,palabras
 194,Irène Joliot-Curie,persona,1935,biografias/1930s/irene-joliot-curie.md,redactada,3341
 329,Hans Spemann,persona,1935,biografias/1930s/hans-spemann.md,redactada,3289
 500,Carl von Ossietzky,persona,1935,biografias/1930s/carl-von-ossietzky.md,redactada,4125
-42,Victor F. Hess,persona,1936,biografias/1930s/victor-f-hess.md,pendiente,0
-43,Carl D. Anderson,persona,1936,biografias/1930s/carl-d-anderson.md,pendiente,0
-195,Peter Debye,persona,1936,biografias/1930s/peter-debye.md,pendiente,0
-330,Sir Henry Dale,persona,1936,biografias/1930s/sir-henry-dale.md,pendiente,0
-331,Otto Loewi,persona,1936,biografias/1930s/otto-loewi.md,pendiente,0
-501,Carlos Saavedra Lamas,persona,1936,biografias/1930s/carlos-saavedra-lamas.md,pendiente,0
-608,Eugene O'Neill,persona,1936,biografias/1930s/eugene-o-neill.md,pendiente,0
-44,Clinton Davisson,persona,1937,biografias/1930s/clinton-davisson.md,pendiente,0
-45,George Paget Thomson,persona,1937,biografias/1930s/george-paget-thomson.md,pendiente,0
-196,Norman Haworth,persona,1937,biografias/1930s/norman-haworth.md,pendiente,0
-197,Paul Karrer,persona,1937,biografias/1930s/paul-karrer.md,pendiente,0
-332,Albert Szent-Györgyi,persona,1937,biografias/1930s/albert-szent-gyorgyi.md,pendiente,0
-502,"Robert Cecil, Viscount Cecil of Chelwood",persona,1937,biografias/1930s/robert-cecil-viscount-cecil-of-chelwood.md,pendiente,0
-609,Roger Martin du Gard,persona,1937,biografias/1930s/roger-martin-du-gard.md,pendiente,0
-46,Enrico Fermi,persona,1938,biografias/1930s/enrico-fermi.md,pendiente,0
-198,Richard Kuhn,persona,1938,biografias/1930s/richard-kuhn.md,pendiente,0
-333,Corneille Heymans,persona,1938,biografias/1930s/corneille-heymans.md,pendiente,0
-503,Nansen International Office for Refugees,organizacion,1938,biografias/1930s/nansen-international-office-for-refugees.md,pendiente,0
-610,Pearl Buck,persona,1938,biografias/1930s/pearl-buck.md,pendiente,0
+42,Victor F. Hess,persona,1936,biografias/1930s/victor-f-hess.md,redactada,3328
+43,Carl D. Anderson,persona,1936,biografias/1930s/carl-d-anderson.md,redactada,3341
+195,Peter Debye,persona,1936,biografias/1930s/peter-debye.md,redactada,3905
+330,Sir Henry Dale,persona,1936,biografias/1930s/sir-henry-dale.md,redactada,3259
+331,Otto Loewi,persona,1936,biografias/1930s/otto-loewi.md,redactada,3541
+501,Carlos Saavedra Lamas,persona,1936,biografias/1930s/carlos-saavedra-lamas.md,redactada,3415
+608,Eugene O'Neill,persona,1936,biografias/1930s/eugene-o-neill.md,redactada,3272
+44,Clinton Davisson,persona,1937,biografias/1930s/clinton-davisson.md,redactada,3559
+45,George Paget Thomson,persona,1937,biografias/1930s/george-paget-thomson.md,redactada,3326
+196,Norman Haworth,persona,1937,biografias/1930s/norman-haworth.md,redactada,3504
+197,Paul Karrer,persona,1937,biografias/1930s/paul-karrer.md,redactada,3314
+332,Albert Szent-Györgyi,persona,1937,biografias/1930s/albert-szent-gyorgyi.md,redactada,3434
+502,"Robert Cecil, Viscount Cecil of Chelwood",persona,1937,biografias/1930s/robert-cecil-viscount-cecil-of-chelwood.md,redactada,3601
+609,Roger Martin du Gard,persona,1937,biografias/1930s/roger-martin-du-gard.md,redactada,3515
+46,Enrico Fermi,persona,1938,biografias/1930s/enrico-fermi.md,redactada,3541
+198,Richard Kuhn,persona,1938,biografias/1930s/richard-kuhn.md,redactada,3499
+333,Corneille Heymans,persona,1938,biografias/1930s/corneille-heymans.md,redactada,3361
+503,Nansen International Office for Refugees,organizacion,1938,biografias/1930s/nansen-international-office-for-refugees.md,redactada,3363
+610,Pearl Buck,persona,1938,biografias/1930s/pearl-buck.md,redactada,3648
 47,Ernest Lawrence,persona,1939,biografias/1930s/ernest-lawrence.md,pendiente,0
 199,Adolf Butenandt,persona,1939,biografias/1930s/adolf-butenandt.md,pendiente,0
 200,Leopold Ruzicka,persona,1939,biografias/1930s/leopold-ruzicka.md,pendiente,0

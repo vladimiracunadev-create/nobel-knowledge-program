@@ -54,9 +54,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1933](1933/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1934](1934/README.md) | Harold C. Urey | ✅ |
 | [1935](1935/README.md) | Frédéric Joliot, Irène Joliot-Curie | ✅ |
-| [1936](1936/README.md) | Peter Debye | ⬜ |
-| [1937](1937/README.md) | Norman Haworth, Paul Karrer | ⬜ |
-| [1938](1938/README.md) | Richard Kuhn | ⬜ |
+| [1936](1936/README.md) | Peter Debye | ✅ |
+| [1937](1937/README.md) | Norman Haworth, Paul Karrer | ✅ |
+| [1938](1938/README.md) | Richard Kuhn | ✅ |
 | [1939](1939/README.md) | Adolf Butenandt, Leopold Ruzicka | ⬜ |
 | [1940](1940/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1941](1941/README.md) | _sin galardonados en el registro oficial_ | ⚪ |

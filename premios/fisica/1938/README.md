@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../../../README.md) · [📅 Integración del año 1938](../../../programa/anios/1938.md) · [🗂️ Todos los premios de Física](../README.md) · [← 1937](../1937/README.md) · [1939 →](../1939/README.md)
 
-**Estado del expediente:** ⬜ andamiaje (carpetas listas)
+**Estado del expediente:** ✅ desarrollado
 **Fuente oficial:** <https://www.nobelprize.org/prizes/physics/1938/summary/>
 **Identificador:** `1938-phy`
 

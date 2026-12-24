@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../README.md) · [Revisión externa](REVISION_EXTERNA.md) · [Estándares de evidencia](ESTANDARES_DE_EVIDENCIA.md)
 
-Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **2480** marcas en 182 galardonados.
+Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **2622** marcas en 201 galardonados.
 
 | Año | Galardonado | Biografía | Marcas | Expediente | Marcas |
 |---:|---|---|---:|---|---:|
@@ -189,3 +189,22 @@ Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **n
 | 1935 | Irène Joliot-Curie | [biografía](../biografias/1930s/irene-joliot-curie.md) | 4 | [expediente](../premios/quimica/1935/irene-joliot-curie/README.md) | 6 |
 | 1935 | Hans Spemann | [biografía](../biografias/1930s/hans-spemann.md) | 8 | [expediente](../premios/medicina/1935/hans-spemann/README.md) | 10 |
 | 1935 | Carl von Ossietzky | [biografía](../biografias/1930s/carl-von-ossietzky.md) | 2 | [expediente](../premios/paz/1935/carl-von-ossietzky/README.md) | 4 |
+| 1936 | Victor F. Hess | [biografía](../biografias/1930s/victor-f-hess.md) | 4 | [expediente](../premios/fisica/1936/victor-f-hess/README.md) | 4 |
+| 1936 | Carl D. Anderson | [biografía](../biografias/1930s/carl-d-anderson.md) | 4 | [expediente](../premios/fisica/1936/carl-d-anderson/README.md) | 2 |
+| 1936 | Peter Debye | [biografía](../biografias/1930s/peter-debye.md) | 5 | [expediente](../premios/quimica/1936/peter-debye/README.md) | 5 |
+| 1936 | Sir Henry Dale | [biografía](../biografias/1930s/sir-henry-dale.md) | 4 | [expediente](../premios/medicina/1936/sir-henry-dale/README.md) | 3 |
+| 1936 | Otto Loewi | [biografía](../biografias/1930s/otto-loewi.md) | 1 | [expediente](../premios/medicina/1936/otto-loewi/README.md) | 5 |
+| 1936 | Carlos Saavedra Lamas | [biografía](../biografias/1930s/carlos-saavedra-lamas.md) | 5 | [expediente](../premios/paz/1936/carlos-saavedra-lamas/README.md) | 2 |
+| 1936 | Eugene O'Neill | [biografía](../biografias/1930s/eugene-o-neill.md) | 2 | [expediente](../premios/literatura/1936/eugene-o-neill/README.md) | 2 |
+| 1937 | Clinton Davisson | [biografía](../biografias/1930s/clinton-davisson.md) | 1 | [expediente](../premios/fisica/1937/clinton-davisson/README.md) | 3 |
+| 1937 | George Paget Thomson | [biografía](../biografias/1930s/george-paget-thomson.md) | 3 | [expediente](../premios/fisica/1937/george-paget-thomson/README.md) | 2 |
+| 1937 | Norman Haworth | [biografía](../biografias/1930s/norman-haworth.md) | 3 | [expediente](../premios/quimica/1937/norman-haworth/README.md) | 4 |
+| 1937 | Paul Karrer | [biografía](../biografias/1930s/paul-karrer.md) | 4 | [expediente](../premios/quimica/1937/paul-karrer/README.md) | 7 |
+| 1937 | Albert Szent-Györgyi | [biografía](../biografias/1930s/albert-szent-gyorgyi.md) | 5 | [expediente](../premios/medicina/1937/albert-szent-gyorgyi/README.md) | 3 |
+| 1937 | Robert Cecil, Viscount Cecil of Chelwood | [biografía](../biografias/1930s/robert-cecil-viscount-cecil-of-chelwood.md) | 7 | [expediente](../premios/paz/1937/robert-cecil-viscount-cecil-of-chelwood/README.md) | 3 |
+| 1937 | Roger Martin du Gard | [biografía](../biografias/1930s/roger-martin-du-gard.md) | 3 | [expediente](../premios/literatura/1937/roger-martin-du-gard/README.md) | 4 |
+| 1938 | Enrico Fermi | [biografía](../biografias/1930s/enrico-fermi.md) | 5 | [expediente](../premios/fisica/1938/enrico-fermi/README.md) | 5 |
+| 1938 | Richard Kuhn | [biografía](../biografias/1930s/richard-kuhn.md) | 4 | [expediente](../premios/quimica/1938/richard-kuhn/README.md) | 4 |
+| 1938 | Corneille Heymans | [biografía](../biografias/1930s/corneille-heymans.md) | 4 | [expediente](../premios/medicina/1938/corneille-heymans/README.md) | 7 |
+| 1938 | Nansen International Office for Refugees | [biografía](../biografias/1930s/nansen-international-office-for-refugees.md) | 4 | [expediente](../premios/paz/1938/nansen-international-office-for-refugees/README.md) | 3 |
+| 1938 | Pearl Buck | [biografía](../biografias/1930s/pearl-buck.md) | 1 | [expediente](../premios/literatura/1938/pearl-buck/README.md) | 5 |

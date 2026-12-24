@@ -39,25 +39,25 @@
 | [Irène Joliot-Curie](irene-joliot-curie.md) | Química 1935 | ✅ | 3341 |
 | [Hans Spemann](hans-spemann.md) | Fisiología o Medicina 1935 | ✅ | 3289 |
 | [Carl von Ossietzky](carl-von-ossietzky.md) | Paz 1935 | ✅ | 4125 |
-| [Victor F. Hess](victor-f-hess.md) | Física 1936 | ⬜ | — |
-| [Carl D. Anderson](carl-d-anderson.md) | Física 1936 | ⬜ | — |
-| [Peter Debye](peter-debye.md) | Química 1936 | ⬜ | — |
-| [Sir Henry Dale](sir-henry-dale.md) | Fisiología o Medicina 1936 | ⬜ | — |
-| [Otto Loewi](otto-loewi.md) | Fisiología o Medicina 1936 | ⬜ | — |
-| [Carlos Saavedra Lamas](carlos-saavedra-lamas.md) | Paz 1936 | ⬜ | — |
-| [Eugene O'Neill](eugene-o-neill.md) | Literatura 1936 | ⬜ | — |
-| [Clinton Davisson](clinton-davisson.md) | Física 1937 | ⬜ | — |
-| [George Paget Thomson](george-paget-thomson.md) | Física 1937 | ⬜ | — |
-| [Norman Haworth](norman-haworth.md) | Química 1937 | ⬜ | — |
-| [Paul Karrer](paul-karrer.md) | Química 1937 | ⬜ | — |
-| [Albert Szent-Györgyi](albert-szent-gyorgyi.md) | Fisiología o Medicina 1937 | ⬜ | — |
-| [Robert Cecil, Viscount Cecil of Chelwood](robert-cecil-viscount-cecil-of-chelwood.md) | Paz 1937 | ⬜ | — |
-| [Roger Martin du Gard](roger-martin-du-gard.md) | Literatura 1937 | ⬜ | — |
-| [Enrico Fermi](enrico-fermi.md) | Física 1938 | ⬜ | — |
-| [Richard Kuhn](richard-kuhn.md) | Química 1938 | ⬜ | — |
-| [Corneille Heymans](corneille-heymans.md) | Fisiología o Medicina 1938 | ⬜ | — |
-| [Nansen International Office for Refugees](nansen-international-office-for-refugees.md) | Paz 1938 | ⬜ | — |
-| [Pearl Buck](pearl-buck.md) | Literatura 1938 | ⬜ | — |
+| [Victor F. Hess](victor-f-hess.md) | Física 1936 | ✅ | 3328 |
+| [Carl D. Anderson](carl-d-anderson.md) | Física 1936 | ✅ | 3341 |
+| [Peter Debye](peter-debye.md) | Química 1936 | ✅ | 3905 |
+| [Sir Henry Dale](sir-henry-dale.md) | Fisiología o Medicina 1936 | ✅ | 3259 |
+| [Otto Loewi](otto-loewi.md) | Fisiología o Medicina 1936 | ✅ | 3541 |
+| [Carlos Saavedra Lamas](carlos-saavedra-lamas.md) | Paz 1936 | ✅ | 3415 |
+| [Eugene O'Neill](eugene-o-neill.md) | Literatura 1936 | ✅ | 3272 |
+| [Clinton Davisson](clinton-davisson.md) | Física 1937 | ✅ | 3559 |
+| [George Paget Thomson](george-paget-thomson.md) | Física 1937 | ✅ | 3326 |
+| [Norman Haworth](norman-haworth.md) | Química 1937 | ✅ | 3504 |
+| [Paul Karrer](paul-karrer.md) | Química 1937 | ✅ | 3314 |
+| [Albert Szent-Györgyi](albert-szent-gyorgyi.md) | Fisiología o Medicina 1937 | ✅ | 3434 |
+| [Robert Cecil, Viscount Cecil of Chelwood](robert-cecil-viscount-cecil-of-chelwood.md) | Paz 1937 | ✅ | 3601 |
+| [Roger Martin du Gard](roger-martin-du-gard.md) | Literatura 1937 | ✅ | 3515 |
+| [Enrico Fermi](enrico-fermi.md) | Física 1938 | ✅ | 3541 |
+| [Richard Kuhn](richard-kuhn.md) | Química 1938 | ✅ | 3499 |
+| [Corneille Heymans](corneille-heymans.md) | Fisiología o Medicina 1938 | ✅ | 3361 |
+| [Nansen International Office for Refugees](nansen-international-office-for-refugees.md) | Paz 1938 | ✅ | 3363 |
+| [Pearl Buck](pearl-buck.md) | Literatura 1938 | ✅ | 3648 |
 | [Ernest Lawrence](ernest-lawrence.md) | Física 1939 | ⬜ | — |
 | [Adolf Butenandt](adolf-butenandt.md) | Química 1939 | ⬜ | — |
 | [Leopold Ruzicka](leopold-ruzicka.md) | Química 1939 | ⬜ | — |

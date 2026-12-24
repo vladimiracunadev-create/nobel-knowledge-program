@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../../../README.md) · [📅 Integración del año 1936](../../../programa/anios/1936.md) · [🗂️ Todos los premios de Paz](../README.md) · [← 1935](../1935/README.md) · [1937 →](../1937/README.md)
 
-**Estado del expediente:** ⬜ andamiaje (carpetas listas)
+**Estado del expediente:** ✅ desarrollado
 **Fuente oficial:** <https://www.nobelprize.org/prizes/peace/1936/summary/>
 **Identificador:** `1936-pea`
 
