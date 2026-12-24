@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../../../README.md) · [📅 Integración del año 1945](../../../programa/anios/1945.md) · [🗂️ Todos los premios de Paz](../README.md) · [← 1944](../1944/README.md) · [1946 →](../1946/README.md)
 
-**Estado del expediente:** ⬜ andamiaje (carpetas listas)
+**Estado del expediente:** ✅ desarrollado
 **Fuente oficial:** <https://www.nobelprize.org/prizes/peace/1945/summary/>
 **Identificador:** `1945-pea`
 

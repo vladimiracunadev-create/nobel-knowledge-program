@@ -63,9 +63,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1942](1942/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1943](1943/README.md) | Henrik Dam, Edward A. Doisy | ✅ |
 | [1944](1944/README.md) | Joseph Erlanger, Herbert S. Gasser | ✅ |
-| [1945](1945/README.md) | Sir Alexander Fleming, Ernst B. Chain, Sir Howard Florey | ⬜ |
-| [1946](1946/README.md) | Hermann J. Muller | ⬜ |
-| [1947](1947/README.md) | Carl Cori, Gerty Cori, Bernardo Houssay | ⬜ |
+| [1945](1945/README.md) | Sir Alexander Fleming, Ernst B. Chain, Sir Howard Florey | ✅ |
+| [1946](1946/README.md) | Hermann J. Muller | ✅ |
+| [1947](1947/README.md) | Carl Cori, Gerty Cori, Bernardo Houssay | ✅ |
 | [1948](1948/README.md) | Paul Müller | ⬜ |
 | [1949](1949/README.md) | Walter Hess, Egas Moniz | ⬜ |
 | [1950](1950/README.md) | Edward C. Kendall, Tadeus Reichstein, Philip S. Hench | ⬜ |

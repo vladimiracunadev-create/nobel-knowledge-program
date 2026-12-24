@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../README.md) · [Revisión externa](REVISION_EXTERNA.md) · [Estándares de evidencia](ESTANDARES_DE_EVIDENCIA.md)
 
-Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **2755** marcas en 215 galardonados.
+Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **2915** marcas en 237 galardonados.
 
 | Año | Galardonado | Biografía | Marcas | Expediente | Marcas |
 |---:|---|---|---:|---|---:|
@@ -222,3 +222,25 @@ Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **n
 | 1944 | Joseph Erlanger | [biografía](../biografias/1940s/joseph-erlanger.md) | 2 | [expediente](../premios/medicina/1944/joseph-erlanger/README.md) | 10 |
 | 1944 | Herbert S. Gasser | [biografía](../biografias/1940s/herbert-s-gasser.md) | 3 | [expediente](../premios/medicina/1944/herbert-s-gasser/README.md) | 7 |
 | 1944 | Johannes V. Jensen | [biografía](../biografias/1940s/johannes-v-jensen.md) | 3 | [expediente](../premios/literatura/1944/johannes-v-jensen/README.md) | 2 |
+| 1945 | Wolfgang Pauli | [biografía](../biografias/1940s/wolfgang-pauli.md) | 3 | [expediente](../premios/fisica/1945/wolfgang-pauli/README.md) | 3 |
+| 1945 | Artturi Virtanen | [biografía](../biografias/1940s/artturi-virtanen.md) | 2 | [expediente](../premios/quimica/1945/artturi-virtanen/README.md) | 3 |
+| 1945 | Sir Alexander Fleming | [biografía](../biografias/1940s/sir-alexander-fleming.md) | 2 | [expediente](../premios/medicina/1945/sir-alexander-fleming/README.md) | 4 |
+| 1945 | Ernst B. Chain | [biografía](../biografias/1940s/ernst-b-chain.md) | 3 | [expediente](../premios/medicina/1945/ernst-b-chain/README.md) | 6 |
+| 1945 | Sir Howard Florey | [biografía](../biografias/1940s/sir-howard-florey.md) | 4 | [expediente](../premios/medicina/1945/sir-howard-florey/README.md) | 5 |
+| 1945 | Cordell Hull | [biografía](../biografias/1940s/cordell-hull.md) | 9 | [expediente](../premios/paz/1945/cordell-hull/README.md) | 3 |
+| 1945 | Gabriela Mistral | [biografía](../biografias/1940s/gabriela-mistral.md) | 2 | [expediente](../premios/literatura/1945/gabriela-mistral/README.md) | 4 |
+| 1946 | Percy W. Bridgman | [biografía](../biografias/1940s/percy-w-bridgman.md) | 3 | [expediente](../premios/fisica/1946/percy-w-bridgman/README.md) | 6 |
+| 1946 | James B. Sumner | [biografía](../biografias/1940s/james-b-sumner.md) | 3 | [expediente](../premios/quimica/1946/james-b-sumner/README.md) | 7 |
+| 1946 | John H. Northrop | [biografía](../biografias/1940s/john-h-northrop.md) | 4 | [expediente](../premios/quimica/1946/john-h-northrop/README.md) | 6 |
+| 1946 | Hermann J. Muller | [biografía](../biografias/1940s/hermann-j-muller.md) | 1 | [expediente](../premios/medicina/1946/hermann-j-muller/README.md) | 3 |
+| 1946 | Emily Greene Balch | [biografía](../biografias/1940s/emily-greene-balch.md) | 4 | [expediente](../premios/paz/1946/emily-greene-balch/README.md) | 3 |
+| 1946 | John R. Mott | [biografía](../biografias/1940s/john-r-mott.md) | 2 | [expediente](../premios/paz/1946/john-r-mott/README.md) | 2 |
+| 1946 | Hermann Hesse | [biografía](../biografias/1940s/hermann-hesse.md) | 3 | [expediente](../premios/literatura/1946/hermann-hesse/README.md) | 2 |
+| 1947 | Edward V. Appleton | [biografía](../biografias/1940s/edward-v-appleton.md) | 2 | [expediente](../premios/fisica/1947/edward-v-appleton/README.md) | 4 |
+| 1947 | Sir Robert Robinson | [biografía](../biografias/1940s/sir-robert-robinson.md) | 4 | [expediente](../premios/quimica/1947/sir-robert-robinson/README.md) | 8 |
+| 1947 | Carl Cori | [biografía](../biografias/1940s/carl-cori.md) | 3 | [expediente](../premios/medicina/1947/carl-cori/README.md) | 3 |
+| 1947 | Gerty Cori | [biografía](../biografias/1940s/gerty-cori.md) | 3 | [expediente](../premios/medicina/1947/gerty-cori/README.md) | 4 |
+| 1947 | Bernardo Houssay | [biografía](../biografias/1940s/bernardo-houssay.md) | 5 | [expediente](../premios/medicina/1947/bernardo-houssay/README.md) | 6 |
+| 1947 | Friends Service Council | [biografía](../biografias/1940s/friends-service-council.md) | 2 | [expediente](../premios/paz/1947/friends-service-council/README.md) | 4 |
+| 1947 | American Friends Service Committee | [biografía](../biografias/1940s/american-friends-service-committee.md) | 2 | [expediente](../premios/paz/1947/american-friends-service-committee/README.md) | 1 |
+| 1947 | André Gide | [biografía](../biografias/1940s/andre-gide.md) | 4 | [expediente](../premios/literatura/1947/andre-gide/README.md) | 3 |

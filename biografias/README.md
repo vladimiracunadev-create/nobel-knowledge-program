@@ -5,7 +5,7 @@
 
 Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de desarrollar su expediente Nobel. Cada expediente enlaza a la biografía y la biografía a sus expedientes.
 
-**215 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
+**237 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
 
 ## ✅ Lo que ya puedes leer
 
@@ -226,6 +226,28 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | 1944 | Fisiología o Medicina | [Joseph Erlanger](1940s/joseph-erlanger.md) | 3,266 | [Expediente de 20 unidades](../premios/medicina/1944/joseph-erlanger/README.md) |
 | 1944 | Fisiología o Medicina | [Herbert S. Gasser](1940s/herbert-s-gasser.md) | 3,500 | [Expediente de 20 unidades](../premios/medicina/1944/herbert-s-gasser/README.md) |
 | 1944 | Literatura | [Johannes V. Jensen](1940s/johannes-v-jensen.md) | 3,712 | [Expediente de 20 unidades](../premios/literatura/1944/johannes-v-jensen/README.md) |
+| 1945 | Física | [Wolfgang Pauli](1940s/wolfgang-pauli.md) | 3,782 | [Expediente de 20 unidades](../premios/fisica/1945/wolfgang-pauli/README.md) |
+| 1945 | Química | [Artturi Virtanen](1940s/artturi-virtanen.md) | 3,317 | [Expediente de 20 unidades](../premios/quimica/1945/artturi-virtanen/README.md) |
+| 1945 | Fisiología o Medicina | [Sir Alexander Fleming](1940s/sir-alexander-fleming.md) | 3,355 | [Expediente de 20 unidades](../premios/medicina/1945/sir-alexander-fleming/README.md) |
+| 1945 | Fisiología o Medicina | [Ernst B. Chain](1940s/ernst-b-chain.md) | 3,207 | [Expediente de 20 unidades](../premios/medicina/1945/ernst-b-chain/README.md) |
+| 1945 | Fisiología o Medicina | [Sir Howard Florey](1940s/sir-howard-florey.md) | 3,594 | [Expediente de 20 unidades](../premios/medicina/1945/sir-howard-florey/README.md) |
+| 1945 | Paz | [Cordell Hull](1940s/cordell-hull.md) | 3,487 | [Expediente de 20 unidades](../premios/paz/1945/cordell-hull/README.md) |
+| 1945 | Literatura | [Gabriela Mistral](1940s/gabriela-mistral.md) | 3,309 | [Expediente de 20 unidades](../premios/literatura/1945/gabriela-mistral/README.md) |
+| 1946 | Física | [Percy W. Bridgman](1940s/percy-w-bridgman.md) | 3,986 | [Expediente de 20 unidades](../premios/fisica/1946/percy-w-bridgman/README.md) |
+| 1946 | Química | [James B. Sumner](1940s/james-b-sumner.md) | 3,719 | [Expediente de 20 unidades](../premios/quimica/1946/james-b-sumner/README.md) |
+| 1946 | Química | [John H. Northrop](1940s/john-h-northrop.md) | 3,534 | [Expediente de 20 unidades](../premios/quimica/1946/john-h-northrop/README.md) |
+| 1946 | Fisiología o Medicina | [Hermann J. Muller](1940s/hermann-j-muller.md) | 3,709 | [Expediente de 20 unidades](../premios/medicina/1946/hermann-j-muller/README.md) |
+| 1946 | Paz | [Emily Greene Balch](1940s/emily-greene-balch.md) | 3,426 | [Expediente de 20 unidades](../premios/paz/1946/emily-greene-balch/README.md) |
+| 1946 | Paz | [John R. Mott](1940s/john-r-mott.md) | 3,317 | [Expediente de 20 unidades](../premios/paz/1946/john-r-mott/README.md) |
+| 1946 | Literatura | [Hermann Hesse](1940s/hermann-hesse.md) | 3,401 | [Expediente de 20 unidades](../premios/literatura/1946/hermann-hesse/README.md) |
+| 1947 | Física | [Edward V. Appleton](1940s/edward-v-appleton.md) | 3,583 | [Expediente de 20 unidades](../premios/fisica/1947/edward-v-appleton/README.md) |
+| 1947 | Química | [Sir Robert Robinson](1940s/sir-robert-robinson.md) | 3,276 | [Expediente de 20 unidades](../premios/quimica/1947/sir-robert-robinson/README.md) |
+| 1947 | Fisiología o Medicina | [Carl Cori](1940s/carl-cori.md) | 3,524 | [Expediente de 20 unidades](../premios/medicina/1947/carl-cori/README.md) |
+| 1947 | Fisiología o Medicina | [Gerty Cori](1940s/gerty-cori.md) | 3,963 | [Expediente de 20 unidades](../premios/medicina/1947/gerty-cori/README.md) |
+| 1947 | Fisiología o Medicina | [Bernardo Houssay](1940s/bernardo-houssay.md) | 3,468 | [Expediente de 20 unidades](../premios/medicina/1947/bernardo-houssay/README.md) |
+| 1947 | Paz | [Friends Service Council](1940s/friends-service-council.md) | 3,426 | [Expediente de 20 unidades](../premios/paz/1947/friends-service-council/README.md) |
+| 1947 | Paz | [American Friends Service Committee](1940s/american-friends-service-committee.md) | 3,629 | [Expediente de 20 unidades](../premios/paz/1947/american-friends-service-committee/README.md) |
+| 1947 | Literatura | [André Gide](1940s/andre-gide.md) | 3,357 | [Expediente de 20 unidades](../premios/literatura/1947/andre-gide/README.md) |
 
 ## Todas las décadas
 
@@ -235,7 +257,7 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | [1910s](1910s/README.md) | 39 | 39 |
 | [1920s](1920s/README.md) | 54 | 54 |
 | [1930s](1930s/README.md) | 56 | 56 |
-| [1940s](1940s/README.md) | 42 | 9 |
+| [1940s](1940s/README.md) | 42 | 31 |
 | [1950s](1950s/README.md) | 72 | 0 |
 | [1960s](1960s/README.md) | 77 | 0 |
 | [1970s](1970s/README.md) | 103 | 0 |

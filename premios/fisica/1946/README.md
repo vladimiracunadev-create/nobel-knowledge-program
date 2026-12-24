@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../../../README.md) · [📅 Integración del año 1946](../../../programa/anios/1946.md) · [🗂️ Todos los premios de Física](../README.md) · [← 1945](../1945/README.md) · [1947 →](../1947/README.md)
 
-**Estado del expediente:** ⬜ andamiaje (carpetas listas)
+**Estado del expediente:** ✅ desarrollado
 **Fuente oficial:** <https://www.nobelprize.org/prizes/physics/1946/summary/>
 **Identificador:** `1946-phy`
 

@@ -30,7 +30,7 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
-## [Sin publicar] — Años 1901 a 1944
+## [Sin publicar] — Años 1901 a 1947
 
 - 6 biografías redactadas (Röntgen, van 't Hoff, Behring, Sully Prudhomme, Dunant, Passy; 3 600–4 400 palabras cada una).
 - 6 expedientes de 20 unidades desarrollados (todos los premios de 1901), pendientes de revisión externa.
@@ -52,6 +52,7 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 - Años 1936–1938: 19 biografías, 19 expedientes de 20 unidades y 3 síntesis anuales.
 - Años 1939–1941: 5 biografías, 5 expedientes de 20 unidades y 3 síntesis anuales.
 - Años 1942–1944: 9 biografías, 9 expedientes de 20 unidades y 3 síntesis anuales.
+- Años 1945–1947: 22 biografías, 22 expedientes de 20 unidades y 3 síntesis anuales.
 - `nobel build-recursos`: material integral, guía de evaluación y rúbrica por expediente, y cartera de verificación `docs/PENDIENTES.md`; protocolo en `docs/REVISION_EXTERNA.md`.
 - `nobel check` audita ahora la estructura de cada expediente con unidades; los generadores del programa no sobrescriben páginas escritas a mano.
 
