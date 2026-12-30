@@ -78,9 +78,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1957](1957/README.md) | Albert Camus | ✅ |
 | [1958](1958/README.md) | Boris Pasternak | ✅ |
 | [1959](1959/README.md) | Salvatore Quasimodo | ✅ |
-| [1960](1960/README.md) | Saint-John Perse | ⬜ |
-| [1961](1961/README.md) | Ivo Andrić | ⬜ |
-| [1962](1962/README.md) | John Steinbeck | ⬜ |
+| [1960](1960/README.md) | Saint-John Perse | ✅ |
+| [1961](1961/README.md) | Ivo Andrić | ✅ |
+| [1962](1962/README.md) | John Steinbeck | ✅ |
 | [1963](1963/README.md) | Giorgos Seferis | ⬜ |
 | [1964](1964/README.md) | Jean-Paul Sartre | ⬜ |
 | [1965](1965/README.md) | Mikhail Sholokhov | ⬜ |

@@ -78,9 +78,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1957](1957/README.md) | Daniel Bovet | ✅ |
 | [1958](1958/README.md) | George Beadle, Edward Tatum, Joshua Lederberg | ✅ |
 | [1959](1959/README.md) | Severo Ochoa, Arthur Kornberg | ✅ |
-| [1960](1960/README.md) | Sir Frank Macfarlane Burnet, Peter Medawar | ⬜ |
-| [1961](1961/README.md) | Georg von Békésy | ⬜ |
-| [1962](1962/README.md) | Francis Crick, James Watson, Maurice Wilkins | ⬜ |
+| [1960](1960/README.md) | Sir Frank Macfarlane Burnet, Peter Medawar | ✅ |
+| [1961](1961/README.md) | Georg von Békésy | ✅ |
+| [1962](1962/README.md) | Francis Crick, James Watson, Maurice Wilkins | ✅ |
 | [1963](1963/README.md) | Sir John Eccles, Alan Hodgkin, Andrew Huxley | ⬜ |
 | [1964](1964/README.md) | Konrad Bloch, Feodor Lynen | ⬜ |
 | [1965](1965/README.md) | François Jacob, André Lwoff, Jacques Monod | ⬜ |

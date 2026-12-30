@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../../../README.md) · [📅 Integración del año 1962](../../../programa/anios/1962.md) · [🗂️ Todos los premios de Fisiología o Medicina](../README.md) · [← 1961](../1961/README.md) · [1963 →](../1963/README.md)
 
-**Estado del expediente:** ⬜ andamiaje (carpetas listas)
+**Estado del expediente:** ✅ desarrollado
 **Fuente oficial:** <https://www.nobelprize.org/prizes/medicine/1962/summary/>
 **Identificador:** `1962-med`
 

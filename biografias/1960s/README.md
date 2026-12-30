@@ -7,25 +7,25 @@
 
 | Galardonado | Premios | Estado | Palabras |
 |---|---|:---:|---:|
-| [Donald A. Glaser](donald-a-glaser.md) | Física 1960 | ⬜ | — |
-| [Willard F. Libby](willard-f-libby.md) | Química 1960 | ⬜ | — |
-| [Sir Frank Macfarlane Burnet](sir-frank-macfarlane-burnet.md) | Fisiología o Medicina 1960 | ⬜ | — |
-| [Peter Medawar](peter-medawar.md) | Fisiología o Medicina 1960 | ⬜ | — |
-| [Albert Lutuli](albert-lutuli.md) | Paz 1960 | ⬜ | — |
-| [Saint-John Perse](saint-john-perse.md) | Literatura 1960 | ⬜ | — |
-| [Robert Hofstadter](robert-hofstadter.md) | Física 1961 | ⬜ | — |
-| [Rudolf Mössbauer](rudolf-mossbauer.md) | Física 1961 | ⬜ | — |
-| [Melvin Calvin](melvin-calvin.md) | Química 1961 | ⬜ | — |
-| [Georg von Békésy](georg-von-bekesy.md) | Fisiología o Medicina 1961 | ⬜ | — |
-| [Dag Hammarskjöld](dag-hammarskjold.md) | Paz 1961 | ⬜ | — |
-| [Ivo Andrić](ivo-andric.md) | Literatura 1961 | ⬜ | — |
-| [Lev Landau](lev-landau.md) | Física 1962 | ⬜ | — |
-| [Max F. Perutz](max-f-perutz.md) | Química 1962 | ⬜ | — |
-| [John C. Kendrew](john-c-kendrew.md) | Química 1962 | ⬜ | — |
-| [Francis Crick](francis-crick.md) | Fisiología o Medicina 1962 | ⬜ | — |
-| [James Watson](james-watson.md) | Fisiología o Medicina 1962 | ⬜ | — |
-| [Maurice Wilkins](maurice-wilkins.md) | Fisiología o Medicina 1962 | ⬜ | — |
-| [John Steinbeck](john-steinbeck.md) | Literatura 1962 | ⬜ | — |
+| [Donald A. Glaser](donald-a-glaser.md) | Física 1960 | ✅ | 3575 |
+| [Willard F. Libby](willard-f-libby.md) | Química 1960 | ✅ | 3370 |
+| [Sir Frank Macfarlane Burnet](sir-frank-macfarlane-burnet.md) | Fisiología o Medicina 1960 | ✅ | 3339 |
+| [Peter Medawar](peter-medawar.md) | Fisiología o Medicina 1960 | ✅ | 3246 |
+| [Albert Lutuli](albert-lutuli.md) | Paz 1960 | ✅ | 3300 |
+| [Saint-John Perse](saint-john-perse.md) | Literatura 1960 | ✅ | 3685 |
+| [Robert Hofstadter](robert-hofstadter.md) | Física 1961 | ✅ | 3297 |
+| [Rudolf Mössbauer](rudolf-mossbauer.md) | Física 1961 | ✅ | 3352 |
+| [Melvin Calvin](melvin-calvin.md) | Química 1961 | ✅ | 3292 |
+| [Georg von Békésy](georg-von-bekesy.md) | Fisiología o Medicina 1961 | ✅ | 3600 |
+| [Dag Hammarskjöld](dag-hammarskjold.md) | Paz 1961 | ✅ | 3552 |
+| [Ivo Andrić](ivo-andric.md) | Literatura 1961 | ✅ | 3504 |
+| [Lev Landau](lev-landau.md) | Física 1962 | ✅ | 3784 |
+| [Max F. Perutz](max-f-perutz.md) | Química 1962 | ✅ | 3981 |
+| [John C. Kendrew](john-c-kendrew.md) | Química 1962 | ✅ | 3354 |
+| [Francis Crick](francis-crick.md) | Fisiología o Medicina 1962 | ✅ | 3648 |
+| [James Watson](james-watson.md) | Fisiología o Medicina 1962 | ✅ | 3544 |
+| [Maurice Wilkins](maurice-wilkins.md) | Fisiología o Medicina 1962 | ✅ | 3328 |
+| [John Steinbeck](john-steinbeck.md) | Literatura 1962 | ✅ | 3572 |
 | [Eugene Wigner](eugene-wigner.md) | Física 1963 | ⬜ | — |
 | [Maria Goeppert Mayer](maria-goeppert-mayer.md) | Física 1963 | ⬜ | — |
 | [J. Hans D. Jensen](j-hans-d-jensen.md) | Física 1963 | ⬜ | — |

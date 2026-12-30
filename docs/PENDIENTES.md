@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../README.md) · [Revisión externa](REVISION_EXTERNA.md) · [Estándares de evidencia](ESTANDARES_DE_EVIDENCIA.md)
 
-Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **3622** marcas en 319 galardonados.
+Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **3769** marcas en 338 galardonados.
 
 | Año | Galardonado | Biografía | Marcas | Expediente | Marcas |
 |---:|---|---|---:|---|---:|
@@ -326,3 +326,22 @@ Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **n
 | 1959 | Arthur Kornberg | [biografía](../biografias/1950s/arthur-kornberg.md) | 4 | [expediente](../premios/medicina/1959/arthur-kornberg/README.md) | 4 |
 | 1959 | Philip Noel-Baker | [biografía](../biografias/1950s/philip-noel-baker.md) | 4 | [expediente](../premios/paz/1959/philip-noel-baker/README.md) | 1 |
 | 1959 | Salvatore Quasimodo | [biografía](../biografias/1950s/salvatore-quasimodo.md) | 3 | [expediente](../premios/literatura/1959/salvatore-quasimodo/README.md) | 2 |
+| 1960 | Donald A. Glaser | [biografía](../biografias/1960s/donald-a-glaser.md) | 6 | [expediente](../premios/fisica/1960/donald-a-glaser/README.md) | 11 |
+| 1960 | Willard F. Libby | [biografía](../biografias/1960s/willard-f-libby.md) | 4 | [expediente](../premios/quimica/1960/willard-f-libby/README.md) | 7 |
+| 1960 | Sir Frank Macfarlane Burnet | [biografía](../biografias/1960s/sir-frank-macfarlane-burnet.md) | 3 | [expediente](../premios/medicina/1960/sir-frank-macfarlane-burnet/README.md) | 4 |
+| 1960 | Peter Medawar | [biografía](../biografias/1960s/peter-medawar.md) | 6 | [expediente](../premios/medicina/1960/peter-medawar/README.md) | 4 |
+| 1960 | Albert Lutuli | [biografía](../biografias/1960s/albert-lutuli.md) | 3 | [expediente](../premios/paz/1960/albert-lutuli/README.md) | 1 |
+| 1960 | Saint-John Perse | [biografía](../biografias/1960s/saint-john-perse.md) | 6 | [expediente](../premios/literatura/1960/saint-john-perse/README.md) | 4 |
+| 1961 | Robert Hofstadter | [biografía](../biografias/1960s/robert-hofstadter.md) | 3 | [expediente](../premios/fisica/1961/robert-hofstadter/README.md) | 5 |
+| 1961 | Rudolf Mössbauer | [biografía](../biografias/1960s/rudolf-mossbauer.md) | 5 | [expediente](../premios/fisica/1961/rudolf-mossbauer/README.md) | 5 |
+| 1961 | Melvin Calvin | [biografía](../biografias/1960s/melvin-calvin.md) | 4 | [expediente](../premios/quimica/1961/melvin-calvin/README.md) | 3 |
+| 1961 | Georg von Békésy | [biografía](../biografias/1960s/georg-von-bekesy.md) | 5 | [expediente](../premios/medicina/1961/georg-von-bekesy/README.md) | 5 |
+| 1961 | Dag Hammarskjöld | [biografía](../biografias/1960s/dag-hammarskjold.md) | 3 | [expediente](../premios/paz/1961/dag-hammarskjold/README.md) | 0 |
+| 1961 | Ivo Andrić | [biografía](../biografias/1960s/ivo-andric.md) | 1 | [expediente](../premios/literatura/1961/ivo-andric/README.md) | 2 |
+| 1962 | Lev Landau | [biografía](../biografias/1960s/lev-landau.md) | 4 | [expediente](../premios/fisica/1962/lev-landau/README.md) | 6 |
+| 1962 | Max F. Perutz | [biografía](../biografias/1960s/max-f-perutz.md) | 3 | [expediente](../premios/quimica/1962/max-f-perutz/README.md) | 3 |
+| 1962 | John C. Kendrew | [biografía](../biografias/1960s/john-c-kendrew.md) | 5 | [expediente](../premios/quimica/1962/john-c-kendrew/README.md) | 6 |
+| 1962 | Francis Crick | [biografía](../biografias/1960s/francis-crick.md) | 5 | [expediente](../premios/medicina/1962/francis-crick/README.md) | 2 |
+| 1962 | James Watson | [biografía](../biografias/1960s/james-watson.md) | 1 | [expediente](../premios/medicina/1962/james-watson/README.md) | 5 |
+| 1962 | Maurice Wilkins | [biografía](../biografias/1960s/maurice-wilkins.md) | 1 | [expediente](../premios/medicina/1962/maurice-wilkins/README.md) | 5 |
+| 1962 | John Steinbeck | [biografía](../biografias/1960s/john-steinbeck.md) | 1 | [expediente](../premios/literatura/1962/john-steinbeck/README.md) | 0 |

@@ -78,9 +78,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1957](1957/README.md) | Lord Todd | ✅ |
 | [1958](1958/README.md) | Frederick Sanger | ✅ |
 | [1959](1959/README.md) | Jaroslav Heyrovsky | ✅ |
-| [1960](1960/README.md) | Willard F. Libby | ⬜ |
-| [1961](1961/README.md) | Melvin Calvin | ⬜ |
-| [1962](1962/README.md) | Max F. Perutz, John C. Kendrew | ⬜ |
+| [1960](1960/README.md) | Willard F. Libby | ✅ |
+| [1961](1961/README.md) | Melvin Calvin | ✅ |
+| [1962](1962/README.md) | Max F. Perutz, John C. Kendrew | ✅ |
 | [1963](1963/README.md) | Karl Ziegler, Giulio Natta | ⬜ |
 | [1964](1964/README.md) | Dorothy Crowfoot Hodgkin | ⬜ |
 | [1965](1965/README.md) | Robert B. Woodward | ⬜ |

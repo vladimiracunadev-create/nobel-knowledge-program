@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../../../README.md) · [📅 Integración del año 1960](../../../programa/anios/1960.md) · [🗂️ Todos los premios de Física](../README.md) · [← 1959](../1959/README.md) · [1961 →](../1961/README.md)
 
-**Estado del expediente:** ⬜ andamiaje (carpetas listas)
+**Estado del expediente:** ✅ desarrollado
 **Fuente oficial:** <https://www.nobelprize.org/prizes/physics/1960/summary/>
 **Identificador:** `1960-phy`
 

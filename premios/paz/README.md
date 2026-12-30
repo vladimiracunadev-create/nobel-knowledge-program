@@ -78,9 +78,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1957](1957/README.md) | Lester Bowles Pearson | ✅ |
 | [1958](1958/README.md) | Georges Pire | ✅ |
 | [1959](1959/README.md) | Philip Noel-Baker | ✅ |
-| [1960](1960/README.md) | Albert Lutuli | ⬜ |
-| [1961](1961/README.md) | Dag Hammarskjöld | ⬜ |
-| [1962](1962/README.md) | Linus Pauling | ⬜ |
+| [1960](1960/README.md) | Albert Lutuli | ✅ |
+| [1961](1961/README.md) | Dag Hammarskjöld | ✅ |
+| [1962](1962/README.md) | Linus Pauling | ✅ |
 | [1963](1963/README.md) | International Committee of the Red Cross, League of Red Cross Societies | ⬜ |
 | [1964](1964/README.md) | Martin Luther King Jr. | ⬜ |
 | [1965](1965/README.md) | United Nations Children's Fund | ⬜ |

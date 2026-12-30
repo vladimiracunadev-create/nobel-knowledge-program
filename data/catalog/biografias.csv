@@ -277,7 +277,7 @@ id,nombre,tipo,primer_premio,ruta,estado,palabras
 624,Winston Churchill,persona,1953,biografias/1950s/winston-churchill.md,redactada,3371
 61,Max Born,persona,1954,biografias/1950s/max-born.md,redactada,3434
 62,Walther Bothe,persona,1954,biografias/1950s/walther-bothe.md,redactada,3456
-217,Linus Pauling,persona,1954,biografias/1950s/linus-pauling.md,redactada,3727
+217,Linus Pauling,persona,1954,biografias/1950s/linus-pauling.md,redactada,3748
 356,John F. Enders,persona,1954,biografias/1950s/john-f-enders.md,redactada,3259
 357,Thomas H. Weller,persona,1954,biografias/1950s/thomas-h-weller.md,redactada,3267
 358,Frederick C. Robbins,persona,1954,biografias/1950s/frederick-c-robbins.md,redactada,3766
@@ -319,25 +319,25 @@ id,nombre,tipo,primer_premio,ruta,estado,palabras
 368,Arthur Kornberg,persona,1959,biografias/1950s/arthur-kornberg.md,redactada,3506
 518,Philip Noel-Baker,persona,1959,biografias/1950s/philip-noel-baker.md,redactada,3270
 630,Salvatore Quasimodo,persona,1959,biografias/1950s/salvatore-quasimodo.md,redactada,3317
-74,Donald A. Glaser,persona,1960,biografias/1960s/donald-a-glaser.md,pendiente,0
-224,Willard F. Libby,persona,1960,biografias/1960s/willard-f-libby.md,pendiente,0
-369,Sir Frank Macfarlane Burnet,persona,1960,biografias/1960s/sir-frank-macfarlane-burnet.md,pendiente,0
-370,Peter Medawar,persona,1960,biografias/1960s/peter-medawar.md,pendiente,0
-519,Albert Lutuli,persona,1960,biografias/1960s/albert-lutuli.md,pendiente,0
-631,Saint-John Perse,persona,1960,biografias/1960s/saint-john-perse.md,pendiente,0
-75,Robert Hofstadter,persona,1961,biografias/1960s/robert-hofstadter.md,pendiente,0
-76,Rudolf Mössbauer,persona,1961,biografias/1960s/rudolf-mossbauer.md,pendiente,0
-225,Melvin Calvin,persona,1961,biografias/1960s/melvin-calvin.md,pendiente,0
-371,Georg von Békésy,persona,1961,biografias/1960s/georg-von-bekesy.md,pendiente,0
-520,Dag Hammarskjöld,persona,1961,biografias/1960s/dag-hammarskjold.md,pendiente,0
-633,Ivo Andrić,persona,1961,biografias/1960s/ivo-andric.md,pendiente,0
-77,Lev Landau,persona,1962,biografias/1960s/lev-landau.md,pendiente,0
-226,Max F. Perutz,persona,1962,biografias/1960s/max-f-perutz.md,pendiente,0
-227,John C. Kendrew,persona,1962,biografias/1960s/john-c-kendrew.md,pendiente,0
-372,Francis Crick,persona,1962,biografias/1960s/francis-crick.md,pendiente,0
-373,James Watson,persona,1962,biografias/1960s/james-watson.md,pendiente,0
-374,Maurice Wilkins,persona,1962,biografias/1960s/maurice-wilkins.md,pendiente,0
-634,John Steinbeck,persona,1962,biografias/1960s/john-steinbeck.md,pendiente,0
+74,Donald A. Glaser,persona,1960,biografias/1960s/donald-a-glaser.md,redactada,3575
+224,Willard F. Libby,persona,1960,biografias/1960s/willard-f-libby.md,redactada,3370
+369,Sir Frank Macfarlane Burnet,persona,1960,biografias/1960s/sir-frank-macfarlane-burnet.md,redactada,3339
+370,Peter Medawar,persona,1960,biografias/1960s/peter-medawar.md,redactada,3246
+519,Albert Lutuli,persona,1960,biografias/1960s/albert-lutuli.md,redactada,3300
+631,Saint-John Perse,persona,1960,biografias/1960s/saint-john-perse.md,redactada,3685
+75,Robert Hofstadter,persona,1961,biografias/1960s/robert-hofstadter.md,redactada,3297
+76,Rudolf Mössbauer,persona,1961,biografias/1960s/rudolf-mossbauer.md,redactada,3352
+225,Melvin Calvin,persona,1961,biografias/1960s/melvin-calvin.md,redactada,3292
+371,Georg von Békésy,persona,1961,biografias/1960s/georg-von-bekesy.md,redactada,3600
+520,Dag Hammarskjöld,persona,1961,biografias/1960s/dag-hammarskjold.md,redactada,3552
+633,Ivo Andrić,persona,1961,biografias/1960s/ivo-andric.md,redactada,3504
+77,Lev Landau,persona,1962,biografias/1960s/lev-landau.md,redactada,3784
+226,Max F. Perutz,persona,1962,biografias/1960s/max-f-perutz.md,redactada,3981
+227,John C. Kendrew,persona,1962,biografias/1960s/john-c-kendrew.md,redactada,3354
+372,Francis Crick,persona,1962,biografias/1960s/francis-crick.md,redactada,3648
+373,James Watson,persona,1962,biografias/1960s/james-watson.md,redactada,3544
+374,Maurice Wilkins,persona,1962,biografias/1960s/maurice-wilkins.md,redactada,3328
+634,John Steinbeck,persona,1962,biografias/1960s/john-steinbeck.md,redactada,3572
 78,Eugene Wigner,persona,1963,biografias/1960s/eugene-wigner.md,pendiente,0
 79,Maria Goeppert Mayer,persona,1963,biografias/1960s/maria-goeppert-mayer.md,pendiente,0
 80,J. Hans D. Jensen,persona,1963,biografias/1960s/j-hans-d-jensen.md,pendiente,0

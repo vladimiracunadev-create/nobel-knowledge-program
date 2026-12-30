@@ -5,7 +5,7 @@
 
 Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de desarrollar su expediente Nobel. Cada expediente enlaza a la biografía y la biografía a sus expedientes.
 
-**319 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
+**338 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
 
 ## ✅ Lo que ya puedes leer
 
@@ -288,7 +288,7 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | 1953 | Literatura | [Winston Churchill](1950s/winston-churchill.md) | 3,371 | [Expediente de 20 unidades](../premios/literatura/1953/winston-churchill/README.md) |
 | 1954 | Física | [Max Born](1950s/max-born.md) | 3,434 | [Expediente de 20 unidades](../premios/fisica/1954/max-born/README.md) |
 | 1954 | Física | [Walther Bothe](1950s/walther-bothe.md) | 3,456 | [Expediente de 20 unidades](../premios/fisica/1954/walther-bothe/README.md) |
-| 1954 | Química | [Linus Pauling](1950s/linus-pauling.md) | 3,727 | [Expediente de 20 unidades](../premios/quimica/1954/linus-pauling/README.md) |
+| 1954 | Química | [Linus Pauling](1950s/linus-pauling.md) | 3,748 | [Expediente de 20 unidades](../premios/quimica/1954/linus-pauling/README.md) |
 | 1954 | Fisiología o Medicina | [John F. Enders](1950s/john-f-enders.md) | 3,259 | [Expediente de 20 unidades](../premios/medicina/1954/john-f-enders/README.md) |
 | 1954 | Fisiología o Medicina | [Thomas H. Weller](1950s/thomas-h-weller.md) | 3,267 | [Expediente de 20 unidades](../premios/medicina/1954/thomas-h-weller/README.md) |
 | 1954 | Fisiología o Medicina | [Frederick C. Robbins](1950s/frederick-c-robbins.md) | 3,766 | [Expediente de 20 unidades](../premios/medicina/1954/frederick-c-robbins/README.md) |
@@ -330,6 +330,25 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | 1959 | Fisiología o Medicina | [Arthur Kornberg](1950s/arthur-kornberg.md) | 3,506 | [Expediente de 20 unidades](../premios/medicina/1959/arthur-kornberg/README.md) |
 | 1959 | Paz | [Philip Noel-Baker](1950s/philip-noel-baker.md) | 3,270 | [Expediente de 20 unidades](../premios/paz/1959/philip-noel-baker/README.md) |
 | 1959 | Literatura | [Salvatore Quasimodo](1950s/salvatore-quasimodo.md) | 3,317 | [Expediente de 20 unidades](../premios/literatura/1959/salvatore-quasimodo/README.md) |
+| 1960 | Física | [Donald A. Glaser](1960s/donald-a-glaser.md) | 3,575 | [Expediente de 20 unidades](../premios/fisica/1960/donald-a-glaser/README.md) |
+| 1960 | Química | [Willard F. Libby](1960s/willard-f-libby.md) | 3,370 | [Expediente de 20 unidades](../premios/quimica/1960/willard-f-libby/README.md) |
+| 1960 | Fisiología o Medicina | [Sir Frank Macfarlane Burnet](1960s/sir-frank-macfarlane-burnet.md) | 3,339 | [Expediente de 20 unidades](../premios/medicina/1960/sir-frank-macfarlane-burnet/README.md) |
+| 1960 | Fisiología o Medicina | [Peter Medawar](1960s/peter-medawar.md) | 3,246 | [Expediente de 20 unidades](../premios/medicina/1960/peter-medawar/README.md) |
+| 1960 | Paz | [Albert Lutuli](1960s/albert-lutuli.md) | 3,300 | [Expediente de 20 unidades](../premios/paz/1960/albert-lutuli/README.md) |
+| 1960 | Literatura | [Saint-John Perse](1960s/saint-john-perse.md) | 3,685 | [Expediente de 20 unidades](../premios/literatura/1960/saint-john-perse/README.md) |
+| 1961 | Física | [Robert Hofstadter](1960s/robert-hofstadter.md) | 3,297 | [Expediente de 20 unidades](../premios/fisica/1961/robert-hofstadter/README.md) |
+| 1961 | Física | [Rudolf Mössbauer](1960s/rudolf-mossbauer.md) | 3,352 | [Expediente de 20 unidades](../premios/fisica/1961/rudolf-mossbauer/README.md) |
+| 1961 | Química | [Melvin Calvin](1960s/melvin-calvin.md) | 3,292 | [Expediente de 20 unidades](../premios/quimica/1961/melvin-calvin/README.md) |
+| 1961 | Fisiología o Medicina | [Georg von Békésy](1960s/georg-von-bekesy.md) | 3,600 | [Expediente de 20 unidades](../premios/medicina/1961/georg-von-bekesy/README.md) |
+| 1961 | Paz | [Dag Hammarskjöld](1960s/dag-hammarskjold.md) | 3,552 | [Expediente de 20 unidades](../premios/paz/1961/dag-hammarskjold/README.md) |
+| 1961 | Literatura | [Ivo Andrić](1960s/ivo-andric.md) | 3,504 | [Expediente de 20 unidades](../premios/literatura/1961/ivo-andric/README.md) |
+| 1962 | Física | [Lev Landau](1960s/lev-landau.md) | 3,784 | [Expediente de 20 unidades](../premios/fisica/1962/lev-landau/README.md) |
+| 1962 | Química | [Max F. Perutz](1960s/max-f-perutz.md) | 3,981 | [Expediente de 20 unidades](../premios/quimica/1962/max-f-perutz/README.md) |
+| 1962 | Química | [John C. Kendrew](1960s/john-c-kendrew.md) | 3,354 | [Expediente de 20 unidades](../premios/quimica/1962/john-c-kendrew/README.md) |
+| 1962 | Fisiología o Medicina | [Francis Crick](1960s/francis-crick.md) | 3,648 | [Expediente de 20 unidades](../premios/medicina/1962/francis-crick/README.md) |
+| 1962 | Fisiología o Medicina | [James Watson](1960s/james-watson.md) | 3,544 | [Expediente de 20 unidades](../premios/medicina/1962/james-watson/README.md) |
+| 1962 | Fisiología o Medicina | [Maurice Wilkins](1960s/maurice-wilkins.md) | 3,328 | [Expediente de 20 unidades](../premios/medicina/1962/maurice-wilkins/README.md) |
+| 1962 | Literatura | [John Steinbeck](1960s/john-steinbeck.md) | 3,572 | [Expediente de 20 unidades](../premios/literatura/1962/john-steinbeck/README.md) |
 
 ## Todas las décadas
 
@@ -341,7 +360,7 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | [1930s](1930s/README.md) | 56 | 56 |
 | [1940s](1940s/README.md) | 42 | 41 |
 | [1950s](1950s/README.md) | 72 | 72 |
-| [1960s](1960s/README.md) | 77 | 0 |
+| [1960s](1960s/README.md) | 77 | 19 |
 | [1970s](1970s/README.md) | 103 | 0 |
 | [1980s](1980s/README.md) | 95 | 0 |
 | [1990s](1990s/README.md) | 104 | 0 |

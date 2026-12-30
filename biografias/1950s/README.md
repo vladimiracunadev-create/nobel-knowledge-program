@@ -37,7 +37,7 @@
 | [Winston Churchill](winston-churchill.md) | Literatura 1953 | ✅ | 3371 |
 | [Max Born](max-born.md) | Física 1954 | ✅ | 3434 |
 | [Walther Bothe](walther-bothe.md) | Física 1954 | ✅ | 3456 |
-| [Linus Pauling](linus-pauling.md) | Química 1954, Paz 1962 | ✅ | 3727 |
+| [Linus Pauling](linus-pauling.md) | Química 1954, Paz 1962 | ✅ | 3748 |
 | [John F. Enders](john-f-enders.md) | Fisiología o Medicina 1954 | ✅ | 3259 |
 | [Thomas H. Weller](thomas-h-weller.md) | Fisiología o Medicina 1954 | ✅ | 3267 |
 | [Frederick C. Robbins](frederick-c-robbins.md) | Fisiología o Medicina 1954 | ✅ | 3766 |

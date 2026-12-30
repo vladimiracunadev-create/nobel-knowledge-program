@@ -62,9 +62,9 @@
 | [1957](1957/README.md) | Chen Ning Yang, Tsung-Dao Lee | ✅ |
 | [1958](1958/README.md) | Pavel A. Cherenkov, Il´ja M. Frank, Igor Y. Tamm | ✅ |
 | [1959](1959/README.md) | Emilio Segrè, Owen Chamberlain | ✅ |
-| [1960](1960/README.md) | Donald A. Glaser | ⬜ |
-| [1961](1961/README.md) | Robert Hofstadter, Rudolf Mössbauer | ⬜ |
-| [1962](1962/README.md) | Lev Landau | ⬜ |
+| [1960](1960/README.md) | Donald A. Glaser | ✅ |
+| [1961](1961/README.md) | Robert Hofstadter, Rudolf Mössbauer | ✅ |
+| [1962](1962/README.md) | Lev Landau | ✅ |
 | [1963](1963/README.md) | Eugene Wigner, Maria Goeppert Mayer, J. Hans D. Jensen | ⬜ |
 | [1964](1964/README.md) | Charles H. Townes, Nicolay G. Basov, Aleksandr M. Prokhorov | ⬜ |
 | [1965](1965/README.md) | Sin-Itiro Tomonaga, Julian Schwinger, Richard P. Feynman | ⬜ |

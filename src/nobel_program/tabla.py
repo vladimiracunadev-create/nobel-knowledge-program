@@ -20,7 +20,11 @@ PAISES = {
     "NZ": "Nueva Zelanda", "PL": "Polonia", "PT": "Portugal", "RO": "Rumanía", "RU": "Rusia",
     "SE": "Suecia", "SI": "Eslovenia", "SK": "Eslovaquia", "UA": "Ucrania", "US": "Estados Unidos",
     "ZA": "Sudáfrica",
+    "AZ": "Azerbaiyán", "BA": "Bosnia y Herzegovina", "BR": "Brasil", "GP": "Guadalupe",
+    "YU": "Yugoslavia", "ZW": "Zimbabue",
 }
+# Estados desaparecidos: no tienen emoji de bandera.
+SIN_BANDERA = {"YU"}
 DISCIPLINAS = {
     "phy": "⚛️ Física", "che": "🧪 Química", "chem": "🧪 Química", "med": "🧬 Medicina",
     "lit": "📖 Literatura", "pea": "🕊️ Paz", "eco": "📈 Economía",
@@ -34,7 +38,7 @@ def bandera(codigo: str) -> str:
 
 
 def pais(codigo: str) -> str:
-    return f"{bandera(codigo)} {PAISES[codigo]}"
+    return PAISES[codigo] if codigo in SIN_BANDERA else f"{bandera(codigo)} {PAISES[codigo]}"
 
 
 def edad(nacimiento: str, anio: int) -> int:
