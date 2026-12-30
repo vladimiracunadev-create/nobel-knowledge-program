@@ -1,6 +1,6 @@
 # 📖 Linus Pauling
 
-[🏠 Inicio](../../README.md) · [📖 Biografías](../README.md) · [🗂️ Década 1950s](README.md) · [🏅 Expediente Nobel Química 1954](../../premios/quimica/1954/linus-pauling/README.md) · [🕊️ Expediente Paz 1962](../../premios/paz/1962/linus-pauling/README.md) · [📅 Año 1954](../../programa/anios/1954.md)
+[🏠 Inicio](../../README.md) · [📖 Biografías](../README.md) · [🗂️ Década 1950s](README.md) · [🏅 Expediente Nobel Química 1954](../../premios/quimica/1954/linus-pauling/README.md) · [🕊️ Expediente Paz 1962](../../premios/paz/1962/linus-pauling/README.md) · [📅 Año 1954](../../programa/anios/1954.md) · [📅 Año 1962](../../programa/anios/1962.md)
 
 > **Estado: ✅ biografía redactada, pendiente de revisión externa.** Las páginas de la Fundación Nobel no se abrieron (salvo la API de datos); las fuentes usadas y lo que queda por verificar figuran al final.
 
@@ -138,11 +138,11 @@ Sus posiciones públicas fueron discutidas. La revista *National Review* lo atac
 
 ## Después del Nobel
 
-El premio le dio un altavoz. En 1955 firmó el Manifiesto Russell-Einstein. El 15 de enero de 1958 él y Ava Helen entregaron al secretario general de la ONU, Dag Hammarskjöld, una petición firmada por unos 11 000 científicos para poner fin a las pruebas nucleares. Ese año debatió en televisión con Edward Teller, publicó *No More War!* y dejó la dirección de la división de Química bajo presión de la administración de Caltech. En 1960 tuvo que comparecer ante el subcomité de Seguridad Interna del Senado.
+El premio le dio un altavoz. En 1955 firmó el Manifiesto Russell-Einstein. El 15 de enero de 1958 él y Ava Helen entregaron al secretario general de la ONU, Dag Hammarskjöld, una petición para poner fin a las pruebas nucleares, firmada entonces por unos 9 200 científicos y que llegó a reunir unas 11 000 adhesiones. Ese año debatió en televisión con Edward Teller, publicó *No More War!* y dejó la dirección de la división de Química bajo presión de la administración de Caltech. En 1960 tuvo que comparecer ante el subcomité de Seguridad Interna del Senado.
 
 El 10 de octubre de 1963, el día en que entraba en vigor el tratado de prohibición parcial de pruebas, se anunció que recibía el Premio Nobel de la Paz correspondiente a 1962. Es la única persona con dos premios Nobel no compartidos. El análisis de ese premio queda para su [expediente de Paz 1962](../../premios/paz/1962/linus-pauling/README.md).
 
-En 1964 dejó Caltech. Trabajó en el Center for the Study of Democratic Institutions entre 1963 y 1967, en la Universidad de California en San Diego de 1967 a 1969 y en Stanford de 1969 a 1973. Siguió haciendo ciencia: con Émile Zuckerkandl había propuesto a comienzos de los sesenta que las diferencias entre proteínas de especies distintas podían usarse como un reloj molecular de la evolución, y desde 1965 publicó un modelo del núcleo atómico que no se incorporó a la física nuclear habitual. En 1973 cofundó en California el instituto de medicina ortomolecular que después se llamó Linus Pauling Institute of Science and Medicine. En 1975 recibió la Medalla Nacional de Ciencia. Ava Helen murió en 1981. Pauling publicó en 1986 *How to Live Longer and Feel Better* y siguió activo en su rancho de Big Sur, California, donde murió de cáncer de próstata el 19 de agosto de 1994, a los 93 años.
+En octubre de 1963, una semana después del anuncio, comunicó que dejaba Caltech. Trabajó en el Center for the Study of Democratic Institutions entre 1963 y 1967, en la Universidad de California en San Diego de 1967 a 1969 y en Stanford de 1969 a 1973. Siguió haciendo ciencia: con Émile Zuckerkandl había propuesto a comienzos de los sesenta que las diferencias entre proteínas de especies distintas podían usarse como un reloj molecular de la evolución, y desde 1965 publicó un modelo del núcleo atómico que no se incorporó a la física nuclear habitual. En 1973 cofundó en California el instituto de medicina ortomolecular que después se llamó Linus Pauling Institute of Science and Medicine. En 1975 recibió la Medalla Nacional de Ciencia. Ava Helen murió en 1981. Pauling publicó en 1986 *How to Live Longer and Feel Better* y siguió activo en su rancho de Big Sur, California, donde murió de cáncer de próstata el 19 de agosto de 1994, a los 93 años.
 
 ## Legado
 
