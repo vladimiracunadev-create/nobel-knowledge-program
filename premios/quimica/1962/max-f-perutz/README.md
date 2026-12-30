@@ -1,13 +1,14 @@
-<!-- generado:nobel-scaffold -->
-# 🧪 Química 1962 — Max F. Perutz
+# 🧪 Química 1962 — Max F. Perutz · La forma de la hemoglobina
 
-> **Estado pedagógico: ⬜ NO INICIADO.** Esta carpeta es un espacio listo para el expediente de 20 unidades. Los datos de abajo son la ficha oficial; **no es una explicación profunda** hasta que las unidades existan y pasen revisión.
+**Estado:** expediente desarrollado, pendiente de revisión externa. **Tipo de contenido:** guía didáctica de 20 unidades basada en análisis de fuentes, razonamiento y cálculos; sin procedimientos de laboratorio ni consejo médico.
+
+**Importante — tres fechas:** el **trabajo** reconocido va de **1953** (reemplazo isomorfo) a **1959-1960** (primeros mapas de la hemoglobina y la mioglobina); el **premio** es el de la edición de **1962**; la **ceremonia** se celebró el **10 de diciembre de 1962**. El mecanismo cooperativo (1970) es posterior y no formó parte del premio.
 
 [🏠 Inicio](../../../../README.md) · [📅 Año 1962](../../../../programa/anios/1962.md) · [🏅 Premio 1962](../README.md) · [🗂️ Química](../../../../premios/quimica/README.md)
 
 ## 📖 Biografía y línea de vida
 
-[Lee la biografía completa de Max F. Perutz](../../../../biografias/1960s/max-f-perutz.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
+[📖 Biografía de Max F. Perutz](../../../../biografias/1960s/max-f-perutz.md): conviene leerla **antes** de estudiar este expediente.
 
 ![Línea de vida de Max F. Perutz](../../../../assets/diagramas/biografias/max-f-perutz.svg)
 
@@ -33,43 +34,38 @@
 
 - [John C. Kendrew](../john-c-kendrew/README.md)
 
-## Mapa de las 20 unidades
+## Itinerario completo
 
-![Mapa de las 20 unidades](../../../../assets/diagramas/mapa-20-unidades.svg)
+| Unidad | Tema |
+|---|---|
+| [01](unidad-01.md) | Introducción: ¿cómo se ve una molécula que nadie puede mirar? |
+| [02](unidad-02.md) | Contexto: de la química de las proteínas a la biología molecular |
+| [03](unidad-03.md) | Galardonado y red: quién hizo el trabajo |
+| [04](unidad-04.md) | Antes del avance: cristales, manchas y un muro |
+| [05](unidad-05.md) | El problema original: recuperar las fases |
+| [06](unidad-06.md) | Fundamentos: proteína, difracción, fase y resolución |
+| [07](unidad-07.md) | Métodos: el reemplazo isomorfo, explicado sin receta |
+| [08](unidad-08.md) | Cronología: veinte años hasta un mapa, diez más hasta un mecanismo |
+| [09](unidad-09.md) | Contribución: una forma que explica una función |
+| [10](unidad-10.md) | Evidencia primaria: leer los artículos |
+| [11](unidad-11.md) | Ejemplos: curvas de oxígeno y cuentas de resolución |
+| [12](unidad-12.md) | Recepción: del asombro a la discusión |
+| [13](unidad-13.md) | Reconocimiento: qué premió el Nobel de 1962 |
+| [14](unidad-14.md) | Debates: el informe del MRC y los datos de Rosalind Franklin |
+| [15](unidad-15.md) | Límites: lo que la estructura no dice |
+| [16](unidad-16.md) | Aplicaciones: ciencia, medicina y tecnología |
+| [17](unidad-17.md) | Conexiones: antes, después y entre premios |
+| [18](unidad-18.md) | Ética e impacto: asilo, datos ajenos y dinero paciente |
+| [19](unidad-19.md) | Práctica: proyecto integrador y evaluación |
+| [20](unidad-20.md) | Síntesis y bibliografía |
 
-**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
-
-Enfoque de esta disciplina: **reacciones, estructuras, síntesis y reproducibilidad**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
-
-| # | Unidad | Qué debe resolver | Estado |
-|---:|---|---|---|
-| 01 | Introducción | resultado esperado, diagnóstico y mapa de preguntas | ⬜ pendiente |
-| 02 | Contexto | historia y debates previos, evitando presentismo | ⬜ pendiente |
-| 03 | Galardonados | biografías breves, colaboradores, redes y condiciones institucionales | ⬜ pendiente |
-| 04 | Antes del avance | problemas irresueltos y teorías entonces disponibles | ⬜ pendiente |
-| 05 | Problema original | pregunta precisa y condiciones del momento | ⬜ pendiente |
-| 06 | Fundamentos | conceptos, definiciones y supuestos necesarios | ⬜ pendiente |
-| 07 | Métodos | cómo se obtuvieron y evaluaron los argumentos o datos | ⬜ pendiente |
-| 08 | Cronología | versiones iniciales, dificultades y avances acumulativos | ⬜ pendiente |
-| 09 | Contribución | explicación profunda y articulada del fenómeno, obra o iniciativa | ⬜ pendiente |
-| 10 | Evidencia primaria | experimento, documento, obra o corpus original | ⬜ pendiente |
-| 11 | Ejemplos | problemas graduados, representaciones y errores comunes | ⬜ pendiente |
-| 12 | Recepción | réplicas, crítica, recepción literaria o efectos diplomáticos | ⬜ pendiente |
-| 13 | Reconocimiento | qué reconoció realmente el jurado y cuándo se concedió | ⬜ pendiente |
-| 14 | Debates | controversias sustentadas y diversas interpretaciones | ⬜ pendiente |
-| 15 | Límites | alcance, fallas, resultados corregidos y preguntas abiertas | ⬜ pendiente |
-| 16 | Aplicaciones | usos reales y distinción entre ciencia, tecnología e inferencia | ⬜ pendiente |
-| 17 | Conexiones | influencias antes/después y cruces entre categorías | ⬜ pendiente |
-| 18 | Ética e impacto | beneficios, daños, distribución y responsabilidades | ⬜ pendiente |
-| 19 | Práctica | proyecto, rúbrica, autoevaluación, soluciones diferenciadas | ⬜ pendiente |
-| 20 | Síntesis | explicación integradora, bibliografía y nuevas investigaciones | ⬜ pendiente |
-
-## Cómo desarrollar este expediente
-
-1. Copia la [plantilla editorial](../../../../docs/plantillas/expediente.md) y registra fuentes primarias y secundarias reales.
-2. Escribe las unidades en orden, con explicación, ejemplo, actividad y evidencia (referencia: [expediente Einstein 1921](../../../../premios/fisica/1921/einstein/README.md)).
-3. Cada afirmación factual lleva una fuente trazable; lo que no se pueda verificar se marca como pendiente, nunca se inventa.
-4. Al terminar las 20 unidades ejecuta `python scripts/nobel.py check`: el estado pasa a **desarrollado** y las matrices se actualizan solas.
-5. Enlaza el expediente en la [síntesis del año 1962](../../../../programa/anios/1962.md).
+Cada unidad incluye pregunta (salvo 19 y 20), actividad, evidencia y fuentes; lo no verificado está marcado `⚠️ pendiente de verificación`. Síntesis del año: [1962](../../../../programa/anios/1962.md).
 
 Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
+
+<!-- recursos:inicio -->
+## 📦 Recursos del expediente
+
+- [Material integral](material_integral.md): las 20 unidades en un solo archivo, con fuentes y puntos pendientes.
+- [Guía de evaluación y rúbrica](evaluaciones/guia_y_rubrica.md): diagnóstico, criterios de evidencia y autoevaluación.
+<!-- recursos:fin -->
