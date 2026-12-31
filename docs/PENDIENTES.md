@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../README.md) · [Revisión externa](REVISION_EXTERNA.md) · [Estándares de evidencia](ESTANDARES_DE_EVIDENCIA.md)
 
-Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **3769** marcas en 338 galardonados.
+Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **4003** marcas en 365 galardonados.
 
 | Año | Galardonado | Biografía | Marcas | Expediente | Marcas |
 |---:|---|---|---:|---|---:|
@@ -345,3 +345,30 @@ Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **n
 | 1962 | James Watson | [biografía](../biografias/1960s/james-watson.md) | 1 | [expediente](../premios/medicina/1962/james-watson/README.md) | 5 |
 | 1962 | Maurice Wilkins | [biografía](../biografias/1960s/maurice-wilkins.md) | 1 | [expediente](../premios/medicina/1962/maurice-wilkins/README.md) | 5 |
 | 1962 | John Steinbeck | [biografía](../biografias/1960s/john-steinbeck.md) | 1 | [expediente](../premios/literatura/1962/john-steinbeck/README.md) | 0 |
+| 1963 | Eugene Wigner | [biografía](../biografias/1960s/eugene-wigner.md) | 1 | [expediente](../premios/fisica/1963/eugene-wigner/README.md) | 6 |
+| 1963 | Maria Goeppert Mayer | [biografía](../biografias/1960s/maria-goeppert-mayer.md) | 2 | [expediente](../premios/fisica/1963/maria-goeppert-mayer/README.md) | 5 |
+| 1963 | J. Hans D. Jensen | [biografía](../biografias/1960s/j-hans-d-jensen.md) | 4 | [expediente](../premios/fisica/1963/j-hans-d-jensen/README.md) | 6 |
+| 1963 | Karl Ziegler | [biografía](../biografias/1960s/karl-ziegler.md) | 3 | [expediente](../premios/quimica/1963/karl-ziegler/README.md) | 6 |
+| 1963 | Giulio Natta | [biografía](../biografias/1960s/giulio-natta.md) | 3 | [expediente](../premios/quimica/1963/giulio-natta/README.md) | 9 |
+| 1963 | Sir John Eccles | [biografía](../biografias/1960s/sir-john-eccles.md) | 3 | [expediente](../premios/medicina/1963/sir-john-eccles/README.md) | 3 |
+| 1963 | Alan Hodgkin | [biografía](../biografias/1960s/alan-hodgkin.md) | 2 | [expediente](../premios/medicina/1963/alan-hodgkin/README.md) | 9 |
+| 1963 | Andrew Huxley | [biografía](../biografias/1960s/andrew-huxley.md) | 1 | [expediente](../premios/medicina/1963/andrew-huxley/README.md) | 9 |
+| 1963 | League of Red Cross Societies | [biografía](../biografias/1960s/league-of-red-cross-societies.md) | 7 | [expediente](../premios/paz/1963/league-of-red-cross-societies/README.md) | 1 |
+| 1963 | Giorgos Seferis | [biografía](../biografias/1960s/giorgos-seferis.md) | 4 | [expediente](../premios/literatura/1963/giorgos-seferis/README.md) | 5 |
+| 1964 | Charles H. Townes | [biografía](../biografias/1960s/charles-h-townes.md) | 2 | [expediente](../premios/fisica/1964/charles-h-townes/README.md) | 5 |
+| 1964 | Nicolay G. Basov | [biografía](../biografias/1960s/nicolay-g-basov.md) | 4 | [expediente](../premios/fisica/1964/nicolay-g-basov/README.md) | 3 |
+| 1964 | Aleksandr M. Prokhorov | [biografía](../biografias/1960s/aleksandr-m-prokhorov.md) | 8 | [expediente](../premios/fisica/1964/aleksandr-m-prokhorov/README.md) | 7 |
+| 1964 | Dorothy Crowfoot Hodgkin | [biografía](../biografias/1960s/dorothy-crowfoot-hodgkin.md) | 1 | [expediente](../premios/quimica/1964/dorothy-crowfoot-hodgkin/README.md) | 2 |
+| 1964 | Konrad Bloch | [biografía](../biografias/1960s/konrad-bloch.md) | 3 | [expediente](../premios/medicina/1964/konrad-bloch/README.md) | 6 |
+| 1964 | Feodor Lynen | [biografía](../biografias/1960s/feodor-lynen.md) | 4 | [expediente](../premios/medicina/1964/feodor-lynen/README.md) | 6 |
+| 1964 | Martin Luther King Jr. | [biografía](../biografias/1960s/martin-luther-king-jr.md) | 4 | [expediente](../premios/paz/1964/martin-luther-king-jr/README.md) | 4 |
+| 1964 | Jean-Paul Sartre | [biografía](../biografias/1960s/jean-paul-sartre.md) | 6 | [expediente](../premios/literatura/1964/jean-paul-sartre/README.md) | 4 |
+| 1965 | Sin-Itiro Tomonaga | [biografía](../biografias/1960s/sin-itiro-tomonaga.md) | 4 | [expediente](../premios/fisica/1965/sin-itiro-tomonaga/README.md) | 4 |
+| 1965 | Julian Schwinger | [biografía](../biografias/1960s/julian-schwinger.md) | 4 | [expediente](../premios/fisica/1965/julian-schwinger/README.md) | 5 |
+| 1965 | Richard P. Feynman | [biografía](../biografias/1960s/richard-p-feynman.md) | 3 | [expediente](../premios/fisica/1965/richard-p-feynman/README.md) | 4 |
+| 1965 | Robert B. Woodward | [biografía](../biografias/1960s/robert-b-woodward.md) | 7 | [expediente](../premios/quimica/1965/robert-b-woodward/README.md) | 8 |
+| 1965 | François Jacob | [biografía](../biografias/1960s/francois-jacob.md) | 1 | [expediente](../premios/medicina/1965/francois-jacob/README.md) | 5 |
+| 1965 | André Lwoff | [biografía](../biografias/1960s/andre-lwoff.md) | 7 | [expediente](../premios/medicina/1965/andre-lwoff/README.md) | 3 |
+| 1965 | Jacques Monod | [biografía](../biografias/1960s/jacques-monod.md) | 5 | [expediente](../premios/medicina/1965/jacques-monod/README.md) | 5 |
+| 1965 | United Nations Children's Fund | [biografía](../biografias/1960s/united-nations-children-s-fund.md) | 4 | [expediente](../premios/paz/1965/united-nations-children-s-fund/README.md) | 1 |
+| 1965 | Mikhail Sholokhov | [biografía](../biografias/1960s/mikhail-sholokhov.md) | 4 | [expediente](../premios/literatura/1965/mikhail-sholokhov/README.md) | 2 |

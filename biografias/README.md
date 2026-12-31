@@ -5,7 +5,7 @@
 
 Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de desarrollar su expediente Nobel. Cada expediente enlaza a la biografía y la biografía a sus expedientes.
 
-**338 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
+**365 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
 
 ## ✅ Lo que ya puedes leer
 
@@ -98,7 +98,7 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | 1915 | Literatura | [Romain Rolland](1910s/romain-rolland.md) | 3,298 | [Expediente de 20 unidades](../premios/literatura/1915/romain-rolland/README.md) |
 | 1916 | Literatura | [Verner von Heidenstam](1910s/verner-von-heidenstam.md) | 3,736 | [Expediente de 20 unidades](../premios/literatura/1916/verner-von-heidenstam/README.md) |
 | 1917 | Física | [Charles Glover Barkla](1910s/charles-glover-barkla.md) | 3,484 | [Expediente de 20 unidades](../premios/fisica/1917/charles-glover-barkla/README.md) |
-| 1917 | Paz | [International Committee of the Red Cross](1910s/international-committee-of-the-red-cross.md) | 4,227 | [Expediente de 20 unidades](../premios/paz/1917/international-committee-of-the-red-cross/README.md) |
+| 1917 | Paz | [International Committee of the Red Cross](1910s/international-committee-of-the-red-cross.md) | 4,229 | [Expediente de 20 unidades](../premios/paz/1917/international-committee-of-the-red-cross/README.md) |
 | 1917 | Literatura | [Karl Gjellerup](1910s/karl-gjellerup.md) | 3,538 | [Expediente de 20 unidades](../premios/literatura/1917/karl-gjellerup/README.md) |
 | 1917 | Literatura | [Henrik Pontoppidan](1910s/henrik-pontoppidan.md) | 3,378 | [Expediente de 20 unidades](../premios/literatura/1917/henrik-pontoppidan/README.md) |
 | 1918 | Física | [Max Planck](1910s/max-planck.md) | 4,185 | [Expediente de 20 unidades](../premios/fisica/1918/max-planck/README.md) |
@@ -349,6 +349,33 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | 1962 | Fisiología o Medicina | [James Watson](1960s/james-watson.md) | 3,544 | [Expediente de 20 unidades](../premios/medicina/1962/james-watson/README.md) |
 | 1962 | Fisiología o Medicina | [Maurice Wilkins](1960s/maurice-wilkins.md) | 3,328 | [Expediente de 20 unidades](../premios/medicina/1962/maurice-wilkins/README.md) |
 | 1962 | Literatura | [John Steinbeck](1960s/john-steinbeck.md) | 3,572 | [Expediente de 20 unidades](../premios/literatura/1962/john-steinbeck/README.md) |
+| 1963 | Física | [Eugene Wigner](1960s/eugene-wigner.md) | 3,376 | [Expediente de 20 unidades](../premios/fisica/1963/eugene-wigner/README.md) |
+| 1963 | Física | [Maria Goeppert Mayer](1960s/maria-goeppert-mayer.md) | 3,787 | [Expediente de 20 unidades](../premios/fisica/1963/maria-goeppert-mayer/README.md) |
+| 1963 | Física | [J. Hans D. Jensen](1960s/j-hans-d-jensen.md) | 3,689 | [Expediente de 20 unidades](../premios/fisica/1963/j-hans-d-jensen/README.md) |
+| 1963 | Química | [Karl Ziegler](1960s/karl-ziegler.md) | 3,837 | [Expediente de 20 unidades](../premios/quimica/1963/karl-ziegler/README.md) |
+| 1963 | Química | [Giulio Natta](1960s/giulio-natta.md) | 3,424 | [Expediente de 20 unidades](../premios/quimica/1963/giulio-natta/README.md) |
+| 1963 | Fisiología o Medicina | [Sir John Eccles](1960s/sir-john-eccles.md) | 3,924 | [Expediente de 20 unidades](../premios/medicina/1963/sir-john-eccles/README.md) |
+| 1963 | Fisiología o Medicina | [Alan Hodgkin](1960s/alan-hodgkin.md) | 3,518 | [Expediente de 20 unidades](../premios/medicina/1963/alan-hodgkin/README.md) |
+| 1963 | Fisiología o Medicina | [Andrew Huxley](1960s/andrew-huxley.md) | 3,638 | [Expediente de 20 unidades](../premios/medicina/1963/andrew-huxley/README.md) |
+| 1963 | Paz | [League of Red Cross Societies](1960s/league-of-red-cross-societies.md) | 3,512 | [Expediente de 20 unidades](../premios/paz/1963/league-of-red-cross-societies/README.md) |
+| 1963 | Literatura | [Giorgos Seferis](1960s/giorgos-seferis.md) | 3,379 | [Expediente de 20 unidades](../premios/literatura/1963/giorgos-seferis/README.md) |
+| 1964 | Física | [Charles H. Townes](1960s/charles-h-townes.md) | 3,280 | [Expediente de 20 unidades](../premios/fisica/1964/charles-h-townes/README.md) |
+| 1964 | Física | [Nicolay G. Basov](1960s/nicolay-g-basov.md) | 3,614 | [Expediente de 20 unidades](../premios/fisica/1964/nicolay-g-basov/README.md) |
+| 1964 | Física | [Aleksandr M. Prokhorov](1960s/aleksandr-m-prokhorov.md) | 3,361 | [Expediente de 20 unidades](../premios/fisica/1964/aleksandr-m-prokhorov/README.md) |
+| 1964 | Química | [Dorothy Crowfoot Hodgkin](1960s/dorothy-crowfoot-hodgkin.md) | 3,447 | [Expediente de 20 unidades](../premios/quimica/1964/dorothy-crowfoot-hodgkin/README.md) |
+| 1964 | Fisiología o Medicina | [Konrad Bloch](1960s/konrad-bloch.md) | 3,416 | [Expediente de 20 unidades](../premios/medicina/1964/konrad-bloch/README.md) |
+| 1964 | Fisiología o Medicina | [Feodor Lynen](1960s/feodor-lynen.md) | 3,519 | [Expediente de 20 unidades](../premios/medicina/1964/feodor-lynen/README.md) |
+| 1964 | Paz | [Martin Luther King Jr.](1960s/martin-luther-king-jr.md) | 3,775 | [Expediente de 20 unidades](../premios/paz/1964/martin-luther-king-jr/README.md) |
+| 1964 | Literatura | [Jean-Paul Sartre](1960s/jean-paul-sartre.md) | 3,627 | [Expediente de 20 unidades](../premios/literatura/1964/jean-paul-sartre/README.md) |
+| 1965 | Física | [Sin-Itiro Tomonaga](1960s/sin-itiro-tomonaga.md) | 3,668 | [Expediente de 20 unidades](../premios/fisica/1965/sin-itiro-tomonaga/README.md) |
+| 1965 | Física | [Julian Schwinger](1960s/julian-schwinger.md) | 3,741 | [Expediente de 20 unidades](../premios/fisica/1965/julian-schwinger/README.md) |
+| 1965 | Física | [Richard P. Feynman](1960s/richard-p-feynman.md) | 3,664 | [Expediente de 20 unidades](../premios/fisica/1965/richard-p-feynman/README.md) |
+| 1965 | Química | [Robert B. Woodward](1960s/robert-b-woodward.md) | 3,452 | [Expediente de 20 unidades](../premios/quimica/1965/robert-b-woodward/README.md) |
+| 1965 | Fisiología o Medicina | [François Jacob](1960s/francois-jacob.md) | 3,369 | [Expediente de 20 unidades](../premios/medicina/1965/francois-jacob/README.md) |
+| 1965 | Fisiología o Medicina | [André Lwoff](1960s/andre-lwoff.md) | 3,362 | [Expediente de 20 unidades](../premios/medicina/1965/andre-lwoff/README.md) |
+| 1965 | Fisiología o Medicina | [Jacques Monod](1960s/jacques-monod.md) | 3,518 | [Expediente de 20 unidades](../premios/medicina/1965/jacques-monod/README.md) |
+| 1965 | Paz | [United Nations Children's Fund](1960s/united-nations-children-s-fund.md) | 3,657 | [Expediente de 20 unidades](../premios/paz/1965/united-nations-children-s-fund/README.md) |
+| 1965 | Literatura | [Mikhail Sholokhov](1960s/mikhail-sholokhov.md) | 3,641 | [Expediente de 20 unidades](../premios/literatura/1965/mikhail-sholokhov/README.md) |
 
 ## Todas las décadas
 
@@ -360,7 +387,7 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | [1930s](1930s/README.md) | 56 | 56 |
 | [1940s](1940s/README.md) | 42 | 41 |
 | [1950s](1950s/README.md) | 72 | 72 |
-| [1960s](1960s/README.md) | 77 | 19 |
+| [1960s](1960s/README.md) | 77 | 46 |
 | [1970s](1970s/README.md) | 103 | 0 |
 | [1980s](1980s/README.md) | 95 | 0 |
 | [1990s](1990s/README.md) | 104 | 0 |

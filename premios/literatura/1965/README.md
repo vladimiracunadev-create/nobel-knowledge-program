@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../../../README.md) · [📅 Integración del año 1965](../../../programa/anios/1965.md) · [🗂️ Todos los premios de Literatura](../README.md) · [← 1964](../1964/README.md) · [1966 →](../1966/README.md)
 
-**Estado del expediente:** ⬜ andamiaje (carpetas listas)
+**Estado del expediente:** ✅ desarrollado
 **Fuente oficial:** <https://www.nobelprize.org/prizes/literature/1965/summary/>
 **Identificador:** `1965-lit`
 

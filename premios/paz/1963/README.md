@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../../../README.md) · [📅 Integración del año 1963](../../../programa/anios/1963.md) · [🗂️ Todos los premios de Paz](../README.md) · [← 1962](../1962/README.md) · [1964 →](../1964/README.md)
 
-**Estado del expediente:** ⬜ andamiaje (carpetas listas)
+**Estado del expediente:** ✅ desarrollado
 **Fuente oficial:** <https://www.nobelprize.org/prizes/peace/1963/summary/>
 **Identificador:** `1963-pea`
 

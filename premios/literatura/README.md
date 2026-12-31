@@ -81,9 +81,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1960](1960/README.md) | Saint-John Perse | ✅ |
 | [1961](1961/README.md) | Ivo Andrić | ✅ |
 | [1962](1962/README.md) | John Steinbeck | ✅ |
-| [1963](1963/README.md) | Giorgos Seferis | ⬜ |
-| [1964](1964/README.md) | Jean-Paul Sartre | ⬜ |
-| [1965](1965/README.md) | Mikhail Sholokhov | ⬜ |
+| [1963](1963/README.md) | Giorgos Seferis | ✅ |
+| [1964](1964/README.md) | Jean-Paul Sartre | ✅ |
+| [1965](1965/README.md) | Mikhail Sholokhov | ✅ |
 | [1966](1966/README.md) | Shmuel Agnon, Nelly Sachs | ⬜ |
 | [1967](1967/README.md) | Miguel Angel Asturias | ⬜ |
 | [1968](1968/README.md) | Yasunari Kawabata | ⬜ |

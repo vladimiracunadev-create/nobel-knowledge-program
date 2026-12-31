@@ -81,9 +81,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1960](1960/README.md) | Sir Frank Macfarlane Burnet, Peter Medawar | ✅ |
 | [1961](1961/README.md) | Georg von Békésy | ✅ |
 | [1962](1962/README.md) | Francis Crick, James Watson, Maurice Wilkins | ✅ |
-| [1963](1963/README.md) | Sir John Eccles, Alan Hodgkin, Andrew Huxley | ⬜ |
-| [1964](1964/README.md) | Konrad Bloch, Feodor Lynen | ⬜ |
-| [1965](1965/README.md) | François Jacob, André Lwoff, Jacques Monod | ⬜ |
+| [1963](1963/README.md) | Sir John Eccles, Alan Hodgkin, Andrew Huxley | ✅ |
+| [1964](1964/README.md) | Konrad Bloch, Feodor Lynen | ✅ |
+| [1965](1965/README.md) | François Jacob, André Lwoff, Jacques Monod | ✅ |
 | [1966](1966/README.md) | Peyton Rous, Charles B. Huggins | ⬜ |
 | [1967](1967/README.md) | Ragnar Granit, Keffer Hartline, George Wald | ⬜ |
 | [1968](1968/README.md) | Robert W. Holley, H. Gobind Khorana, Marshall W. Nirenberg | ⬜ |

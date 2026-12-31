@@ -65,9 +65,9 @@
 | [1960](1960/README.md) | Donald A. Glaser | ✅ |
 | [1961](1961/README.md) | Robert Hofstadter, Rudolf Mössbauer | ✅ |
 | [1962](1962/README.md) | Lev Landau | ✅ |
-| [1963](1963/README.md) | Eugene Wigner, Maria Goeppert Mayer, J. Hans D. Jensen | ⬜ |
-| [1964](1964/README.md) | Charles H. Townes, Nicolay G. Basov, Aleksandr M. Prokhorov | ⬜ |
-| [1965](1965/README.md) | Sin-Itiro Tomonaga, Julian Schwinger, Richard P. Feynman | ⬜ |
+| [1963](1963/README.md) | Eugene Wigner, Maria Goeppert Mayer, J. Hans D. Jensen | ✅ |
+| [1964](1964/README.md) | Charles H. Townes, Nicolay G. Basov, Aleksandr M. Prokhorov | ✅ |
+| [1965](1965/README.md) | Sin-Itiro Tomonaga, Julian Schwinger, Richard P. Feynman | ✅ |
 | [1966](1966/README.md) | Alfred Kastler | ⬜ |
 | [1967](1967/README.md) | Hans Bethe | ⬜ |
 | [1968](1968/README.md) | Luis Alvarez | ⬜ |

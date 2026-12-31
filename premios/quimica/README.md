@@ -81,9 +81,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1960](1960/README.md) | Willard F. Libby | ✅ |
 | [1961](1961/README.md) | Melvin Calvin | ✅ |
 | [1962](1962/README.md) | Max F. Perutz, John C. Kendrew | ✅ |
-| [1963](1963/README.md) | Karl Ziegler, Giulio Natta | ⬜ |
-| [1964](1964/README.md) | Dorothy Crowfoot Hodgkin | ⬜ |
-| [1965](1965/README.md) | Robert B. Woodward | ⬜ |
+| [1963](1963/README.md) | Karl Ziegler, Giulio Natta | ✅ |
+| [1964](1964/README.md) | Dorothy Crowfoot Hodgkin | ✅ |
+| [1965](1965/README.md) | Robert B. Woodward | ✅ |
 | [1966](1966/README.md) | Robert S. Mulliken | ⬜ |
 | [1967](1967/README.md) | Manfred Eigen, Ronald G.W. Norrish, George Porter | ⬜ |
 | [1968](1968/README.md) | Lars Onsager | ⬜ |

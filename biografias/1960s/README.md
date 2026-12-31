@@ -26,33 +26,33 @@
 | [James Watson](james-watson.md) | Fisiología o Medicina 1962 | ✅ | 3544 |
 | [Maurice Wilkins](maurice-wilkins.md) | Fisiología o Medicina 1962 | ✅ | 3328 |
 | [John Steinbeck](john-steinbeck.md) | Literatura 1962 | ✅ | 3572 |
-| [Eugene Wigner](eugene-wigner.md) | Física 1963 | ⬜ | — |
-| [Maria Goeppert Mayer](maria-goeppert-mayer.md) | Física 1963 | ⬜ | — |
-| [J. Hans D. Jensen](j-hans-d-jensen.md) | Física 1963 | ⬜ | — |
-| [Karl Ziegler](karl-ziegler.md) | Química 1963 | ⬜ | — |
-| [Giulio Natta](giulio-natta.md) | Química 1963 | ⬜ | — |
-| [Sir John Eccles](sir-john-eccles.md) | Fisiología o Medicina 1963 | ⬜ | — |
-| [Alan Hodgkin](alan-hodgkin.md) | Fisiología o Medicina 1963 | ⬜ | — |
-| [Andrew Huxley](andrew-huxley.md) | Fisiología o Medicina 1963 | ⬜ | — |
-| [League of Red Cross Societies](league-of-red-cross-societies.md) | Paz 1963 | ⬜ | — |
-| [Giorgos Seferis](giorgos-seferis.md) | Literatura 1963 | ⬜ | — |
-| [Charles H. Townes](charles-h-townes.md) | Física 1964 | ⬜ | — |
-| [Nicolay G. Basov](nicolay-g-basov.md) | Física 1964 | ⬜ | — |
-| [Aleksandr M. Prokhorov](aleksandr-m-prokhorov.md) | Física 1964 | ⬜ | — |
-| [Dorothy Crowfoot Hodgkin](dorothy-crowfoot-hodgkin.md) | Química 1964 | ⬜ | — |
-| [Konrad Bloch](konrad-bloch.md) | Fisiología o Medicina 1964 | ⬜ | — |
-| [Feodor Lynen](feodor-lynen.md) | Fisiología o Medicina 1964 | ⬜ | — |
-| [Martin Luther King Jr.](martin-luther-king-jr.md) | Paz 1964 | ⬜ | — |
-| [Jean-Paul Sartre](jean-paul-sartre.md) | Literatura 1964 | ⬜ | — |
-| [Sin-Itiro Tomonaga](sin-itiro-tomonaga.md) | Física 1965 | ⬜ | — |
-| [Julian Schwinger](julian-schwinger.md) | Física 1965 | ⬜ | — |
-| [Richard P. Feynman](richard-p-feynman.md) | Física 1965 | ⬜ | — |
-| [Robert B. Woodward](robert-b-woodward.md) | Química 1965 | ⬜ | — |
-| [François Jacob](francois-jacob.md) | Fisiología o Medicina 1965 | ⬜ | — |
-| [André Lwoff](andre-lwoff.md) | Fisiología o Medicina 1965 | ⬜ | — |
-| [Jacques Monod](jacques-monod.md) | Fisiología o Medicina 1965 | ⬜ | — |
-| [United Nations Children's Fund](united-nations-children-s-fund.md) | Paz 1965 | ⬜ | — |
-| [Mikhail Sholokhov](mikhail-sholokhov.md) | Literatura 1965 | ⬜ | — |
+| [Eugene Wigner](eugene-wigner.md) | Física 1963 | ✅ | 3376 |
+| [Maria Goeppert Mayer](maria-goeppert-mayer.md) | Física 1963 | ✅ | 3787 |
+| [J. Hans D. Jensen](j-hans-d-jensen.md) | Física 1963 | ✅ | 3689 |
+| [Karl Ziegler](karl-ziegler.md) | Química 1963 | ✅ | 3837 |
+| [Giulio Natta](giulio-natta.md) | Química 1963 | ✅ | 3424 |
+| [Sir John Eccles](sir-john-eccles.md) | Fisiología o Medicina 1963 | ✅ | 3924 |
+| [Alan Hodgkin](alan-hodgkin.md) | Fisiología o Medicina 1963 | ✅ | 3518 |
+| [Andrew Huxley](andrew-huxley.md) | Fisiología o Medicina 1963 | ✅ | 3638 |
+| [League of Red Cross Societies](league-of-red-cross-societies.md) | Paz 1963 | ✅ | 3512 |
+| [Giorgos Seferis](giorgos-seferis.md) | Literatura 1963 | ✅ | 3379 |
+| [Charles H. Townes](charles-h-townes.md) | Física 1964 | ✅ | 3280 |
+| [Nicolay G. Basov](nicolay-g-basov.md) | Física 1964 | ✅ | 3614 |
+| [Aleksandr M. Prokhorov](aleksandr-m-prokhorov.md) | Física 1964 | ✅ | 3361 |
+| [Dorothy Crowfoot Hodgkin](dorothy-crowfoot-hodgkin.md) | Química 1964 | ✅ | 3447 |
+| [Konrad Bloch](konrad-bloch.md) | Fisiología o Medicina 1964 | ✅ | 3416 |
+| [Feodor Lynen](feodor-lynen.md) | Fisiología o Medicina 1964 | ✅ | 3519 |
+| [Martin Luther King Jr.](martin-luther-king-jr.md) | Paz 1964 | ✅ | 3775 |
+| [Jean-Paul Sartre](jean-paul-sartre.md) | Literatura 1964 | ✅ | 3627 |
+| [Sin-Itiro Tomonaga](sin-itiro-tomonaga.md) | Física 1965 | ✅ | 3668 |
+| [Julian Schwinger](julian-schwinger.md) | Física 1965 | ✅ | 3741 |
+| [Richard P. Feynman](richard-p-feynman.md) | Física 1965 | ✅ | 3664 |
+| [Robert B. Woodward](robert-b-woodward.md) | Química 1965 | ✅ | 3452 |
+| [François Jacob](francois-jacob.md) | Fisiología o Medicina 1965 | ✅ | 3369 |
+| [André Lwoff](andre-lwoff.md) | Fisiología o Medicina 1965 | ✅ | 3362 |
+| [Jacques Monod](jacques-monod.md) | Fisiología o Medicina 1965 | ✅ | 3518 |
+| [United Nations Children's Fund](united-nations-children-s-fund.md) | Paz 1965 | ✅ | 3657 |
+| [Mikhail Sholokhov](mikhail-sholokhov.md) | Literatura 1965 | ✅ | 3641 |
 | [Alfred Kastler](alfred-kastler.md) | Física 1966 | ⬜ | — |
 | [Robert S. Mulliken](robert-s-mulliken.md) | Química 1966 | ⬜ | — |
 | [Peyton Rous](peyton-rous.md) | Fisiología o Medicina 1966 | ⬜ | — |

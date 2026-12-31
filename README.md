@@ -48,7 +48,7 @@ No tienes que recorrer 126 años. **[Empieza aquí](docs/EMPIEZA-AQUI.md)**: eli
 
 ## ✅ Qué puedes leer hoy
 
-Hay **338 biografías** (3 200–5 300 palabras) y **341 expedientes de 20 unidades**. El resto de carpetas son andamiaje con la ficha oficial, listo para desarrollarse.
+Hay **365 biografías** (3 200–5 300 palabras) y **369 expedientes de 20 unidades**. El resto de carpetas son andamiaje con la ficha oficial, listo para desarrollarse.
 
 <!-- tabla:inicio -->
 | Año | Premio | Galardonado | Nació en | Nacionalidad | Edad | Biografía | Expediente (20 unidades) |
@@ -394,11 +394,39 @@ Hay **338 biografías** (3 200–5 300 palabras) y **341 expedientes de 20 unida
 | 1962 | 🧬 Medicina | Maurice Wilkins | 🇳🇿 Nueva Zelanda | 🇬🇧 Reino Unido | 45 | [leer](biografias/1960s/maurice-wilkins.md) | [abrir](premios/medicina/1962/maurice-wilkins/README.md) |
 | 1962 | 📖 Literatura | John Steinbeck | 🇺🇸 Estados Unidos | 🇺🇸 Estados Unidos | 60 | [leer](biografias/1960s/john-steinbeck.md) | [abrir](premios/literatura/1962/john-steinbeck/README.md) |
 | 1962 | 🕊️ Paz | Linus Pauling | 🇺🇸 Estados Unidos | 🇺🇸 Estados Unidos | 61 | [leer](biografias/1950s/linus-pauling.md) | [abrir](premios/paz/1962/linus-pauling/README.md) |
+| 1963 | ⚛️ Física | Eugene Wigner | 🇭🇺 Hungría <sub>(entonces Austria-Hungría)</sub> | 🇺🇸 Estados Unidos | 61 | [leer](biografias/1960s/eugene-wigner.md) | [abrir](premios/fisica/1963/eugene-wigner/README.md) |
+| 1963 | ⚛️ Física | Maria Goeppert Mayer | 🇵🇱 Polonia <sub>(entonces Alemania)</sub> | 🇺🇸 Estados Unidos | 57 | [leer](biografias/1960s/maria-goeppert-mayer.md) | [abrir](premios/fisica/1963/maria-goeppert-mayer/README.md) |
+| 1963 | ⚛️ Física | J. Hans D. Jensen | 🇩🇪 Alemania | 🇩🇪 Alemania | 56 | [leer](biografias/1960s/j-hans-d-jensen.md) | [abrir](premios/fisica/1963/j-hans-d-jensen/README.md) |
+| 1963 | 🧪 Química | Karl Ziegler | 🇩🇪 Alemania | 🇩🇪 Alemania | 65 | [leer](biografias/1960s/karl-ziegler.md) | [abrir](premios/quimica/1963/karl-ziegler/README.md) |
+| 1963 | 🧪 Química | Giulio Natta | 🇮🇹 Italia | 🇮🇹 Italia | 60 | [leer](biografias/1960s/giulio-natta.md) | [abrir](premios/quimica/1963/giulio-natta/README.md) |
+| 1963 | 🧬 Medicina | Sir John Eccles | 🇦🇺 Australia | 🇦🇺 Australia | 60 | [leer](biografias/1960s/sir-john-eccles.md) | [abrir](premios/medicina/1963/sir-john-eccles/README.md) |
+| 1963 | 🧬 Medicina | Alan Hodgkin | 🇬🇧 Reino Unido | 🇬🇧 Reino Unido | 49 | [leer](biografias/1960s/alan-hodgkin.md) | [abrir](premios/medicina/1963/alan-hodgkin/README.md) |
+| 1963 | 🧬 Medicina | Andrew Huxley | 🇬🇧 Reino Unido | 🇬🇧 Reino Unido | 46 | [leer](biografias/1960s/andrew-huxley.md) | [abrir](premios/medicina/1963/andrew-huxley/README.md) |
+| 1963 | 📖 Literatura | Giorgos Seferis | 🇹🇷 Turquía <sub>(entonces Imperio otomano)</sub> | 🇬🇷 Grecia | 63 | [leer](biografias/1960s/giorgos-seferis.md) | [abrir](premios/literatura/1963/giorgos-seferis/README.md) |
+| 1963 | 🕊️ Paz | International Committee of the Red Cross | — (organización) | — | — | [leer](biografias/1910s/international-committee-of-the-red-cross.md) | [abrir](premios/paz/1963/international-committee-of-the-red-cross/README.md) |
+| 1963 | 🕊️ Paz | League of Red Cross Societies | — (organización) | — | — | [leer](biografias/1960s/league-of-red-cross-societies.md) | [abrir](premios/paz/1963/league-of-red-cross-societies/README.md) |
+| 1964 | ⚛️ Física | Charles H. Townes | 🇺🇸 Estados Unidos | 🇺🇸 Estados Unidos | 49 | [leer](biografias/1960s/charles-h-townes.md) | [abrir](premios/fisica/1964/charles-h-townes/README.md) |
+| 1964 | ⚛️ Física | Nicolay G. Basov | 🇷🇺 Rusia <sub>(entonces Rusia Soviética)</sub> | 🇷🇺 Rusia | 41 | [leer](biografias/1960s/nicolay-g-basov.md) | [abrir](premios/fisica/1964/nicolay-g-basov/README.md) |
+| 1964 | ⚛️ Física | Aleksandr M. Prokhorov | 🇦🇺 Australia | 🇷🇺 Rusia | 48 | [leer](biografias/1960s/aleksandr-m-prokhorov.md) | [abrir](premios/fisica/1964/aleksandr-m-prokhorov/README.md) |
+| 1964 | 🧪 Química | Dorothy Crowfoot Hodgkin | 🇪🇬 Egipto | 🇬🇧 Reino Unido | 54 | [leer](biografias/1960s/dorothy-crowfoot-hodgkin.md) | [abrir](premios/quimica/1964/dorothy-crowfoot-hodgkin/README.md) |
+| 1964 | 🧬 Medicina | Konrad Bloch | 🇵🇱 Polonia <sub>(entonces Alemania)</sub> | 🇺🇸 Estados Unidos | 52 | [leer](biografias/1960s/konrad-bloch.md) | [abrir](premios/medicina/1964/konrad-bloch/README.md) |
+| 1964 | 🧬 Medicina | Feodor Lynen | 🇩🇪 Alemania | 🇩🇪 Alemania | 53 | [leer](biografias/1960s/feodor-lynen.md) | [abrir](premios/medicina/1964/feodor-lynen/README.md) |
+| 1964 | 📖 Literatura | Jean-Paul Sartre | 🇫🇷 Francia | 🇫🇷 Francia | 59 | [leer](biografias/1960s/jean-paul-sartre.md) | [abrir](premios/literatura/1964/jean-paul-sartre/README.md) |
+| 1964 | 🕊️ Paz | Martin Luther King Jr. | 🇺🇸 Estados Unidos | 🇺🇸 Estados Unidos | 35 | [leer](biografias/1960s/martin-luther-king-jr.md) | [abrir](premios/paz/1964/martin-luther-king-jr/README.md) |
+| 1965 | ⚛️ Física | Sin-Itiro Tomonaga | 🇯🇵 Japón | 🇯🇵 Japón | 59 | [leer](biografias/1960s/sin-itiro-tomonaga.md) | [abrir](premios/fisica/1965/sin-itiro-tomonaga/README.md) |
+| 1965 | ⚛️ Física | Julian Schwinger | 🇺🇸 Estados Unidos | 🇺🇸 Estados Unidos | 47 | [leer](biografias/1960s/julian-schwinger.md) | [abrir](premios/fisica/1965/julian-schwinger/README.md) |
+| 1965 | ⚛️ Física | Richard P. Feynman | 🇺🇸 Estados Unidos | 🇺🇸 Estados Unidos | 47 | [leer](biografias/1960s/richard-p-feynman.md) | [abrir](premios/fisica/1965/richard-p-feynman/README.md) |
+| 1965 | 🧪 Química | Robert B. Woodward | 🇺🇸 Estados Unidos | 🇺🇸 Estados Unidos | 48 | [leer](biografias/1960s/robert-b-woodward.md) | [abrir](premios/quimica/1965/robert-b-woodward/README.md) |
+| 1965 | 🧬 Medicina | François Jacob | 🇫🇷 Francia | 🇫🇷 Francia | 45 | [leer](biografias/1960s/francois-jacob.md) | [abrir](premios/medicina/1965/francois-jacob/README.md) |
+| 1965 | 🧬 Medicina | André Lwoff | 🇫🇷 Francia | 🇫🇷 Francia | 63 | [leer](biografias/1960s/andre-lwoff.md) | [abrir](premios/medicina/1965/andre-lwoff/README.md) |
+| 1965 | 🧬 Medicina | Jacques Monod | 🇫🇷 Francia | 🇫🇷 Francia | 55 | [leer](biografias/1960s/jacques-monod.md) | [abrir](premios/medicina/1965/jacques-monod/README.md) |
+| 1965 | 📖 Literatura | Mikhail Sholokhov | 🇷🇺 Rusia | 🇷🇺 Rusia | 60 | [leer](biografias/1960s/mikhail-sholokhov.md) | [abrir](premios/literatura/1965/mikhail-sholokhov/README.md) |
+| 1965 | 🕊️ Paz | United Nations Children's Fund | — (organización) | — | — | [leer](biografias/1960s/united-nations-children-s-fund.md) | [abrir](premios/paz/1965/united-nations-children-s-fund/README.md) |
 
 **Cómo leerla:** «Nació en» usa las fronteras actuales (y entre paréntesis, el Estado de entonces); la nacionalidad es la que tenía al recibir el premio y está [curada a mano](data/curado/README.md), pendiente de verificación externa; la edad es la cumplida el 10 de diciembre del año del premio.
 <!-- tabla:fin -->
 
-Síntesis de cada año: [1901](programa/anios/1901.md) · [1902](programa/anios/1902.md) · [1903](programa/anios/1903.md) · [1904](programa/anios/1904.md) · [1905](programa/anios/1905.md) · [1906](programa/anios/1906.md) · [1907](programa/anios/1907.md) · [1908](programa/anios/1908.md) · [1909](programa/anios/1909.md) · [1910](programa/anios/1910.md) · [1911](programa/anios/1911.md) · [1912](programa/anios/1912.md) · [1913](programa/anios/1913.md) · [1914](programa/anios/1914.md) · [1915](programa/anios/1915.md) · [1916](programa/anios/1916.md) · [1917](programa/anios/1917.md) · [1918](programa/anios/1918.md) · [1919](programa/anios/1919.md) · [1920](programa/anios/1920.md) · [1921](programa/anios/1921.md) · [1922](programa/anios/1922.md) · [1923](programa/anios/1923.md) · [1924](programa/anios/1924.md) · [1925](programa/anios/1925.md) · [1926](programa/anios/1926.md) · [1927](programa/anios/1927.md) · [1928](programa/anios/1928.md) · [1929](programa/anios/1929.md) · [1930](programa/anios/1930.md) · [1931](programa/anios/1931.md) · [1932](programa/anios/1932.md) · [1933](programa/anios/1933.md) · [1934](programa/anios/1934.md) · [1935](programa/anios/1935.md) · [1936](programa/anios/1936.md) · [1937](programa/anios/1937.md) · [1938](programa/anios/1938.md) · [1939](programa/anios/1939.md) · [1940](programa/anios/1940.md) · [1941](programa/anios/1941.md) · [1942](programa/anios/1942.md) · [1943](programa/anios/1943.md) · [1944](programa/anios/1944.md) · [1945](programa/anios/1945.md) · [1946](programa/anios/1946.md) · [1947](programa/anios/1947.md) · [1948](programa/anios/1948.md) · [1949](programa/anios/1949.md) · [1950](programa/anios/1950.md) · [1951](programa/anios/1951.md) · [1952](programa/anios/1952.md) · [1953](programa/anios/1953.md) · [1954](programa/anios/1954.md) · [1955](programa/anios/1955.md) · [1956](programa/anios/1956.md) · [1957](programa/anios/1957.md) · [1958](programa/anios/1958.md) · [1959](programa/anios/1959.md) · [1960](programa/anios/1960.md) · [1961](programa/anios/1961.md) · [1962](programa/anios/1962.md). Todo está pendiente de revisión externa.
+Síntesis de cada año: [1901](programa/anios/1901.md) · [1902](programa/anios/1902.md) · [1903](programa/anios/1903.md) · [1904](programa/anios/1904.md) · [1905](programa/anios/1905.md) · [1906](programa/anios/1906.md) · [1907](programa/anios/1907.md) · [1908](programa/anios/1908.md) · [1909](programa/anios/1909.md) · [1910](programa/anios/1910.md) · [1911](programa/anios/1911.md) · [1912](programa/anios/1912.md) · [1913](programa/anios/1913.md) · [1914](programa/anios/1914.md) · [1915](programa/anios/1915.md) · [1916](programa/anios/1916.md) · [1917](programa/anios/1917.md) · [1918](programa/anios/1918.md) · [1919](programa/anios/1919.md) · [1920](programa/anios/1920.md) · [1921](programa/anios/1921.md) · [1922](programa/anios/1922.md) · [1923](programa/anios/1923.md) · [1924](programa/anios/1924.md) · [1925](programa/anios/1925.md) · [1926](programa/anios/1926.md) · [1927](programa/anios/1927.md) · [1928](programa/anios/1928.md) · [1929](programa/anios/1929.md) · [1930](programa/anios/1930.md) · [1931](programa/anios/1931.md) · [1932](programa/anios/1932.md) · [1933](programa/anios/1933.md) · [1934](programa/anios/1934.md) · [1935](programa/anios/1935.md) · [1936](programa/anios/1936.md) · [1937](programa/anios/1937.md) · [1938](programa/anios/1938.md) · [1939](programa/anios/1939.md) · [1940](programa/anios/1940.md) · [1941](programa/anios/1941.md) · [1942](programa/anios/1942.md) · [1943](programa/anios/1943.md) · [1944](programa/anios/1944.md) · [1945](programa/anios/1945.md) · [1946](programa/anios/1946.md) · [1947](programa/anios/1947.md) · [1948](programa/anios/1948.md) · [1949](programa/anios/1949.md) · [1950](programa/anios/1950.md) · [1951](programa/anios/1951.md) · [1952](programa/anios/1952.md) · [1953](programa/anios/1953.md) · [1954](programa/anios/1954.md) · [1955](programa/anios/1955.md) · [1956](programa/anios/1956.md) · [1957](programa/anios/1957.md) · [1958](programa/anios/1958.md) · [1959](programa/anios/1959.md) · [1960](programa/anios/1960.md) · [1961](programa/anios/1961.md) · [1962](programa/anios/1962.md) · [1963](programa/anios/1963.md) · [1964](programa/anios/1964.md) · [1965](programa/anios/1965.md). Todo está pendiente de revisión externa.
 
 ## 🎯 Objetivo del programa
 
@@ -414,9 +442,9 @@ Para lograrlo, el programa estudia **cada caso a fondo** (un expediente de 20 un
 | Carpeta y ficha oficial por edición | ✅ | 688 (`premios/<disciplina>/<año>/`) |
 | Espacio por galardonado con mapa de 20 unidades | ✅ | 1 036 (`premios/<disciplina>/<año>/<galardonado>/`) |
 | Programa de integración por año, década y conexiones | ✅ | 126 años · 13 décadas · 4 índices de conexiones |
-| Biografía por galardonado (3 000+ palabras), con enlaces de ida y vuelta al expediente | 🟡 | 1 028 fichas con estructura y línea de vida · **338 redactadas** (Einstein y 1901–1962, salvo Wendell M. Stanley; 3 200–5 300 palabras cada una) |
+| Biografía por galardonado (3 000+ palabras), con enlaces de ida y vuelta al expediente | 🟡 | 1 028 fichas con estructura y línea de vida · **365 redactadas** (Einstein y 1901–1965, salvo Wendell M. Stanley; 3 200–5 300 palabras cada una) |
 | Sitio web, diagramas SVG y CI | ✅ | GitHub Pages · 1 215 diagramas (línea de vida, años, décadas, páginas) · validación automática |
-| **Expedientes de 20 unidades desarrollados** | 🟡 | **341 de 1 036** (galardonados de 1901 a 1962, salvo Wendell M. Stanley) |
+| **Expedientes de 20 unidades desarrollados** | 🟡 | **369 de 1 036** (galardonados de 1901 a 1965, salvo Wendell M. Stanley) |
 | Revisión externa por especialistas | ⬜ | 0 |
 
 > **Honestidad editorial.** Que exista una carpeta con su ficha oficial **no** significa que el premio esté explicado en profundidad: eso ocurre cuando se escriben las 20 unidades. La cobertura documental (estructura) y la completitud pedagógica (contenido) se miden por separado.
@@ -461,7 +489,7 @@ Antes de estudiar una obra, se estudia a quien la hizo. Cada galardonado tiene u
 
 **Cómo leer el diagrama:** el eje es el tiempo; los círculos de color marcan los premios Nobel y, junto al nombre del premio, la edad con que se recibieron. Aquí se ve que Einstein recibió el Nobel de Física (año 1921) a los 42 años, diecisiete años después de los trabajos de 1905 que lo originaron.
 
-Estado: **338 de 1 028 redactadas**. Reglas y estructura en la [guía de biografías](docs/BIOGRAFIAS.md); avance en [`biografias.csv`](data/catalog/biografias.csv).
+Estado: **365 de 1 028 redactadas**. Reglas y estructura en la [guía de biografías](docs/BIOGRAFIAS.md); avance en [`biografias.csv`](data/catalog/biografias.csv).
 
 ## 1. Propósito y principios
 

@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../../../README.md) · [📅 Integración del año 1964](../../../programa/anios/1964.md) · [🗂️ Todos los premios de Química](../README.md) · [← 1963](../1963/README.md) · [1965 →](../1965/README.md)
 
-**Estado del expediente:** ⬜ andamiaje (carpetas listas)
+**Estado del expediente:** ✅ desarrollado
 **Fuente oficial:** <https://www.nobelprize.org/prizes/chemistry/1964/summary/>
 **Identificador:** `1964-chem`
 

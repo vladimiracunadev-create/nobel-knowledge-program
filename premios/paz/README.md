@@ -81,9 +81,9 @@ Consultar la ficha oficial e incorporar motivación, año y galardonados verific
 | [1960](1960/README.md) | Albert Lutuli | ✅ |
 | [1961](1961/README.md) | Dag Hammarskjöld | ✅ |
 | [1962](1962/README.md) | Linus Pauling | ✅ |
-| [1963](1963/README.md) | International Committee of the Red Cross, League of Red Cross Societies | ⬜ |
-| [1964](1964/README.md) | Martin Luther King Jr. | ⬜ |
-| [1965](1965/README.md) | United Nations Children's Fund | ⬜ |
+| [1963](1963/README.md) | International Committee of the Red Cross, League of Red Cross Societies | ✅ |
+| [1964](1964/README.md) | Martin Luther King Jr. | ✅ |
+| [1965](1965/README.md) | United Nations Children's Fund | ✅ |
 | [1966](1966/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1967](1967/README.md) | _sin galardonados en el registro oficial_ | ⚪ |
 | [1968](1968/README.md) | René Cassin | ⬜ |

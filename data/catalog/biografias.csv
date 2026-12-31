@@ -86,7 +86,7 @@ id,nombre,tipo,primer_premio,ruta,estado,palabras
 584,Romain Rolland,persona,1915,biografias/1910s/romain-rolland.md,redactada,3298
 585,Verner von Heidenstam,persona,1916,biografias/1910s/verner-von-heidenstam.md,redactada,3736
 22,Charles Glover Barkla,persona,1917,biografias/1910s/charles-glover-barkla.md,redactada,3484
-482,International Committee of the Red Cross,organizacion,1917,biografias/1910s/international-committee-of-the-red-cross.md,redactada,4227
+482,International Committee of the Red Cross,organizacion,1917,biografias/1910s/international-committee-of-the-red-cross.md,redactada,4229
 586,Karl Gjellerup,persona,1917,biografias/1910s/karl-gjellerup.md,redactada,3538
 587,Henrik Pontoppidan,persona,1917,biografias/1910s/henrik-pontoppidan.md,redactada,3378
 23,Max Planck,persona,1918,biografias/1910s/max-planck.md,redactada,4185
@@ -338,33 +338,33 @@ id,nombre,tipo,primer_premio,ruta,estado,palabras
 373,James Watson,persona,1962,biografias/1960s/james-watson.md,redactada,3544
 374,Maurice Wilkins,persona,1962,biografias/1960s/maurice-wilkins.md,redactada,3328
 634,John Steinbeck,persona,1962,biografias/1960s/john-steinbeck.md,redactada,3572
-78,Eugene Wigner,persona,1963,biografias/1960s/eugene-wigner.md,pendiente,0
-79,Maria Goeppert Mayer,persona,1963,biografias/1960s/maria-goeppert-mayer.md,pendiente,0
-80,J. Hans D. Jensen,persona,1963,biografias/1960s/j-hans-d-jensen.md,pendiente,0
-228,Karl Ziegler,persona,1963,biografias/1960s/karl-ziegler.md,pendiente,0
-229,Giulio Natta,persona,1963,biografias/1960s/giulio-natta.md,pendiente,0
-375,Sir John Eccles,persona,1963,biografias/1960s/sir-john-eccles.md,pendiente,0
-376,Alan Hodgkin,persona,1963,biografias/1960s/alan-hodgkin.md,pendiente,0
-377,Andrew Huxley,persona,1963,biografias/1960s/andrew-huxley.md,pendiente,0
-523,League of Red Cross Societies,organizacion,1963,biografias/1960s/league-of-red-cross-societies.md,pendiente,0
-635,Giorgos Seferis,persona,1963,biografias/1960s/giorgos-seferis.md,pendiente,0
-81,Charles H. Townes,persona,1964,biografias/1960s/charles-h-townes.md,pendiente,0
-82,Nicolay G. Basov,persona,1964,biografias/1960s/nicolay-g-basov.md,pendiente,0
-83,Aleksandr M. Prokhorov,persona,1964,biografias/1960s/aleksandr-m-prokhorov.md,pendiente,0
-230,Dorothy Crowfoot Hodgkin,persona,1964,biografias/1960s/dorothy-crowfoot-hodgkin.md,pendiente,0
-378,Konrad Bloch,persona,1964,biografias/1960s/konrad-bloch.md,pendiente,0
-379,Feodor Lynen,persona,1964,biografias/1960s/feodor-lynen.md,pendiente,0
-524,Martin Luther King Jr.,persona,1964,biografias/1960s/martin-luther-king-jr.md,pendiente,0
-637,Jean-Paul Sartre,persona,1964,biografias/1960s/jean-paul-sartre.md,pendiente,0
-84,Sin-Itiro Tomonaga,persona,1965,biografias/1960s/sin-itiro-tomonaga.md,pendiente,0
-85,Julian Schwinger,persona,1965,biografias/1960s/julian-schwinger.md,pendiente,0
-86,Richard P. Feynman,persona,1965,biografias/1960s/richard-p-feynman.md,pendiente,0
-231,Robert B. Woodward,persona,1965,biografias/1960s/robert-b-woodward.md,pendiente,0
-380,François Jacob,persona,1965,biografias/1960s/francois-jacob.md,pendiente,0
-381,André Lwoff,persona,1965,biografias/1960s/andre-lwoff.md,pendiente,0
-382,Jacques Monod,persona,1965,biografias/1960s/jacques-monod.md,pendiente,0
-525,United Nations Children's Fund,organizacion,1965,biografias/1960s/united-nations-children-s-fund.md,pendiente,0
-638,Mikhail Sholokhov,persona,1965,biografias/1960s/mikhail-sholokhov.md,pendiente,0
+78,Eugene Wigner,persona,1963,biografias/1960s/eugene-wigner.md,redactada,3376
+79,Maria Goeppert Mayer,persona,1963,biografias/1960s/maria-goeppert-mayer.md,redactada,3787
+80,J. Hans D. Jensen,persona,1963,biografias/1960s/j-hans-d-jensen.md,redactada,3689
+228,Karl Ziegler,persona,1963,biografias/1960s/karl-ziegler.md,redactada,3837
+229,Giulio Natta,persona,1963,biografias/1960s/giulio-natta.md,redactada,3424
+375,Sir John Eccles,persona,1963,biografias/1960s/sir-john-eccles.md,redactada,3924
+376,Alan Hodgkin,persona,1963,biografias/1960s/alan-hodgkin.md,redactada,3518
+377,Andrew Huxley,persona,1963,biografias/1960s/andrew-huxley.md,redactada,3638
+523,League of Red Cross Societies,organizacion,1963,biografias/1960s/league-of-red-cross-societies.md,redactada,3512
+635,Giorgos Seferis,persona,1963,biografias/1960s/giorgos-seferis.md,redactada,3379
+81,Charles H. Townes,persona,1964,biografias/1960s/charles-h-townes.md,redactada,3280
+82,Nicolay G. Basov,persona,1964,biografias/1960s/nicolay-g-basov.md,redactada,3614
+83,Aleksandr M. Prokhorov,persona,1964,biografias/1960s/aleksandr-m-prokhorov.md,redactada,3361
+230,Dorothy Crowfoot Hodgkin,persona,1964,biografias/1960s/dorothy-crowfoot-hodgkin.md,redactada,3447
+378,Konrad Bloch,persona,1964,biografias/1960s/konrad-bloch.md,redactada,3416
+379,Feodor Lynen,persona,1964,biografias/1960s/feodor-lynen.md,redactada,3519
+524,Martin Luther King Jr.,persona,1964,biografias/1960s/martin-luther-king-jr.md,redactada,3775
+637,Jean-Paul Sartre,persona,1964,biografias/1960s/jean-paul-sartre.md,redactada,3627
+84,Sin-Itiro Tomonaga,persona,1965,biografias/1960s/sin-itiro-tomonaga.md,redactada,3668
+85,Julian Schwinger,persona,1965,biografias/1960s/julian-schwinger.md,redactada,3741
+86,Richard P. Feynman,persona,1965,biografias/1960s/richard-p-feynman.md,redactada,3664
+231,Robert B. Woodward,persona,1965,biografias/1960s/robert-b-woodward.md,redactada,3452
+380,François Jacob,persona,1965,biografias/1960s/francois-jacob.md,redactada,3369
+381,André Lwoff,persona,1965,biografias/1960s/andre-lwoff.md,redactada,3362
+382,Jacques Monod,persona,1965,biografias/1960s/jacques-monod.md,redactada,3518
+525,United Nations Children's Fund,organizacion,1965,biografias/1960s/united-nations-children-s-fund.md,redactada,3657
+638,Mikhail Sholokhov,persona,1965,biografias/1960s/mikhail-sholokhov.md,redactada,3641
 87,Alfred Kastler,persona,1966,biografias/1960s/alfred-kastler.md,pendiente,0
 232,Robert S. Mulliken,persona,1966,biografias/1960s/robert-s-mulliken.md,pendiente,0
 383,Peyton Rous,persona,1966,biografias/1960s/peyton-rous.md,pendiente,0

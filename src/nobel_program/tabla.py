@@ -22,6 +22,10 @@ PAISES = {
     "ZA": "Sudáfrica",
     "AZ": "Azerbaiyán", "BA": "Bosnia y Herzegovina", "BR": "Brasil", "GP": "Guadalupe",
     "YU": "Yugoslavia", "ZW": "Zimbabue",
+    "BG": "Bulgaria", "CO": "Colombia", "EE": "Estonia", "GR": "Grecia", "GT": "Guatemala", "IL": "Israel",
+    "IR": "Irán", "KE": "Kenia", "KR": "Corea del Sur", "LB": "Líbano", "LC": "Santa Lucía", "MX": "México",
+    "PE": "Perú", "PK": "Pakistán", "RS": "Serbia", "TR": "Turquía", "TT": "Trinidad y Tobago",
+    "VE": "Venezuela", "VN": "Vietnam",
 }
 # Estados desaparecidos: no tienen emoji de bandera.
 SIN_BANDERA = {"YU"}
