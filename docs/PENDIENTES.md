@@ -3,7 +3,7 @@
 
 [🏠 Inicio](../README.md) · [Revisión externa](REVISION_EXTERNA.md) · [Estándares de evidencia](ESTANDARES_DE_EVIDENCIA.md)
 
-Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **4003** marcas en 365 galardonados.
+Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **no pudo confirmar** en una fuente fiable. Esta tabla las cuenta por biografía y expediente: es la lista de trabajo de quien haga la revisión (propia o externa). Total: **4053** marcas en 371 galardonados.
 
 | Año | Galardonado | Biografía | Marcas | Expediente | Marcas |
 |---:|---|---|---:|---|---:|
@@ -372,3 +372,9 @@ Cada marca `⚠️ pendiente de verificación` es un dato que quien redactó **n
 | 1965 | Jacques Monod | [biografía](../biografias/1960s/jacques-monod.md) | 5 | [expediente](../premios/medicina/1965/jacques-monod/README.md) | 5 |
 | 1965 | United Nations Children's Fund | [biografía](../biografias/1960s/united-nations-children-s-fund.md) | 4 | [expediente](../premios/paz/1965/united-nations-children-s-fund/README.md) | 1 |
 | 1965 | Mikhail Sholokhov | [biografía](../biografias/1960s/mikhail-sholokhov.md) | 4 | [expediente](../premios/literatura/1965/mikhail-sholokhov/README.md) | 2 |
+| 1966 | Alfred Kastler | [biografía](../biografias/1960s/alfred-kastler.md) | 4 | [expediente](../premios/fisica/1966/alfred-kastler/README.md) | 7 |
+| 1966 | Robert S. Mulliken | [biografía](../biografias/1960s/robert-s-mulliken.md) | 3 | [expediente](../premios/quimica/1966/robert-s-mulliken/README.md) | 6 |
+| 1966 | Peyton Rous | [biografía](../biografias/1960s/peyton-rous.md) | 3 | [expediente](../premios/medicina/1966/peyton-rous/README.md) | 3 |
+| 1966 | Charles B. Huggins | [biografía](../biografias/1960s/charles-b-huggins.md) | 5 | [expediente](../premios/medicina/1966/charles-b-huggins/README.md) | 5 |
+| 1966 | Shmuel Agnon | [biografía](../biografias/1960s/shmuel-agnon.md) | 3 | [expediente](../premios/literatura/1966/shmuel-agnon/README.md) | 4 |
+| 1966 | Nelly Sachs | [biografía](../biografias/1960s/nelly-sachs.md) | 3 | [expediente](../premios/literatura/1966/nelly-sachs/README.md) | 4 |

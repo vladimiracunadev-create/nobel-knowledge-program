@@ -53,12 +53,12 @@
 | [Jacques Monod](jacques-monod.md) | Fisiología o Medicina 1965 | ✅ | 3518 |
 | [United Nations Children's Fund](united-nations-children-s-fund.md) | Paz 1965 | ✅ | 3657 |
 | [Mikhail Sholokhov](mikhail-sholokhov.md) | Literatura 1965 | ✅ | 3641 |
-| [Alfred Kastler](alfred-kastler.md) | Física 1966 | ⬜ | — |
-| [Robert S. Mulliken](robert-s-mulliken.md) | Química 1966 | ⬜ | — |
-| [Peyton Rous](peyton-rous.md) | Fisiología o Medicina 1966 | ⬜ | — |
-| [Charles B. Huggins](charles-b-huggins.md) | Fisiología o Medicina 1966 | ⬜ | — |
-| [Shmuel Agnon](shmuel-agnon.md) | Literatura 1966 | ⬜ | — |
-| [Nelly Sachs](nelly-sachs.md) | Literatura 1966 | ⬜ | — |
+| [Alfred Kastler](alfred-kastler.md) | Física 1966 | ✅ | 3599 |
+| [Robert S. Mulliken](robert-s-mulliken.md) | Química 1966 | ✅ | 3744 |
+| [Peyton Rous](peyton-rous.md) | Fisiología o Medicina 1966 | ✅ | 3487 |
+| [Charles B. Huggins](charles-b-huggins.md) | Fisiología o Medicina 1966 | ✅ | 3326 |
+| [Shmuel Agnon](shmuel-agnon.md) | Literatura 1966 | ✅ | 3961 |
+| [Nelly Sachs](nelly-sachs.md) | Literatura 1966 | ✅ | 3306 |
 | [Hans Bethe](hans-bethe.md) | Física 1967 | ⬜ | — |
 | [Manfred Eigen](manfred-eigen.md) | Química 1967 | ⬜ | — |
 | [Ronald G.W. Norrish](ronald-g-w-norrish.md) | Química 1967 | ⬜ | — |

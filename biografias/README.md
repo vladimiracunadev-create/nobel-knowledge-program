@@ -5,7 +5,7 @@
 
 Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de desarrollar su expediente Nobel. Cada expediente enlaza a la biografía y la biografía a sus expedientes.
 
-**365 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
+**371 de 1028 redactadas** · ⬜ pendiente · ✅ redactada (≥ 3,000 palabras) · 🟡 en curso, aún corta
 
 ## ✅ Lo que ya puedes leer
 
@@ -376,6 +376,12 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | 1965 | Fisiología o Medicina | [Jacques Monod](1960s/jacques-monod.md) | 3,518 | [Expediente de 20 unidades](../premios/medicina/1965/jacques-monod/README.md) |
 | 1965 | Paz | [United Nations Children's Fund](1960s/united-nations-children-s-fund.md) | 3,657 | [Expediente de 20 unidades](../premios/paz/1965/united-nations-children-s-fund/README.md) |
 | 1965 | Literatura | [Mikhail Sholokhov](1960s/mikhail-sholokhov.md) | 3,641 | [Expediente de 20 unidades](../premios/literatura/1965/mikhail-sholokhov/README.md) |
+| 1966 | Física | [Alfred Kastler](1960s/alfred-kastler.md) | 3,599 | [Expediente de 20 unidades](../premios/fisica/1966/alfred-kastler/README.md) |
+| 1966 | Química | [Robert S. Mulliken](1960s/robert-s-mulliken.md) | 3,744 | [Expediente de 20 unidades](../premios/quimica/1966/robert-s-mulliken/README.md) |
+| 1966 | Fisiología o Medicina | [Peyton Rous](1960s/peyton-rous.md) | 3,487 | [Expediente de 20 unidades](../premios/medicina/1966/peyton-rous/README.md) |
+| 1966 | Fisiología o Medicina | [Charles B. Huggins](1960s/charles-b-huggins.md) | 3,326 | [Expediente de 20 unidades](../premios/medicina/1966/charles-b-huggins/README.md) |
+| 1966 | Literatura | [Shmuel Agnon](1960s/shmuel-agnon.md) | 3,961 | [Expediente de 20 unidades](../premios/literatura/1966/shmuel-agnon/README.md) |
+| 1966 | Literatura | [Nelly Sachs](1960s/nelly-sachs.md) | 3,306 | [Expediente de 20 unidades](../premios/literatura/1966/nelly-sachs/README.md) |
 
 ## Todas las décadas
 
@@ -387,7 +393,7 @@ Una biografía de **al menos 3,000 palabras** por cada galardonado, **antes** de
 | [1930s](1930s/README.md) | 56 | 56 |
 | [1940s](1940s/README.md) | 42 | 41 |
 | [1950s](1950s/README.md) | 72 | 72 |
-| [1960s](1960s/README.md) | 77 | 46 |
+| [1960s](1960s/README.md) | 77 | 52 |
 | [1970s](1970s/README.md) | 103 | 0 |
 | [1980s](1980s/README.md) | 95 | 0 |
 | [1990s](1990s/README.md) | 104 | 0 |

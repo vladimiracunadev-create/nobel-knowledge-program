@@ -324,10 +324,10 @@ anio,categoria,id,estado,expediente,ruta,fuente
 1965,med,1965-med,otorgado,desarrollado,premios/medicina/1965/,https://www.nobelprize.org/prizes/medicine/1965/summary/
 1965,lit,1965-lit,otorgado,desarrollado,premios/literatura/1965/,https://www.nobelprize.org/prizes/literature/1965/summary/
 1965,pea,1965-pea,otorgado,desarrollado,premios/paz/1965/,https://www.nobelprize.org/prizes/peace/1965/summary/
-1966,phy,1966-phy,otorgado,andamiaje,premios/fisica/1966/,https://www.nobelprize.org/prizes/physics/1966/summary/
-1966,chem,1966-chem,otorgado,andamiaje,premios/quimica/1966/,https://www.nobelprize.org/prizes/chemistry/1966/summary/
-1966,med,1966-med,otorgado,andamiaje,premios/medicina/1966/,https://www.nobelprize.org/prizes/medicine/1966/summary/
-1966,lit,1966-lit,otorgado,andamiaje,premios/literatura/1966/,https://www.nobelprize.org/prizes/literature/1966/summary/
+1966,phy,1966-phy,otorgado,desarrollado,premios/fisica/1966/,https://www.nobelprize.org/prizes/physics/1966/summary/
+1966,chem,1966-chem,otorgado,desarrollado,premios/quimica/1966/,https://www.nobelprize.org/prizes/chemistry/1966/summary/
+1966,med,1966-med,otorgado,desarrollado,premios/medicina/1966/,https://www.nobelprize.org/prizes/medicine/1966/summary/
+1966,lit,1966-lit,otorgado,desarrollado,premios/literatura/1966/,https://www.nobelprize.org/prizes/literature/1966/summary/
 1966,pea,1966-pea,sin_laureados_en_registro,sin_laureados,premios/paz/1966/,https://www.nobelprize.org/prizes/peace/1966/summary/
 1967,phy,1967-phy,otorgado,andamiaje,premios/fisica/1967/,https://www.nobelprize.org/prizes/physics/1967/summary/
 1967,chem,1967-chem,otorgado,andamiaje,premios/quimica/1967/,https://www.nobelprize.org/prizes/chemistry/1967/summary/
