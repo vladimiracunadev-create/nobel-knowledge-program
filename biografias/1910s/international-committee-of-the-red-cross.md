@@ -1,6 +1,6 @@
 # 📖 International Committee of the Red Cross (Comité Internacional de la Cruz Roja)
 
-[🏠 Inicio](../../README.md) · [📖 Biografías](../README.md) · [🗂️ Década 1910s](README.md) · [🏅 Paz 1917](../../premios/paz/1917/international-committee-of-the-red-cross/README.md) · [🏅 Paz 1944](../../premios/paz/1944/international-committee-of-the-red-cross/README.md) · [🏅 Paz 1963](../../premios/paz/1963/international-committee-of-the-red-cross/README.md) · [📅 Programa 1917](../../programa/anios/1917.md)
+[🏠 Inicio](../../README.md) · [📖 Biografías](../README.md) · [🗂️ Década 1910s](README.md) · [🏅 Paz 1917](../../premios/paz/1917/international-committee-of-the-red-cross/README.md) · [🏅 Paz 1944](../../premios/paz/1944/international-committee-of-the-red-cross/README.md) · [🏅 Paz 1963](../../premios/paz/1963/international-committee-of-the-red-cross/README.md) · [📅 Programa 1917](../../programa/anios/1917.md) · [📅 Programa 1963](../../programa/anios/1963.md)
 
 > **Estado: ✅ biografía redactada, pendiente de revisión externa.** Es una **historia institucional**: el galardonado es una organización. NobelPrize.org devolvió error 403 a la lectura directa; lo que procede de esa web son fragmentos vistos en un buscador. Lo que no pudo comprobarse se marca `⚠️ pendiente de verificación`.
 
