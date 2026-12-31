@@ -1,11 +1,10 @@
-<!-- generado:nobel-scaffold -->
-# 🧪 Química 1964 — Dorothy Crowfoot Hodgkin
+# 🧪 Química 1964 — Dorothy Crowfoot Hodgkin · Estructuras por rayos X
 
-> **Estado pedagógico: ⬜ NO INICIADO.** Esta carpeta es un espacio listo para el expediente de 20 unidades. Los datos de abajo son la ficha oficial; **no es una explicación profunda** hasta que las unidades existan y pasen revisión.
+**Estado:** expediente desarrollado, pendiente de revisión externa. **Tipo de contenido:** guía didáctica de 20 unidades basada en análisis de fuentes, razonamiento y cálculos; sin prácticas de laboratorio, síntesis, producción ni orientación médica.
+
+**Importante — tres fechas:** el **trabajo** reconocido se concentra entre los años **cuarenta y mediados de los cincuenta** (penicilina, 1945; vitamina B12, 1954-1956); el **premio** es el de la edición de **1964**; la **ceremonia** se celebró el **10 de diciembre de 1964**. La estructura de la insulina (1969) es posterior al premio.
 
 [🏠 Inicio](../../../../README.md) · [📅 Año 1964](../../../../programa/anios/1964.md) · [🏅 Premio 1964](../README.md) · [🗂️ Química](../../../../premios/quimica/README.md)
-
-## 📖 Biografía y línea de vida
 
 [Lee la biografía completa de Dorothy Crowfoot Hodgkin](../../../../biografias/1960s/dorothy-crowfoot-hodgkin.md): su vida, su obra y el contexto del premio. Conviene leerla **antes** de estudiar este expediente.
 
@@ -33,43 +32,38 @@
 
 - Premio no compartido.
 
-## Mapa de las 20 unidades
+## Itinerario completo
 
-![Mapa de las 20 unidades](../../../../assets/diagramas/mapa-20-unidades.svg)
+| Unidad | Tema |
+|---|---|
+| [01](unidad-01.md) | Introducción: ¿se puede ver una molécula? |
+| [02](unidad-02.md) | Contexto: de los minerales a las moléculas de la vida |
+| [03](unidad-03.md) | Galardonada y red: una persona, muchos laboratorios |
+| [04](unidad-04.md) | Antes del avance: estructuras deducidas por reacciones |
+| [05](unidad-05.md) | El problema original: de las manchas a los átomos |
+| [06](unidad-06.md) | Fundamentos: cristal, difracción y densidad electrónica |
+| [07](unidad-07.md) | Métodos: cómo se rodea el problema de la fase |
+| [08](unidad-08.md) | Cronología: de la pepsina a la insulina |
+| [09](unidad-09.md) | Contribución: ver estructuras que la química no alcanzaba |
+| [10](unidad-10.md) | Evidencia primaria: artículos, mapas y modelos |
+| [11](unidad-11.md) | Ejemplos: ángulos, resolución y átomos pesados |
+| [12](unidad-12.md) | Recepción: dudas, aceptación y prensa |
+| [13](unidad-13.md) | Reconocimiento: qué premió el Nobel de 1964 |
+| [14](unidad-14.md) | Debates: crédito, política y prestigio |
+| [15](unidad-15.md) | Límites: lo que un mapa no dice |
+| [16](unidad-16.md) | Aplicaciones: conocer la forma para comprender |
+| [17](unidad-17.md) | Conexiones: antes, después y entre premios |
+| [18](unidad-18.md) | Ética e impacto: quién puede hacer ciencia |
+| [19](unidad-19.md) | Práctica: informe sobre una decisión estructural |
+| [20](unidad-20.md) | Síntesis y bibliografía |
 
-**Cómo leer el diagrama:** las 20 unidades se agrupan en cinco etapas (situar, comprender, explicar, evaluar, integrar); se estudian en orden, y la tabla de abajo muestra cuáles están escritas.
-
-Enfoque de esta disciplina: **reacciones, estructuras, síntesis y reproducibilidad**. Cada unidad sigue [la metodología de 20 unidades](../../../../docs/metodologia/20-unidades.md) y se escribe como `unidad-NN.md` dentro de esta carpeta.
-
-| # | Unidad | Qué debe resolver | Estado |
-|---:|---|---|---|
-| 01 | Introducción | resultado esperado, diagnóstico y mapa de preguntas | ⬜ pendiente |
-| 02 | Contexto | historia y debates previos, evitando presentismo | ⬜ pendiente |
-| 03 | Galardonados | biografías breves, colaboradores, redes y condiciones institucionales | ⬜ pendiente |
-| 04 | Antes del avance | problemas irresueltos y teorías entonces disponibles | ⬜ pendiente |
-| 05 | Problema original | pregunta precisa y condiciones del momento | ⬜ pendiente |
-| 06 | Fundamentos | conceptos, definiciones y supuestos necesarios | ⬜ pendiente |
-| 07 | Métodos | cómo se obtuvieron y evaluaron los argumentos o datos | ⬜ pendiente |
-| 08 | Cronología | versiones iniciales, dificultades y avances acumulativos | ⬜ pendiente |
-| 09 | Contribución | explicación profunda y articulada del fenómeno, obra o iniciativa | ⬜ pendiente |
-| 10 | Evidencia primaria | experimento, documento, obra o corpus original | ⬜ pendiente |
-| 11 | Ejemplos | problemas graduados, representaciones y errores comunes | ⬜ pendiente |
-| 12 | Recepción | réplicas, crítica, recepción literaria o efectos diplomáticos | ⬜ pendiente |
-| 13 | Reconocimiento | qué reconoció realmente el jurado y cuándo se concedió | ⬜ pendiente |
-| 14 | Debates | controversias sustentadas y diversas interpretaciones | ⬜ pendiente |
-| 15 | Límites | alcance, fallas, resultados corregidos y preguntas abiertas | ⬜ pendiente |
-| 16 | Aplicaciones | usos reales y distinción entre ciencia, tecnología e inferencia | ⬜ pendiente |
-| 17 | Conexiones | influencias antes/después y cruces entre categorías | ⬜ pendiente |
-| 18 | Ética e impacto | beneficios, daños, distribución y responsabilidades | ⬜ pendiente |
-| 19 | Práctica | proyecto, rúbrica, autoevaluación, soluciones diferenciadas | ⬜ pendiente |
-| 20 | Síntesis | explicación integradora, bibliografía y nuevas investigaciones | ⬜ pendiente |
-
-## Cómo desarrollar este expediente
-
-1. Copia la [plantilla editorial](../../../../docs/plantillas/expediente.md) y registra fuentes primarias y secundarias reales.
-2. Escribe las unidades en orden, con explicación, ejemplo, actividad y evidencia (referencia: [expediente Einstein 1921](../../../../premios/fisica/1921/einstein/README.md)).
-3. Cada afirmación factual lleva una fuente trazable; lo que no se pueda verificar se marca como pendiente, nunca se inventa.
-4. Al terminar las 20 unidades ejecuta `python scripts/nobel.py check`: el estado pasa a **desarrollado** y las matrices se actualizan solas.
-5. Enlaza el expediente en la [síntesis del año 1964](../../../../programa/anios/1964.md).
+Cada unidad incluye pregunta (salvo 19 y 20), actividad, evidencia y fuentes; lo no verificado está declarado.
 
 Datos: NobelPrize.org API 2.1 (CC0). Proyecto independiente, sin afiliación con la Fundación Nobel. [Ver marcas y descargos](../../../../TRADEMARKS.md).
+
+<!-- recursos:inicio -->
+## 📦 Recursos del expediente
+
+- [Material integral](material_integral.md): las 20 unidades en un solo archivo, con fuentes y puntos pendientes.
+- [Guía de evaluación y rúbrica](evaluaciones/guia_y_rubrica.md): diagnóstico, criterios de evidencia y autoevaluación.
+<!-- recursos:fin -->
